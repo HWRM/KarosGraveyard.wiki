@@ -1,0 +1,31 @@
+Homeworld 2 : [functionGetGameRubric](functionGetGameRubric.html)
+
+**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+
+**[GetGameRubric](http://wiki.hw2.info/GetGameRubric/edit "Create this page")()**  
+  
+**Description**  
+
+Returns the type of game currently being played. Returned values correspond to one of the following variables:  
+
+GR\_MULTIPLAYER = 3  
+GR\_SKIRMISH = 2  
+GR\_CAMPAIGN = 1
+
+  
+**Example**  
+
+`GetGameRubric()`
+
+  
+**Arguments:**  
+
+None.
+
+There are no comments on this page. \[[Add comment](http://wiki.hw2.info/functionGetGameRubric?show_comments=1#comments)\]
+
+[Page History](http://wiki.hw2.info/functionGetGameRubric/history "Click to view recent edits to this page") :: [2005-09-10 19:31:24](http://wiki.hw2.info/functionGetGameRubric/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/functionGetGameRubric/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
+
+[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
+
+Page was generated in 0.0758 seconds

@@ -1,0 +1,38 @@
+Homeworld 2 : [FunctionPlayer\_GetRace](FunctionPlayer_GetRace.html)
+
+**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+
+**Player\_GetRace(\<iPlayerIndex\>)**  
+  
+**Description**  
+
+Returns the index number of the race of the player.  
+Note: Player\_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entry in the races table in "race.lua".
+
+  
+**Example**  
+
+`  `
+
+  
+**Arguments**  
+
+**\<iPlayerIndex\>:** the index number of the player.
+
+  
+**Scope**  
+  
+  
+**Related Pages:**  
+
+[Function Reference](FunctionReference.html)
+
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+
+There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionPlayer_GetRace?show_comments=1#comments)\]
+
+[Page History](http://wiki.hw2.info/FunctionPlayer_GetRace/history "Click to view recent edits to this page") :: [2007-03-28 23:02:06](http://wiki.hw2.info/FunctionPlayer_GetRace/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionPlayer_GetRace/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
+
+[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
+
+Page was generated in 0.0774 seconds
