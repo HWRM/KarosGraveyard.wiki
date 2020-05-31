@@ -1,12 +1,16 @@
 **Homeworld Remastered Karos Graveyard** : [Home](Home)
 
+Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date.  
+This site was reconstructed on May 30, 2020 and is currently under heavy construction. So hold off on making edits until an announcement is made that the site is ready.
+
+
+
 ### News
 
-- 04/21/06: Moved to new domain, upgraded to Wikka, and cleaned up lots of spam. You now need to have a user account to edit or comment on pages. Please report any problems on my [user page](ThoughtProcess). Thanks, --[Thought](ThoughtProcess)
+- 05/30/20: Fully reconstructed the original Homeworld 2 Karos Graveyard wiki on GitHub. Huge thanks to all the original contributors! --[Cloaked](Cloaked)
+- See [Old News](OldNews) for older news.  
 
-  
-See [Old News](OldNews) for older news.  
-  
+
 
 ### Resources
 
@@ -18,14 +22,14 @@ See [Old News](OldNews) for older news.
 - [Links](ResourcesLinks)
 - [The Original Homeworld](ResourcesHomeworld)
 
-  
+
 
 ### Programming
 
 - [Homeworld 2 File-types/Formats](ReferenceExtensions)
 - [Homeworld 2 Source-code Speculation](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92883)
 
-  
+
 
 ### Scripting
 
@@ -36,10 +40,7 @@ See [Old News](OldNews) for older news.
 - [User-Created Functions](UserFunctionReference)
 - [Variable Reference](VariableReference)
 
-  
 
-# Comments
 
-# Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+### Comments
+[KarosGraveyardComments](KarosGraveyardComments)
