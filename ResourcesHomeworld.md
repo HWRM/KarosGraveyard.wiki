@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesHomeworld](TextSearcha5fc.html?phrase=ResourcesHomeworld)
+**Homeworld Remastered Karos Graveyard** : [ResourcesHomeworld](ResourcesHomeworld)
 
 **Resources for the original Homeworld**  
 

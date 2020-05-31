@@ -1,9 +1,9 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionReference](TextSearchd397.html?phrase=UserFunctionReference)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionReference](UserFunctionReference)
 
 **User-Created Functions**  
   
 If you've created any functions that you feel are useful, and would like to share them, please list them here.  
-  
+[Search for UserFunction](https://github.com/hwrm/KarosGraveyard/search?q=UserFunction&type=Wikis)  
 
 -----
 

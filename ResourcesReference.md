@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesReference](TextSearch9cea.html?phrase=ResourcesReference)
+**Homeworld Remastered Karos Graveyard** : [ResourcesReference](ResourcesReference)
 
 **Reference Material/Documentation**  
 

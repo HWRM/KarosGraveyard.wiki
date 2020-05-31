@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [TranslatedScripts2](TextSearch6e25.html?phrase=TranslatedScripts2)
+**Homeworld Remastered Karos Graveyard** : [TranslatedScripts2](TranslatedScripts2)
 
 **Collections**  
 

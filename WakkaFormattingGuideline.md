@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [WakkaFormattingGuideline](TextSearch5c70.html?phrase=WakkaFormattingGuideline)
+**Homeworld Remastered Karos Graveyard** : [WakkaFormattingGuideline](WakkaFormattingGuideline)
 
 **Wakka Formatting Guidelines & Suggestions**  
   

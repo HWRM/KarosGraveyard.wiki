@@ -72,7 +72,7 @@ A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.ph
 **Question \#4**  
 
 *Q: Where can I find scripting information or tutorials?*  
-A: Visit the [Karos Graveyard](KarosGraveyard).
+A. Visit the [Home](Home) page.
 
   
   
@@ -115,7 +115,7 @@ and change the "0" to a "1". The 0 means that the ability is added by something 
 **Question \#9**  
 
 *Q. Where do I find all these tools I keep hearing about?*  
-A. Look at the front page of the [Karos Graveyard](KarosGraveyard).
+A. Visit the [Home](Home) page.
 
   
   

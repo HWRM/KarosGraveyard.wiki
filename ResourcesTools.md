@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesTools](TextSearch0edb.html?phrase=ResourcesTools)
+**Homeworld Remastered Karos Graveyard** : [ResourcesTools](ResourcesTools)
 
 **Tools & Utilities**  
 

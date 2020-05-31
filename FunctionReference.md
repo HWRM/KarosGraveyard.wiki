@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionReference](TextSearch650d.html?phrase=FunctionReference)
+**Homeworld Remastered Karos Graveyard** : [FunctionReference](FunctionReference)
 
 **A**  
 [abs](Functionabs)  

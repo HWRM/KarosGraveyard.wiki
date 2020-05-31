@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionAddShipAbility](FunctionAddShipAbility)
 
-**[AddShipAbility](AddShipAbility)(\<rShipTable\>, \<sString\>, \<iInteger\>, \<sString\>, \<bBool\>)**  
+**[AddShipAbility](FunctionAddShipAbility)(\<rShipTable\>, \<sString\>, \<iInteger\>, \<sString\>, \<bBool\>)**  
   
 **Description**  
 

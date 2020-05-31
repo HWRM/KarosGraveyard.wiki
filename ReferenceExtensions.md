@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceExtensions](TextSearch67ec.html?phrase=ReferenceExtensions)
+**Homeworld Remastered Karos Graveyard** : [ReferenceExtensions](ReferenceExtensions)
 
 **Homeworld 2 File-types/Formats**  
   

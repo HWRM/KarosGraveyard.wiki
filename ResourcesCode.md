@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesCode](TextSearche68e.html?phrase=ResourcesCode)
+**Homeworld Remastered Karos Graveyard** : [ResourcesCode](ResourcesCode)
 
 **Usable Code & Files**  
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [WakkaChanges](TextSearchbce0.html?phrase=WakkaChanges)
+**Homeworld Remastered Karos Graveyard** : [WakkaChanges](WakkaChanges)
 
 04/21/06  
 

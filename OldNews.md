@@ -1,6 +1,8 @@
-**Homeworld Remastered Karos Graveyard** : [OldNews](TextSearchf2bf.html?phrase=OldNews)
+**Homeworld Remastered Karos Graveyard** : [OldNews](OldNews)
 
 ### Old News
+
+04/21/06: Moved to new domain, upgraded to Wikka, and cleaned up lots of spam. You now need to have a user account to edit or comment on pages. Please report any problems on my [user page](ThoughtProcess). Thanks, --[Thought](ThoughtProcess)
 
 01/19/06: New, smaller front page\! :) -Mikail
 

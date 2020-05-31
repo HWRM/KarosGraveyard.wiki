@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [Sandbox](TextSearchc9b2.html?phrase=Sandbox)
+**Homeworld Remastered Karos Graveyard** : [Sandbox](Sandbox)
 
 *Italics*  
   
