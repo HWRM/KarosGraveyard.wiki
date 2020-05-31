@@ -1,12 +1,10 @@
-Homeworld 2 : [TutorialMappingProgrammatic2](TutorialMappingProgrammatic2.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialMappingProgrammatic2](TutorialMappingProgrammatic2)
 
 **Making Maps Programatically -- Part 2**  
   
-In addition to making map data easier to manage, another benifit of creating maps programatically is a decrease in file size (thereby cutting download times over [GameSpy](http://wiki.hw2.info/GameSpy/edit "Create this page")). The two examples, below, show the before-and-after effects upon Mission 1 of the Ascension campaign, after having placed all map data into tables, and then iterating over those tables using `for` loops. A file-size reduction of about 37% occurs as a result. Even more substantial gains can be realized when using an algorithm to generate the coordinates.  
+In addition to making map data easier to manage, another benifit of creating maps programatically is a decrease in file size (thereby cutting download times over [GameSpy](GameSpy)). The two examples, below, show the before-and-after effects upon Mission 1 of the Ascension campaign, after having placed all map data into tables, and then iterating over those tables using `for` loops. A file-size reduction of about 37% occurs as a result. Even more substantial gains can be realized when using an algorithm to generate the coordinates.  
   
-Note: compiling .level files using [LuaC](LuaC.html) can result in even greater file-size reduction--as well as resulting in smoother gameplay. Unfortunately, compiled levels do not compress as well as uncompiled level files; so this is not an ideal solution when distributing large collections.  
+Note: compiling .level files using [LuaC](LuaC) can result in even greater file-size reduction--as well as resulting in smoother gameplay. Unfortunately, compiled levels do not compress as well as uncompiled level files; so this is not an ideal solution when distributing large collections.  
   
 Example 1: Before (59KB)  
   
@@ -2088,10 +2086,8 @@ Example 2: After (37KB)
         end
     end
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialMappingProgrammatic2?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialMappingProgrammatic2/history "Click to view recent edits to this page") :: [2006-06-23 23:47:04](http://wiki.hw2.info/TutorialMappingProgrammatic2/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialMappingProgrammatic2/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1023 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

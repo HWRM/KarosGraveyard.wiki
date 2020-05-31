@@ -1,13 +1,11 @@
-Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionaddAbility](FunctionaddAbility)
 
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
   
 **Description**  
 
 Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
-Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility.html) function).
+Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility) function).
 
   
 **Example**  
@@ -31,7 +29,7 @@ Depends on the ability. See below...
 
   
 
-  - **MoveCommand**
+- **MoveCommand**
 
   
 
@@ -55,7 +53,7 @@ Depends on the ability. See below...
   
   
 
-  - **CanDock**
+- **CanDock**
 
   
 
@@ -79,7 +77,7 @@ Depends on the ability. See below...
   
   
 
-  - **CanLaunch**
+- **CanLaunch**
 
   
 
@@ -102,7 +100,7 @@ No additional arguments.
   
   
 
-  - **ShipHold**
+- **ShipHold**
 
   
 
@@ -131,7 +129,7 @@ No additional arguments.
   
   
 
-  - **ParadeCommand**
+- **ParadeCommand**
 
   
 
@@ -154,7 +152,7 @@ No additional arguments.
   
   
 
-  - **WaypointMove**
+- **WaypointMove**
 
   
 
@@ -177,7 +175,7 @@ No additional arguments.
   
   
 
-  - **CaptureCommand**
+- **CaptureCommand**
 
   
 
@@ -201,7 +199,7 @@ No additional arguments.
   
   
 
-  - **SalvageCommand**
+- **SalvageCommand**
 
   
 
@@ -224,7 +222,7 @@ No additional arguments.
   
   
 
-  - **HyperspaceCommand**
+- **HyperspaceCommand**
 
   
 
@@ -252,7 +250,7 @@ No additional arguments.
   
   
 
-  - **CanAttack**
+- **CanAttack**
 
   
 
@@ -268,7 +266,7 @@ No additional arguments.
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
-**\<bKamikaze\>**: can the ship use kamikaze tactics? Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://forums.relicnews.com/showthread.php?t=61049)![http://forums.relicnews.com/showthread.php?t=61049](http://wiki.hw2.info/images/url.png).  
+**\<bKamikaze\>**: can the ship use kamikaze tactics? Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://forums.relicnews.com/showthread.php?t=61049).  
 **\<bInterpolate\>**: can the ship interpolate targets?  
 **\<fSplitDelay\>**: the delay between formation splitting (in seconds).  
 **\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.  
@@ -279,7 +277,7 @@ No additional arguments.
   
   
 
-  - **GuardCommand**
+- **GuardCommand**
 
   
 
@@ -304,7 +302,7 @@ No additional arguments.
   
   
 
-  - **Harvest**
+- **Harvest**
 
   
 
@@ -328,7 +326,7 @@ No additional arguments.
   
   
 
-  - **CanBuildShips**
+- **CanBuildShips**
 
   
 
@@ -353,7 +351,7 @@ No additional arguments.
   
   
 
-  - **FormHyperspaceGateCommand**
+- **FormHyperspaceGateCommand**
 
   
 
@@ -375,7 +373,7 @@ No additional arguments.
   
   
 
-  - **HyperspaceViaGateCommand**
+- **HyperspaceViaGateCommand**
 
   
 
@@ -396,7 +394,7 @@ No additional arguments.
   
   
 
-  - **CanBeCaptured**
+- **CanBeCaptured**
 
   
 
@@ -420,7 +418,7 @@ No additional arguments.
   
   
 
-  - **CanBeSalvaged**
+- **CanBeSalvaged**
 
   
 
@@ -443,7 +441,7 @@ No additional arguments.
   
   
 
-  - **SensorPing**
+- **SensorPing**
 
   
 
@@ -469,7 +467,7 @@ No additional arguments.
   
   
 
-  - **CanBeRepaired**
+- **CanBeRepaired**
 
   
 
@@ -492,7 +490,7 @@ No additional arguments.
   
   
 
-  - **RepairCommand**
+- **RepairCommand**
 
   
 
@@ -518,7 +516,7 @@ No additional arguments.
   
   
 
-  - **CloakAbility**
+- **CloakAbility**
 
   
 
@@ -545,7 +543,7 @@ No additional arguments.
   
   
 
-  - **SpecialAttack**
+- **SpecialAttack**
 
   
 
@@ -566,7 +564,7 @@ No additional arguments.
   
   
 
-  - **RetireAbility**
+- **RetireAbility**
 
   
 
@@ -590,7 +588,7 @@ No additional arguments.
   
   
 
-  - **MinelayerAbility**
+- **MinelayerAbility**
 
   
 
@@ -615,7 +613,7 @@ No additional arguments.
   
   
 
-  - **DefenseFieldAbility**
+- **DefenseFieldAbility**
 
   
 
@@ -643,7 +641,7 @@ No additional arguments.
   
   
 
-  - **DefenseFieldShieldAbility**
+- **DefenseFieldShieldAbility**
 
   
 
@@ -666,7 +664,7 @@ No additional arguments.
   
   
 
-  - **HyperspaceInhibitorAbility**
+- **HyperspaceInhibitorAbility**
 
   
 
@@ -691,35 +689,35 @@ No additional arguments.
   
 **Related Pages:**  
 
-[addShipAbility()](FunctionAddShipAbility.html)
+[addShipAbility()](FunctionAddShipAbility)
 
-[Information Provided by mecha](http://forums.relicnews.com/showthread.php?s=&threadid=18156)![http://forums.relicnews.com/showthread.php?s=\&threadid=18156](http://wiki.hw2.info/images/url.png)
+[Information Provided by mecha](http://forums.relicnews.com/showthread.php?s=&threadid=18156)
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/FunctionaddAbility?show_comments=0)\]
+# Comments
 
 Added function description.  
-Added [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page") example.  
-Improved or added descriptions to almost all arguments for [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page"), [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page"), [DefenseFieldAbility](DefenseFieldAbility.html), and [DefenseFieldShieldAbility](http://wiki.hw2.info/DefenseFieldShieldAbility/edit "Create this page").  
+Added [CanAttack](CanAttack) example.  
+Improved or added descriptions to almost all arguments for [CanAttack](CanAttack), [CloakAbility](CloakAbility), [DefenseFieldAbility](DefenseFieldAbility), and [DefenseFieldShieldAbility](DefenseFieldShieldAbility).  
 Fixed double-double quote typo with ability names.  
-Fixed [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page") example.
+Fixed [CloakAbility](CloakAbility) example.
 
-\-- [RangerHW](RangerHW.html) (2003-10-08 11:18:59)
+\-- [RangerHW](RangerHW) (2003-10-08 11:18:59)
 
-Fixed 3rd argument for [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page"). Even though it's obsolete, it's still in there. Info from original post by Mecha.
+Fixed 3rd argument for [CanAttack](CanAttack). Even though it's obsolete, it's still in there. Info from original post by Mecha.
 
-\-- [TmPhoenix](http://wiki.hw2.info/TmPhoenix/edit "Create this page") (2003-10-12 15:33:48)
+\-- [TmPhoenix](TmPhoenix) (2003-10-12 15:33:48)
 
-Is the [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page") ability limited to eight exceptions?
+Is the [CanAttack](CanAttack) ability limited to eight exceptions?
 
-\-- [MiKail](MiKail.html) (2004-01-24 18:23:13)
+\-- [MiKail](MiKail) (2004-01-24 18:23:13)
 
 Where can I find a full list of abilities?
 
-\-- [MiKail](MiKail.html) (2004-01-24 18:50:06)
+\-- [MiKail](MiKail) (2004-01-24 18:50:06)
 
-Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are errors in it. Here are the correct arguments:  
+Can't change the [DefenseFieldAbility](DefenseFieldAbility). There are errors in it. Here are the correct arguments:  
 1\. Ability Enabled By Default (Boolean)  
 2\. Field On By Default (Boolean)  
 3\. Radius to Defend Other Ships  
@@ -730,26 +728,24 @@ Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are erro
 8\. Unknown  
 9\. Effect File Name (Determines the appearance of the field based.)
 
-\-- [PaulTWang](PaulTWang.html) (2004-10-24 21:24:21)
+\-- [PaulTWang](PaulTWang) (2004-10-24 21:24:21)
 
-I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility.html) comment page for my updated list.
+I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility) comment page for my updated list.
 
-\-- [PaulTWang](PaulTWang.html) (2004-10-24 22:22:04)
+\-- [PaulTWang](PaulTWang) (2004-10-24 22:22:04)
 
-[DefenseFieldAbility](DefenseFieldAbility.html) now corrected
+[DefenseFieldAbility](DefenseFieldAbility) now corrected
 
 \-- AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
 
 Removed the hesitation about kamikaze attacks. They do work.
 
-\-- [SunTzu](SunTzu.html) (2006-01-18 15:23:46)
+\-- [SunTzu](SunTzu) (2006-01-18 15:23:46)
 
-While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page") is wrong. It should be \<fMaxEnergy\> or something similar.
+While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on [CloakAbility](CloakAbility) is wrong. It should be \<fMaxEnergy\> or something similar.
 
-\-- [PaulDiederich](http://wiki.hw2.info/PaulDiederich/edit "Create this page") (2006-05-12 21:00:23)
+\-- [PaulDiederich](PaulDiederich) (2006-05-12 21:00:23)
 
-[Page History](http://wiki.hw2.info/FunctionaddAbility/history "Click to view recent edits to this page") :: [2007-09-01 13:12:41](http://wiki.hw2.info/FunctionaddAbility/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionaddAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [NickersonM](NickersonM.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.3109 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

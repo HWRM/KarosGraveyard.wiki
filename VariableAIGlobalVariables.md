@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableAIGlobalVariables](VariableAIGlobalVariables.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableAIGlobalVariables](VariableAIGlobalVariables)
 
 **Misc 1**  
 \_INPUT = "unknown type: userdata",  
@@ -18,13 +16,13 @@ g\_LOD = 2,
 InvalidResearch = -1,  
 squadclass = {},  
   
-**Namespaces (UI, [GameType](GameType.html), Autoexec, AI)**  
+**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
 \_LIBReg\_statlogging = 1,  
   
-**LUA Keywords (UI, [GameType](GameType.html), Autoexec, AI)**  
+**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Race IDs ([GameType](GameType.html), Autoexec, AI)**  
+**Race IDs ([GameType](GameType), Autoexec, AI)**  
 Race\_Hiigaran = 1,  
 Race\_Vaygr = 2,  
   
@@ -346,10 +344,8 @@ VGR\_SY\_PRODUCTION\_CAPSHIP = 2009768931,
 VGR\_WEAPONPLATFORM\_GUN = 204886190,  
 VGR\_W
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableAIGlobalVariables?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableAIGlobalVariables/history "Click to view recent edits to this page") :: [2006-04-24 23:03:23](http://wiki.hw2.info/VariableAIGlobalVariables/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableAIGlobalVariables/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1092 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

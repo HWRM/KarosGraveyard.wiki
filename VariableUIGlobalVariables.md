@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableUIGlobalVariables](VariableUIGlobalVariables.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableUIGlobalVariables](VariableUIGlobalVariables)
 
 **Misc 1**  
 \_LuaConfig = "unknown type: userdata",  
@@ -8,7 +6,7 @@ Homeworld 2 : [VariableUIGlobalVariables](VariableUIGlobalVariables.html)
 \_tagTable = {},  
 \_VERSION = "Lua 4.0",  
   
-**Namespaces (UI, [GameType](GameType.html), Autoexec, AI)**  
+**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
 \_LIBReg\_debugrender = 1,  
 \_LIBReg\_luaappmainui = 1,  
 \_LIBReg\_luaappmisc = 1,  
@@ -16,7 +14,7 @@ Homeworld 2 : [VariableUIGlobalVariables](VariableUIGlobalVariables.html)
 \_LIBReg\_LuaMenuSupport = 1,  
 \_LIBReg\_luauserinterface = 1,  
   
-**Input IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Input IDs (UI, [GameType](GameType), Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -129,7 +127,7 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Event IDs (UI, [GameType](GameType), Autoexec)**  
 eBuildManager = 19,  
 eCameraDump = 75,  
 eCancel = 1,  
@@ -208,13 +206,11 @@ eWeaponsFire = 64,
 eWeaponUp = 63,  
 eZoom = 29,  
   
-**LUA Keywords (UI, [GameType](GameType.html), Autoexec, AI)**  
+**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
 PI = 3.141592653589793,
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableUIGlobalVariables?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableUIGlobalVariables/history "Click to view recent edits to this page") :: [2006-01-19 02:17:51](http://wiki.hw2.info/VariableUIGlobalVariables/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableUIGlobalVariables/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0871 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

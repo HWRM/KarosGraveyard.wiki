@@ -1,8 +1,6 @@
-Homeworld 2 : [TutorialBadges](TutorialBadges.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialBadges](TutorialBadges)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and [Mikail](MiKail.html)  
+**How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and [Mikail](MiKail)  
   
 Welcome to the badge tutorial for HW2. Making a badge is a very simple process. Having done it once, you will be able to churn them out like some similie I can't even imagine.  
   
@@ -11,11 +9,11 @@ Here's a quick, general run-down of what properties a badge must have. Hopefully
 **Requirements**  
   
 
-  - Image must be 64x64 pixels.
-  - Image must be either a 24 or 32-bit Targa (".tga").
-  - To use transparency, image must have an alpha channel and be 32-bit.
-  - Image must not be compressed.
-  - In the alpha channel, black is transparent and white is opaque - any value in between is partially transparent.
+- Image must be 64x64 pixels.
+- Image must be either a 24 or 32-bit Targa (".tga").
+- To use transparency, image must have an alpha channel and be 32-bit.
+- Image must not be compressed.
+- In the alpha channel, black is transparent and white is opaque - any value in between is partially transparent.
 
   
   
@@ -27,7 +25,7 @@ This assumes you have an image you want to import into HW2 as a badge. I show ho
 1.  Open the file.
 2.  Erase the parts that you want to be transparent. You want to make sure that the checkered background is showing in these areas.
 3.  In the menu bar, select **Image** \> **Image Size..**. Make sure **Constrain Proportions** is unclicked, then change the two boxes under **Pixel Dimensions** to 64. Click **Ok**.
-4.  All that's left is to save out the image in the proper format. To do this, go to the menu bar. **File** \> **Save As...**. Save the file as a Targa (".tga") with 32bits/pixel resolution, in the folder "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2.html)\\Bin\\Profiles\\Badges\\".
+4.  All that's left is to save out the image in the proper format. To do this, go to the menu bar. **File** \> **Save As...**. Save the file as a Targa (".tga") with 32bits/pixel resolution, in the folder "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)\\Bin\\Profiles\\Badges\\".
 
   
   
@@ -59,7 +57,7 @@ Doing this in PSP 7.02 is a cinch.
 
   
   
-**Paint Shop Pro 4** by [Mikail](MiKail.html) and Malignus  
+**Paint Shop Pro 4** by [Mikail](MiKail) and Malignus  
   
 
 This is slightly different than using Paint Shop Pro 5 and above.  
@@ -70,7 +68,7 @@ This is slightly different than using Paint Shop Pro 5 and above.
 
   
   
-**Paint Shop Pro 3** by [Mikail](MiKail.html) and Malignus  
+**Paint Shop Pro 3** by [Mikail](MiKail) and Malignus  
 Note: the demo version of PSP 3 doesn't expire or change any registry settings.  
   
 
@@ -81,12 +79,12 @@ This is slightly different than using Paint Shop Pro 4.
 
   
   
-**The GIMP** Thanks to [Wolf359](http://wiki.hw2.info/Wolf359/edit "Create this page")  
+**The GIMP** Thanks to [Wolf359](Wolf359)  
   
 
 The Gimp is a freeware image editing utility, originally created for Linux, and then ported to Windows.  
 
-1.  Get [The GIMP](http://www.gimp.org/)![http://www.gimp.org/](http://wiki.hw2.info/images/url.png).
+1.  Get [The GIMP](http://www.gimp.org/).
 2.  Find some image you want to use; in my case I used logos I could find from old/defunct sports franchises.
 3.  Now preferably you have an image with a white or otherwise constant background. I'll assume you want to take that out and leave yourself with just the central image to work with.
 4.  Drop the image into the GIMP. You'll see the GIMP menu with the headings **File**, **Xtns**, **Help** and so on. The image will be in a seperate window. First thing to do is to right click on the image, scroll down to **select**, and choose the **by color...** option. This will open another window that will probably have a completely black image displayed. Move the cursor over the white (or the background, whatever color it is) to select that color. This will highlight only the portion of the image that has the color you clicked upon. If this is the color you want to delete, continue on. If not try again until you've selected what you want to erase.
@@ -105,8 +103,8 @@ The Gimp is a freeware image editing utility, originally created for Linux, and 
 Now you have a badge ready to go. Probably not the most simple thing in the world, but it works. The two most important things that will aggravate you in this process that you should avoid are:  
   
 
-  - Remember to make your image an RGB image. Indexed color wont work
-  - Be sure to unclick the chain relating to ratio size when resizing your image. You don't want to end up with a 69x64 or 64x67 image that looks right but won't work.
+- Remember to make your image an RGB image. Indexed color wont work
+- Be sure to unclick the chain relating to ratio size when resizing your image. You don't want to end up with a 69x64 or 64x67 image that looks right but won't work.
 
   
 
@@ -119,15 +117,15 @@ Anyway, I do hope this helps anyone needing to create a badge in the GIMP, good 
 
 **Freeware**  
 
-  - [Descent III Logo Maker](http://www.planetdescent.com/d-section/products/logoeditor20/default.htm)![http://www.planetdescent.com/d-section/products/logoeditor20/default.htm](http://wiki.hw2.info/images/url.png) create and edit images and transparency by hand.
-  - [Transgen](UtilityTransgen.html) auto-generate transparency in a ".tga" image from pixels with an RBG color-value of 255, 255, 255.
+- [Descent III Logo Maker](http://www.planetdescent.com/d-section/products/logoeditor20/default.htm) create and edit images and transparency by hand.
+- [Transgen](UtilityTransgen) auto-generate transparency in a ".tga" image from pixels with an RBG color-value of 255, 255, 255.
 
   
   
 **Multiplayer Map Thumbnails**  
   
 
-If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://forums.relicnews.com/showthread.php?threadid=20162)![http://forums.relicnews.com/showthread.php?threadid=20162](http://wiki.hw2.info/images/url.png). For further details, see Section 11 of Malignus's [Mapping Tutorial](MappingTutorial.html).
+If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://forums.relicnews.com/showthread.php?threadid=20162). For further details, see Section 11 of Malignus's [Mapping Tutorial](MappingTutorial).
 
   
 **Conclusion**  
@@ -140,21 +138,19 @@ The next time you fire up HW2 and use the profile maker, you should see a new ba
 **Addendum**  
   
 
-For additional assistance, view this [thread](http://forums.relicnews.com/showthread.php?s=&threadid=21962)![http://forums.relicnews.com/showthread.php?s=\&threadid=21962](http://wiki.hw2.info/images/url.png) over at [RelicNews](RelicNews.html).
+For additional assistance, view this [thread](http://forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](RelicNews).
 
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-[The Badge Tutorial (Pics) Updated: 9/14](http://forums.relicnews.com/showthread.php?s=&threadid=15092&perpage=15&pagenumber=1)![http://forums.relicnews.com/showthread.php?s=\&threadid=15092\&perpage=15\&pagenumber=1](http://wiki.hw2.info/images/url.png)
+[The Badge Tutorial (Pics) Updated: 9/14](http://forums.relicnews.com/showthread.php?s=&threadid=15092&perpage=15&pagenumber=1)
 
-[Additional Help](http://forums.relicnews.com/showthread.php?s=&threadid=21962)![http://forums.relicnews.com/showthread.php?s=\&threadid=21962](http://wiki.hw2.info/images/url.png)
+[Additional Help](http://forums.relicnews.com/showthread.php?s=&threadid=21962)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialBadges?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialBadges/history "Click to view recent edits to this page") :: [2006-04-23 23:18:20](http://wiki.hw2.info/TutorialBadges/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialBadges/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1185 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

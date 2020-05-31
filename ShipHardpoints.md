@@ -1,6 +1,4 @@
-Homeworld 2 : [ShipHardpoints](ShipHardpoints.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [ShipHardpoints](ShipHardpoints)
 
 **List of Ship Hardpoints**  
 (A work in progress.)  
@@ -14,7 +12,7 @@ Might also be good to list what weapon is attached to the hardpoint by default, 
 
 \<ship\>  
 
-  - \<hardpoint\>: \<attached object\>
+- \<hardpoint\>: \<attached object\>
 
   
 
@@ -25,33 +23,33 @@ Might also be good to list what weapon is attached to the hardpoint by default, 
 
 hgn\_assaultcorvette  
 
-  - [EngineNozzle1](http://wiki.hw2.info/EngineNozzle1/edit "Create this page")
-  - [EngineNozzle1](http://wiki.hw2.info/EngineNozzle1/edit "Create this page")
-  - Weapon\_TurretTop\_Position
-  - Weapon\_TurretTopSlave\_Position
-  - Weapon\_TurretBottom\_Position
-  - Weapon\_TurretBottomSlave\_Position
+- [EngineNozzle1](EngineNozzle1)
+- [EngineNozzle1](EngineNozzle1)
+- Weapon\_TurretTop\_Position
+- Weapon\_TurretTopSlave\_Position
+- Weapon\_TurretBottom\_Position
+- Weapon\_TurretBottomSlave\_Position
 
 hgn\_assaultcorvetteelite  
 
-  - dunno
-  - dunno
+- dunno
+- dunno
 
 hgn\_assaultfrigate  
 
-  - [EngineNozzle1](http://wiki.hw2.info/EngineNozzle1/edit "Create this page")
-  - Weapon\_Top\_Position
-  - Weapon\_TopSlave\_Position
-  - Weapon\_Bottom\_Position
-  - Weapon\_BottomSlave\_Position
-  - [CapturePoint0](http://wiki.hw2.info/CapturePoint0/edit "Create this page")
-  - [RepairPoint0](http://wiki.hw2.info/RepairPoint0/edit "Create this page")
-  - [RepairPoint1](http://wiki.hw2.info/RepairPoint1/edit "Create this page")
-  - [NavLightFB](http://wiki.hw2.info/NavLightFB/edit "Create this page")
-  - [NavLightRLT](http://wiki.hw2.info/NavLightRLT/edit "Create this page")
-  - [NavLightRRT](http://wiki.hw2.info/NavLightRRT/edit "Create this page")
-  - [NavLightBridge](http://wiki.hw2.info/NavLightBridge/edit "Create this page")
-  - [NavLightRLT1](http://wiki.hw2.info/NavLightRLT1/edit "Create this page")
+- [EngineNozzle1](EngineNozzle1)
+- Weapon\_Top\_Position
+- Weapon\_TopSlave\_Position
+- Weapon\_Bottom\_Position
+- Weapon\_BottomSlave\_Position
+- [CapturePoint0](CapturePoint0)
+- [RepairPoint0](RepairPoint0)
+- [RepairPoint1](RepairPoint1)
+- [NavLightFB](NavLightFB)
+- [NavLightRLT](NavLightRLT)
+- [NavLightRRT](NavLightRRT)
+- [NavLightBridge](NavLightBridge)
+- [NavLightRLT1](NavLightRLT1)
 
 hgn\_attackbomber  
 hgn\_attackbomberelite  
@@ -72,7 +70,7 @@ hgn\_gunturret
 hgn\_hscore  
 hgn\_interceptor  
 
-  - Weapon\_FrontGun
+- Weapon\_FrontGun
 
 hgn\_ioncannonfrigate  
 hgn\_ionturret  
@@ -88,7 +86,7 @@ hgn\_resourcecollector
 hgn\_resourcecontroller  
 hgn\_scout  
 
-  - Weapon\_Autogun
+- Weapon\_Autogun
 
 hgn\_shipyard  
 hgn\_shipyard\_elohim  
@@ -254,10 +252,8 @@ neu\_soundtest
 neu\_transport  
 borgcone
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/ShipHardpoints?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/ShipHardpoints/history "Click to view recent edits to this page") :: [2006-01-18 06:22:20](http://wiki.hw2.info/ShipHardpoints/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/ShipHardpoints/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0916 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

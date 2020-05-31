@@ -1,10 +1,8 @@
-Homeworld 2 : [Functiongsub](Functiongsub.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [Functiongsub](Functiongsub)
 
 **gsub(\<sString\>, \<sPattern\>, \<Replacement\> \[, \<iLimit\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2)![http://www.lua.org/manual/4.0/manual.html\#6.2](http://wiki.hw2.info/images/url.png))*  
+**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2))*  
 
 *"Returns a copy of \<sString\> in which all occurrences of the pattern \<sPattern\> have been replaced by a replacement string specified by \<Replacement\>. **gsub** also returns, as a second value, the total number of substitutions made.  
 If \<Replacement\> is a string, then its value is used for replacement. Any sequence in \<Replacement\> of the form `%n` with **n** between 1 and 9 stands for the value of the n-th captured substring.  
@@ -12,7 +10,7 @@ If \<Replacement\> is a function, then this function is called every time a matc
 The last, optional parameter \<iLimit\> limits the maximum number of substitutions to occur. For instance, when \<iLimit\> is 1 only the first occurrence of \<sPattern\> is replaced."*
 
   
-**Example** *(from [LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2)![http://www.lua.org/manual/4.0/manual.html\#6.2](http://wiki.hw2.info/images/url.png))*  
+**Example** *(from [LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2))*  
 
 `x = gsub("hello world", "(%w+)", "%1 %1")`  
 `--> x="hello hello world world"`
@@ -60,14 +58,12 @@ The last, optional parameter \<iLimit\> limits the maximum number of substitutio
   
 **Related Functions**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2)![http://www.lua.org/manual/4.0/manual.html\#6.2](http://wiki.hw2.info/images/url.png)
+[LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/Functiongsub?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/Functiongsub/history "Click to view recent edits to this page") :: [2006-01-16 13:29:35](http://wiki.hw2.info/Functiongsub/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/Functiongsub/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0903 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

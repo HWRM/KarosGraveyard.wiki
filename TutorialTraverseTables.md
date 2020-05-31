@@ -1,13 +1,11 @@
-Homeworld 2 : [TutorialTraverseTables](TutorialTraverseTables.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialTraverseTables](TutorialTraverseTables)
 
 **How to Retrieve Values from Within Different Files** by Mikail  
   
 **Retrieving Values**  
   
 
-Let's say, for example, you have a file called "[MyCustomVariables](http://wiki.hw2.info/MyCustomVariables/edit "Create this page").lua", and in it you've placed a variable called **[MySpecialVariable](http://wiki.hw2.info/MySpecialVariable/edit "Create this page")**. Let's also say that you have another file called "[MyGameRule](http://wiki.hw2.info/MyGameRule/edit "Create this page").lua", and in that file you need to know the value of the variable, **[MySpecialVariable](http://wiki.hw2.info/MySpecialVariable/edit "Create this page")**. Well, you could retrieve the value of that variable by using the **dofilepath()** function. E.g., if the code below were inserted into "[MyGameRule](http://wiki.hw2.info/MyGameRule/edit "Create this page").lua", it would read the contents of "[MyCustomVariables](http://wiki.hw2.info/MyCustomVariables/edit "Create this page").lua" and print the value of **[MySpecialVariable](http://wiki.hw2.info/MySpecialVariable/edit "Create this page")**.
+Let's say, for example, you have a file called "[MyCustomVariables](MyCustomVariables).lua", and in it you've placed a variable called **[MySpecialVariable](MySpecialVariable)**. Let's also say that you have another file called "[MyGameRule](MyGameRule).lua", and in that file you need to know the value of the variable, **[MySpecialVariable](MySpecialVariable)**. Well, you could retrieve the value of that variable by using the **dofilepath()** function. E.g., if the code below were inserted into "[MyGameRule](MyGameRule).lua", it would read the contents of "[MyCustomVariables](MyCustomVariables).lua" and print the value of **[MySpecialVariable](MySpecialVariable)**.
 
   
 
@@ -59,17 +57,15 @@ You could then compare the returned values against, for instance, the makeup of 
   
 **Discussion:**  
 
-  - [Tutorial: Retrieving Values from within Different Files](http://forums.relicnews.com/showthread.php?s=&threadid=24344)![http://forums.relicnews.com/showthread.php?s=\&threadid=24344](http://wiki.hw2.info/images/url.png)
+- [Tutorial: Retrieving Values from within Different Files](http://forums.relicnews.com/showthread.php?s=&threadid=24344)
 
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialTraverseTables?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialTraverseTables/history "Click to view recent edits to this page") :: [2005-09-06 20:26:25](http://wiki.hw2.info/TutorialTraverseTables/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialTraverseTables/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0923 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

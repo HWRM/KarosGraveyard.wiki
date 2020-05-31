@@ -1,18 +1,16 @@
-Homeworld 2 : [WakkaFormattingGuideline](TextSearch5c70.html?phrase=WakkaFormattingGuideline)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [WakkaFormattingGuideline](TextSearch5c70.html?phrase=WakkaFormattingGuideline)
 
 **Wakka Formatting Guidelines & Suggestions**  
   
 Many of the pages here at Karos are formatted according to the guidelines, below. You can follow these guidelines, if you wish, in order to maintain consistency. Click on "**Edit this page**", at the bottom of this page, if you want to have a closer look at the syntax used.  
   
-For more general wiki formatting instructions, visit the [Wakka Formatting](http://www.wakkawiki.com/WakkaFormatting)![http://www.wakkawiki.com/WakkaFormatting](url.png) page.  
+For more general wiki formatting instructions, visit the [Wakka Formatting](http://www.wakkawiki.com/WakkaFormatting) page.  
   
 **Function Reference Template**  
   
 
-Before adding info, copy the following, when and where they apply, into any new pages that you create in the [Function Reference](FunctionReference.html).  
-For an example of what a function page should look like, see [this page](UserFunctionasteroidAdd.html).
+Before adding info, copy the following, when and where they apply, into any new pages that you create in the [Function Reference](FunctionReference).  
+For an example of what a function page should look like, see [this page](UserFunctionasteroidAdd).
 
   
 
@@ -36,8 +34,8 @@ For an example of what a function page should look like, see [this page](UserFun
 **Variable Reference Formatting**  
   
 
-The [Variable Reference](VariableReference.html) uses two main styles of formatting:  
-The first style is similar to that of the [Function Reference](FunctionReference.html), in that it is composed of different sections describing things like syntax and usage, as well as a bulletted list of variables.  
+The [Variable Reference](VariableReference) uses two main styles of formatting:  
+The first style is similar to that of the [Function Reference](FunctionReference), in that it is composed of different sections describing things like syntax and usage, as well as a bulletted list of variables.  
 The second style is similar to the source files, themselves. Variable keys are listed by themsleves, followed by a description in blue text. Unindexed sub-table are denoted using the "\[" and "\]" characters. Unindexed table entries are denoted using "\[n\]", where **n** is the position of the entry within the table.
 
   
@@ -53,8 +51,8 @@ Example (WikiNamed):
 
   
 
-[FunctionReference](FunctionReference.html)  
-[OneWord](OneWord/edit.html "Create this page")
+[FunctionReference](FunctionReference)  
+[OneWord](OneWord)
 
   
 
@@ -75,7 +73,7 @@ Example: \[Ed. this no longer seems to work since the switch to Wikka Wakka Wiki
 
   
 
-  -   -   - quot;"
+-   -   - quot;"
 
   
   
@@ -184,10 +182,10 @@ It's not always necessary to surround a link with brackets. It's only necessary 
 
 Example:  
 
-[WikiName](WikiName.html)  
-[Function Reference](FunctionReference.html)  
-[http://www.relic.com](http://www.relic.com/)![http://www.relic.com](url.png)  
-[Relic News](http://www.relicnews.com/)![http://www.relicnews.com](url.png)
+[WikiName](WikiName)  
+[Function Reference](FunctionReference)  
+[http://www.relic.com](http://www.relic.com/)  
+[Relic News](http://www.relicnews.com/)
 
   
 
@@ -239,32 +237,30 @@ This text is no longer informative.
   
 **Related Pages:**  
 
-[WakkaFormatting](http://www.wakkawiki.com/WakkaFormatting)![http://www.wakkawiki.com/WakkaFormatting](url.png)
+[WakkaFormatting](http://www.wakkawiki.com/WakkaFormatting)
 
- Comments \[[Hide comments/form](WakkaFormattingGuideline8ab7.html?show_comments=0)\]
+# Comments
 
 Thought, could you automatically add the template stuff to new Function pages?
 
-\-- [MiKail](MiKail.html) (2004-02-20 05:18:11)
+\-- [MiKail](MiKail) (2004-02-20 05:18:11)
 
 I don't know, i'll look into it.
 
-\-- [ThoughtProcess](ThoughtProcess.html) (2004-02-20 17:15:22)
+\-- [ThoughtProcess](ThoughtProcess) (2004-02-20 17:15:22)
 
 Could use a special tag that is the equivalent of both the double-pound-sign and the double-double-quote.
 
-\-- [MiKail](MiKail.html) (2005-07-02 04:02:54)
+\-- [MiKail](MiKail) (2005-07-02 04:02:54)
 
 Someone really should make this page non-editable
 
-\-- [Evaders99](Evaders99.html) (2005-08-18 22:52:02)
+\-- [Evaders99](Evaders99) (2005-08-18 22:52:02)
 
 Does Wakka support URLs that are local to the current document?
 
-\-- [MiKail](MiKail.html) (2006-03-31 01:13:24)
+\-- [MiKail](MiKail) (2006-03-31 01:13:24)
 
-[Page History](WakkaFormattingGuideline/history.html "Click to view recent edits to this page") :: [2006-05-14 22:36:15](WakkaFormattingGuideline/revisions.html "Click to view recent revisions list for this page") [![XML](xml.png)](WakkaFormattingGuideline/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](url.png)
-
-Page was generated in 0.2661 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

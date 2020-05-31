@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionEventPointer\_AddVolume](FunctionEventPointer_AddVolume.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer\_AddVolume](FunctionEventPointer_AddVolume)
 
 **EventPointer\_AddVolume(\<sVolumeName\>, \<iColour\>, \<fRadius\>)**  
   
@@ -17,22 +15,20 @@ Displays an event pointer around \<sVolumeName\> and returns a pointer index.
 **Arguments**  
 
 **\<sVolumeName\>**: the name of the volume to add an event pointer around.  
-**\<iColour\>**: an integer representation of an RGB color code. Note: use the [HW2\_rgb](FunctionHW2_rgb.html) function to convert standard RGB color values (ranging from 0 to 255) to the required integer.  
+**\<iColour\>**: an integer representation of an RGB color code. Note: use the [HW2\_rgb](FunctionHW2_rgb) function to convert standard RGB color values (ranging from 0 to 255) to the required integer.  
 **\<fRadius\>**: in meters.
 
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[HW2\_rgb](FunctionHW2_rgb.html)
+[HW2\_rgb](FunctionHW2_rgb)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionEventPointer_AddVolume?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionEventPointer_AddVolume/history "Click to view recent edits to this page") :: [2006-01-15 20:20:16](http://wiki.hw2.info/FunctionEventPointer_AddVolume/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionEventPointer_AddVolume/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0687 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

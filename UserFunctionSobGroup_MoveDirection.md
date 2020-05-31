@@ -1,6 +1,4 @@
-Homeworld 2 : [UserFunctionSobGroup\_MoveDirection](UserFunctionSobGroup_MoveDirection.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_MoveDirection](UserFunctionSobGroup_MoveDirection)
 
 **SobGroup\_MoveDirection(\<sSobGroupName\>, \<fRotation\>, \<Distance\>, \<iPlayerIndex\>)**  
   
@@ -40,12 +38,10 @@ Here is a script to trigger a sobgroup to move a distance at a angle. Keeping th
 
   
   
-Note needs [Apollyon470s](http://wiki.hw2.info/Apollyon470s/edit "Create this page") [SobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference.html) to work
+Note needs [Apollyon470s](Apollyon470s) [SobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/UserFunctionSobGroup_MoveDirection?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/UserFunctionSobGroup_MoveDirection/history "Click to view recent edits to this page") :: [2007-05-27 15:50:33](http://wiki.hw2.info/UserFunctionSobGroup_MoveDirection/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/UserFunctionSobGroup_MoveDirection/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [Mostly\_harmless](http://wiki.hw2.info/Mostly_harmless/edit "Create this page") :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0835 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

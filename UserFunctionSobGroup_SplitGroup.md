@@ -1,13 +1,11 @@
-Homeworld 2 : [UserFunctionSobGroup\_SplitGroup](UserFunctionSobGroup_SplitGroup.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_SplitGroup](UserFunctionSobGroup_SplitGroup)
 
 **SobGroup\_SplitGroup(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<iNumberToSplit\>)**  
   
 **Description**  
 
 Splits \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup\_Count(\<sSobGroupToSplit\>)) individual sobgroups.  
-Returns the number of sobgroups created, which can then be accessed via "sSobGroupOut"..0, "sSobGroupOut"..1, ... "sSobGroupOut"..[ReturnedValue](http://wiki.hw2.info/ReturnedValue/edit "Create this page")
+Returns the number of sobgroups created, which can then be accessed via "sSobGroupOut"..0, "sSobGroupOut"..1, ... "sSobGroupOut"..[ReturnedValue](ReturnedValue)
 
   
 
@@ -111,37 +109,35 @@ end
   
 **Authors**  
 
-  - [Apollyon470](Apollyon470.html)
+- [Apollyon470](Apollyon470)
 
   
 **Related Pages:**  
 
-[UserFunctionReference](UserFunctionReference.html)
+[UserFunctionReference](UserFunctionReference)
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/UserFunctionSobGroup_SplitGroup?show_comments=0)\]
+# Comments
 
 I don't understand the description.
 
-\-- [MiKail](MiKail.html) (2004-02-22 16:45:32)
+\-- [MiKail](MiKail) (2004-02-22 16:45:32)
 
 Why not return the names of the created groups too? Lua supports multiple return values from a function.
 
-\-- [ThoughtProcess](ThoughtProcess.html) (2004-02-25 16:54:35)
+\-- [ThoughtProcess](ThoughtProcess) (2004-02-25 16:54:35)
 
 "Why not return the names of the created groups too?"\<br /\>  
 I assume because he used it in "while loops" to control individual ships.\<br /\>  
 \<br /\>  
 "I don't understand the description."\<br /\>  
-It splits a [SobGroup](SobGroup.html) into individual [SobGroups](http://wiki.hw2.info/SobGroups/edit "Create this page"). So 5 ships in [SobGroupA](http://wiki.hw2.info/SobGroupA/edit "Create this page") become [SobGroupB0](http://wiki.hw2.info/SobGroupB0/edit "Create this page") to [SobGroupB4](http://wiki.hw2.info/SobGroupB4/edit "Create this page"). Thus allowing you to do ..whatever.. to the ships individually, instead of as a group. The function also returns the number of the split [SobGroups](http://wiki.hw2.info/SobGroups/edit "Create this page") it created to whatever process called it.
+It splits a [SobGroup](SobGroup) into individual [SobGroups](SobGroups). So 5 ships in [SobGroupA](SobGroupA) become [SobGroupB0](SobGroupB0) to [SobGroupB4](SobGroupB4). Thus allowing you to do ..whatever.. to the ships individually, instead of as a group. The function also returns the number of the split [SobGroups](SobGroups) it created to whatever process called it.
 
-\-- [GreyGhost](http://wiki.hw2.info/GreyGhost/edit "Create this page") (2006-06-08 14:12:12)
+\-- [GreyGhost](GreyGhost) (2006-06-08 14:12:12)
 
 Thanks for the info\!
 
-\-- [MiKail](MiKail.html) (2006-07-03 01:26:17)
+\-- [MiKail](MiKail) (2006-07-03 01:26:17)
 
-[Page History](http://wiki.hw2.info/UserFunctionSobGroup_SplitGroup/history "Click to view recent edits to this page") :: [2006-09-01 13:21:11](http://wiki.hw2.info/UserFunctionSobGroup_SplitGroup/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/UserFunctionSobGroup_SplitGroup/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1933 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

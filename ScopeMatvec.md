@@ -1,117 +1,113 @@
-Homeworld 2 : [ScopeMatvec](ScopeMatvec.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [ScopeMatvec](ScopeMatvec)
 
 A  
-[\_ALERT](Function_ALERT.html)  
-[\_ERRORMESSAGE](Function_ERRORMESSAGE.html)  
-[abs](Functionabs.html)  
-[acos](Functionacos.html)  
-[asin](Functionasin.html)  
-[assert](Functionassert.html)  
-[atan](Functionatan.html)  
-[atan2](Functionatan2.html)  
+[\_ALERT](Function_ALERT)  
+[\_ERRORMESSAGE](Function_ERRORMESSAGE)  
+[abs](Functionabs)  
+[acos](Functionacos)  
+[asin](Functionasin)  
+[assert](Functionassert)  
+[atan](Functionatan)  
+[atan2](Functionatan2)  
   
 C  
-[call](Functioncall.html)  
-[ceil](Functionceil.html)  
-[collectgarbage](Functioncollectgarbage.html)  
-[Colour](http://wiki.hw2.info/FunctionColour/edit "Create this page")  
-[copytagmethods](Functioncopytagmethods.html)  
-[cos](Functioncos.html)  
+[call](Functioncall)  
+[ceil](Functionceil)  
+[collectgarbage](Functioncollectgarbage)  
+[Colour](FunctionColour)  
+[copytagmethods](Functioncopytagmethods)  
+[cos](Functioncos)  
   
 D  
-[deg](Functiondeg.html)  
-[distlessthan](Functiondistlessthan.html) defined in "scripts\\matvec.lua"  
-[distsqvec3](Functiondistsqvec3.html) defined in "scripts\\matvec.lua"  
-[dofile](Functiondofile.html)  
-[dostring](Functiondostring.html)  
+[deg](Functiondeg)  
+[distlessthan](Functiondistlessthan) defined in "scripts\\matvec.lua"  
+[distsqvec3](Functiondistsqvec3) defined in "scripts\\matvec.lua"  
+[dofile](Functiondofile)  
+[dostring](Functiondostring)  
   
 E  
-[error](Functionerror.html)  
-[exp](Functionexp.html)  
+[error](Functionerror)  
+[exp](Functionexp)  
   
 F  
-[floor](Functionfloor.html)  
-[foreach](Functionforeach.html)  
-[foreachi](Functionforeachi.html)  
-[foreachvar](Functionforeachvar.html)  
-[frexp](Functionfrexp.html)  
+[floor](Functionfloor)  
+[foreach](Functionforeach)  
+[foreachi](Functionforeachi)  
+[foreachvar](Functionforeachvar)  
+[frexp](Functionfrexp)  
   
 G  
-[gcinfo](Functiongcinfo.html)  
-[getglobal](Functiongetglobal.html)  
-[getn](Functiongetn.html)  
-[gettagmethod](Functiongettagmethod.html)  
-[globals](Functionglobals.html)  
+[gcinfo](Functiongcinfo)  
+[getglobal](Functiongetglobal)  
+[getn](Functiongetn)  
+[gettagmethod](Functiongettagmethod)  
+[globals](Functionglobals)  
   
 I  
-[import](http://wiki.hw2.info/Functionimport/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
+[import](Functionimport) defined in "scripts\\utilityfunctions.lua"  
   
 L  
-[ldexp](Functionldexp.html)  
-[log](Functionlog.html)  
-[log10](Functionlog10.html)  
+[ldexp](Functionldexp)  
+[log](Functionlog)  
+[log10](Functionlog10)  
   
 M  
-[math\_and](Functionmath_and.html)  
-[math\_or](Functionmath_or.html)  
-[math\_shl](Functionmath_shl.html)  
-[math\_shr](Functionmath_shr.html)  
-[max](Functionmax.html)  
-[mc](http://wiki.hw2.info/Functionmc/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
-[mc\_init](http://wiki.hw2.info/Functionmc_init/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
-[min](Functionmin.html)  
-[mod](Functionmod.html)  
+[math\_and](Functionmath_and)  
+[math\_or](Functionmath_or)  
+[math\_shl](Functionmath_shl)  
+[math\_shr](Functionmath_shr)  
+[max](Functionmax)  
+[mc](Functionmc) defined in "scripts\\utilityfunctions.lua"  
+[mc\_init](Functionmc_init) defined in "scripts\\utilityfunctions.lua"  
+[min](Functionmin)  
+[mod](Functionmod)  
   
 N  
-[newtag](Functionnewtag.html)  
-[next](Functionnext.html)  
-[nextvar](Functionnextvar.html)  
+[newtag](Functionnewtag)  
+[next](Functionnext)  
+[nextvar](Functionnextvar)  
   
 P  
-[p\_import](http://wiki.hw2.info/Functionp_import/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
-[p\_setpath](http://wiki.hw2.info/Functionp_setpath/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
-[print](Functionprint.html)  
-[printShipsFile](http://wiki.hw2.info/FunctionprintShipsFile/edit "Create this page") defined in "scripts\\utilityfunctions.lua"  
+[p\_import](Functionp_import) defined in "scripts\\utilityfunctions.lua"  
+[p\_setpath](Functionp_setpath) defined in "scripts\\utilityfunctions.lua"  
+[print](Functionprint)  
+[printShipsFile](FunctionprintShipsFile) defined in "scripts\\utilityfunctions.lua"  
   
 R  
-[rad](Functionrad.html)  
-[random](Functionrandom.html)  
-[randomseed](Functionrandomseed.html)  
-[rawget](Functionrawget.html)  
-[rawgetglobal](Functionrawgetglobal.html)  
-[rawgettable](Functionrawgettable.html)  
-[rawset](Functionrawset.html)  
-[rawsetglobal](Functionrawsetglobal.html)  
-[rawsettable](Functionrawsettable.html)  
+[rad](Functionrad)  
+[random](Functionrandom)  
+[randomseed](Functionrandomseed)  
+[rawget](Functionrawget)  
+[rawgetglobal](Functionrawgetglobal)  
+[rawgettable](Functionrawgettable)  
+[rawset](Functionrawset)  
+[rawsetglobal](Functionrawsetglobal)  
+[rawsettable](Functionrawsettable)  
   
 S  
-[setglobal](Functionsetglobal.html)  
-[settag](Functionsettag.html)  
-[settagmethod](Functionsettagmethod.html) defined in "scripts\\utilityfunctions.lua"  
-[sin](Functionsin.html)  
-[sort](Functionsort.html)  
-[sqrt](Functionsqrt.html)  
+[setglobal](Functionsetglobal)  
+[settag](Functionsettag)  
+[settagmethod](Functionsettagmethod) defined in "scripts\\utilityfunctions.lua"  
+[sin](Functionsin)  
+[sort](Functionsort)  
+[sqrt](Functionsqrt)  
   
 T  
-[tag](Functiontag.html)  
-[tan](Functiontan.html)  
-[tinsert](Functiontinsert.html)  
-[tonumber](Functiontonumber.html)  
-[tostring](Functiontostring.html) defined in "scripts\\utilityfunctions.lua"  
-[tremove](Functiontremove.html)  
-[type](Functiontype.html)  
-[typeid](Functiontypeid.html)  
+[tag](Functiontag)  
+[tan](Functiontan)  
+[tinsert](Functiontinsert)  
+[tonumber](Functiontonumber)  
+[tostring](Functiontostring) defined in "scripts\\utilityfunctions.lua"  
+[tremove](Functiontremove)  
+[type](Functiontype)  
+[typeid](Functiontypeid)  
   
 V  
-[Vector2](http://wiki.hw2.info/FunctionVector2/edit "Create this page")  
-[Vector3](http://wiki.hw2.info/FunctionVector3/edit "Create this page")
+[Vector2](FunctionVector2)  
+[Vector3](FunctionVector3)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/ScopeMatvec?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/ScopeMatvec/history "Click to view recent edits to this page") :: [2005-09-15 00:01:50](http://wiki.hw2.info/ScopeMatvec/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/ScopeMatvec/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0867 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

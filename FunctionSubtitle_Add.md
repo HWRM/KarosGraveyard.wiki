@@ -1,12 +1,10 @@
-Homeworld 2 : [FunctionSubtitle\_Add](FunctionSubtitle_Add.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle\_Add](FunctionSubtitle_Add)
 
 **Subtitle\_Add(\<iActor\>, \<sText\>, \<fTime\>)**  
   
 **Description**  
 
-Displays at the left top of the screen an actor's image along with the specified text or pre-defined string. See [HW2\_SubTitleEvent](FunctionHW2_SubTitleEvent.html) for an equivalent function to be called from within an event table.
+Displays at the left top of the screen an actor's image along with the specified text or pre-defined string. See [HW2\_SubTitleEvent](FunctionHW2_SubTitleEvent) for an equivalent function to be called from within an event table.
 
   
 **Example**  
@@ -17,7 +15,7 @@ Displays at the left top of the screen an actor's image along with the specified
   
 **Arguments**  
 
-**\<iActor\>:** the index number of the actor; it corresponds to iThemeNumber in [addTheme](FunctionaddTheme.html).  
+**\<iActor\>:** the index number of the actor; it corresponds to iThemeNumber in [addTheme](FunctionaddTheme).  
 Note: you can use the following variables in place of the actor's index number:  
 
 Actor\_LocationCard  
@@ -38,21 +36,19 @@ Actor\_FleetIntel
   
 **Scope**  
 
-  - [Gamerule](ScopeGameType.html)
+- [Gamerule](ScopeGameType)
 
   
 **Related Pages:**  
 
-[addTheme](FunctionaddTheme.html)
+[addTheme](FunctionaddTheme)
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionSubtitle_Add?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionSubtitle_Add/history "Click to view recent edits to this page") :: [2006-08-30 15:26:03](http://wiki.hw2.info/FunctionSubtitle_Add/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionSubtitle_Add/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0858 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableUIOrderFeedback](VariableUIOrderFeedback.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableUIOrderFeedback](VariableUIOrderFeedback)
 
 **Description**  
 *"Lua config file for the command feedback system, defines the appearance of the feedback lines and circles."*  
@@ -28,9 +26,9 @@ headColour a table containing RGBA components. the colour of the head of the fee
 tailColour a table containing RGBA components. the colour of the tail of the feedback line
 
   
-\<[CommandName](http://wiki.hw2.info/CommandName/edit "Create this page")\>  
+\<[CommandName](CommandName)\>  
 
-table. command specific values. See [Command Names](VariableCommandNames.html).  
+table. command specific values. See [Command Names](VariableCommandNames).  
 showFeedback boolian. should feedback be shown for this command  
 pulseSize float. pulse size, in fraction of total line length  
 pulseHertz float. number of times per seconds the pulse happens  
@@ -38,10 +36,8 @@ pulseColour a table containing RGBA components. the colour of the pulse of the f
 headColour a table containing RGBA components. the colour of the head of the feedback line  
 tailColour a table containing RGBA components. the colour of the tail of the feedback line
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableUIOrderFeedback?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableUIOrderFeedback/history "Click to view recent edits to this page") :: [2006-02-01 22:11:42](http://wiki.hw2.info/VariableUIOrderFeedback/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableUIOrderFeedback/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0760 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

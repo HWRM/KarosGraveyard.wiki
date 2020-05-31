@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableAutoexecGlobalVariables](VariableAutoexecGlobalVariables.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableAutoexecGlobalVariables](VariableAutoexecGlobalVariables)
 
 **Misc 1**  
 \_LuaConfig = "unknown type: userdata",  
@@ -8,7 +6,7 @@ Homeworld 2 : [VariableAutoexecGlobalVariables](VariableAutoexecGlobalVariables.
 \_tagTable = {wchar\_t = 6,},  
 \_VERSION = "Lua 4.0",  
   
-**Namespaces (UI, [GameType](GameType.html), Autoexec, AI)**  
+**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
 \_LIBReg\_debugrender = 1,  
 \_LIBReg\_luaappmainui = 1,  
 \_LIBReg\_luaappmisc = 1,  
@@ -23,7 +21,7 @@ Homeworld 2 : [VariableAutoexecGlobalVariables](VariableAutoexecGlobalVariables.
 \_LIBReg\_luauniverse = 1,  
 \_LIBReg\_luauserinterface = 1,  
   
-**Input IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Input IDs (UI, [GameType](GameType), Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -136,7 +134,7 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Event IDs (UI, [GameType](GameType), Autoexec)**  
 eBuildManager = 19,  
 eCameraDump = 75,  
 eCancel = 1,  
@@ -215,15 +213,15 @@ eWeaponsFire = 64,
 eWeaponUp = 63,  
 eZoom = 29,  
   
-**LUA Constants (UI, [GameType](GameType.html), Autoexec, AI)**  
+**LUA Constants (UI, [GameType](GameType), Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Tactic IDs ([GameType](GameType.html), Autoexec)**  
+**Tactic IDs ([GameType](GameType), Autoexec)**  
 AggressiveTactics = 0,  
 DefensiveTactics = 1,  
 PassiveTactics = 2,  
   
-**[GameType](GameType.html) Information ([GameType](GameType.html), Autoexec)**  
+**[GameType](GameType) Information ([GameType](GameType), Autoexec)**  
 gr\_skirmish = 1,  
 gr\_campaign = 2,  
 gr\_multiplayer = 4,  
@@ -232,7 +230,7 @@ GR\_CAMPAIGN = 1,
 GR\_SKIRMISH = 2,  
 GR\_MULTIPLAYER = 3,  
   
-**MainUI Command IDs ([GameType](GameType.html), Autoexec)**  
+**MainUI Command IDs ([GameType](GameType), Autoexec)**  
 MUI\_AttackCommand = 7,  
 MUI\_CancelCommand = 0,  
 MUI\_CaptureCommand = 37,  
@@ -276,7 +274,7 @@ MUI\_WaypointCommand = 1,
 MUI\_WaypointModeCommand = 2,  
 MUI\_ZoomCommand = 21,  
   
-**Race IDs ([GameType](GameType.html), Autoexec, AI)**  
+**Race IDs ([GameType](GameType), Autoexec, AI)**  
 Race\_Hiigaran = 1,  
 Race\_Vaygr = 2,  
   
@@ -300,10 +298,8 @@ PS\_ModUp = 4,
 PS\_Right = 3,  
 PS\_Up = 0,
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableAutoexecGlobalVariables?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableAutoexecGlobalVariables/history "Click to view recent edits to this page") :: [2006-05-28 19:29:58](http://wiki.hw2.info/VariableAutoexecGlobalVariables/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableAutoexecGlobalVariables/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0823 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

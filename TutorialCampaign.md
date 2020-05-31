@@ -1,15 +1,13 @@
-Homeworld 2 : [TutorialCampaign](TutorialCampaign.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialCampaign](TutorialCampaign)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)![http://forums.relicnews.com/showthread.php?s=\&threadid=21997](http://wiki.hw2.info/images/url.png)  
+**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)  
   
 I've had a couple of people ask me how to create a single player game. I'm still learning, myself, so everything I'm going to add here just comes from my personal experience. Feel free to correct me or add stuff that I've missed, etc. As I learn more and confirm/disprove theories about what is going on, I'll update it.  
   
-I'm going to assume that you have already completed the design documentation for your mod. If you have not or don't know what that is, I recommend that you head over to [www.gamedev.net](http://www.gamedev.net/)![http://www.gamedev.net](http://wiki.hw2.info/images/url.png) and start reading some game design/storyline development articles. Most of them are pretty advanced, so they may go into more detail than is necessary for a mod. But, they give a general idea about what is needed.  
+I'm going to assume that you have already completed the design documentation for your mod. If you have not or don't know what that is, I recommend that you head over to [www.gamedev.net](http://www.gamedev.net/) and start reading some game design/storyline development articles. Most of them are pretty advanced, so they may go into more detail than is necessary for a mod. But, they give a general idea about what is needed.  
 (Someone has made a simplified version of Chris Taylor's (ala Dungeon Siege, Total Annihilation) **Design Document Template**, but I can't find the URL.) I'm also going to assume that you understand how LUA scripting works... or at least are smart enough to figure it out.  
   
-Because I don't feel very creative, I'm just going to expand upon the "Postmortem" Campaign in the [RDN Tools](RDNTools.html) SCAR documentation. Read this documentation before making your campaign. I'm also going to describe how to localize a campaign, though I recommend that you get a native speaker of the language you wish to translate to (Babel Fish ain't that grand - try translating English to German, and then back again - good for a laugh\!).  
+Because I don't feel very creative, I'm just going to expand upon the "Postmortem" Campaign in the [RDN Tools](RDNTools) SCAR documentation. Read this documentation before making your campaign. I'm also going to describe how to localize a campaign, though I recommend that you get a native speaker of the language you wish to translate to (Babel Fish ain't that grand - try translating English to German, and then back again - good for a laugh\!).  
   
 Final note before we begin: we are going to override the single player campaign "Ascension". It is not ideal, but it's the best we've been able to do so far. I highly recommend that you create a new profile before you start testing your SP campaign.  
   
@@ -19,7 +17,7 @@ Ok, I lied. This is the Final Note: *READ THE ENTIRE DOCUMENT BEFORE YOU BEGIN -
 **Step One: Creating the Mission Folder Hierarchy**  
   
 
-Go to your "[Homeworld2](Homeworld2.html)\\Data\\" directory and create the following directories:  
+Go to your "[Homeworld2](Homeworld2)\\Data\\" directory and create the following directories:  
 
 "LevelData\\"  
 "LevelData\\Campaign\\"  
@@ -56,14 +54,14 @@ While we are creating directories, we are also going to create the directories r
 
   
 
-In the "[Homeworld2](Homeworld2.html)\\Data\\" directory create the following directories:  
+In the "[Homeworld2](Homeworld2)\\Data\\" directory create the following directories:  
 
 "Locale\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport.html)\>\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport.html)\>\\Campaign\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport.html)\>\\Campaign\\Ascension\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport.html)\>\\Campaign\\Ascension\\m01\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport.html)\>\\Campaign\\Ascension\\m02\\"
+"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\"  
+"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\"  
+"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\"  
+"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\m01\\"  
+"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\m02\\"
 
   
   
@@ -159,7 +157,7 @@ Why are the **postlevel** fields of Mission 1 and Mission 2 different? Well, Mis
 **Step Three: More File Creation**  
   
 
-For each mission that you have in the campaign file, you absolutely must have the "\*.level" and "\*.lua" files. The ".level" file has to be the same as the name given in the campaign file. The ".lua" has to have the same name as the ".level" file. It is recommended that you have a "[TeamColor](http://wiki.hw2.info/TeamColor/edit "Create this page").lua" in each mission folder. It controls the colour of each of the players in the campaign (each CPU-controlled fleet counts as a player). Seeing as we are going to localize the campaign, each mission directory also requires a "Datafiles.lua".
+For each mission that you have in the campaign file, you absolutely must have the "\*.level" and "\*.lua" files. The ".level" file has to be the same as the name given in the campaign file. The ".lua" has to have the same name as the ".level" file. It is recommended that you have a "[TeamColor](TeamColor).lua" in each mission folder. It controls the colour of each of the players in the campaign (each CPU-controlled fleet counts as a player). Seeing as we are going to localize the campaign, each mission directory also requires a "Datafiles.lua".
 
   
 
@@ -234,7 +232,7 @@ player\[0\] =
 {  
 
 id = 0,  
-name = , resources = 20000, raceID = 1, startPos = 1, }\#\# In "m02.level" copy this: \#\#function [DetermChunk](http://wiki.hw2.info/DetermChunk/edit "Create this page")() -- Player Startpoint. addPoint("[PlayerStartPoint](PlayerStartPoint.html)", {0, 0, 12300}, {0, 180, 0}) setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000}) end -- End of deterministic function function [NonDetermChunk](http://wiki.hw2.info/NonDetermChunk/edit "Create this page")() fogSetActive(0) setGlareIntensity(0) setLevelShadowColour(0, 0, 0, 1) loadBackground("m03") setSensorsManagerCameraDistances(12000, 60000) setDefaultMusic("Data:sound""/music/STAGING/STAGING\_04")  
+name = , resources = 20000, raceID = 1, startPos = 1, }\#\# In "m02.level" copy this: \#\#function [DetermChunk](DetermChunk)() -- Player Startpoint. addPoint("[PlayerStartPoint](PlayerStartPoint)", {0, 0, 12300}, {0, 180, 0}) setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000}) end -- End of deterministic function function [NonDetermChunk](NonDetermChunk)() fogSetActive(0) setGlareIntensity(0) setLevelShadowColour(0, 0, 0, 1) loadBackground("m03") setSensorsManagerCameraDistances(12000, 60000) setDefaultMusic("Data:sound""/music/STAGING/STAGING\_04")  
 
 end -- End of nondeterm function
 
@@ -313,7 +311,7 @@ end
 
   
 
-The **[OnInit](http://wiki.hw2.info/OnInit/edit "Create this page")** function is a required function. This is where the game starts off.
+The **[OnInit](OnInit)** function is a required function. This is where the game starts off.
 
   
   
@@ -426,7 +424,7 @@ Events.IntelEvent\_Intro =
 { "Sound\_EnableAllSpeech( 1 )", }, { "Sound\_EnterIntelEvent()", },  
 { "Universe\_EnableSkip(1)", }, HW2\_LocationCardEvent( "Postmortem Tutorial", 5 ), }, { HW2\_Letterbox( 1 ), HW2\_Wait( 2 ), }, { HW2\_SubTitleEvent( Actor\_FleetCommand, "Welcome to my test mission", 5 ), }, { HW2\_Wait( 1 ), }, { { "obj\_prim\_newobj\_id = Objective\_Add( 'Scout building', OT\_Primary )", },  
 { "Objective\_AddDescription( obj\_prim\_newobj\_id, 'Description')", }, HW2\_SubTitleEvent( Actor\_FleetIntel, "Build a scout squadron to win the mission", 4 ), }, { HW2\_Wait( 1 ), }, { HW2\_Letterbox( 0 ), HW2\_Wait( 2 ), { "Universe\_EnableSkip(0)", },  
-{ "Sound\_ExitIntelEvent()", }, }, }\#\# Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. \*\*\_\_Step Six: "m02.lua"\_\_\*\* Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: \#\#-- Makes it easy on the player and gives them fighter production SobGroup\_CreateSubSystem("[MotherShip](http://wiki.hw2.info/MotherShip/edit "Create this page")", "[FighterProduction](http://wiki.hw2.info/FighterProduction/edit "Create this page")") -- Tells the Mothership to exit hyperspace SobGroup\_ExitHyperSpace ("[MotherShip](http://wiki.hw2.info/MotherShip/edit "Create this page")", "Mothership\_EnterVolume")\#\# to: \#\#sobGroup\_LoadPersistantData("Hgn\_Mothership") Players\_Flagship = "[PlayerStartPoint](PlayerStartPoint.html)" SobGroup\_Create(Players\_Flagship) SobGroup\_FillShipsByType(Players\_Flagship, "Player\_Ships0", "Hgn\_Mothership")\#\# This loads the fleet from the last mission into the current mission. The ship name can be \#\#hgn\_mothership\#\#, \#\#hgn\_battlecruiser\#\# or \#\#hgn\_carrier\#\# (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 0 then\#\# to: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 1 then\#\# At this point you should be able to run the SP campaign with the \*\*-overrideBigFile\*\* switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\\Bin\\Release\\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' \*\*\_\_Step Seven: Localizing Missions\_\_\*\* Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m01\\\\m01.dat", }, }\#\# In "M02\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m02\\\\m02.dat", }, }\#\# Now that this is done, we need to go to the "locale\\English\\campaign\\ascension\\m01\\" directory and create the "m01.dat" file. Add these lines to the file: \#\#filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat  
+{ "Sound\_ExitIntelEvent()", }, }, }\#\# Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. \*\*\_\_Step Six: "m02.lua"\_\_\*\* Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: \#\#-- Makes it easy on the player and gives them fighter production SobGroup\_CreateSubSystem("[MotherShip](MotherShip)", "[FighterProduction](FighterProduction)") -- Tells the Mothership to exit hyperspace SobGroup\_ExitHyperSpace ("[MotherShip](MotherShip)", "Mothership\_EnterVolume")\#\# to: \#\#sobGroup\_LoadPersistantData("Hgn\_Mothership") Players\_Flagship = "[PlayerStartPoint](PlayerStartPoint)" SobGroup\_Create(Players\_Flagship) SobGroup\_FillShipsByType(Players\_Flagship, "Player\_Ships0", "Hgn\_Mothership")\#\# This loads the fleet from the last mission into the current mission. The ship name can be \#\#hgn\_mothership\#\#, \#\#hgn\_battlecruiser\#\# or \#\#hgn\_carrier\#\# (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 0 then\#\# to: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 1 then\#\# At this point you should be able to run the SP campaign with the \*\*-overrideBigFile\*\* switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\\Bin\\Release\\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' \*\*\_\_Step Seven: Localizing Missions\_\_\*\* Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m01\\\\m01.dat", }, }\#\# In "M02\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m02\\\\m02.dat", }, }\#\# Now that this is done, we need to go to the "locale\\English\\campaign\\ascension\\m01\\" directory and create the "m01.dat" file. Add these lines to the file: \#\#filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat  
 
 8000 Welcome to my localised test mission.
 
@@ -453,7 +451,7 @@ to:
   
 
 However, if the locale is set to French, then Fleet Command will say "$8000", instead. This is because, although we set up the English version of the "m01.dat" file with the $8000 string, we haven't (in this case) set up one for the French language. To sort this out, you need to create another "m01.dat" for each language you want to cater to.  
-Note: for additional information on creating localizations, refer to the [Localizations Tutorial](TutorialLocalization.html).
+Note: for additional information on creating localizations, refer to the [Localizations Tutorial](TutorialLocalization).
 
   
   
@@ -471,9 +469,9 @@ However, this file also contains the strings necessary to create all of the Main
 The easiest way is to uncompress "English.big" using the archive tool and then copy/alter the file. To do this, follow the following steps:  
   
 
-Copy the "archive.exe" file to your "[Homeworld2](Homeworld2.html)\\Data\\" directory.
+Copy the "archive.exe" file to your "[Homeworld2](Homeworld2)\\Data\\" directory.
 
-In a command prompt window, change to your "[Homeworld2](Homeworld2.html)\\Data\\" directory.
+In a command prompt window, change to your "[Homeworld2](Homeworld2)\\Data\\" directory.
 
 Type: archive -a English.big -e \<whereYouWantToExtractItTo\>
 
@@ -511,7 +509,7 @@ If you want any of the other supported languages you are going to have to use th
 **Things Left to Do**  
 
 Editing the AI  
-Using [ReferenceFleets](ReferenceFleets.html)
+Using [ReferenceFleets](ReferenceFleets)
 
   
   
@@ -524,18 +522,16 @@ I hope this is of help to people thinking about starting a single player campaig
   
 **Related Pages:**  
 
-[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)![http://forums.relicnews.com/showthread.php?s=\&threadid=21997](http://wiki.hw2.info/images/url.png)
+[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-[RDN Tools](RDNTools.html)
+[RDN Tools](RDNTools)
 
-[How to Add Language Localizations to HW2](TutorialLocalization.html)
+[How to Add Language Localizations to HW2](TutorialLocalization)
 
-There are 3 comments on this page. \[[Display comments](http://wiki.hw2.info/TutorialCampaign?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialCampaign/history "Click to view recent edits to this page") :: [2007-09-03 22:41:41](http://wiki.hw2.info/TutorialCampaign/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialCampaign/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1779 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

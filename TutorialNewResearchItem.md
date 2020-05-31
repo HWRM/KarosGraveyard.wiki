@@ -1,16 +1,14 @@
-Homeworld 2 : [TutorialNewResearchItem](TutorialNewResearchItem.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialNewResearchItem](TutorialNewResearchItem)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Create a New Research Item** by [Ranger](RangerHW.html).  
+**How to Create a New Research Item** by [Ranger](RangerHW).  
   
 The following tutorial describes how to create a new research item.  
-This tutorial assumes that you have the [undumped](DefinitionUndump.html) Lua files unzipped into your game's "Data" directory and that you have a basic understand of Microsoft Windows operations.  
+This tutorial assumes that you have the [undumped](DefinitionUndump) Lua files unzipped into your game's "Data" directory and that you have a basic understand of Microsoft Windows operations.  
   
-A research item can unlock a new ship, upgrade one of a ship's stats, add a new weapon to a ship, and so on. However, this tutorial will only explain how to create a new item; it will not list every possible research item that can be created. The examples in this tutorial describe how to create a research item that adds the anti-ship bomb launcher from the Hiigaran Attack Bomber to the Hiigaran Interceptor, and assumes that the game is installed in the "E:\\[Homeworld2](Homeworld2.html)" directory.  
+A research item can unlock a new ship, upgrade one of a ship's stats, add a new weapon to a ship, and so on. However, this tutorial will only explain how to create a new item; it will not list every possible research item that can be created. The examples in this tutorial describe how to create a research item that adds the anti-ship bomb launcher from the Hiigaran Attack Bomber to the Hiigaran Interceptor, and assumes that the game is installed in the "E:\\[Homeworld2](Homeworld2)" directory.  
   
 
-1\. Go to the game's "Data\\scripts\\building and research\\\<race\>" directory, where \<race\> is the name of the race for which you want to add the research item. E.g., "E:\\[Homeworld2](Homeworld2.html)\\data\\scripts\\building and research\\hiigaran".
+1\. Go to the game's "Data\\scripts\\building and research\\\<race\>" directory, where \<race\> is the name of the race for which you want to add the research item. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\scripts\\building and research\\hiigaran".
 
   
 
@@ -43,7 +41,7 @@ Looking at the code from top to bottom, this research item has a **Name** of `At
 
   
 
-See [Research Variables](VariableResearch.html) for complete definitions and possible values of the variables.
+See [Research Variables](VariableResearch) for complete definitions and possible values of the variables.
 
   
 
@@ -51,7 +49,7 @@ See [Research Variables](VariableResearch.html) for complete definitions and pos
 
   
 
-4\. Make the appropriate changes to the code to reflect what you want. Refer to the [Research Variables](VariableResearch.html) page to learn what must be changed to create the desired result. See [Modifiable Values](ModifiableValues.html) for a list of possible modifiers if **UpgradeType** is `Modifier`. Some things to consider: the new research item cannot have the same **Name** nor **DisplayPriority** as another research item. You can easily discover if a **Name** or **DisplayPriority** value is already used simply by searching for those values in the file. Continuing the example, we want to change the **Name**, **DisplayPriority**, and **TargetName** of the copied code, but keep everything else the same so that the Interceptor's new anti-ship bomb research is otherwise identical to the Attack Bomber's research item. Since the names and description should be different to reflect the new ability, we will also change the **DisplayedName**, **Description**, and **ShortDisplayedName**. The new code could be changed as follows:
+4\. Make the appropriate changes to the code to reflect what you want. Refer to the [Research Variables](VariableResearch) page to learn what must be changed to create the desired result. See [Modifiable Values](ModifiableValues) for a list of possible modifiers if **UpgradeType** is `Modifier`. Some things to consider: the new research item cannot have the same **Name** nor **DisplayPriority** as another research item. You can easily discover if a **Name** or **DisplayPriority** value is already used simply by searching for those values in the file. Continuing the example, we want to change the **Name**, **DisplayPriority**, and **TargetName** of the copied code, but keep everything else the same so that the Interceptor's new anti-ship bomb research is otherwise identical to the Attack Bomber's research item. Since the names and description should be different to reflect the new ability, we will also change the **DisplayedName**, **Description**, and **ShortDisplayedName**. The new code could be changed as follows:
 
   
 
@@ -96,7 +94,7 @@ If the research item adds a new ability to a ship via research, continue with th
 **New Ability Steps**  
   
 
-6\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\\[Homeworld2](Homeworld2.html)\\data\\ship\\hgn\_interceptor".
+6\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn\_interceptor".
 
   
 
@@ -104,7 +102,7 @@ If the research item adds a new ability to a ship via research, continue with th
 
   
 
-8\. Add code to the ".ship" file that corresponds to the ability that you wish to add via research. In most cases, you will use the [addAbility](FunctionaddAbility.html) function. With the **addAbility** function, you must set the third parameter to `0`, indicating that the ability is gained only after being researched. See the example below.
+8\. Add code to the ".ship" file that corresponds to the ability that you wish to add via research. In most cases, you will use the [addAbility](FunctionaddAbility) function. With the **addAbility** function, you must set the third parameter to `0`, indicating that the ability is gained only after being researched. See the example below.
 
   
 
@@ -112,7 +110,7 @@ If the research item adds a new ability to a ship via research, continue with th
 
   
 
-See the [addAbility](FunctionaddAbility.html) function for more information on the parameters and possible values.
+See the [addAbility](FunctionaddAbility) function for more information on the parameters and possible values.
 
   
 
@@ -122,7 +120,7 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 **New Weapon Steps**  
   
 
-10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\\weapon\\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\\[Homeworld2](Homeworld2.html)\\data\\weapon\\hgn\_antishipbomblauncher".
+10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\\weapon\\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon\\hgn\_antishipbomblauncher".
 
   
 
@@ -130,7 +128,7 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 
   
 
-12\. Check the value of the fifth parameter of the [StartWeaponConfig](FunctionStartWeaponConfig.html) function. If the value is `Special Attack`, then the weapon will work as is and you can exit the text editor and skip to step 21. Otherwise, continue with the steps in order. Note that the anti-ship bomb launcher already has the `Special Attack` parameter value, but this weapon will be used regardless throughout the examples for consistency.
+12\. Check the value of the fifth parameter of the [StartWeaponConfig](FunctionStartWeaponConfig) function. If the value is `Special Attack`, then the weapon will work as is and you can exit the text editor and skip to step 21. Otherwise, continue with the steps in order. Note that the anti-ship bomb launcher already has the `Special Attack` parameter value, but this weapon will be used regardless throughout the examples for consistency.
 
   
 
@@ -138,11 +136,11 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 
   
 
-14\. Go up one directory to the game's "Data\\weapon" directory. E.g., "E:\\[Homeworld2](Homeworld2.html)\\data\\weapon".
+14\. Go up one directory to the game's "Data\\weapon" directory. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon".
 
   
 
-15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\\weapon" directory. You will now have a copy named "Copy of \<weapon\_dir\>", where \<weapon\_dir\> is the individual weapon's directory name. E.g., copy the "hgn\_antishipbomblauncher" directory, and paste it to "E:\\[Homeworld2](Homeworld2.html)\\data\\weapon". This will result in a new directory named "Copy of hgn\_antishipbomblauncher".
+15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\\weapon" directory. You will now have a copy named "Copy of \<weapon\_dir\>", where \<weapon\_dir\> is the individual weapon's directory name. E.g., copy the "hgn\_antishipbomblauncher" directory, and paste it to "E:\\[Homeworld2](Homeworld2)\\data\\weapon". This will result in a new directory named "Copy of hgn\_antishipbomblauncher".
 
   
 
@@ -158,7 +156,7 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 
   
 
-19\. Set the fifth parameter of the [StartWeaponConfig](FunctionStartWeaponConfig.html) function to `Special Attack`. E.g.:
+19\. Set the fifth parameter of the [StartWeaponConfig](FunctionStartWeaponConfig) function to `Special Attack`. E.g.:
 
   
 
@@ -170,7 +168,7 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 
   
 
-21\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\\[Homeworld2](Homeworld2.html)\\data\\ship\\hgn\_interceptor".
+21\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn\_interceptor".
 
   
 
@@ -178,7 +176,7 @@ See the [addAbility](FunctionaddAbility.html) function for more information on t
 
   
 
-23\. Add the weapon as you would any other weapon using the [StartShipWeaponConfig](FunctionStartShipWeaponConfig.html) function. No special values must be set for purposes of marking this as a special attack. This step is easiest to do if you copy one of the existing [StartShipWeaponConfig](FunctionStartShipWeaponConfig.html) functions, paste it, and edit the parameters. See the [StartShipWeaponConfig](FunctionStartShipWeaponConfig.html) function for more information on the parameters and possible values. E.g.:
+23\. Add the weapon as you would any other weapon using the [StartShipWeaponConfig](FunctionStartShipWeaponConfig) function. No special values must be set for purposes of marking this as a special attack. This step is easiest to do if you copy one of the existing [StartShipWeaponConfig](FunctionStartShipWeaponConfig) functions, paste it, and edit the parameters. See the [StartShipWeaponConfig](FunctionStartShipWeaponConfig) function for more information on the parameters and possible values. E.g.:
 
   
 
@@ -190,7 +188,7 @@ Note: There is actually more that should be edited for best results when adding 
 
   
 
-24\. If the new weapon is added with an **UpgradeName** of `"Special Attack"` (see [Research Variables](VariableResearch.html)), you must also add the following code to the .ship file:
+24\. If the new weapon is added with an **UpgradeName** of `"Special Attack"` (see [Research Variables](VariableResearch)), you must also add the following code to the .ship file:
 
   
 
@@ -221,14 +219,12 @@ This code can technically go anywhere in the file after the `NewShipType = Start
   
 **Related Pages:**  
 
-[Research Variables](VariableResearch.html)
+[Research Variables](VariableResearch)
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-There is one comment on this page. \[[Display comment](http://wiki.hw2.info/TutorialNewResearchItem?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialNewResearchItem/history "Click to view recent edits to this page") :: [2006-04-02 12:27:30](http://wiki.hw2.info/TutorialNewResearchItem/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialNewResearchItem/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [RangerHW](RangerHW.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.2587 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

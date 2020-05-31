@@ -1,8 +1,6 @@
-Homeworld 2 : [MappingBasicShapes](MappingBasicShapes.html)
+**Homeworld Remastered Karos Graveyard** : [MappingBasicShapes](MappingBasicShapes)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Make Resource Patches in Simple Shapes** by [Mikail](MiKail.html)  
+**How to Make Resource Patches in Simple Shapes** by [Mikail](MiKail)  
   
 I've created some functions that allow you to create simply shaped RU patches. I've made the variables to be similar to those used by HW1. So, if you have experience making maps for HW1, this will be a lot easier for you.  
   
@@ -61,22 +59,20 @@ end
   
 
 I have also created a unified function that performs all of the same functions as those above.  
-Read about it [here](UserFunctionasteroidAdd.html).
+Read about it [here](UserFunctionasteroidAdd).
 
   
 **Discussion:**  
 
-  - [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20865&highlight=basic+shapes)![http://forums.relicnews.com/showthread.php?s=\&threadid=20865\&highlight=basic+shapes](http://wiki.hw2.info/images/url.png)
+- [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20865&highlight=basic+shapes)
 
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/MappingBasicShapes?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/MappingBasicShapes/history "Click to view recent edits to this page") :: [2004-02-24 03:01:21](http://wiki.hw2.info/MappingBasicShapes/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/MappingBasicShapes/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0959 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

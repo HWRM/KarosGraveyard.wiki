@@ -1,6 +1,4 @@
-Homeworld 2 : [UserFunctionasteroidAdd](UserFunctionasteroidAdd.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionasteroidAdd](UserFunctionasteroidAdd)
 
 **asteroidAdd(\<tPosition\>, \<sLayout\>, \<rDistribution\>, \<iNumResources\>, \<fA\>, \<fB\>, \<fC\>, \<fRotY\>, \<fRotZ\>)**  
   
@@ -131,20 +129,18 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
   
 **Related Pages:**  
 
-[User-Created Functions](UserFunctionReference.html)
+[User-Created Functions](UserFunctionReference)
 
-[How to Make Resource Patches in Simple Shapes](MappingBasicShapes.html)
+[How to Make Resource Patches in Simple Shapes](MappingBasicShapes)
 
-[HW2 Mapping: Basic Shapes](http://forums.relicnews.com/showthread.php?t=20865)![http://forums.relicnews.com/showthread.php?t=20865](http://wiki.hw2.info/images/url.png)
+[HW2 Mapping: Basic Shapes](http://forums.relicnews.com/showthread.php?t=20865)
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/UserFunctionasteroidAdd?show_comments=0)\]
+# Comments
 
 Updated the function.
 
-\-- [MiKail](MiKail.html) (2006-01-27 18:16:34)
+\-- [MiKail](MiKail) (2006-01-27 18:16:34)
 
-[Page History](http://wiki.hw2.info/UserFunctionasteroidAdd/history "Click to view recent edits to this page") :: [2006-01-27 18:29:26](http://wiki.hw2.info/UserFunctionasteroidAdd/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/UserFunctionasteroidAdd/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1056 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

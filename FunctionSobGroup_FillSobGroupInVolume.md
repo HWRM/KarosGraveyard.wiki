@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionSobGroup\_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume)
 
 **SobGroup\_FillSobGroupInVolume(\<sSobGroupOutName\>, \<sSobGroupName\>, \<sVolumeName\>)**  
   
@@ -31,22 +29,20 @@ Note: \<sSobGroupOutName\> must already have been created before this function m
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[Gametype Scope](ScopeGameType.html)
+[Gametype Scope](ScopeGameType)
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/FunctionSobGroup_FillSobGroupInVolume?show_comments=0)\]
+# Comments
 
 Edited (it returns true even if only one ships is in volume) and completed (re the filling part).
 
-\-- [SunTzu](SunTzu.html) (2005-12-26 15:11:39)
+\-- [SunTzu](SunTzu) (2005-12-26 15:11:39)
 
 Slight grammar and formatting fixes.
 
 \-- 0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:17:56)
 
-[Page History](http://wiki.hw2.info/FunctionSobGroup_FillSobGroupInVolume/history "Click to view recent edits to this page") :: [2006-02-01 05:30:04](http://wiki.hw2.info/FunctionSobGroup_FillSobGroupInVolume/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionSobGroup_FillSobGroupInVolume/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0952 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

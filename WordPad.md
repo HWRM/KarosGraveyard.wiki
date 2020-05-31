@@ -1,6 +1,4 @@
-Homeworld 2 : [WordPad](WordPad.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [WordPad](WordPad)
 
 levelDesc = "Hyperspace Arena"  
 maxPlayers = 6  
@@ -36,14 +34,14 @@ startPos = 1,
   
 }  
   
-function [DetermChunk](http://wiki.hw2.info/DetermChunk/edit "Create this page")()  
+function [DetermChunk](DetermChunk)()  
   
-addPoint("[StartPos0](http://wiki.hw2.info/StartPos0/edit "Create this page")", {28095,36722,-74510}, {0, 0, 0})  
-addPoint("[StartPos1](http://wiki.hw2.info/StartPos1/edit "Create this page")", {-137883,15819,23201}, {0, 90, 0})  
-addPoint("[StartPos2](http://wiki.hw2.info/StartPos2/edit "Create this page")", {83370,-21469,25634}, {0, 180, 0})  
-addPoint("[StartPos3](http://wiki.hw2.info/StartPos3/edit "Create this page")", {16286,-10169,122764}, {0, -90, 0})  
-addPoint("[StartPos4](http://wiki.hw2.info/StartPos4/edit "Create this page")", {51070,30088.7,81437.4}, {0, 180, 0})  
-addPoint("[StartPos5](http://wiki.hw2.info/StartPos5/edit "Create this page")", {-87979.5,37233.4,-31827.1}, {0, 0, 0})  
+addPoint("[StartPos0](StartPos0)", {28095,36722,-74510}, {0, 0, 0})  
+addPoint("[StartPos1](StartPos1)", {-137883,15819,23201}, {0, 90, 0})  
+addPoint("[StartPos2](StartPos2)", {83370,-21469,25634}, {0, 180, 0})  
+addPoint("[StartPos3](StartPos3)", {16286,-10169,122764}, {0, -90, 0})  
+addPoint("[StartPos4](StartPos4)", {51070,30088.7,81437.4}, {0, 180, 0})  
+addPoint("[StartPos5](StartPos5)", {-87979.5,37233.4,-31827.1}, {0, 0, 0})  
   
 addNebula("polySurface5", "nebula\_hiding", {-100034.0,60730.0,-31130.0}, {1, 0.98, 0.973, 1}, 8902.497, 8299.717)  
 addNebula("polySurface3", "m05\_nebualdustcloud\_nores", {-97034.0,53730.0,-32130.0}, {1, 0.98, 0.973, 1}, 13592.497, 12999.717)  
@@ -453,7 +451,7 @@ setWorldBoundsInner({0, 0, 0}, {200000.53, 100000.09, 200000.53})
   
 end  
   
-function [NonDetermChunk](http://wiki.hw2.info/NonDetermChunk/edit "Create this page")()  
+function [NonDetermChunk](NonDetermChunk)()  
   
 addPebble("Pebble\_0", {-700, 300, -100}, 10000, 10000, 10000)  
 addPebble("Pebble\_0", {-7000, 3000, -1000}, 10000, 10000, 10000)  
@@ -816,10 +814,8 @@ setDefaultMusic("Data:sound/music/BATTLE/battle\_06")
   
 end
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/WordPad?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/WordPad/history "Click to view recent edits to this page") :: [2004-05-16 20:29:58](http://wiki.hw2.info/WordPad/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/WordPad/revisions.xml "Click to view recent page revisions in XML format.") :: Nobody :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.2575 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

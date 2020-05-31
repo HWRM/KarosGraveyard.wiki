@@ -1,6 +1,4 @@
-Homeworld 2 : [ScopeObject](ScopeObject.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [ScopeObject](ScopeObject)
 
 Object files include things like ships, weapons, missiles, clouds, dustclouds, nebulae, asteroids and salvage.  
   
@@ -9,118 +7,116 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 
   
 **\_**  
-[\_ERRORMESSAGE](Function_ERRORMESSAGE.html)  
+[\_ERRORMESSAGE](Function_ERRORMESSAGE)  
   
 **A**  
-[addAbility](FunctionaddAbility.html)  
-[addAnimTurretSound](http://wiki.hw2.info/FunctionaddAnimTurretSound/edit "Create this page")  
-[AddNebulaAbility](http://wiki.hw2.info/FunctionAddNebulaAbility/edit "Create this page")  
-[AddNebulaMultiplier](http://wiki.hw2.info/FunctionAddNebulaMultiplier/edit "Create this page")  
-[addShield](FunctionaddShield.html)  
-[AddShipAbility](FunctionAddShipAbility.html)  
-[AddShipMultiplier](FunctionAddShipMultiplier.html)  
-[AddSubSystemAbility](FunctionAddSubSystemAbility.html)  
-[AddSubSystemMultiplier](FunctionAddSubSystemMultiplier.html)  
-[AddWeaponResult](FunctionAddWeaponResult.html)  
-[assert](Functionassert.html)  
+[addAbility](FunctionaddAbility)  
+[addAnimTurretSound](FunctionaddAnimTurretSound)  
+[AddNebulaAbility](FunctionAddNebulaAbility)  
+[AddNebulaMultiplier](FunctionAddNebulaMultiplier)  
+[addShield](FunctionaddShield)  
+[AddShipAbility](FunctionAddShipAbility)  
+[AddShipMultiplier](FunctionAddShipMultiplier)  
+[AddSubSystemAbility](FunctionAddSubSystemAbility)  
+[AddSubSystemMultiplier](FunctionAddSubSystemMultiplier)  
+[AddWeaponResult](FunctionAddWeaponResult)  
+[assert](Functionassert)  
   
 **C**  
-[call](Functioncall.html)  
-[collectgarbage](Functioncollectgarbage.html)  
-[copytagmethods](Functioncopytagmethods.html)  
+[call](Functioncall)  
+[collectgarbage](Functioncollectgarbage)  
+[copytagmethods](Functioncopytagmethods)  
   
 **D**  
-[dofile](Functiondofile.html)  
-[dostring](Functiondostring.html)  
+[dofile](Functiondofile)  
+[dostring](Functiondostring)  
   
 **E**  
-[error](Functionerror.html)  
+[error](Functionerror)  
   
 **F**  
-[foreach](Functionforeach.html)  
-[foreachi](Functionforeachi.html)  
-[foreachvar](Functionforeachvar.html)  
+[foreach](Functionforeach)  
+[foreachi](Functionforeachi)  
+[foreachvar](Functionforeachvar)  
   
 **G**  
-[gcinfo](Functiongcinfo.html)  
-[getglobal](Functiongetglobal.html)  
-[getn](Functiongetn.html)  
-[gettagmethod](Functiongettagmethod.html)  
-[globals](Functionglobals.html)  
+[gcinfo](Functiongcinfo)  
+[getglobal](Functiongetglobal)  
+[getn](Functiongetn)  
+[gettagmethod](Functiongettagmethod)  
+[globals](Functionglobals)  
   
 **I**  
-[import](http://wiki.hw2.info/Functionimport/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
+[import](Functionimport) defined in "data\\scripts\\utilityfunctions.lua"  
   
 **L**  
-[LoadHODFile](FunctionLoadHODFile.html)  
-[LoadModel](FunctionLoadModel.html)  
-[LoadSharedModel](FunctionLoadSharedModel.html)  
-[loadShipPatchList](FunctionloadShipPatchList.html)  
+[LoadHODFile](FunctionLoadHODFile)  
+[LoadModel](FunctionLoadModel)  
+[LoadSharedModel](FunctionLoadSharedModel)  
+[loadShipPatchList](FunctionloadShipPatchList)  
   
 **M**  
-[mc](http://wiki.hw2.info/Functionmc/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
-[mc\_init](http://wiki.hw2.info/Functionmc_init/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
+[mc](Functionmc) defined in "data\\scripts\\utilityfunctions.lua"  
+[mc\_init](Functionmc_init) defined in "data\\scripts\\utilityfunctions.lua"  
   
 **N**  
-[newtag](Functionnewtag.html)  
-[next](Functionnext.html)  
-[nextvar](Functionnextvar.html)  
+[newtag](Functionnewtag)  
+[next](Functionnext)  
+[nextvar](Functionnextvar)  
   
 **P**  
-[p\_import](http://wiki.hw2.info/Functionp_import/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
-[p\_setpath](http://wiki.hw2.info/Functionp_setpath/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
-[print](Functionprint.html)  
-[printShipsFile](http://wiki.hw2.info/FunctionprintShipsFile/edit "Create this page") defined in "data\\scripts\\utilityfunctions.lua"  
+[p\_import](Functionp_import) defined in "data\\scripts\\utilityfunctions.lua"  
+[p\_setpath](Functionp_setpath) defined in "data\\scripts\\utilityfunctions.lua"  
+[print](Functionprint)  
+[printShipsFile](FunctionprintShipsFile) defined in "data\\scripts\\utilityfunctions.lua"  
   
 **R**  
-[rawget](Functionrawget.html)  
-[rawgetglobal](Functionrawgetglobal.html)  
-[rawgettable](Functionrawgettable.html)  
-[rawset](Functionrawset.html)  
-[rawsetglobal](Functionrawsetglobal.html)  
-[rawsettable](Functionrawsettable.html)  
+[rawget](Functionrawget)  
+[rawgetglobal](Functionrawgetglobal)  
+[rawgettable](Functionrawgettable)  
+[rawset](Functionrawset)  
+[rawsetglobal](Functionrawsetglobal)  
+[rawsettable](Functionrawsettable)  
   
 **S**  
-[setAccuracy](FunctionsetAccuracy.html)  
-[setAngles](FunctionsetAngles.html)  
-[setEngineBurn](FunctionsetEngineBurn.html)  
-[setEngineGlow](http://wiki.hw2.info/FunctionsetEngineGlow/edit "Create this page")  
-[setEngineTrail](FunctionsetEngineTrail.html)  
-[setglobal](Functionsetglobal.html)  
-[setMiscValues](FunctionsetMiscValues.html)  
-[setPenetration](FunctionsetPenetration.html)  
-[settag](Functionsettag.html)  
-[settagmethod](Functionsettagmethod.html) defined in "data\\scripts\\utilityfunctions.lua"  
-[sort](Functionsort.html)  
-[SpawnDustCloudOnDeath](http://wiki.hw2.info/FunctionSpawnDustCloudOnDeath/edit "Create this page")  
-[SpawnSalvageOnDeath](FunctionSpawnSalvageOnDeath.html)  
-[SpawnShipOnDeath](FunctionSpawnShipOnDeath.html) Doesn't work. Was probably removed from the game pre-release.  
-[StartAsteroidConfig](FunctionStartAsteroidConfig.html)  
-[StartCloudConfig](FunctionStartCloudConfig.html)  
-[StartDustCloudConfig](FunctionStartDustCloudConfig.html)  
-[StartMissileConfig](FunctionStartMissileConfig.html)  
-[StartNebulaConfig](FunctionStartNebulaConfig.html)  
-[StartPebbleConfig](FunctionStartPebbleConfig.html)  
-[StartSalvageConfig](FunctionStartSalvageConfig.html)  
-[StartShipConfig](FunctionStartShipConfig.html)  
-[StartShipHardPointConfig](FunctionStartShipHardPointConfig.html)  
-[StartShipWeaponConfig](FunctionStartShipWeaponConfig.html)  
-[StartSubSystemConfig](FunctionStartSubSystemConfig.html)  
-[StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig.html)  
-[StartWeaponConfig](FunctionStartWeaponConfig.html)  
+[setAccuracy](FunctionsetAccuracy)  
+[setAngles](FunctionsetAngles)  
+[setEngineBurn](FunctionsetEngineBurn)  
+[setEngineGlow](FunctionsetEngineGlow)  
+[setEngineTrail](FunctionsetEngineTrail)  
+[setglobal](Functionsetglobal)  
+[setMiscValues](FunctionsetMiscValues)  
+[setPenetration](FunctionsetPenetration)  
+[settag](Functionsettag)  
+[settagmethod](Functionsettagmethod) defined in "data\\scripts\\utilityfunctions.lua"  
+[sort](Functionsort)  
+[SpawnDustCloudOnDeath](FunctionSpawnDustCloudOnDeath)  
+[SpawnSalvageOnDeath](FunctionSpawnSalvageOnDeath)  
+[SpawnShipOnDeath](FunctionSpawnShipOnDeath) Doesn't work. Was probably removed from the game pre-release.  
+[StartAsteroidConfig](FunctionStartAsteroidConfig)  
+[StartCloudConfig](FunctionStartCloudConfig)  
+[StartDustCloudConfig](FunctionStartDustCloudConfig)  
+[StartMissileConfig](FunctionStartMissileConfig)  
+[StartNebulaConfig](FunctionStartNebulaConfig)  
+[StartPebbleConfig](FunctionStartPebbleConfig)  
+[StartSalvageConfig](FunctionStartSalvageConfig)  
+[StartShipConfig](FunctionStartShipConfig)  
+[StartShipHardPointConfig](FunctionStartShipHardPointConfig)  
+[StartShipWeaponConfig](FunctionStartShipWeaponConfig)  
+[StartSubSystemConfig](FunctionStartSubSystemConfig)  
+[StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig)  
+[StartWeaponConfig](FunctionStartWeaponConfig)  
   
 **T**  
-[tag](Functiontag.html)  
-[tinsert](Functiontinsert.html)  
-[tostring](Functiontostring.html) defined in "data\\scripts\\utilityfunctions.lua"  
-[tremove](Functiontremove.html)  
-[type](Functiontype.html)  
-[typeid](Functiontypeid.html)
+[tag](Functiontag)  
+[tinsert](Functiontinsert)  
+[tostring](Functiontostring) defined in "data\\scripts\\utilityfunctions.lua"  
+[tremove](Functiontremove)  
+[type](Functiontype)  
+[typeid](Functiontypeid)
 
-There are 9 comments on this page. \[[Display comments](http://wiki.hw2.info/ScopeObject?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/ScopeObject/history "Click to view recent edits to this page") :: [2006-04-23 22:14:28](http://wiki.hw2.info/ScopeObject/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/ScopeObject/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1148 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

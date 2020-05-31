@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionaddDustCloud](FunctionaddDustCloud.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionaddDustCloud](FunctionaddDustCloud)
 
 **addDustCloud(\<sObjName\>, \<sDustCloudType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>);**  
   
@@ -16,7 +14,7 @@ Adds a Dust Cloud to a ".level" file. These obscure sensors and can be charged w
   
 **Arguments**  
 
-**\<sObjName\>**: the name of the dust cloud object. Note: the name is for future use with [SobGroup\_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud.html). If you add several dustclouds with the same name they are treated as a single dustcloud by this function.  
+**\<sObjName\>**: the name of the dust cloud object. Note: the name is for future use with [SobGroup\_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud). If you add several dustclouds with the same name they are treated as a single dustcloud by this function.  
 **\<sDustCloudType\>**: the type of Dust Cloud. May be any of the following:  
 
 "DustCloud\_0"  
@@ -42,19 +40,17 @@ Dust Clouds must be added to the DetermChunk() portion of the ".level" file.
   
 **Scope**  
 
-  - [Level](ScopeLevel.html)
+- [Level](ScopeLevel)
 
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[Malignus's Mapping Tutorial](MappingTutorial.html)
+[Malignus's Mapping Tutorial](MappingTutorial)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionaddDustCloud?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionaddDustCloud/history "Click to view recent edits to this page") :: [2006-04-14 07:58:10](http://wiki.hw2.info/FunctionaddDustCloud/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionaddDustCloud/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0828 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

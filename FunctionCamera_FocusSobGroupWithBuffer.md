@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionCamera\_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)
 
 **Camera\_FocusSobGroupWithBuffer(\<sSobGroupName\>, \<fBufferDistance\>, \<fDistance\>, \<fTime\>)**  
   
@@ -25,16 +23,14 @@ Movement is instantaneous if the camera is already within \<fBufferDistance\> of
   
 **Related Pages:**  
 
-[Gamerule](ScopeGameType.html)
+[Gamerule](ScopeGameType)
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-There is one comment on this page. \[[Display comment](http://wiki.hw2.info/FunctionCamera_FocusSobGroupWithBuffer?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionCamera_FocusSobGroupWithBuffer/history "Click to view recent edits to this page") :: [2006-04-10 12:59:06](http://wiki.hw2.info/FunctionCamera_FocusSobGroupWithBuffer/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionCamera_FocusSobGroupWithBuffer/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1392 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

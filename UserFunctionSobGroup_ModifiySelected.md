@@ -1,11 +1,9 @@
-Homeworld 2 : [UserFunctionSobGroup\_ModifiySelected](UserFunctionSobGroup_ModifiySelected.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_ModifiySelected](UserFunctionSobGroup_ModifiySelected)
 
 **SobGroup\_ModifySelected()**  
   
 **Description**  
-Aplies modifiers to the players currently selected units based upon a key press. Similar to HW1s unit aggression settings. Used in conjunction with innate subsystems any modifiable value or ability can be modified with a key press ( FunctionSobGroup\_IsDoingAbility , [ModifiableValues](ModifiableValues.html) ) since the calculation is triggered and not a timed event it has a much smaller performance impact  
+Aplies modifiers to the players currently selected units based upon a key press. Similar to HW1s unit aggression settings. Used in conjunction with innate subsystems any modifiable value or ability can be modified with a key press ( FunctionSobGroup\_IsDoingAbility , [ModifiableValues](ModifiableValues) ) since the calculation is triggered and not a timed event it has a much smaller performance impact  
   
 Uses the SobGroup\_ModifySelected Functions to operate on the ships that a player has currently selected, these must be referenced for the script to work.  
   
@@ -135,21 +133,19 @@ end
   
 **Authors**  
 
-  - [EvilleJedi](EvilleJedi.html)
+- [EvilleJedi](EvilleJedi)
 
   
 **Related Pages:**  
 
-[UserFunctionReference](UserFunctionReference.html)This example makes all selected ships launch their shipholds
+[UserFunctionReference](UserFunctionReference)This example makes all selected ships launch their shipholds
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/UserFunctionSobGroup_ModifiySelected?show_comments=0)\]
+# Comments
 
 According to evillejedi, this function will cause MP games to de-sync.
 
-\-- [MiKail](MiKail.html) (2006-04-28 03:26:48)
+\-- [MiKail](MiKail) (2006-04-28 03:26:48)
 
-[Page History](http://wiki.hw2.info/UserFunctionSobGroup_ModifiySelected/history "Click to view recent edits to this page") :: [2006-09-01 13:22:32](http://wiki.hw2.info/UserFunctionSobGroup_ModifiySelected/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/UserFunctionSobGroup_ModifiySelected/revisions.xml "Click to view recent page revisions in XML format.") :: Nobody :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1706 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

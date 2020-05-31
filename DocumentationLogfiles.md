@@ -1,6 +1,4 @@
-Homeworld 2 : [DocumentationLogfiles](DocumentationLogfiles.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [DocumentationLogfiles](DocumentationLogfiles)
 
 **Explanation of the .CSV logfiles in "Homeworld2\\Bin\\Logfiles\\"** by Mikail.  
   
@@ -18,7 +16,7 @@ To enable the generation of these logfiles, you must add the "-dumpPlayBalanceSt
 
   
 
-Unfortunately, the information contained in the logfiles is not as detailed as it might have been--e.g., you're not told the time of construction, death, or completion of research. Fortunately, in addition to the aforementioned logfiles, there are a set of [stat files](VariableProfileStats.html) that you can find in your "Homeworld2\\Bin\\Profiles\\Profile\<n\>\\Stats" folder. These stat files tell you the same information that appears in the "Game Statistics" screen at the end of each multiplayer/skirmish game, and are generated automatically at the end of a game (e.g., you don't need a special command-line switch to generate these files).
+Unfortunately, the information contained in the logfiles is not as detailed as it might have been--e.g., you're not told the time of construction, death, or completion of research. Fortunately, in addition to the aforementioned logfiles, there are a set of [stat files](VariableProfileStats) that you can find in your "Homeworld2\\Bin\\Profiles\\Profile\<n\>\\Stats" folder. These stat files tell you the same information that appears in the "Game Statistics" screen at the end of each multiplayer/skirmish game, and are generated automatically at the end of a game (e.g., you don't need a special command-line switch to generate these files).
 
   
 **Logfile File-names**  
@@ -70,10 +68,8 @@ The upgrades section only contains three values per line: the word "upgrade" (si
 
 If an upgrade appears in the list, it means that the payer completed research of that item. If the upgrade does not appear in the list, then the upgrade was never completed by the player.
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/DocumentationLogfiles?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/DocumentationLogfiles/history "Click to view recent edits to this page") :: [2006-05-27 14:21:13](http://wiki.hw2.info/DocumentationLogfiles/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/DocumentationLogfiles/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0993 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

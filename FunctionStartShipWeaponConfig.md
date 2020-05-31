@@ -1,13 +1,11 @@
-Homeworld 2 : [FunctionStartShipWeaponConfig](FunctionStartShipWeaponConfig.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionStartShipWeaponConfig](FunctionStartShipWeaponConfig)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**[StartShipWeaponConfig](FunctionStartShipWeaponConfig.html)(\<rShip\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
-**[StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig.html)(\<rSubSystem\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
+**[StartShipWeaponConfig](FunctionStartShipWeaponConfig)(\<rShip\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
+**[StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig)(\<rSubSystem\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
   
 **Description**  
 
-[StartShipWeaponConfig](FunctionStartShipWeaponConfig.html) is called within a .ship file, while [StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig.html) is called within a .subs file. These functions give a ship or subsystem a weapon, and are called once per weapon mounted on the ship, although turrets with two barrels must only call this function once despite the turret effectively having two weapons. A ship or subsystem may have more than one weapon fire from the same hardpoint and use the same or different animation. However, a ship or subsystem should not have more than one weapon mounted in the same turret, as each weapon will attempt to control the rotation and elevation of the turret separately, often preventing all weapons from firing in that turret. Only weapons of the type `Gimble` or `Fixed` can safely fire from the same hardpoint (see the [StartWeaponConfig](FunctionStartWeaponConfig.html) function).
+[StartShipWeaponConfig](FunctionStartShipWeaponConfig) is called within a .ship file, while [StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig) is called within a .subs file. These functions give a ship or subsystem a weapon, and are called once per weapon mounted on the ship, although turrets with two barrels must only call this function once despite the turret effectively having two weapons. A ship or subsystem may have more than one weapon fire from the same hardpoint and use the same or different animation. However, a ship or subsystem should not have more than one weapon mounted in the same turret, as each weapon will attempt to control the rotation and elevation of the turret separately, often preventing all weapons from firing in that turret. Only weapons of the type `Gimble` or `Fixed` can safely fire from the same hardpoint (see the [StartWeaponConfig](FunctionStartWeaponConfig) function).
 
   
 **Example**  
@@ -26,16 +24,14 @@ Homeworld 2 : [FunctionStartShipWeaponConfig](FunctionStartShipWeaponConfig.html
   
 **Related Pages:**  
 
-[AddWeaponResult](FunctionAddWeaponResult.html)
+[AddWeaponResult](FunctionAddWeaponResult)
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[StartWeaponConfig](FunctionStartWeaponConfig.html)
+[StartWeaponConfig](FunctionStartWeaponConfig)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionStartShipWeaponConfig?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionStartShipWeaponConfig/history "Click to view recent edits to this page") :: [2006-02-04 17:13:58](http://wiki.hw2.info/FunctionStartShipWeaponConfig/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionStartShipWeaponConfig/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [RangerHW](RangerHW.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0857 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

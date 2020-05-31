@@ -1,13 +1,11 @@
-Homeworld 2 : [FunctionFE\_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE\_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)
 
 **FE\_GetCurrentPlayerIndex()**  
   
 **Description**  
 
 Returns the index number of the local player.  
-Note: this function is equivalent to [Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer.html).
+Note: this function is equivalent to [Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer).
 
   
 **Example**  
@@ -22,14 +20,12 @@ None.
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer.html)
+[Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionFE_GetCurrentPlayerIndex?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionFE_GetCurrentPlayerIndex/history "Click to view recent edits to this page") :: [2006-01-26 01:09:53](http://wiki.hw2.info/FunctionFE_GetCurrentPlayerIndex/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionFE_GetCurrentPlayerIndex/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0736 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

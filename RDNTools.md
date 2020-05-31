@@ -1,14 +1,12 @@
-Homeworld 2 : [RDNTools](RDNTools.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [RDNTools](RDNTools)
 
 **RDN Tools**  
   
 **Downloading the Tools**  
   
 
-The RDN Tools are available for download upon registering with the [RDN](RDN.html).  
-They are also mirrored at RelicNews [here](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)![http://www.relicnews.com/files/homeworld2/modding/homeworld2\_rdn.exe](http://wiki.hw2.info/images/url.png), and [here](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)![http://www.relicnews.com/files/homeworld2/modding/hw2\_rdn\_update.exe](http://wiki.hw2.info/images/url.png) (for the December 2003 update).
+The RDN Tools are available for download upon registering with the [RDN](RDN).  
+They are also mirrored at RelicNews [here](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe), and [here](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe) (for the December 2003 update).
 
   
   
@@ -50,8 +48,8 @@ A sample game mod in ".big" file format.
 **Documentation:**  
 
 All of the documents you will need to use these assets and make game mods. These docs are provided in both PDF and MS Word formats.  
-Note: documentation for "archive.exe" can also be found [here](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)![http://archives.hw2.info/utilities/archive/IC\_Archive\_Tool\_Documentation.doc](http://wiki.hw2.info/images/url.png).  
-Note: a tutorial describing how to use "archive.exe" to build a ".big" file can be found [here](TutorialBigFileCreator.html).
+Note: documentation for "archive.exe" can also be found [here](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).  
+Note: a tutorial describing how to use "archive.exe" to build a ".big" file can be found [here](TutorialBigFileCreator).
 
   
 
@@ -80,7 +78,7 @@ Examples of effects used in Homeworld 2. For use with the FX Tool.
 
   
 
-**[BigFile](BigFile.html) Examples:**  
+**[BigFile](BigFile) Examples:**  
 
 Examples of the archived file format used by Homeworld 2.
 
@@ -92,7 +90,7 @@ Documentation pertaining to the archive creation process.
 
   
 
-**[MadState](http://wiki.hw2.info/MadState/edit "Create this page") Document:**  
+**[MadState](MadState) Document:**  
 
 Documentation pertaining to procedurally animating objects in Homeworld 2.
 
@@ -143,8 +141,8 @@ This RDN Homeworld 2 update contains the source code for our Maya plug-ins, for 
 **Installation Instructions**  
   
 
-1.  Make sure the **HW2\_ROOT** environment variable is defined and points to the directory where [Homeworld2](Homeworld2.html) is installed (e.g. "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2.html)"). This is done \[in Windows XP\] by clicking on **Control Panel** \> **System** \> **Advanced** \> **Environment Variables** and adding **HW2\_ROOT** as a new **System Variable**.
-2.  Copy the contents of the RDN package into the "[Homeworld2](Homeworld2.html)" directory, if you haven't already done so. You should find a "Tools", "Maya", and "Documents" directory in the "[Homeworld2](Homeworld2.html)" directory, afterwards.
+1.  Make sure the **HW2\_ROOT** environment variable is defined and points to the directory where [Homeworld2](Homeworld2) is installed (e.g. "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)"). This is done \[in Windows XP\] by clicking on **Control Panel** \> **System** \> **Advanced** \> **Environment Variables** and adding **HW2\_ROOT** as a new **System Variable**.
+2.  Copy the contents of the RDN package into the "[Homeworld2](Homeworld2)" directory, if you haven't already done so. You should find a "Tools", "Maya", and "Documents" directory in the "[Homeworld2](Homeworld2)" directory, afterwards.
 3.  Follow the instructions found in "Documents\\HW2\_Maya\_Install\_Doc.doc".
 4.  Follow the instructions found in "Documents\\HW2\_PhotoshopActionInstallation.doc".
 5.  Unarchive the core files into the "Data" directory by executing the following in the **Windows Command Prompt**:
@@ -155,26 +153,24 @@ This RDN Homeworld 2 update contains the source code for our Maya plug-ins, for 
 
   
 
-Note: for further details regarding the setup and usage of the HW2\_ROOT environmental variable, see [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22850)![http://forums.relicnews.com/showthread.php?s=\&threadid=22850](http://wiki.hw2.info/images/url.png).
+Note: for further details regarding the setup and usage of the HW2\_ROOT environmental variable, see [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   
   
 **Related Pages:**  
 
-  - [RDN](RDN.html)
-  - [Big File Creator Tutorial](TutorialBigFileCreator.html)
-  - [RDN Tools are now available.](http://forums.relicnews.com/showthread.php?s=&threadid=20254)![http://forums.relicnews.com/showthread.php?s=\&threadid=20254](http://wiki.hw2.info/images/url.png)
-  - [Updated HW2 tools and HW2 Maya plug-in source available for download.](http://forums.relicnews.com/showthread.php?s=&threadid=21680)![http://forums.relicnews.com/showthread.php?s=\&threadid=21680](http://wiki.hw2.info/images/url.png)
-  - [Documentation for "archive.exe"](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)![http://archives.hw2.info/utilities/archive/IC\_Archive\_Tool\_Documentation.doc](http://wiki.hw2.info/images/url.png)
-  - [Download Mirror](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)![http://www.relicnews.com/files/homeworld2/modding/homeworld2\_rdn.exe](http://wiki.hw2.info/images/url.png)
-  - [Download Mirror (for the December 2003 update)](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)![http://www.relicnews.com/files/homeworld2/modding/hw2\_rdn\_update.exe](http://wiki.hw2.info/images/url.png)
-  - [How to Add the HW2 Root Parameter to Windows 9X](http://forums.relicnews.com/showthread.php?s=&threadid=22850)![http://forums.relicnews.com/showthread.php?s=\&threadid=22850](http://wiki.hw2.info/images/url.png)
-  - [RDN Lua scripts - versions](http://forums.relicnews.com/showthread.php?t=90181)![http://forums.relicnews.com/showthread.php?t=90181](http://wiki.hw2.info/images/url.png)
+- [RDN](RDN)
+- [Big File Creator Tutorial](TutorialBigFileCreator)
+- [RDN Tools are now available.](http://forums.relicnews.com/showthread.php?s=&threadid=20254)
+- [Updated HW2 tools and HW2 Maya plug-in source available for download.](http://forums.relicnews.com/showthread.php?s=&threadid=21680)
+- [Documentation for "archive.exe"](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
+- [Download Mirror](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)
+- [Download Mirror (for the December 2003 update)](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)
+- [How to Add the HW2 Root Parameter to Windows 9X](http://forums.relicnews.com/showthread.php?s=&threadid=22850)
+- [RDN Lua scripts - versions](http://forums.relicnews.com/showthread.php?t=90181)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/RDNTools?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/RDNTools/history "Click to view recent edits to this page") :: [2006-04-21 23:38:08](http://wiki.hw2.info/RDNTools/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/RDNTools/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0931 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

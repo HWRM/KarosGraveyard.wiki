@@ -1,11 +1,9 @@
-Homeworld 2 : [TutorialHW1Resources](TutorialHW1Resources.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialHW1Resources](TutorialHW1Resources)
 
 **HW1 to HW2 Map Conversion** by Mikail.  
-You can discuss this page [here](http://forums.relicnews.com/showthread.php?t=66611)![http://forums.relicnews.com/showthread.php?t=66611](http://wiki.hw2.info/images/url.png).  
+You can discuss this page [here](http://forums.relicnews.com/showthread.php?t=66611).  
   
-Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748)![http://forums.relicnews.com/showthread.php?s=\&threadid=22748](http://wiki.hw2.info/images/url.png). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://forums.relicnews.com/showthread.php?t=65911)![http://forums.relicnews.com/showthread.php?t=65911](http://wiki.hw2.info/images/url.png)). Recently, I created my own map converter (available [here](http://forums.relicnews.com/showthread.php?t=73533)![http://forums.relicnews.com/showthread.php?t=73533](http://wiki.hw2.info/images/url.png)), and used it to create my own archive of converted maps.  
+Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://forums.relicnews.com/showthread.php?t=65911)). Recently, I created my own map converter (available [here](http://forums.relicnews.com/showthread.php?t=73533)), and used it to create my own archive of converted maps.  
   
 There are still some issues, however, related to the map conversion process, that may or may not have been addressed properly in any of the efforts, so far:  
   
@@ -13,7 +11,7 @@ There are still some issues, however, related to the map conversion process, tha
 
 The scale is a bit different in the two games; maps sizes need to be adjusted.  
 In B1FF's map converter, a value equal to the speed of an HW2 frigate divided by the speed of an HW1 frigate (e.g., 161 / 325, or roughly 0.5) is used to scale the maps. This value is also used by my converter.  
-Note: recent investigations over at [RelicNews](RelicNews.html) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
+Note: recent investigations over at [RelicNews](RelicNews) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
 
   
 **2. RU Conversion**  
@@ -154,20 +152,20 @@ slv\_chunk\_sml08 (700RUs)
 
 Harvestable dust clouds and nebulae are missing in the converted maps.  
 Since harvestable nebulae and dust clouds don't exist in HW2, they would need to be created from scratch. B1FF's converter simply adds an additional asteroid near the original dust cloud to cover the cloud's RU component. I'm not sure what he did with respect to nebulae (my converter ignores them).  
-I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm)![http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm](http://wiki.hw2.info/images/url.png)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
+I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
 
   
 **4. Resource Placement**  
 
 Positioning of resources is done differently in the two games.  
 In HW1, instead of being placed individually, "fields" of resources are placed on a map and then automatically filled randomly with the desired "distribution". My map converter uses the same convention, and utilizes a similar syntax.  
-See [this page](UserFunctionasteroidAdd.html) for an explanation of the methods and syntax used by my function.  
+See [this page](UserFunctionasteroidAdd) for an explanation of the methods and syntax used by my function.  
   
 Here's the original HW1 syntax: *(taken from the HW Map-Makers Archive)*  
 
 `Resources resourcetype, posx, posy, posz, layout, distribution, numResources, radius, length, roty, rotz, properties`  
 
-where resourcetype is Asteroid, Nebula, [GasCloud](http://wiki.hw2.info/GasCloud/edit "Create this page"), or [DustCloud](http://wiki.hw2.info/DustCloud/edit "Create this page")
+where resourcetype is Asteroid, Nebula, [GasCloud](GasCloud), or [DustCloud](DustCloud)
 
 posx, posy, posz are positions
 
@@ -208,7 +206,7 @@ I think B1FF's converter ignores ships & derelicts.
 **6. Map Backgrounds**  
 
 The HW1 map backgrounds are missing.  
-Except for the stars, Crook's [background tool](http://forums.relicnews.com/showthread.php?t=64661)![http://forums.relicnews.com/showthread.php?t=64661](http://wiki.hw2.info/images/url.png) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
+Except for the stars, Crook's [background tool](http://forums.relicnews.com/showthread.php?t=64661) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
 
   
 **7. Slipgates, Meteor Storms & Crystals**  
@@ -281,22 +279,20 @@ Though not directly related to the conversion of maps, another difference that a
   
 **Related Pages:**  
 
-[Discussion](http://forums.relicnews.com/showthread.php?t=66611)![http://forums.relicnews.com/showthread.php?t=66611](http://wiki.hw2.info/images/url.png)
+[Discussion](http://forums.relicnews.com/showthread.php?t=66611)
 
-[Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748)![http://forums.relicnews.com/showthread.php?s=\&threadid=22748](http://wiki.hw2.info/images/url.png)
+[Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748)
 
-[Homeworld Legacy Map Pack](http://forums.relicnews.com/showthread.php?t=65911)![http://forums.relicnews.com/showthread.php?t=65911](http://wiki.hw2.info/images/url.png)
+[Homeworld Legacy Map Pack](http://forums.relicnews.com/showthread.php?t=65911)
 
-[HW1 to HW2 Map Converter](http://forums.relicnews.com/showthread.php?t=73533)![http://forums.relicnews.com/showthread.php?t=73533](http://wiki.hw2.info/images/url.png)
+[HW1 to HW2 Map Converter](http://forums.relicnews.com/showthread.php?t=73533)
 
-[Homeworld Map Makers Primer](http://www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm)![http://www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm](http://wiki.hw2.info/images/url.png)
+[Homeworld Map Makers Primer](http://www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm)
 
-[Malignus's Mapping Tutorial](MappingTutorial.html)
+[Malignus's Mapping Tutorial](MappingTutorial)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialHW1Resources?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialHW1Resources/history "Click to view recent edits to this page") :: [2006-10-09 18:58:32](http://wiki.hw2.info/TutorialHW1Resources/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialHW1Resources/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1117 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,6 +1,4 @@
-Homeworld 2 : [TutorialDisplayIconsInGame](TutorialDisplayIconsInGame.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialDisplayIconsInGame](TutorialDisplayIconsInGame)
 
 ## How To Display Custom Icons In Game (using Relic's method)
 
@@ -65,13 +63,11 @@ The texture refers to the mres file that was created at step 3.
   
 textureUV\_TL indicates the top left coordinates of the box where the icon picture will be copied. textureUV\_WH determines the size of the box. The mapping is normalised in the 800x resolution. That way, mapping is done once and for all for every resolutions.  
   
-[SunTzu](SunTzu.html)  
+[SunTzu](SunTzu)  
 9 June 2006
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialDisplayIconsInGame?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialDisplayIconsInGame/history "Click to view recent edits to this page") :: [2006-06-09 06:36:55](http://wiki.hw2.info/TutorialDisplayIconsInGame/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialDisplayIconsInGame/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [SunTzu](SunTzu.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0813 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

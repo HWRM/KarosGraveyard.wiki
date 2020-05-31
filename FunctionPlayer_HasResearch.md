@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionPlayer\_HasResearch](FunctionPlayer_HasResearch.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_HasResearch](FunctionPlayer_HasResearch)
 
 **Player\_HasResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
@@ -25,14 +23,12 @@ Returns true if the player has already completed the named research.
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionPlayer_HasResearch?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionPlayer_HasResearch/history "Click to view recent edits to this page") :: [2006-01-24 04:18:10](http://wiki.hw2.info/FunctionPlayer_HasResearch/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionPlayer_HasResearch/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0559 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

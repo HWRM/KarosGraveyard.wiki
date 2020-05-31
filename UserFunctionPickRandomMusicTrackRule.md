@@ -1,6 +1,4 @@
-Homeworld 2 : [UserFunctionPickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule)
 
 **PickRandomMusicTrackRule()**  
   
@@ -46,10 +44,10 @@ Place ambient track .fda's into the directory "data/sound/music/\<your music col
   
 **To do**  
 
-  - add support for mp3s (maybe)
-  - add support for options
-  - add support for selecting specific track
-  - add play controls
+- add support for mp3s (maybe)
+- add support for options
+- add support for selecting specific track
+- add play controls
 
   
 **Playlist Declaration (place this in a file data:scripts/scar/playlist.lua or similar and update the entry in the function declaration**  
@@ -123,18 +121,16 @@ end
   
 **Authors**  
 
-  - [EvilleJedi](EvilleJedi.html)
-  - Mikail
+- [EvilleJedi](EvilleJedi)
+- Mikail
 
   
 **Related Pages:**  
 
-[User-Created Functions](UserFunctionReference.html)
+[User-Created Functions](UserFunctionReference)
 
-There are 2 comments on this page. \[[Display comments](http://wiki.hw2.info/UserFunctionPickRandomMusicTrackRule?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/UserFunctionPickRandomMusicTrackRule/history "Click to view recent edits to this page") :: [2006-09-01 13:20:40](http://wiki.hw2.info/UserFunctionPickRandomMusicTrackRule/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/UserFunctionPickRandomMusicTrackRule/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [EvilleJedi](EvilleJedi.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.2010 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableUIPings](VariableUIPings.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableUIPings](VariableUIPings)
 
 From "data\\ui\\pings\\pings.lua".  
   
@@ -26,16 +24,16 @@ PPI\_Description2 = 6
 PPI\_Description3 = 7  
 PPN\_NumberParams = 8  
   
-[NoPriority](http://wiki.hw2.info/NoPriority/edit "Create this page") = 0  
-[LowPriority](http://wiki.hw2.info/LowPriority/edit "Create this page") = 10  
-[MediumPriority](http://wiki.hw2.info/MediumPriority/edit "Create this page") = 50  
-[HighPriority](http://wiki.hw2.info/HighPriority/edit "Create this page") = 75  
+[NoPriority](NoPriority) = 0  
+[LowPriority](LowPriority) = 10  
+[MediumPriority](MediumPriority) = 50  
+[HighPriority](HighPriority) = 75  
   
-[PingManagerUpdateRate](http://wiki.hw2.info/PingManagerUpdateRate/edit "Create this page") float  
+[PingManagerUpdateRate](PingManagerUpdateRate) float  
   
 templates table  
 
-\<[PingName](http://wiki.hw2.info/PingName/edit "Create this page")\> table  
+\<[PingName](PingName)\> table  
 
 minGrowSize float  
 maxGrowSize float  
@@ -55,10 +53,10 @@ battleGoodPatch string path
 battleBadPatch string path  
 footColour a table containing RGBA components  
 mouseOverFootColour a table containing RGBA components  
-\<[ElementClass](http://wiki.hw2.info/ElementClass/edit "Create this page")\> table  
+\<[ElementClass](ElementClass)\> table  
 
 scaleParam float  
-\<[ElementType](http://wiki.hw2.info/ElementType/edit "Create this page")\> table: mesh|texture|text  
+\<[ElementType](ElementType)\> table: mesh|texture|text  
 
 colour a table containing RGBA components  
 lineWeight float  
@@ -84,10 +82,8 @@ visibility table containing strings beginning with "PVF\_"
 invisibility table containing strings beginning with "PVF\_"  
 placementFlags table containing two strings
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableUIPings?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableUIPings/history "Click to view recent edits to this page") :: [2006-01-19 14:46:41](http://wiki.hw2.info/VariableUIPings/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableUIPings/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0729 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,9 +1,7 @@
-Homeworld 2 : [ReferenceUnusedDialogue](ReferenceUnusedDialogue.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [ReferenceUnusedDialogue](ReferenceUnusedDialogue)
 
 **Unused Dialogue**  
-The following list consists of the [Localization ID](DictionaryLocalizationID.html), followed by the text string. Strings may possibly be accompanied by unused recorded dialogue.  
+The following list consists of the [Localization ID](DictionaryLocalizationID), followed by the text string. Strings may possibly be accompanied by unused recorded dialogue.  
 Note: the dialogue listed for each mission may be used in other missions.  
   
 **Mission 1**  
@@ -36,10 +34,8 @@ Note: the dialogue listed for each mission may be used in other missions.
 40917 Form the Interceptors and Bombers into a Strike Group to ensure your Interceptors protect the Bombers  
 40980 Destroy the Vaygr Bombers by selecting the Interceptors, then issuing an Attack Order.
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/ReferenceUnusedDialogue?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/ReferenceUnusedDialogue/history "Click to view recent edits to this page") :: [2004-04-27 07:39:22](http://wiki.hw2.info/ReferenceUnusedDialogue/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/ReferenceUnusedDialogue/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0651 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

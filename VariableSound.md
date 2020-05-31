@@ -1,9 +1,7 @@
-Homeworld 2 : [VariableSound](VariableSound.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableSound](VariableSound)
 
 Found in "\*.lua" files in "data\\sound\\" and its subdirectories.  
-See [this thread](http://forums.relicnews.com/showthread.php?t=94756)![http://forums.relicnews.com/showthread.php?t=94756](http://wiki.hw2.info/images/url.png) for additional info on sound file formats and bit counting.  
+See [this thread](http://forums.relicnews.com/showthread.php?t=94756) for additional info on sound file formats and bit counting.  
   
 
 -----
@@ -52,10 +50,8 @@ equalizer table
 
 \]
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableSound?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableSound/history "Click to view recent edits to this page") :: [2007-09-03 23:05:52](http://wiki.hw2.info/VariableSound/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableSound/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0800 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

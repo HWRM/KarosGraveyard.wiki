@@ -1,13 +1,9 @@
-Homeworld 2 : [FAQNewbie](FAQNewbie.html)
+**Homeworld Remastered Karos Graveyard** : [FAQNewbie](FAQNewbie)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+<http://forums.relicnews.com/showthread.php?threadid=18633>
 
-<http://forums.relicnews.com/showthread.php?threadid=18633>![http://forums.relicnews.com/showthread.php?threadid=18633](http://wiki.hw2.info/images/url.png)
+# Comments
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FAQNewbie?show_comments=1#comments)\]
-
-[Page History](http://wiki.hw2.info/FAQNewbie/history "Click to view recent edits to this page") :: [2003-12-21 21:15:11](http://wiki.hw2.info/FAQNewbie/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FAQNewbie/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0589 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,21 +1,19 @@
-Homeworld 2 : [AutoBig](AutoBig.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [AutoBig](AutoBig)
 
 To create a big file and execute homeworld 2 with one single mouseclick:  
   
 You need to modify all dirs/driveletters for your use.  
 Place Archive.exe, doBigProj1.bat, f.f, foot.txt, head.txt, msvcp70.dll, msvcr70.dll, y.y in D:\\HW2Proj\\  
 msvcp70.dll and msvcr70.dll are needed for Archive.exe.  
-Place all your 'data' in d:\\HW2Proj\\[Proj1](http://wiki.hw2.info/Proj1/edit "Create this page")\\.  
-The archive created by the following batch files is recognized as "data" by [Homeworld2](Homeworld2.html).exe when placed in the [Homeworld2](Homeworld2.html)\\Data\\ folder because of the alias="data" parameter in "head.txt".  
-The batch file "doBigProj1.bat" compresses and puts the archive in the right folder which is called by [Proj1](http://wiki.hw2.info/Proj1/edit "Create this page").bat.  
+Place all your 'data' in d:\\HW2Proj\\[Proj1](Proj1)\\.  
+The archive created by the following batch files is recognized as "data" by [Homeworld2](Homeworld2).exe when placed in the [Homeworld2](Homeworld2)\\Data\\ folder because of the alias="data" parameter in "head.txt".  
+The batch file "doBigProj1.bat" compresses and puts the archive in the right folder which is called by [Proj1](Proj1).bat.  
   
-Create the following batchfile in your "[Homeworld2](Homeworld2.html)"-folder and create a shortcut to it on your desktop.  
+Create the following batchfile in your "[Homeworld2](Homeworld2)"-folder and create a shortcut to it on your desktop.  
 This will be the file you will be executing with "one single mouse click".  
 (remove the yellow question marks, that's wickid, some kinde of feature of this page):  
   
-d:\\progra\~1\\sierra\\homewo\~1\\[Proj1](http://wiki.hw2.info/Proj1/edit "Create this page").bat:  
+d:\\progra\~1\\sierra\\homewo\~1\\[Proj1](Proj1).bat:  
   
 
     @echo off
@@ -82,10 +80,8 @@ D:\\HW2Proj\\y.y:
 y
 ```
 
-There are 2 comments on this page. \[[Display comments](http://wiki.hw2.info/AutoBig?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/AutoBig/history "Click to view recent edits to this page") :: [2005-10-24 17:41:38](http://wiki.hw2.info/AutoBig/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/AutoBig/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [Veltro01](Veltro01.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0495 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

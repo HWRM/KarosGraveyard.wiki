@@ -1,8 +1,6 @@
-Homeworld 2 : [DocumentationAIFREncoder](DocumentationAIFREncoder.html)
+**Homeworld Remastered Karos Graveyard** : [DocumentationAIFREncoder](DocumentationAIFREncoder)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**AIFR Encoder Documentation** from a post made to [RelicNews](RelicNews.html) by TheMamboMan. [Discussion](http://forums.relicnews.com/archive/index.php/t-1032.html)![http://forums.relicnews.com/archive/index.php/t-1032.html](http://wiki.hw2.info/images/url.png)  
+**AIFR Encoder Documentation** from a post made to [RelicNews](RelicNews) by TheMamboMan. [Discussion](http://forums.relicnews.com/archive/index.php/t-1032)  
   
 The AIFR encoder is the one that Relic put out. I guess that they didn't need to worry about optimization during development. Some things can take a long time.  
   
@@ -13,20 +11,18 @@ For most others who have 1ghz or better, just go all out with music bitrate and 
   
 Another note about sound effects:  
 
-  - The length of the sound seems important. The AIFR encoder won't make a correct output file if the input wav is less than 1 second in playtime length.
-  - Also, the Star Trek MOD guys found out that some sounds (especially the ION cannon) need to be several seconds in length, or pausing while one of these sounds is playing will crash the game.
+- The length of the sound seems important. The AIFR encoder won't make a correct output file if the input wav is less than 1 second in playtime length.
+- Also, the Star Trek MOD guys found out that some sounds (especially the ION cannon) need to be several seconds in length, or pausing while one of these sounds is playing will crash the game.
 
 These are corner cases that we wouldn't have to deal with if the source for HW goes open source (hopefully\!)  
 The underwater sound can either be an incorrect header or just too low of a bitrate. Delphy's AIFR editor allows direct manipulation of the codecbitrate if you want to try to.  
   
 **Discussion:**  
 
-[Mamboman\!](http://forums.relicnews.com/archive/index.php/t-1032.html)![http://forums.relicnews.com/archive/index.php/t-1032.html](http://wiki.hw2.info/images/url.png)
+[Mamboman\!](http://forums.relicnews.com/archive/index.php/t-1032)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/DocumentationAIFREncoder?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/DocumentationAIFREncoder/history "Click to view recent edits to this page") :: [2006-04-23 22:34:14](http://wiki.hw2.info/DocumentationAIFREncoder/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/DocumentationAIFREncoder/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0783 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

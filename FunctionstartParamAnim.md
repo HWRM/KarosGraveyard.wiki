@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionstartParamAnim](FunctionstartParamAnim.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionstartParamAnim](FunctionstartParamAnim)
 
 **startParamAnim(\<sShipName\>, \<sAnimName\>, \<sParam\>)**  
   
@@ -19,24 +17,22 @@ Returns nothing
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: string Name of mesh animation from ".mad" file.  
-**\<sParam\>**: string Name of parameter. �[HorizontalRotation](http://wiki.hw2.info/HorizontalRotation/edit "Create this page")� and �[VerticalRotation](http://wiki.hw2.info/VerticalRotation/edit "Create this page")� are built-in animations that determine the rotation based on the ship's rotational thrust, similar to how the engine glow is parameterized.
+**\<sParam\>**: string Name of parameter. �[HorizontalRotation](HorizontalRotation)� and �[VerticalRotation](VerticalRotation)� are built-in animations that determine the rotation based on the ship's rotational thrust, similar to how the engine glow is parameterized.
 
   
 **Scope**  
 
-  - [Madstate](ScopeMadstate.html)
+- [Madstate](ScopeMadstate)
 
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[HW2\_MadState.pdf](http://hw2_madstate.pdf/)![http://HW2\_MadState.pdf](http://wiki.hw2.info/images/url.png)
+[HW2\_MadState.pdf](http://hw2_madstate.pdf/)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionstartParamAnim?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionstartParamAnim/history "Click to view recent edits to this page") :: [2004-02-23 03:57:17](http://wiki.hw2.info/FunctionstartParamAnim/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionstartParamAnim/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0735 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

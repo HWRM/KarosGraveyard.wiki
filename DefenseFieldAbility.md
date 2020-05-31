@@ -1,6 +1,4 @@
-Homeworld 2 : [DefenseFieldAbility](DefenseFieldAbility.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [DefenseFieldAbility](DefenseFieldAbility)
 
 1\. Ability Enabled By Default (Boolean)  
 2\. Field On By Default (Boolean)  
@@ -12,10 +10,8 @@ Homeworld 2 : [DefenseFieldAbility](DefenseFieldAbility.html)
 8\. Minimum amount of energy from Full before you can re-activate the field. (If your maximum energy reserve is 1000 and you set this value to 900, you can re-enable the field when current energy reserve is 100 or above.)  
 9\. Effect File Name (Determines the appearance of the field based.)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/DefenseFieldAbility?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/DefenseFieldAbility/history "Click to view recent edits to this page") :: [2004-10-24 22:20:52](http://wiki.hw2.info/DefenseFieldAbility/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/DefenseFieldAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [PaulTWang](PaulTWang.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0454 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

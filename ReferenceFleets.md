@@ -1,6 +1,4 @@
-Homeworld 2 : [ReferenceFleets](ReferenceFleets.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [ReferenceFleets](ReferenceFleets)
 
 **How to Add Reference and Reactive Fleets in Singleplayer**  
   
@@ -11,7 +9,7 @@ To add Reactive Fleet spots in singleplayer maps:
   
 **x, y, z** is the map location to insert the reactive reinforcements at. Best guess on the **?,?,?** is the rotation of the entry point.  
   
-From Mecha on the Relic Forums ([discussion thread](http://forums.relicnews.com/showthread.php?t=27763)![http://forums.relicnews.com/showthread.php?t=27763](http://wiki.hw2.info/images/url.png)):  
+From Mecha on the Relic Forums ([discussion thread](http://forums.relicnews.com/showthread.php?t=27763)):  
   
 *1 Introduction  
 "Homeworld 2 uses the AI�s ship comparison routines to compare a player�s fleet coming in to a level with what the designers expect the player to have. If the fleet is bigger extra ships are spawned for the computer opponents. If the fleet is smaller the resources in the level are boosted to allow the player to attain more ships of their choosing. This document explains how to set up reference fleets for each level, how to specify where reinforcements come in and how to specify the ships that can be spawned."  
@@ -83,14 +81,12 @@ From Mecha on the Relic Forums ([discussion thread](http://forums.relicnews.com/
   
 **Related Pages:**  
 
-function: [addReactiveFleetSlot](FunctionaddReactiveFleetSlot.html)
+function: [addReactiveFleetSlot](FunctionaddReactiveFleetSlot)
 
-thread: [discussion thread](http://forums.relicnews.com/showthread.php?t=27763)![http://forums.relicnews.com/showthread.php?t=27763](http://wiki.hw2.info/images/url.png)
+thread: [discussion thread](http://forums.relicnews.com/showthread.php?t=27763)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/ReferenceFleets?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/ReferenceFleets/history "Click to view recent edits to this page") :: [2006-04-14 16:50:08](http://wiki.hw2.info/ReferenceFleets/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/ReferenceFleets/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [IcePirate](http://wiki.hw2.info/IcePirate/edit "Create this page") :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0882 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

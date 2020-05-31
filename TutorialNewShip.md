@@ -1,15 +1,13 @@
-Homeworld 2 : [TutorialNewShip](TutorialNewShip.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialNewShip](TutorialNewShip)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Create a New Ship** by Hiigaran|SF ([BlueTech](BlueTech.html) on Relic Forums)  
+**How to Create a New Ship** by Hiigaran|SF ([BlueTech](BlueTech) on Relic Forums)  
   
 This tutorial shows how to create a completely new ship, instead of replacing an existing one. For this tutorial, we will be making a new scout, called the "Super Scout". The Super Scout will not have any new abilities, but they can be added later.  
   
 **1. Create the new ship**  
   
 
-First download LeftHandBlack's [Data.zip](ArchiveDataZip.html) and extract it to a folder on the desktop. If you do not have a [.BIG extractor](UtilityBIG.html), get one, and extract ship\\hgn\_scout\\hgn\_scout.hod to the data\\ship\\hgn\_scout folder on your desktop. Then open up data\\ship and find the folder named hgn\_scout. Copy this folder and rename the new one to be hgn\_superscout. Then open the new folder and rename all the files from hgn\_scout to hgn\_superscout. Make sure that the files and the folder name are **exactly** the same. Now open up hgn\_superscout.ship in Notepad or Textpad (**not** Wordpad) and change the line `NewShipType.displayedName = "$1500"` to `NewShipType.displayedName = "Super Scout"`. This is the name of the ship that will appear in the game.
+First download LeftHandBlack's [Data.zip](ArchiveDataZip) and extract it to a folder on the desktop. If you do not have a [.BIG extractor](UtilityBIG), get one, and extract ship\\hgn\_scout\\hgn\_scout.hod to the data\\ship\\hgn\_scout folder on your desktop. Then open up data\\ship and find the folder named hgn\_scout. Copy this folder and rename the new one to be hgn\_superscout. Then open the new folder and rename all the files from hgn\_scout to hgn\_superscout. Make sure that the files and the folder name are **exactly** the same. Now open up hgn\_superscout.ship in Notepad or Textpad (**not** Wordpad) and change the line `NewShipType.displayedName = "$1500"` to `NewShipType.displayedName = "Super Scout"`. This is the name of the ship that will appear in the game.
 
   
   
@@ -51,17 +49,15 @@ If you have not already done so, create a new shortcut to Homeworld 2 on your de
   
 **Discussion:**  
 
-  - [adding ships to hw2 (basic walkthrough)](http://forums.relicnews.com/showthread.php?s=&threadid=18466)![http://forums.relicnews.com/showthread.php?s=\&threadid=18466](http://wiki.hw2.info/images/url.png)
+- [adding ships to hw2 (basic walkthrough)](http://forums.relicnews.com/showthread.php?s=&threadid=18466)
 
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-There are 6 comments on this page. \[[Display comments](http://wiki.hw2.info/TutorialNewShip?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialNewShip/history "Click to view recent edits to this page") :: [2004-01-28 19:53:22](http://wiki.hw2.info/TutorialNewShip/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialNewShip/revisions.xml "Click to view recent page revisions in XML format.") :: Nobody :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0974 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

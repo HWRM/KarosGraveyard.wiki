@@ -1,12 +1,10 @@
-Homeworld 2 : [TutorialHardEd](TutorialHardEd.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialHardEd](TutorialHardEd)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**How to Use HardEd** by fluffypuppy. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=23651)![http://forums.relicnews.com/showthread.php?s=\&threadid=23651](http://wiki.hw2.info/images/url.png)  
+**How to Use HardEd** by fluffypuppy. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=23651)  
   
 NOTE: as far as I know, you cannot create new HODs from scratch. You need to open an existing one and then save it as something else.  
   
-HardEd is available [here](http://forums.relicnews.com/showthread.php?s=&threadid=19788)![http://forums.relicnews.com/showthread.php?s=\&threadid=19788](http://wiki.hw2.info/images/url.png).  
+HardEd is available [here](http://forums.relicnews.com/showthread.php?s=&threadid=19788).  
   
 
 1\. Run the program.  
@@ -28,20 +26,18 @@ b. Click on any of the values once, then click again so that the text is editabl
 
 **Note**  
 
-When inputting a number, always place a space before the number. See [this thread](http://forums.relicnews.com/showthread.php?t=88720)![http://forums.relicnews.com/showthread.php?t=88720](http://wiki.hw2.info/images/url.png) for more information.
+When inputting a number, always place a space before the number. See [this thread](http://forums.relicnews.com/showthread.php?t=88720) for more information.
 
   
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-[HardEd](http://forums.relicnews.com/showthread.php?s=&threadid=19788)![http://forums.relicnews.com/showthread.php?s=\&threadid=19788](http://wiki.hw2.info/images/url.png)
+[HardEd](http://forums.relicnews.com/showthread.php?s=&threadid=19788)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/TutorialHardEd?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialHardEd/history "Click to view recent edits to this page") :: [2006-04-18 23:38:34](http://wiki.hw2.info/TutorialHardEd/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialHardEd/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0990 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

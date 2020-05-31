@@ -1,6 +1,4 @@
-Homeworld 2 : [VariableGameTypeGlobalVariables](VariableGameTypeGlobalVariables.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [VariableGameTypeGlobalVariables](VariableGameTypeGlobalVariables)
 
 **Misc 1**  
 \_INPUT = "unknown type: userdata",  
@@ -16,7 +14,7 @@ Homeworld 2 : [VariableGameTypeGlobalVariables](VariableGameTypeGlobalVariables.
 **Misc 2**  
 NISHandle\_Invalid = 0,  
   
-**Namespaces (UI, [GameType](GameType.html), Autoexec, AI)**  
+**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
 \_LIBReg\_luaATI = 1,  
 \_LIBReg\_luacamera = 1,  
 \_LIBReg\_luacampaign = 1,  
@@ -39,7 +37,7 @@ NISHandle\_Invalid = 0,
 \_LIBReg\_luauserinterface = 1,  
 \_LIBReg\_statlogging = 1,  
   
-**Input IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Input IDs (UI, [GameType](GameType), Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -152,14 +150,14 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType.html), Autoexec)**  
+**Event IDs (UI, [GameType](GameType), Autoexec)**  
 ePopup = 0,  
 eTransition = 1,  
   
-**LUA Keywords (UI, [GameType](GameType.html), Autoexec, AI)**  
+**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Ability IDs ([GameType](GameType.html))**  
+**Ability IDs ([GameType](GameType))**  
 AB\_AcceptDocking = 10,  
 AB\_Attack = 2,  
 AB\_Builder = 11,  
@@ -191,7 +189,7 @@ AB\_Stop = 12,
 AB\_Targeting = 27,  
 AB\_UseSpecialWeaponsInNormalAttack = 25,  
   
-**Actor IDs ([GameType](GameType.html))**  
+**Actor IDs ([GameType](GameType))**  
 Actor\_AllShips = 10,  
 Actor\_AllShips2 = 11,  
 Actor\_AllShips3 = 12,  
@@ -207,17 +205,17 @@ Actor\_Shipyard = 8,
 Actor\_Talorn = 6,  
 Actor\_Tanis = 9,  
   
-**Tactic IDs ([GameType](GameType.html), Autoexec)**  
+**Tactic IDs ([GameType](GameType), Autoexec)**  
 AggressiveTactics = 0,  
 DefensiveTactics = 1,  
 PassiveTactics = 2,  
   
-**[GameType](GameType.html) Information ([GameType](GameType.html), Autoexec)**  
+**[GameType](GameType) Information ([GameType](GameType), Autoexec)**  
 GR\_CAMPAIGN = 1,  
 GR\_MULTIPLAYER = 3,  
 GR\_SKIRMISH = 2,  
   
-**MainUI Command IDs ([GameType](GameType.html), Autoexec)**  
+**MainUI Command IDs ([GameType](GameType), Autoexec)**  
 MUI\_AttackCommand = 7,  
 MUI\_CancelCommand = 0,  
 MUI\_CaptureCommand = 37,  
@@ -261,43 +259,41 @@ MUI\_WaypointCommand = 1,
 MUI\_WaypointModeCommand = 2,  
 MUI\_ZoomCommand = 21,  
   
-**Race IDs ([GameType](GameType.html), Autoexec, AI)**  
+**Race IDs ([GameType](GameType), Autoexec, AI)**  
 Race\_Hiigaran = 1,  
 Race\_Vaygr = 2,  
   
-**Music Type IDs ([GameType](GameType.html))**  
+**Music Type IDs ([GameType](GameType))**  
 MUS\_Ambient = 0,  
 MUS\_Battle = 2,  
 MUS\_Staging = 1,  
 MUS\_Stinger = 3,  
   
-**Objective Status IDs ([GameType](GameType.html))**  
+**Objective Status IDs ([GameType](GameType))**  
 OS\_Complete = 2,  
 OS\_Failed = 3,  
 OS\_Incomplete = 1,  
 OS\_Off = 0,  
   
-**Objective Type IDs ([GameType](GameType.html))**  
+**Objective Type IDs ([GameType](GameType))**  
 OT\_Primary = 0,  
 OT\_Secondary = 1,  
   
-**ShipHold Information ([GameType](GameType.html))**  
+**ShipHold Information ([GameType](GameType))**  
 ShipHoldLaunch = 0,  
 ShipHoldStayDockedAlways = 2,  
 ShipHoldStayDockedUpToLimit = 1,  
   
-**Unknown ([GameType](GameType.html))**  
+**Unknown ([GameType](GameType))**  
 TT\_Builder = 1,  
 TT\_MotherShip = 0,  
 TT\_Refinery = 2,  
   
-**Unknown ([GameType](GameType.html), AI)**  
+**Unknown ([GameType](GameType), AI)**  
 kNumModes = 8,
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/VariableGameTypeGlobalVariables?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/VariableGameTypeGlobalVariables/history "Click to view recent edits to this page") :: [2006-04-24 23:13:25](http://wiki.hw2.info/VariableGameTypeGlobalVariables/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/VariableGameTypeGlobalVariables/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1091 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

@@ -1,50 +1,48 @@
-Homeworld 2 : [TutorialMusic2MP3](TutorialMusic2MP3.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialMusic2MP3](TutorialMusic2MP3)
 
 **How to Convert Homeworld 2 Music to MP3** by gorillaman  
   
 This is how I got the music out  
   
 
-1.  I opened up the "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2.html)\\Data\\Music.big" file with a [Big Extractor](http://forums.relicnews.com/showthread.php?s=&threadid=21054)![http://forums.relicnews.com/showthread.php?s=\&threadid=21054](http://wiki.hw2.info/images/url.png).
-2.  I downloaded and installed [Winamp 2.91](http://classic.winamp.com/)![http://classic.winamp.com/](http://wiki.hw2.info/images/url.png) (I don't think 3.0 works for this).
-3.  I downloaded the [AIF plugin](http://www.3ddownloads.com/relicnews/aifr/In_Aif.dll)![http://www.3ddownloads.com/relicnews/aifr/In\_Aif.dll](http://wiki.hw2.info/images/url.png), then placed it into Winamp's "Plugins" folder.
+1.  I opened up the "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)\\Data\\Music.big" file with a [Big Extractor](http://forums.relicnews.com/showthread.php?s=&threadid=21054).
+2.  I downloaded and installed [Winamp 2.91](http://classic.winamp.com/) (I don't think 3.0 works for this).
+3.  I downloaded the [AIF plugin](http://www.3ddownloads.com/relicnews/aifr/In_Aif.dll), then placed it into Winamp's "Plugins" folder.
 4.  In Winamp, I went to options\>preferences\>plugins\>output, then selected "Nullsoft Disc Writer" \[sic\] as the output plugin.
 5.  I went back to the folder \[sic\] containing the Big Extractor \[sic\] and opened up the "**Music.big**" file. Then I doubleclicked on every file that had "aifr" as its extension. As I did this, each file was converted to a "**.wav**" file.
-6.  I used [CDEX](http://download.com.com/3000-2140-10226370.html?tag=lst-0-1)![http://download.com.com/3000-2140-10226370.html?tag=lst-0-1](http://wiki.hw2.info/images/url.png) to convert the wav's to MP3's.
+6.  I used [CDEX](http://download.com.com/3000-2140-10226370.html?tag=lst-0-1) to convert the wav's to MP3's.
 
   
 Thats all folks\!\!\! There is probably an easier way, but since I had most of this stuff already, this worked out great for me.  
   
 Note: instead of doubleclicking every file, build a playlist within Winamp (use the playlist "Add" feature to add a bunch of files, and hold down "ctrl" to multiselect files). Then select them all in Winamp and it'll write them all over to .mp3's while you're off doing something else. -Retro  
   
-Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can just change the extensions, as the formats are the same. -[Apollyon470](Apollyon470.html)  
+Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can just change the extensions, as the formats are the same. -[Apollyon470](Apollyon470)  
   
-**More Info** by [ZaTcH](ZaTcH.html).  
+**More Info** by [ZaTcH](ZaTcH).  
   
 
-  - Open Winamp (3 or 5 preferrably, I'm not even sure the plugin works with 2.)
-  - Right click on the main window, click on "Options-\>Preferences..."
-  - Navigate to the "Plugins\_Output" submenu, and select the "Nullsoft Disk Writer Plugin"
-  - Click on "Configure" (at the bottom of the window.)
-  - Select an output directory, do not enable the "Convert to format:" checkbox -- this can cause problems if you have improperly installed codecs, and you may lose some sound quality if you don't know what you're doing.
-  - Do not enable "Single file mode"
-  - For "Output File Mode" select "Force WAV file" -- this isn't always a good idea, but it works fine with the \*.aifr files and it's the format you want anyways.
-  - Click "OK" and close the preferences window.
-  - Add all of the HW2 \*.aifr song files to your playlist, disable repeating, and then double click the first file in the list to begin dumping the data into \*.wav files. When the playing has finished (it reaches the end of the last song) you should have all of the HW2 song files converted into the \*.wav format in whatever directory you specified when we configured the Disk Writer Plugin. Be sure to go back into "Preferences--\>Plugins\_Output" and reselect "[DirectSound](http://wiki.hw2.info/DirectSound/edit "Create this page") Output" so Winamp will play song files normally again.
-  - After all of that, you may choose to leave the files in \*.wav format or convert them to \*.mp3 files. If you choose to convert to MP3, I recommend using dbPowerAmp -- it's a free, fast music conversion program. I think you can find it at www.download.com
+- Open Winamp (3 or 5 preferrably, I'm not even sure the plugin works with 2.)
+- Right click on the main window, click on "Options-\>Preferences..."
+- Navigate to the "Plugins\_Output" submenu, and select the "Nullsoft Disk Writer Plugin"
+- Click on "Configure" (at the bottom of the window.)
+- Select an output directory, do not enable the "Convert to format:" checkbox -- this can cause problems if you have improperly installed codecs, and you may lose some sound quality if you don't know what you're doing.
+- Do not enable "Single file mode"
+- For "Output File Mode" select "Force WAV file" -- this isn't always a good idea, but it works fine with the \*.aifr files and it's the format you want anyways.
+- Click "OK" and close the preferences window.
+- Add all of the HW2 \*.aifr song files to your playlist, disable repeating, and then double click the first file in the list to begin dumping the data into \*.wav files. When the playing has finished (it reaches the end of the last song) you should have all of the HW2 song files converted into the \*.wav format in whatever directory you specified when we configured the Disk Writer Plugin. Be sure to go back into "Preferences--\>Plugins\_Output" and reselect "[DirectSound](DirectSound) Output" so Winamp will play song files normally again.
+- After all of that, you may choose to leave the files in \*.wav format or convert them to \*.mp3 files. If you choose to convert to MP3, I recommend using dbPowerAmp -- it's a free, fast music conversion program. I think you can find it at www.download.com
 
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-[Discussion](http://forums.relicnews.com/showthread.php?t=21181)![http://forums.relicnews.com/showthread.php?t=21181](http://wiki.hw2.info/images/url.png)
+[Discussion](http://forums.relicnews.com/showthread.php?t=21181)
 
-[Discussion](http://forums.relicnews.com/showthread.php?t=17565)![http://forums.relicnews.com/showthread.php?t=17565](http://wiki.hw2.info/images/url.png)
+[Discussion](http://forums.relicnews.com/showthread.php?t=17565)
 
- Comments \[[Hide comments/form](http://wiki.hw2.info/TutorialMusic2MP3?show_comments=0)\]
+# Comments
 
 i couldn't find any files labeled "aif" or "aifr" but i DID find that i could extract ".fda" files and rename them to "aif" and it worked just fine.  
   
@@ -140,7 +138,7 @@ how do u simply name the fda files to aifr? Gareth\_willia64@hotmail.com
 
 Try posting in the discussion forum (see link, above) instead of asking here.
 
-\-- dialup-4.224.99.193.[Dial1](http://wiki.hw2.info/Dial1/edit "Create this page").[Cincinnati1](http://wiki.hw2.info/Cincinnati1/edit "Create this page").[Level3](http://wiki.hw2.info/Level3/edit "Create this page").net (2005-03-25 21:09:23)
+\-- dialup-4.224.99.193.[Dial1](Dial1).[Cincinnati1](Cincinnati1).[Level3](Level3).net (2005-03-25 21:09:23)
 
 discusscussion link not working, i'll try to search it manually  
 \-bobafett
@@ -148,12 +146,10 @@ discusscussion link not working, i'll try to search it manually
 \-- ip-131-214.sn1.eutelia.it (2005-04-26 03:47:32)
 
 I gots it to work, thanks to putitng this tutorial up. Also the comments helped. if you need help with it still after reading this then feel free to email me  
-[Aazman24](http://wiki.hw2.info/Aazman24/edit "Create this page")@hotmail.com
+[Aazman24](Aazman24)@hotmail.com
 
 \-- host86-139-10-121.range86-139.btcentralplus.com (2006-02-04 06:02:26)
 
-[Page History](http://wiki.hw2.info/TutorialMusic2MP3/history "Click to view recent edits to this page") :: [2007-08-19 14:08:59](http://wiki.hw2.info/TutorialMusic2MP3/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialMusic2MP3/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.2190 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

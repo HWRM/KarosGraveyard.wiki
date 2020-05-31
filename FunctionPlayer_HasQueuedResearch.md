@@ -1,6 +1,4 @@
-Homeworld 2 : [FunctionPlayer\_HasQueuedResearch](FunctionPlayer_HasQueuedResearch.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)
 
 **Player\_HasQueuedResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
@@ -25,14 +23,12 @@ Returns true if \<iPlayerIndex\> is currently researching \<sResearch\>.
   
 **Related Pages:**  
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef.html)
+[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/FunctionPlayer_HasQueuedResearch?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/FunctionPlayer_HasQueuedResearch/history "Click to view recent edits to this page") :: [2005-07-03 22:14:33](http://wiki.hw2.info/FunctionPlayer_HasQueuedResearch/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/FunctionPlayer_HasQueuedResearch/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [ThoughtProcess](ThoughtProcess.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0781 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

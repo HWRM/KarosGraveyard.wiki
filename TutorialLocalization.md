@@ -1,6 +1,4 @@
-Homeworld 2 : [TutorialLocalization](TutorialLocalization.html)
-
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
+**Homeworld Remastered Karos Graveyard** : [TutorialLocalization](TutorialLocalization)
 
 **How to Add Language Localizations to HW2** by IcePirate  
   
@@ -8,7 +6,7 @@ Adding language localization to your new game type or mod is a nice touch that w
   
 Language localization requires that your string text be referenced in a separate ".dat" file -- one for each language.  
   
-Assuming you are using "\\moddata" for you mod directory (as described [here](TutorialBigFileCreator.html)), add a new subdirectory for each language as follows:  
+Assuming you are using "\\moddata" for you mod directory (as described [here](TutorialBigFileCreator)), add a new subdirectory for each language as follows:  
   
 
 "\\moddata\\locale\\english"  
@@ -33,7 +31,7 @@ And, its translated French cousin, courtesy of fil:
   
 **Getting it to work**  
   
-Note: you can skip this part of the tutorial and read the [Mod Packager Tutorial](TutorialModPackager.html) instead, as the information here is a bit outdated. -Mikail  
+Note: you can skip this part of the tutorial and read the [Mod Packager Tutorial](TutorialModPackager) instead, as the information here is a bit outdated. -Mikail  
   
 To get localization to work properly, your ".big" file's "compile.list" must be expanded for multiple Tables Of Content. Why this is, I am unclear, and beat myself over the head for several hours until I got it right. Call me dense.  
   
@@ -75,17 +73,17 @@ SkipFile wildcard="\*.avi" minsize="-1" maxsize="-1"
 SkipFile wildcard="keeper.txt" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.big" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.sfap0" minsize="-1" maxsize="-1"  
-SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\Data\\Locale\\English\\\*" minsize="-1" maxsize="-1"  
-SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\Data\\Sound\\Speech\\\*" minsize="-1" maxsize="-1"  
-SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\Data\\Sound\\Music\\\*" minsize="-1" maxsize="-1"  
+SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\Data\\Locale\\English\\\*" minsize="-1" maxsize="-1"  
+SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\Data\\Sound\\Speech\\\*" minsize="-1" maxsize="-1"  
+SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\Data\\Sound\\Music\\\*" minsize="-1" maxsize="-1"  
 FileSettingsEnd  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\LevelData  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\LevelData\\Multiplayer  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\LevelData\\Multiplayer\\mp\_strikers.lua  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\scripts\\unitcaps  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\scripts\\unitcaps\\strikers\_large.lua  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\scripts\\unitcaps\\strikers\_medium.lua  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\scripts\\unitcaps\\strikers\_small.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData\\Multiplayer  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData\\Multiplayer\\mp\_strikers.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_large.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_medium.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_small.lua  
 TOCEnd
 
   
@@ -107,7 +105,7 @@ Override wildcard="\*.dat" minsize="-1" maxsize="-1" ct="2"
 SkipFile wildcard="\*.big" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.sfap0" minsize="-1" maxsize="-1"  
 FileSettingsEnd  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\locale\\english\\mp\_strikers.dat  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\english\\mp\_strikers.dat  
 TOCEnd
 
   
@@ -129,7 +127,7 @@ Override wildcard="\*.dat" minsize="-1" maxsize="-1" ct="2"
 SkipFile wildcard="\*.big" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.sfap0" minsize="-1" maxsize="-1"  
 FileSettingsEnd  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2.html)\\moddata\\locale\\french\\mp\_strikers.dat  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\french\\mp\_strikers.dat  
 TOCEnd
 
   
@@ -137,16 +135,14 @@ Happy modding \! Make your mods international so more people can play them.
   
 **Related Pages:**  
 
-[Tutorials](Tutorials.html)
+[Tutorials](Tutorials)
 
-[TutorialBigFileCreator](TutorialBigFileCreator.html)
+[TutorialBigFileCreator](TutorialBigFileCreator)
 
-[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)![http://forums.relicnews.com/showthread.php?s=\&threadid=20336\&highlight=tutorial+wiki](http://wiki.hw2.info/images/url.png)
+[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)
 
-There is one comment on this page. \[[Display comment](http://wiki.hw2.info/TutorialLocalization?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/TutorialLocalization/history "Click to view recent edits to this page") :: [2006-04-14 17:19:06](http://wiki.hw2.info/TutorialLocalization/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/TutorialLocalization/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0931 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

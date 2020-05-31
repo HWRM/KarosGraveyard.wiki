@@ -1,8 +1,6 @@
-Homeworld 2 : [MappingTutorialShips](MappingTutorialShips.html)
+**Homeworld Remastered Karos Graveyard** : [MappingTutorialShips](MappingTutorialShips)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**Go Back to [MappingTutorial](MappingTutorial.html)**  
+**Go Back to [MappingTutorial](MappingTutorial)**  
   
 **7. Adding Ships & Megaliths**  
   
@@ -20,9 +18,9 @@ Use **A**, **B** and **C** to rotate the ship. Some ships (like `vgr_planetkille
 
 **H** determines if the squadron should be created in hyperspace or in real space. It takes the values 1 or 0, respectively.
 
-**[SquadronName](http://wiki.hw2.info/SquadronName/edit "Create this page")** can be anything you want.
+**[SquadronName](SquadronName)** can be anything you want.
 
-**[SquadronType](http://wiki.hw2.info/SquadronType/edit "Create this page")** can be any of the following:
+**[SquadronType](SquadronType)** can be any of the following:
 
   
 
@@ -60,10 +58,8 @@ These don't work:
 
 `meg_asteroid, meg_asteroid_nosubs, meg_asteroid_mp, meg_balcoragate, meg_bentus, meg_bentus_ruin_1 (up to 11), meg_bentus_ruined, meg_bentus_ruins_core_1 (up to core_3), meg_bigred, meg_chimera, meg_dreadnaughtberth, meg_foundry, meg_foundrydebris_chunk1 (up to 4), meg_foundrydebris_flake1 (up to 4), meg_gehenna_1 (up to 7), meg_misslefrigate (yes, spelled like that), meg_progenitorpowermodule, meg_progenitorpowertrigger, meg_progenitorpowertrigger_noui, meg_sajhulknose, meg_sajhulknose_ui, meg_sajhulkpanels, meg_sajhulkpanels_ui, meg_sajhulkturret, meg_salvagecollector, meg_tanis, meg_tanisstructure_medium, meg_tanisstructure_medium2, meg_veildebris_bit1 (up to 15), meg_veildebris_chunk1 (up to 5; alternate versions have �_nd� on the end), meg_veildebris_chunk_lighthouse, meg_veildebris_flake1 (up to 10)`
 
-There are 2 comments on this page. \[[Display comments](http://wiki.hw2.info/MappingTutorialShips?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/MappingTutorialShips/history "Click to view recent edits to this page") :: [2006-02-03 12:42:01](http://wiki.hw2.info/MappingTutorialShips/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/MappingTutorialShips/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0882 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

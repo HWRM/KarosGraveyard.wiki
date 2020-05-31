@@ -1,8 +1,6 @@
-Homeworld 2 : [MappingTutorialStartPositions](MappingTutorialStartPositions.html)
+**Homeworld Remastered Karos Graveyard** : [MappingTutorialStartPositions](MappingTutorialStartPositions)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**Go Back to [MappingTutorial](MappingTutorial.html)**  
+**Go Back to [MappingTutorial](MappingTutorial)**  
   
 **5. Adding Player Start Position Information**  
   
@@ -83,10 +81,8 @@ Now set the size of your map:
 
 Don�t change the values in the first bracket\! Those effect position, and may give you a lopsided map if changed from 0. The second bracket has the X, Z, and Y size values you want.
 
-There are no comments on this page. \[[Add comment](http://wiki.hw2.info/MappingTutorialStartPositions?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/MappingTutorialStartPositions/history "Click to view recent edits to this page") :: [2006-02-03 12:09:42](http://wiki.hw2.info/MappingTutorialStartPositions/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/MappingTutorialStartPositions/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.1072 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

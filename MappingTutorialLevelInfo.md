@@ -1,21 +1,19 @@
-Homeworld 2 : [MappingTutorialLevelInfo](MappingTutorialLevelInfo.html)
+**Homeworld Remastered Karos Graveyard** : [MappingTutorialLevelInfo](MappingTutorialLevelInfo)
 
-**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
-
-**Go Back to [MappingTutorial](MappingTutorial.html)**  
+**Go Back to [MappingTutorial](MappingTutorial)**  
   
 **1. Creating the Map Directory**  
   
 
-Create a series of directories in your "[Homeworld2](Homeworld2.html)\\Data\\" folder, called "Data\\LevelData\\multiplayer\\deathmatch\\". This is where you should store all custom maps, since this is where HW2 will be looking for them.
+Create a series of directories in your "[Homeworld2](Homeworld2)\\Data\\" folder, called "Data\\LevelData\\multiplayer\\deathmatch\\". This is where you should store all custom maps, since this is where HW2 will be looking for them.
 
   
   
 **2. Creating a �.level� File**  
   
 
-Open up [WordPad](WordPad.html). Save a new file as �**\<xxx\>.level**� where **\<xxx\>** is whatever you like.  
-Tip: have Windows always open .level files in [WordPad](WordPad.html).  
+Open up [WordPad](WordPad). Save a new file as �**\<xxx\>.level**� where **\<xxx\>** is whatever you like.  
+Tip: have Windows always open .level files in [WordPad](WordPad).  
 Tip: don�t name it "Test.level". HW2 does not like this for some reason.
 
   
@@ -74,10 +72,8 @@ Tip: to add comments in your ".level" file, simply precede a line with two hypen
 
   
 
-There are 3 comments on this page. \[[Display comments](http://wiki.hw2.info/MappingTutorialLevelInfo?show_comments=1#comments)\]
+# Comments
 
-[Page History](http://wiki.hw2.info/MappingTutorialLevelInfo/history "Click to view recent edits to this page") :: [2006-11-07 16:01:22](http://wiki.hw2.info/MappingTutorialLevelInfo/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/MappingTutorialLevelInfo/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail.html) :: Search:
-
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
-
-Page was generated in 0.0881 seconds
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  
