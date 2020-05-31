@@ -22,7 +22,7 @@ Divides two numbers and returns only the remainder.
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.3 Mathematical Functions](http://www.lua.org/manual/4.0/manual.html#6.3)
+[LUA 4 Manual: 6.3 Mathematical Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.3)
 
 # Comments
 

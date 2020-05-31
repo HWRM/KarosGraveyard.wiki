@@ -11,7 +11,7 @@
   
 **Description**  
 
-Within every ".ship" file, there are over a hundred variables defining such things as the ship's health (armor), maximum speed and manuverability, as well as many unseen statistics. They are all initialized using the [StartShipConfig](FunctionStartShipConfig) function, and are stored within a table-type variable, called **NewShipType**. (See the [Table Constructor](http://www.lua.org/manual/4.0/manual.html#tableconstructor) section in the [Lua 4 Manual](http://www.lua.org/manual/4.0/manual) for more information on table type variables.)
+Within every ".ship" file, there are over a hundred variables defining such things as the ship's health (armor), maximum speed and manuverability, as well as many unseen statistics. They are all initialized using the [StartShipConfig](FunctionStartShipConfig) function, and are stored within a table-type variable, called **NewShipType**. (See the [Table Constructor](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#tableconstructor) section in the [Lua 4 Manual](http://web.archive.org/*/www.lua.org/manual/4.0/manual) for more information on table type variables.)
 
   
 **Example**  
@@ -30,8 +30,8 @@ See below...
 
   
 The following list needs a lot of work. If anyone with information about any of these values, please help fill in the details. Thanks\!  
-Much of this information can also be found in "ShipTuning.xls", or Mikail's [Updated ShipTuning.xls](http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
-A complete list of variables can also be found in the [Objects Dump](http://forums.relicnews.com/showthread.php?t=26309) (in the "ShipStatic" table).  
+Much of this information can also be found in "ShipTuning.xls", or Mikail's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
+A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309) (in the "ShipStatic" table).  
   
 **Variables**  
 

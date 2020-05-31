@@ -2,7 +2,7 @@
 
 **settag (\<tTable\>, \<Tag\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Sets the tag of a given table (see Section 3). \<Tag\> must be a value created with [newtag](Functionnewtag) (see Section 6.1). **settag** returns the value of its first argument (the table). For the safety of host programs, it is impossible to change the tag of a* userdata *from Lua."*
 
@@ -24,7 +24,7 @@
 
 [newtag](Functionnewtag)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

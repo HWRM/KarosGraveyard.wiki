@@ -1,10 +1,10 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialCampaign](TutorialCampaign)
 
-**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)  
+**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21997)  
   
 I've had a couple of people ask me how to create a single player game. I'm still learning, myself, so everything I'm going to add here just comes from my personal experience. Feel free to correct me or add stuff that I've missed, etc. As I learn more and confirm/disprove theories about what is going on, I'll update it.  
   
-I'm going to assume that you have already completed the design documentation for your mod. If you have not or don't know what that is, I recommend that you head over to [www.gamedev.net](http://www.gamedev.net/) and start reading some game design/storyline development articles. Most of them are pretty advanced, so they may go into more detail than is necessary for a mod. But, they give a general idea about what is needed.  
+I'm going to assume that you have already completed the design documentation for your mod. If you have not or don't know what that is, I recommend that you head over to [www.gamedev.net](http://web.archive.org/*/www.gamedev.net/) and start reading some game design/storyline development articles. Most of them are pretty advanced, so they may go into more detail than is necessary for a mod. But, they give a general idea about what is needed.  
 (Someone has made a simplified version of Chris Taylor's (ala Dungeon Siege, Total Annihilation) **Design Document Template**, but I can't find the URL.) I'm also going to assume that you understand how LUA scripting works... or at least are smart enough to figure it out.  
   
 Because I don't feel very creative, I'm just going to expand upon the "Postmortem" Campaign in the [RDN Tools](RDNTools) SCAR documentation. Read this documentation before making your campaign. I'm also going to describe how to localize a campaign, though I recommend that you get a native speaker of the language you wish to translate to (Babel Fish ain't that grand - try translating English to German, and then back again - good for a laugh\!).  
@@ -522,7 +522,7 @@ I hope this is of help to people thinking about starting a single player campaig
   
 **Related Pages:**  
 
-[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21997)
+[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21997)
 
 [Tutorials](Tutorials)
 

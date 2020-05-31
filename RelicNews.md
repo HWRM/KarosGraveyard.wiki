@@ -1,7 +1,7 @@
 **Homeworld Remastered Karos Graveyard** : [RelicNews](RelicNews)
 
-[RelicNews](http://www.relicnews.com/)  
-[Low-bandwidth version](http://forums.relicnews.com/archive/index.php/)
+[RelicNews](http://web.archive.org/*/www.relicnews.com/)  
+[Low-bandwidth version](http://web.archive.org/*/forums.relicnews.com/archive/index.php/)
 
 # Comments
 

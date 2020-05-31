@@ -2,7 +2,7 @@
 
 **tinsert(\<tTable\> \[, \<iPos\>\] , \<vValue\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Inserts element \<vValue\> at table position \<iPos\>, shifting other elements to open space, if necessary. The default value for \<iPos\> is `n+1`, where **n** is the result of **getn(\<tTable\>)** (see Section 6.1), so that a call `tinsert(t,x)` inserts **x** at the end of table **t**. This function also sets or increments the field **n** of the table to `n+1`. This function is equivalent to the following Lua function, except that the table accesses are all raw (that is, without tag methods):"*
 
@@ -39,7 +39,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ImmelMann](ImmelMann)
 
-![image](http://archives.hw2.info/images/ImmelMann.gif "ImmelMann Loop")  
+![image](http://web.archive.org/*/archives.hw2.info/images/ImmelMann.gif "ImmelMann Loop")  
   
 (Thanks to [CeeJayOz](CeeJayOz) on the forums for this image.)  
   

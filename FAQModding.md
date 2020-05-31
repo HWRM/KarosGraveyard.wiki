@@ -2,16 +2,16 @@
 
 **HW2 Modding FAQ**  
   
-Please direct any comments or questions regarding this FAQ [here](http://forums.relicnews.com/showthread.php?t=20011) or [here](http://forums.relicnews.com/showthread.php?t=65993).  
+Please direct any comments or questions regarding this FAQ [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20011) or [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993).  
   
 
 1.  *Where is the best place to go for somebody that has never modded before?*
 2.  *I just changed some things but nothing happens when I start my game. Where are the changes I made?*
-3.  *How do I add/edit hardpoints using [HManager](http://forums.relicnews.com/showthread.php?t=19777)?*
+3.  *How do I add/edit hardpoints using [HManager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777)?*
 4.  *Where can I find scripting information or tutorials?*
 5.  *How do I add new models to the game?*
 6.  *How do I make new thumbnails for maps?*
-7.  *When I try to run Pipakin's [HardPoint Editor with GUI](http://forums.relicnews.com/showthread.php?threadid=19777) or his [OBJ-\>HOD Importer](http://forums.relicnews.com/showthread.php?threadid=20048), I get the following error: "The application failed to initialize properly (0xc0000135). Click on OK to terminate the application." What's wrong?*
+7.  *When I try to run Pipakin's [HardPoint Editor with GUI](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=19777) or his [OBJ-\>HOD Importer](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=20048), I get the following error: "The application failed to initialize properly (0xc0000135). Click on OK to terminate the application." What's wrong?*
 8.  *How do you take a buildable subsystem (specifically, let's say the hyperspace module) and make it so that a ship (specifically, let's say the carrier) has one when you build it (or, for that matter, when it hypers in at the beginning of the game)?*
 9.  *Where do I find all these tools I keep hearing about?*
 10. *What denotes a comment in the script (lua) files \[lua, ship, wepn, events, etc.\]?*
@@ -51,7 +51,7 @@ Please direct any comments or questions regarding this FAQ [here](http://forums.
 **Question 1**  
 
 *Q. Where is the best place to go for somebody that has never modded before?*  
-A. Go to the thread, titled [The Newbie Guide to HW2 Modding](http://forums.relicnews.com/showthread.php?s=&threadid=18633), at the top of the page in Tanis Shipyards.
+A. Go to the thread, titled [The Newbie Guide to HW2 Modding](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18633), at the top of the page in Tanis Shipyards.
 
   
   
@@ -65,7 +65,7 @@ A. See the above answer.
 **Question 3**  
 
 *Q. How do I add/edit hardpoints using HManager?*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=19777) (page 3).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19777) (page 3).
 
   
   
@@ -86,7 +86,7 @@ A. Wait for Relic, Delphy, Pesimontis, Spooky, Thought, or others to release a t
 **Question \#6**  
 
 *Q. How do I make new thumbnails for maps?*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=19412). Also read the last section of Malignus's [Mapping Tutorial](MappingTutorial).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19412). Also read the last section of Malignus's [Mapping Tutorial](MappingTutorial).
 
   
   
@@ -334,7 +334,7 @@ Now, simply start Homeworld 2 with the new shortcut. The changes should have tak
 **If the mod *is* packed into a single ".big" file:**  
 
 A. Copy the ".big" file into your "homeworld2\\Data\\" folder. You should not use the "-overrideBigFile" (without quotes) switch, but rather, just use the "-mod \<modname\>.big" (without quotes) switch. Replace \<modname\> with the name of the ".big" file.  
-For further details, see [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=21462).
+For further details, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21462).
 
   
 
@@ -352,7 +352,7 @@ Things you can do to bring it back:
   
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
-- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Edit: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
+- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Edit: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
 - Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad\!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 
@@ -368,39 +368,39 @@ A. Spooky's Big Extractor ([link](UtilityBIG)) can do this automatically. Otherw
 **Question \#27**  
 
 *Q. How do I host websites/mods/images?*  
-A. If you have the resources, you can host your own website straight from your computer. [CJB](http://www.cjb.net/) has a dandy IP updater free of charge so whenever your IP changes, you just update your account thru their program and the address gets linked to your computer. They also offer free URL redirection with some nice features\! Whatever hosting service you chosse you might look into these guys.  
-[Geocities](http://www.geocities.com/) has it's good points, but not too good.  
-[Tripod](http://www.tripod.com/) is also kinda good.  
-Then there's [Angelfire](http://www.angelfire.lycos.com/). This one is used a lot. But make sure you don't just start a site to host images.  
-[www.x-plane.org](http://www.x-plane.org/) offers excellent service, but keep your bandwidth usage and filesizes low. This is a flight simulator site. Non-related accounts are subject to deletion. Always good to let the admin there know when you're hosting non-related material.
+A. If you have the resources, you can host your own website straight from your computer. [CJB](http://web.archive.org/*/www.cjb.net/) has a dandy IP updater free of charge so whenever your IP changes, you just update your account thru their program and the address gets linked to your computer. They also offer free URL redirection with some nice features\! Whatever hosting service you chosse you might look into these guys.  
+[Geocities](http://web.archive.org/*/www.geocities.com/) has it's good points, but not too good.  
+[Tripod](http://web.archive.org/*/www.tripod.com/) is also kinda good.  
+Then there's [Angelfire](http://web.archive.org/*/www.angelfire.lycos.com/). This one is used a lot. But make sure you don't just start a site to host images.  
+[www.x-plane.org](http://web.archive.org/*/www.x-plane.org/) offers excellent service, but keep your bandwidth usage and filesizes low. This is a flight simulator site. Non-related accounts are subject to deletion. Always good to let the admin there know when you're hosting non-related material.
 
   
   
 **Question \#28**  
 
 *Q. How do you add the %HW2\_ROOT% environmental parameter, required by the [RDN Tools](RDNTools) and other modding tools, to your OS?*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22850).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   
   
 **Question \#29**  
 
 *Q. Is There Any Modeling Tools For Freeee\!*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22744).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22744).
 
   
   
 **Question \#30**  
 
 *Q. dam where can i get maya 3*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22547).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22547).
 
   
   
 **Question \#31**  
 
 *Q. Has anyone put any HW1 ships into HW2??*  
-A. See [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=20745).
+A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20745).
 
   
   
@@ -451,10 +451,10 @@ A. See [this page](TutorialMusic2MP3).
 
 *Q. Where can I find a few tutorials on how to use maya to get ships into HW2?*  
 A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
-[Rob's tutorial](http://forums.relicnews.com/showthread.php?t=28285)  
-[evillejedi's tutorial \#1](http://warlords.swrebellion.com/tut.php)  
-[evillejedi's tutorial \#2](http://warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
-[evillejedi's tutorial \#3](http://warlords.swrebellion.com/tutorials/TUTORIAL_SHIP_IMPORT/TUTORIAL_SHIP_IMPORT.php)
+[Rob's tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=28285)  
+[evillejedi's tutorial \#1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
+[evillejedi's tutorial \#2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
+[evillejedi's tutorial \#3](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_SHIP_IMPORT/TUTORIAL_SHIP_IMPORT.php)
 
   
 **Question \#**  

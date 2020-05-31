@@ -6,7 +6,7 @@
 
 01/19/06: The [Variable Reference](VariableReference) has been greatly expanded; and, there are 3 new [Scope](ScopeReference) pages. -Mikail
 
-01/16/06: Some progress has been made filling in gaps in the [Function Reference](FunctionReference). Sometime soon, I might make a new release of the downloadable, [HTML Help version](http://forums.relicnews.com/showthread.php?t=70162) (to include the entirety of the Scripting Reference, as well). -Mikail
+01/16/06: Some progress has been made filling in gaps in the [Function Reference](FunctionReference). Sometime soon, I might make a new release of the downloadable, [HTML Help version](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) (to include the entirety of the Scripting Reference, as well). -Mikail
 
 10/02/05: Banned more IPs (that were listed). -[Thought](ThoughtProcess). Please add pages that have spammed comments on [this page](SpammedComments). I will remove them.
 

@@ -27,7 +27,7 @@ Returns the time when the specified animation will pause. A very large number me
 
 [Function Reference](FunctionReference)
 
-[HW2\_MadState.pdf](http://hw2_madstate.pdf/)
+[HW2\_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
 # Comments
 

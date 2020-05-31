@@ -1,9 +1,9 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialHW1Resources](TutorialHW1Resources)
 
 **HW1 to HW2 Map Conversion** by Mikail.  
-You can discuss this page [here](http://forums.relicnews.com/showthread.php?t=66611).  
+You can discuss this page [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611).  
   
-Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://forums.relicnews.com/showthread.php?t=65911)). Recently, I created my own map converter (available [here](http://forums.relicnews.com/showthread.php?t=73533)), and used it to create my own archive of converted maps.  
+Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)). Recently, I created my own map converter (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533)), and used it to create my own archive of converted maps.  
   
 There are still some issues, however, related to the map conversion process, that may or may not have been addressed properly in any of the efforts, so far:  
   
@@ -152,7 +152,7 @@ slv\_chunk\_sml08 (700RUs)
 
 Harvestable dust clouds and nebulae are missing in the converted maps.  
 Since harvestable nebulae and dust clouds don't exist in HW2, they would need to be created from scratch. B1FF's converter simply adds an additional asteroid near the original dust cloud to cover the cloud's RU component. I'm not sure what he did with respect to nebulae (my converter ignores them).  
-I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
+I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
 
   
 **4. Resource Placement**  
@@ -206,7 +206,7 @@ I think B1FF's converter ignores ships & derelicts.
 **6. Map Backgrounds**  
 
 The HW1 map backgrounds are missing.  
-Except for the stars, Crook's [background tool](http://forums.relicnews.com/showthread.php?t=64661) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
+Except for the stars, Crook's [background tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64661) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
 
   
 **7. Slipgates, Meteor Storms & Crystals**  
@@ -279,15 +279,15 @@ Though not directly related to the conversion of maps, another difference that a
   
 **Related Pages:**  
 
-[Discussion](http://forums.relicnews.com/showthread.php?t=66611)
+[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611)
 
-[Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748)
+[Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
 
-[Homeworld Legacy Map Pack](http://forums.relicnews.com/showthread.php?t=65911)
+[Homeworld Legacy Map Pack](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)
 
-[HW1 to HW2 Map Converter](http://forums.relicnews.com/showthread.php?t=73533)
+[HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533)
 
-[Homeworld Map Makers Primer](http://www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm)
+[Homeworld Map Makers Primer](http://web.archive.org/*/www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm)
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 

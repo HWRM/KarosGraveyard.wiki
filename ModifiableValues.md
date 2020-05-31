@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ModifiableValues](ModifiableValues)
 
-([Information provided by mecha](http://forums.relicnews.com/showthread.php?s=&threadid=18844))  
+([Information provided by mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18844))  
   
 
 #### These can be used in Research or in Multipliers

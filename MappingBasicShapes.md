@@ -64,7 +64,7 @@ Read about it [here](UserFunctionasteroidAdd).
   
 **Discussion:**  
 
-- [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20865&highlight=basic+shapes)
+- [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20865&highlight=basic+shapes)
 
   
 **Related Pages:**  

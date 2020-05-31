@@ -2,7 +2,7 @@
 
 **flush(\[\<[FileHandle](FileHandle)\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4))*  
+**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
 *"Saves any written data to the given file. If \<[FileHandle](FileHandle)\> is not specified, then flush flushes all open files. If this function fails, it returns **nil**, plus a string describing the error."*
 
@@ -22,7 +22,7 @@ Note: I'm not sure whether this is a string or some other type of element. -Mika
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4)
+[LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
 # Comments
 

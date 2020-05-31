@@ -6,7 +6,7 @@
 
 Tells the game to load a HOD file with the same name and in the same directory as the ship file.  
 Use [LoadSharedModel](FunctionLoadSharedModel) to load a HOD file from another ship.  
-According to [this post](http://forums.relicnews.com/showthread.php?p=2164843#post2164843), this function needs to appear near the end of the .ship file or else docking paths get screwed up.
+According to [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=2164843#post2164843), this function needs to appear near the end of the .ship file or else docking paths get screwed up.
 
   
 **Example**  

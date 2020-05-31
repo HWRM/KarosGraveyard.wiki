@@ -2,7 +2,7 @@
 
 **seek(\<[FileHandle](FileHandle)\> \[, \<sWhence\>\] \[, \<iOffset\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4))*  
+**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
 "Sets and gets the file position, measured in bytes from the beginning of the file, to the position given by \<iOffset\> plus a base specified by the string \<sWhence\>, as follows:
 
@@ -37,7 +37,7 @@ The default value for \<sWhence\> is "cur", and for \<iOffset\> is 0. Therefore,
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4)
+[LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
 # Comments
 

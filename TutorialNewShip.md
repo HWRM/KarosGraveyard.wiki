@@ -49,7 +49,7 @@ If you have not already done so, create a new shortcut to Homeworld 2 on your de
   
 **Discussion:**  
 
-- [adding ships to hw2 (basic walkthrough)](http://forums.relicnews.com/showthread.php?s=&threadid=18466)
+- [adding ships to hw2 (basic walkthrough)](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18466)
 
   
 **Related Pages:**  

@@ -4,7 +4,7 @@
   
 Many of the pages here at Karos are formatted according to the guidelines, below. You can follow these guidelines, if you wish, in order to maintain consistency. Click on "**Edit this page**", at the bottom of this page, if you want to have a closer look at the syntax used.  
   
-For more general wiki formatting instructions, visit the [Wakka Formatting](http://www.wakkawiki.com/WakkaFormatting) page.  
+For more general wiki formatting instructions, visit the [Wakka Formatting](http://web.archive.org/*/www.wakkawiki.com/WakkaFormatting) page.  
   
 **Function Reference Template**  
   
@@ -184,8 +184,8 @@ Example:
 
 [WikiName](WikiName)  
 [Function Reference](FunctionReference)  
-[http://www.relic.com](http://www.relic.com/)  
-[Relic News](http://www.relicnews.com/)
+[http://www.relic.com](http://web.archive.org/*/www.relic.com/)  
+[Relic News](http://web.archive.org/*/www.relicnews.com/)
 
   
 
@@ -237,7 +237,7 @@ This text is no longer informative.
   
 **Related Pages:**  
 
-[WakkaFormatting](http://www.wakkawiki.com/WakkaFormatting)
+[WakkaFormatting](http://web.archive.org/*/www.wakkawiki.com/WakkaFormatting)
 
 # Comments
 

@@ -23,7 +23,7 @@ See [Old News](OldNews) for older news.
 ### Programming
 
 - [Homeworld 2 File-types/Formats](ReferenceExtensions)
-- [Homeworld 2 Source-code Speculation](http://forums.relicnews.com/showthread.php?t=92883)
+- [Homeworld 2 Source-code Speculation](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92883)
 
   
 

@@ -9,7 +9,7 @@ To add Reactive Fleet spots in singleplayer maps:
   
 **x, y, z** is the map location to insert the reactive reinforcements at. Best guess on the **?,?,?** is the rotation of the entry point.  
   
-From Mecha on the Relic Forums ([discussion thread](http://forums.relicnews.com/showthread.php?t=27763)):  
+From Mecha on the Relic Forums ([discussion thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763)):  
   
 *1 Introduction  
 "Homeworld 2 uses the AI�s ship comparison routines to compare a player�s fleet coming in to a level with what the designers expect the player to have. If the fleet is bigger extra ships are spawned for the computer opponents. If the fleet is smaller the resources in the level are boosted to allow the player to attain more ships of their choosing. This document explains how to set up reference fleets for each level, how to specify where reinforcements come in and how to specify the ships that can be spawned."  
@@ -83,7 +83,7 @@ From Mecha on the Relic Forums ([discussion thread](http://forums.relicnews.com/
 
 function: [addReactiveFleetSlot](FunctionaddReactiveFleetSlot)
 
-thread: [discussion thread](http://forums.relicnews.com/showthread.php?t=27763)
+thread: [discussion thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763)
 
 # Comments
 

@@ -10,10 +10,10 @@ If you're using the [RDN Tools](RDNTools) you'll need:
   
 If you're using the community tools you'll need:  
 
-- A modelling program that supports Wavefront ".obj" files (I use [Milkshape3D](http://www.milkshape3d.com/))
+- A modelling program that supports Wavefront ".obj" files (I use [Milkshape3D](http://web.archive.org/*/www.milkshape3d.com/))
 - A graphics program that supports ".tga" (almost any one)
-- [OBJ-\>HOD Importer](http://www.brambletyefarm.com/p/objinserter.zip) for importing the model itself
-- [HardEd](http://www.brambletyefarm.com/p/harded.zip) for editing ship hardpoints (where to put the guns and engines and such)
+- [OBJ-\>HOD Importer](http://web.archive.org/*/www.brambletyefarm.com/p/objinserter.zip) for importing the model itself
+- [HardEd](http://web.archive.org/*/www.brambletyefarm.com/p/harded.zip) for editing ship hardpoints (where to put the guns and engines and such)
 
   
 Too add a new race you'll need the infamous [Data.zip](ArchiveDataZip).  
@@ -58,7 +58,7 @@ Same as above.
   
 **Discussion:**  
 
-- [Discuss](http://forums.relicnews.com/showthread.php?s=&threadid=20726&highlight=instructions)
+- [Discuss](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20726&highlight=instructions)
 
   
 **Related Pages:**  

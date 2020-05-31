@@ -28,7 +28,7 @@ Returns float Time (seconds) in animation to jump to.
 
 [Function Reference](FunctionReference)
 
-[HW2\_MadState.pdf](http://hw2_madstate.pdf/)
+[HW2\_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
 # Comments
 

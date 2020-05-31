@@ -4,7 +4,7 @@
   
 **Description**  
 
-Quote from Mecha ([discussion thread](http://forums.relicnews.com/showthread.php?s=&threadid=18386)):  
+Quote from Mecha ([discussion thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18386)):  
 "***AddShipAbility** is part of the modifier system, it says that this ship enables the defense field ability in other ships. You've set it to "ThisShipOnly" so it enables an already present defense field ability on the same ship. This is kind of pointless, just set the defense field ability to be active by default, no need for using the modifier system.*"
 
   

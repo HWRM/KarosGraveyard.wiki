@@ -24,7 +24,7 @@
 [GameTypeGlobalVariables](VariableGameTypeGlobalVariables)  
   
 **I**  
-[ID Codes](http://variableid%20codes/)  
+[ID Codes](http://web.archive.org/*/variableid%20codes/)  
   
 **L**  
 [Locale](VariableLocale)  

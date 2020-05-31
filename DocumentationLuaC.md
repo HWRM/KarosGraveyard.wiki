@@ -2,7 +2,7 @@
 
 **Documentation for [LuaC](LuaC)**  
   
-There are several versions of [LuaC](LuaC): one (Thought's modified version) is available [here](http://forums.relicnews.com/showthread.php?t=17581); another is available [here](http://warlords.swrebellion.com/files/LuaC.exe); and a third (called LuaC4) is available [here](http://luaforge.net/frs/?group_id=110). (There are also other versions, intended for other versions of Lua.)  
+There are several versions of [LuaC](LuaC): one (Thought's modified version) is available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17581); another is available [here](http://web.archive.org/*/warlords.swrebellion.com/files/LuaC.exe); and a third (called LuaC4) is available [here](http://web.archive.org/*/luaforge.net/frs/?group_id=110). (There are also other versions, intended for other versions of Lua.)  
   
 The third version is part of the Win32 binary distribution of Lua 4.0.1, and is probably the most official.  
   
@@ -60,14 +60,14 @@ Note: AFAIK you must be using the Thought's modified version to do this, though 
   
 **To Decompile Files...**  
 
-Use Age2uN's [Lua Decompiler (LuaDC)](http://forums.relicnews.com/showthread.php?t=23183).
+Use Age2uN's [Lua Decompiler (LuaDC)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183).
 
   
 **Related Pages:**  
 
 [LuaC](LuaC)
 
-[Lua Decompiler (LuaDC)](http://forums.relicnews.com/showthread.php?t=23183)
+[Lua Decompiler (LuaDC)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183)
 
 # Comments
 

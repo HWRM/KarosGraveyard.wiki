@@ -2,7 +2,7 @@
 
 **collectgarbage(\[\<iLimit\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Sets the garbage-collection threshold for the given limit (in Kbytes), and checks it against the byte counter. If the new threshold is smaller than the byte counter, then Lua immediately runs the garbage collector (see Section 5.6). If \<iLimit\> is absent, it defaults to zero (thus forcing a garbage-collection cycle)."*
 
@@ -21,7 +21,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

@@ -139,7 +139,7 @@ Happy modding \! Make your mods international so more people can play them.
 
 [TutorialBigFileCreator](TutorialBigFileCreator)
 
-[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)
+[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)
 
 # Comments
 

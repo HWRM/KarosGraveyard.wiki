@@ -6,7 +6,7 @@
   
 
 The RDN Tools are available for download upon registering with the [RDN](RDN).  
-They are also mirrored at RelicNews [here](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe), and [here](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe) (for the December 2003 update).
+They are also mirrored at RelicNews [here](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe), and [here](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe) (for the December 2003 update).
 
   
   
@@ -48,7 +48,7 @@ A sample game mod in ".big" file format.
 **Documentation:**  
 
 All of the documents you will need to use these assets and make game mods. These docs are provided in both PDF and MS Word formats.  
-Note: documentation for "archive.exe" can also be found [here](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).  
+Note: documentation for "archive.exe" can also be found [here](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).  
 Note: a tutorial describing how to use "archive.exe" to build a ".big" file can be found [here](TutorialBigFileCreator).
 
   
@@ -153,7 +153,7 @@ This RDN Homeworld 2 update contains the source code for our Maya plug-ins, for 
 
   
 
-Note: for further details regarding the setup and usage of the HW2\_ROOT environmental variable, see [this thread](http://forums.relicnews.com/showthread.php?s=&threadid=22850).
+Note: for further details regarding the setup and usage of the HW2\_ROOT environmental variable, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   
   
@@ -161,13 +161,13 @@ Note: for further details regarding the setup and usage of the HW2\_ROOT environ
 
 - [RDN](RDN)
 - [Big File Creator Tutorial](TutorialBigFileCreator)
-- [RDN Tools are now available.](http://forums.relicnews.com/showthread.php?s=&threadid=20254)
-- [Updated HW2 tools and HW2 Maya plug-in source available for download.](http://forums.relicnews.com/showthread.php?s=&threadid=21680)
-- [Documentation for "archive.exe"](http://archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
-- [Download Mirror](http://www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)
-- [Download Mirror (for the December 2003 update)](http://www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)
-- [How to Add the HW2 Root Parameter to Windows 9X](http://forums.relicnews.com/showthread.php?s=&threadid=22850)
-- [RDN Lua scripts - versions](http://forums.relicnews.com/showthread.php?t=90181)
+- [RDN Tools are now available.](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20254)
+- [Updated HW2 tools and HW2 Maya plug-in source available for download.](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21680)
+- [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
+- [Download Mirror](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)
+- [Download Mirror (for the December 2003 update)](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)
+- [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
+- [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181)
 
 # Comments
 

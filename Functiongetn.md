@@ -2,7 +2,7 @@
 
 **getn(\<tTable\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Returns the 'size' of a table, when seen as a list. If the table has an **n** field with a numeric value, this value is the 'size' of the table. Otherwise, the 'size' is the largest numerical index with a non-**nil** value in the table. This function could be defined in Lua:"*
 
@@ -30,7 +30,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

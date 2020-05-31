@@ -2,7 +2,7 @@
 
 **tremove(\<tTable\> \[, \<iPos\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Removes from table the element at position \<iPos\>, shifting other elements to close the space, if necessary. Returns the value of the removed element. The default value for \<iPos\> is **n**, where **n** is the result of **getn(table)** (see Section 6.1), so that a call `tremove(t)` removes the last element of table **t**. This function also sets or decrements the field **n** of the table to `n-1`.  
 This function is equivalent to the following Lua function, except that the table accesses are all raw (that is, without tag methods):"*
@@ -36,7 +36,7 @@ This function is equivalent to the following Lua function, except that the table
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

@@ -266,7 +266,7 @@ No additional arguments.
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
-**\<bKamikaze\>**: can the ship use kamikaze tactics? Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://forums.relicnews.com/showthread.php?t=61049).  
+**\<bKamikaze\>**: can the ship use kamikaze tactics? Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049).  
 **\<bInterpolate\>**: can the ship interpolate targets?  
 **\<fSplitDelay\>**: the delay between formation splitting (in seconds).  
 **\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.  
@@ -691,7 +691,7 @@ No additional arguments.
 
 [addShipAbility()](FunctionAddShipAbility)
 
-[Information Provided by mecha](http://forums.relicnews.com/showthread.php?s=&threadid=18156)
+[Information Provided by mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18156)
 
 [Function Reference](FunctionReference)
 

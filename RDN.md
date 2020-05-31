@@ -4,7 +4,7 @@
 
 Owned by Relic Entertainment Inc., developers of Homeworld and Homeworld 2.  
 
-[Link to Website](http://www.relic.com/rdn/index.php)
+[Link to Website](http://web.archive.org/*/www.relic.com/rdn/index.php)
 
   
 

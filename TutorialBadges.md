@@ -84,7 +84,7 @@ This is slightly different than using Paint Shop Pro 4.
 
 The Gimp is a freeware image editing utility, originally created for Linux, and then ported to Windows.  
 
-1.  Get [The GIMP](http://www.gimp.org/).
+1.  Get [The GIMP](http://web.archive.org/*/www.gimp.org/).
 2.  Find some image you want to use; in my case I used logos I could find from old/defunct sports franchises.
 3.  Now preferably you have an image with a white or otherwise constant background. I'll assume you want to take that out and leave yourself with just the central image to work with.
 4.  Drop the image into the GIMP. You'll see the GIMP menu with the headings **File**, **Xtns**, **Help** and so on. The image will be in a seperate window. First thing to do is to right click on the image, scroll down to **select**, and choose the **by color...** option. This will open another window that will probably have a completely black image displayed. Move the cursor over the white (or the background, whatever color it is) to select that color. This will highlight only the portion of the image that has the color you clicked upon. If this is the color you want to delete, continue on. If not try again until you've selected what you want to erase.
@@ -117,7 +117,7 @@ Anyway, I do hope this helps anyone needing to create a badge in the GIMP, good 
 
 **Freeware**  
 
-- [Descent III Logo Maker](http://www.planetdescent.com/d-section/products/logoeditor20/default.htm) create and edit images and transparency by hand.
+- [Descent III Logo Maker](http://web.archive.org/*/www.planetdescent.com/d-section/products/logoeditor20/default.htm) create and edit images and transparency by hand.
 - [Transgen](UtilityTransgen) auto-generate transparency in a ".tga" image from pixels with an RBG color-value of 255, 255, 255.
 
   
@@ -125,7 +125,7 @@ Anyway, I do hope this helps anyone needing to create a badge in the GIMP, good 
 **Multiplayer Map Thumbnails**  
   
 
-If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://forums.relicnews.com/showthread.php?threadid=20162). For further details, see Section 11 of Malignus's [Mapping Tutorial](MappingTutorial).
+If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=20162). For further details, see Section 11 of Malignus's [Mapping Tutorial](MappingTutorial).
 
   
 **Conclusion**  
@@ -138,16 +138,16 @@ The next time you fire up HW2 and use the profile maker, you should see a new ba
 **Addendum**  
   
 
-For additional assistance, view this [thread](http://forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](RelicNews).
+For additional assistance, view this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](RelicNews).
 
   
 **Related Pages:**  
 
 [Tutorials](Tutorials)
 
-[The Badge Tutorial (Pics) Updated: 9/14](http://forums.relicnews.com/showthread.php?s=&threadid=15092&perpage=15&pagenumber=1)
+[The Badge Tutorial (Pics) Updated: 9/14](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15092&perpage=15&pagenumber=1)
 
-[Additional Help](http://forums.relicnews.com/showthread.php?s=&threadid=21962)
+[Additional Help](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962)
 
 # Comments
 

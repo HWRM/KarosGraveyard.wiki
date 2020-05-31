@@ -4,7 +4,7 @@
   
 **Introduction**  
 
-First, [download](http://www.swcombine-asp.com/dl/FuelConsumptionDemo.zip) the "fuelburn.lua" script and install it into "Data\\Scripts\\Fuelburn\\".
+First, [download](http://web.archive.org/*/www.swcombine-asp.com/dl/FuelConsumptionDemo.zip) the "fuelburn.lua" script and install it into "Data\\Scripts\\Fuelburn\\".
 
   
 
@@ -141,7 +141,7 @@ All parameters are the same as for **FuelBurn\_Initialize()**.
 
 [Tutorials](Tutorials)
 
-[Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=21258&highlight=instructions)
+[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21258&highlight=instructions)
 
 # Comments
 

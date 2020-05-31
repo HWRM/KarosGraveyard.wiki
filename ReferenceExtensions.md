@@ -39,7 +39,7 @@ Files with these extensions are not valid Lua files:
 - .ucs, .dat localized text strings (acronym = unicode strings?)
 - .lpr
 - .aep
-- .st shader textures. See [this post](http://forums.relicnews.com/showthread.php?p=1696249#post1696249).
+- .st shader textures. See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=1696249#post1696249).
 - .vp
 - .fp
 - .ma Maya scene file
@@ -91,18 +91,18 @@ TF\_LUMINANCEALPHA"
   
 **Useful Threads:**  
 
-- [DOCK info dump](http://forums.relicnews.com/showthread.php?t=19853)
-- [MRKR Info Dump](http://forums.relicnews.com/showthread.php?t=19891)
-- [VB.NET HOD Definition (Long Post)](http://forums.relicnews.com/showthread.php?t=20327)
-- [.HOD file format](http://forums.relicnews.com/showthread.php?t=15510)
-- [.big file format described in detail](http://forums.relicnews.com/showthread.php?t=87631)
-- [Complete .wepn file info](http://forums.relicnews.com/showthread.php?t=20820)
-- [Delving the secrets of MADSTATE\!](http://forums.relicnews.com/showthread.php?t=29077)
-- [Homeworld 2 File Format Specs Request](http://forums.relicnews.com/showthread.php?t=20959)
-- [HOD File Format (Regardless of type)](http://forums.relicnews.com/showthread.php?t=99226)
-- [MAD File Format](http://forums.relicnews.com/showthread.php?t=106665)
-- [LuaC undump - what does it all mean?](http://forums.relicnews.com/showthread.php?t=136785)
-- [NIS File Format](http://forums.relicnews.com/showthread.php?t=142370)
+- [DOCK info dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19853)
+- [MRKR Info Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19891)
+- [VB.NET HOD Definition (Long Post)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20327)
+- [.HOD file format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15510)
+- [.big file format described in detail](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=87631)
+- [Complete .wepn file info](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20820)
+- [Delving the secrets of MADSTATE\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29077)
+- [Homeworld 2 File Format Specs Request](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20959)
+- [HOD File Format (Regardless of type)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=99226)
+- [MAD File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=106665)
+- [LuaC undump - what does it all mean?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=136785)
+- [NIS File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=142370)
 
   
 **Related Pages:**  

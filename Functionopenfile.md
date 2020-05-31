@@ -2,7 +2,7 @@
 
 **openfile(\<sFilename\>, \<sMode\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4))*  
+**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
 "This function opens a file, in the mode specified in the string \<sMode\>. It returns a new file handle, or, in case of errors, **nil** plus a string describing the error. This function does not modify either **\_INPUT** or **\_OUTPUT**.
 
@@ -24,7 +24,7 @@ append update mode, previous data is preserved, writing is only allowed at the e
 
   
 
-The mode string may also have a 'b' at the end, which is needed in some systems to open the file in binary mode. This string is exactlty what is used in the standard C function [fopen](http://www.elook.org/programming/c/fopen)."
+The mode string may also have a 'b' at the end, which is needed in some systems to open the file in binary mode. This string is exactlty what is used in the standard C function [fopen](http://web.archive.org/*/www.elook.org/programming/c/fopen)."
 
   
 **Example**  
@@ -42,9 +42,9 @@ The mode string may also have a 'b' at the end, which is needed in some systems 
 
 [Function Reference](FunctionReference)
 
-[fopen() - Stndard C I-O - C Programming Reference - eLook\_org](http://www.elook.org/programming/c/fopen)
+[fopen() - Stndard C I-O - C Programming Reference - eLook\_org](http://web.archive.org/*/www.elook.org/programming/c/fopen)
 
-[LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4)
+[LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
 # Comments
 

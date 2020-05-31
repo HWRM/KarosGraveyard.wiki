@@ -76,10 +76,10 @@ Many image editing applications do not have an option to explicitely save a ".tg
 
   
 
-For further instructions on how to create ".tga" files for Homeworld 2, read the [Badge Tutorial](TutorialBadges). Also, read �berJumper's [Muliplayer Map Thumbnail Tutorial](http://forums.relicnews.com/showthread.php?t=23057). It describes an alternate method of creating map thumbnails that you may find preferable.  
+For further instructions on how to create ".tga" files for Homeworld 2, read the [Badge Tutorial](TutorialBadges). Also, read �berJumper's [Muliplayer Map Thumbnail Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23057). It describes an alternate method of creating map thumbnails that you may find preferable.  
 Note: thumbnails will not transfer over [GameSpy](GameSpy).  
-Suggestion: mark the map's starting positions on the thumbnail using the [Homeworld font](http://www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip).  
-Tip: for additional file-size savings, you can convert the ".tga" file to ".dds" using a [.DDS Converter](http://www.levels4you.com/review.l4y?file=11236) (note: the ".tga" image must be 32-bits in this case). You can convert the ".dds" or ".tga" image to a ".rot" file using Spooky's [ROT Tool](http://forums.relicnews.com/showthread.php?t=20162).
+Suggestion: mark the map's starting positions on the thumbnail using the [Homeworld font](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip).  
+Tip: for additional file-size savings, you can convert the ".tga" file to ".dds" using a [.DDS Converter](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236) (note: the ".tga" image must be 32-bits in this case). You can convert the ".dds" or ".tga" image to a ".rot" file using Spooky's [ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20162).
 
   
   
@@ -92,7 +92,7 @@ Once you've finished creating your level, you have the option of compiling your 
 
 **the compiled file is in machine language.** This results in a slight speed boost, as the computer does not have to waste time translating the Lua (text) file into its own native language.
 
-**decompiling the compiled file is either impossible, or results in messy code.** This depends on the command-line options you use with [LuaC](LuaC), and could be considered a boon if you do not wish other people to view your code. Note: to decompile a file, use Age2un's [Lua Decompiler](http://forums.relicnews.com/showthread.php?t=23183).
+**decompiling the compiled file is either impossible, or results in messy code.** This depends on the command-line options you use with [LuaC](LuaC), and could be considered a boon if you do not wish other people to view your code. Note: to decompile a file, use Age2un's [Lua Decompiler](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183).
 
 # Comments
 

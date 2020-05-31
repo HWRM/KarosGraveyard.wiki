@@ -2,7 +2,7 @@
 
 **format(\<sFormatString\>, \<vElement1\>, \<vElement2\>, ...)**  
   
-**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2))*  
+**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
 
 "Returns a formatted version of its variable number of arguments following the description given in its first argument (which must be a string). The format string follows the same rules as the **printf** family of standard C functions. The only differences are that the options/modifiers **\***, **l**, **L**, **n**, **p**, and **h** are not supported, and there is an extra option, **q**. The **q** option formats a string in a form suitable to be safely read back by the Lua interpreter: The string is written between double quotes, and all double quotes, returns, and backslashes in the string are correctly escaped when written. For instance, the call
 
@@ -41,7 +41,7 @@ Neither the format string nor the string values to be formatted with `%s` can co
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.2 String Manipulation](http://www.lua.org/manual/4.0/manual.html#6.2)
+[LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2)
 
 # Comments
 

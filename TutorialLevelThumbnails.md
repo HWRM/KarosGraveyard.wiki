@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialLevelThumbnails](TutorialLevelThumbnails)
 
-**How to Create MP Level Thumbnails** by �berJumper. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=23057)  
+**How to Create MP Level Thumbnails** by �berJumper. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23057)  
   
 The following tutorial explains how to create image thumbnails for your level files using Photoshop Elements (much cheaper than Real Photoshop). I've done this tutorial because none of the image software I have appears to save TGA files correctly for use as level thumbnails. I'll be looking into trying to get TGA files to work with Photoshop Elements as well (can't use it to create badges either).  
 Note: This is the method I had to use to do this, and the resulting dds and rot files are substantially smaller than the new TGA file method used in the HW Classic Game Rules modification.  
@@ -11,9 +11,9 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 **Required Software:**  
 
 - Relic [RDN tools](RDNTools) (specifically the DDS Plugin)
-- [Spooky's ROT Tool](http://forums.relicnews.com/showthread.php?s=&threadid=20162)
-- [Photoshop Elements](http://www.adobe.com/products/tryadobe/download.jsp?ftpID=1915) (comes with some Wacom Tablets)
-- The "[defaultmapthumbnail.DDS](http://www.relicnews.com/images/homeworld2/modding/defaultmapthumbnail.DDS)" file (can also be extracted from the "homeworld2.big" file)
+- [Spooky's ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20162)
+- [Photoshop Elements](http://web.archive.org/*/www.adobe.com/products/tryadobe/download.jsp?ftpID=1915) (comes with some Wacom Tablets)
+- The "[defaultmapthumbnail.DDS](http://web.archive.org/*/www.relicnews.com/images/homeworld2/modding/defaultmapthumbnail.DDS)" file (can also be extracted from the "homeworld2.big" file)
 
   
 **Prep Work:**  
@@ -37,7 +37,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 - Name the file the same as your ".level" name + "\_thumb" (ex: "2p\_foundry.level" needs a file called "2p\_foundry\_thumb.dds")
 - When prompted for the options on the DDS file, select **DTX1 - 1 Bit Alpha** (this works)
 - Click **Save**  
-    Note: if you don't have Photoshop, then you could also create a 32-bit .TGA image and convert it using the .DDS converter, found [here](http://www.levels4you.com/review.l4y?file=11236). -Mikail
+    Note: if you don't have Photoshop, then you could also create a 32-bit .TGA image and convert it using the .DDS converter, found [here](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236). -Mikail
 
   
 **ROT file Creation:**  

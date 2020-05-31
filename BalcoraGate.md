@@ -18,7 +18,7 @@ Supports .level, .nebula and FX .lua scripts so far.
 
   
 **Screenshot:**  
-![image](http://archives.hw2.info/utilities/balcoragate.png "Balcora Gate")  
+![image](http://web.archive.org/*/archives.hw2.info/utilities/balcoragate.png "Balcora Gate")  
   
 **Nebulas successfully translated:**  
 
@@ -34,16 +34,16 @@ Supports .level, .nebula and FX .lua scripts so far.
   
 **Downloads:**  
 
-- [balcoragate.zip](http://archives.hw2.info/utilities/balcoragate.zip) \~276kb
+- [balcoragate.zip](http://web.archive.org/*/archives.hw2.info/utilities/balcoragate.zip) \~276kb
 
   
 **Old Downloads:**  
 
 Balcora Gate Console (No longer supported)  
 
-[balcora.zip](http://archives.hw2.info/utilities/old/balcora.zip) \~76kb
+[balcora.zip](http://web.archive.org/*/archives.hw2.info/utilities/old/balcora.zip) \~76kb
 
-[Balcora.lua](http://archives.hw2.info/utilities/old/Balcora.lua) \~7kb
+[Balcora.lua](http://web.archive.org/*/archives.hw2.info/utilities/old/Balcora.lua) \~7kb
 
 # Comments
 

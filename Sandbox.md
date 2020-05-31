@@ -23,7 +23,7 @@ Ordered List
 
   
 [Local Link](Tutorials)  
-[Global Link](http://www.google.com/)  
+[Global Link](http://web.archive.org/*/www.google.com/)  
   
 comment  
   

@@ -1,10 +1,10 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialHardEd](TutorialHardEd)
 
-**How to Use HardEd** by fluffypuppy. [Discussion](http://forums.relicnews.com/showthread.php?s=&threadid=23651)  
+**How to Use HardEd** by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23651)  
   
 NOTE: as far as I know, you cannot create new HODs from scratch. You need to open an existing one and then save it as something else.  
   
-HardEd is available [here](http://forums.relicnews.com/showthread.php?s=&threadid=19788).  
+HardEd is available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19788).  
   
 
 1\. Run the program.  
@@ -26,7 +26,7 @@ b. Click on any of the values once, then click again so that the text is editabl
 
 **Note**  
 
-When inputting a number, always place a space before the number. See [this thread](http://forums.relicnews.com/showthread.php?t=88720) for more information.
+When inputting a number, always place a space before the number. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=88720) for more information.
 
   
   
@@ -34,7 +34,7 @@ When inputting a number, always place a space before the number. See [this threa
 
 [Tutorials](Tutorials)
 
-[HardEd](http://forums.relicnews.com/showthread.php?s=&threadid=19788)
+[HardEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19788)
 
 # Comments
 

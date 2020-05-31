@@ -23,7 +23,7 @@ Note: this function only applies within the Homeworld Classic mod by B1FF.
 
 [Function Reference](FunctionReference)
 
-[Homeworld Classic mod](http://forums.relicnews.com/showthread.php?s=&threadid=22748)
+[Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
 
 # Comments
 

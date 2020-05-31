@@ -9,8 +9,8 @@ luac -u *lua script filename* \> *file to save output to*
   
 **Downloads:**  
 
-[luac.zip](http://archives.hw2.info/lua/luac.zip) Binary of my modified [LuaC](LuaC).exe.  
-[luac.c](http://archives.hw2.info/lua/luac.c) Source of the modified luac.c
+[luac.zip](http://web.archive.org/*/archives.hw2.info/lua/luac.zip) Binary of my modified [LuaC](LuaC).exe.  
+[luac.c](http://web.archive.org/*/archives.hw2.info/lua/luac.c) Source of the modified luac.c
 
 # Comments
 

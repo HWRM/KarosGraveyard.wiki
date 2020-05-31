@@ -30,7 +30,7 @@ The string "Autosave\_" will be always be appended to the beginning of the descr
   
 **Discussion:**  
 
-- [function help](http://forums.relicnews.com/showthread.php?s=&threadid=24533)
+- [function help](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=24533)
 
   
 **Related Pages:**  

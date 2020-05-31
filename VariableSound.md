@@ -1,7 +1,7 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSound](VariableSound)
 
 Found in "\*.lua" files in "data\\sound\\" and its subdirectories.  
-See [this thread](http://forums.relicnews.com/showthread.php?t=94756) for additional info on sound file formats and bit counting.  
+See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94756) for additional info on sound file formats and bit counting.  
   
 
 -----

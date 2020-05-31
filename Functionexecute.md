@@ -2,7 +2,7 @@
 
 **execute(\<sCommand\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://www.lua.org/manual/4.0/manual.html#6.5))*  
+**Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
 
 *"This function is equivalent to the C function **system**. It passes command to be executed by an operating system shell. It returns a status code, which is system-dependent."*
 
@@ -22,9 +22,9 @@ This example will output the directory contents (from the DOS command "dir") to 
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.5 System Facilities](http://www.lua.org/manual/4.0/manual.html#6.5)
+[LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5)
 
-[MS DOS Commands](http://www.computerhope.com/msdos.htm#02)
+[MS DOS Commands](http://web.archive.org/*/www.computerhope.com/msdos.htm#02)
 
 # Comments
 

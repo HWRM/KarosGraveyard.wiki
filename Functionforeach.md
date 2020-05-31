@@ -2,7 +2,7 @@
 
 **foreach(\<tTable\>, \<fFunction\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Executes the given \<fFunction\> over all elements of \<tTable\>. For each element, the function is called with the index and respective value as arguments. If the function returns any non-**nil** value, then the loop is broken, and this value is returned as the final value of **foreach**. This function could be defined in Lua:"*
 
@@ -33,7 +33,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 

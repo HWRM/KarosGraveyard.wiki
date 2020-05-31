@@ -6,8 +6,8 @@
 - [Gametype Dump](DumpGamerule)
 - [AI Dump](DumpAI)
 - [Autoexec Dump](DumpAutoexec)
-- [Matvec Dump](http://forums.relicnews.com/showthread.php?t=72812)
-- [Objects Dump](http://forums.relicnews.com/showthread.php?t=26309)
+- [Matvec Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72812)
+- [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309)
 
   
 **Other stuff.**  

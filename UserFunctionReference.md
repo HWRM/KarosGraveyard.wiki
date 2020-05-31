@@ -35,16 +35,16 @@ If you've created any functions that you feel are useful, and would like to shar
 - [SobGroup\_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by [SunTzu](SunTzu).
 - [Player\_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
 - [Universe\_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.
-- [Player\_LaunchAllFromSelected](http://forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
-- [Player\_ActivateGravwellOnSelected](http://forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
-- [Library of Miscellaneous Sobgroup Functions](http://www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
+- [Player\_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
+- [Player\_ActivateGravwellOnSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
+- [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 - [SobGroup\_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection) by Mostly\_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
 
   
 **Level Functions**  
 
 - [asteroidAdd](UserFunctionasteroidAdd) by Mikail. Uses the HW1 method of populating volumes with resources, instead of placing each asteroid individually.
-- [Map Functions](http://www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. A collection of custom map functions. Includes a library of vector functions.
+- [Map Functions](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. A collection of custom map functions. Includes a library of vector functions.
 - [addSOBGroup](UserFunctionaddSOBGroup) by Mikail. A shortcut for creating a new sobgroup. Works like the [addPath](FunctionaddPath) function.
 
   
@@ -65,10 +65,10 @@ If you've created any functions that you feel are useful, and would like to shar
 **Mathematical Functions**  
 
 - [round](UserFunctionround) rounds a number to the nearest integer.
-- [Random Number Functions](http://forums.relicnews.com/showthread.php?t=85101) by Mikail.
-- [Trigonometric Functions](http://forums.relicnews.com/showthread.php?t=72808) by Mikail. Some extra trig functions not found by default in Lua.
-- [Vector Functions](http://forums.relicnews.com/showthread.php?t=84993) by Mikail. Some vector manipulation functions.
-- [Shape Functions](http://forums.relicnews.com/showthread.php?t=119499) by Mikail. Some 2D and 3D curve and surface functions.
+- [Random Number Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85101) by Mikail.
+- [Trigonometric Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72808) by Mikail. Some extra trig functions not found by default in Lua.
+- [Vector Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84993) by Mikail. Some vector manipulation functions.
+- [Shape Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=119499) by Mikail. Some 2D and 3D curve and surface functions.
 
   
 **String Manipulation**  
@@ -78,7 +78,7 @@ If you've created any functions that you feel are useful, and would like to shar
   
 **Table Manipulation**  
 
-- [Table Manipulation Functions](http://forums.relicnews.com/showthread.php?t=85103) by Mikail.
+- [Table Manipulation Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85103) by Mikail.
 
   
 **System Facilities**  

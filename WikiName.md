@@ -18,7 +18,7 @@ A [WikiUserName](WikiUserName) is a [WikiName](WikiName) consisting of a person'
   
 **Related Pages:**  
 
-[Wakka Formatting](http://www.wakkawiki.com/WakkaFormatting)
+[Wakka Formatting](http://web.archive.org/*/www.wakkawiki.com/WakkaFormatting)
 
 [Wakka Formatting Guideline](WakkaFormattingGuideline)
 

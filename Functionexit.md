@@ -2,9 +2,9 @@
 
 **exit(\[\<iCode\>\])**  
   
-**Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://www.lua.org/manual/4.0/manual.html#6.5))*  
+**Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
 
-*"Calls the C function [exit](http://www.elook.org/programming/c/exit), with an optional code, to terminate the program. The default value for \<iCode\> is the success code."*
+*"Calls the C function [exit](http://web.archive.org/*/www.elook.org/programming/c/exit), with an optional code, to terminate the program. The default value for \<iCode\> is the success code."*
 
   
 **Example**  
@@ -21,9 +21,9 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.5 System Facilities](http://www.lua.org/manual/4.0/manual.html#6.5)
+[LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5)
 
-[exit() - Other standard C functions - C Programming Reference - eLook.org](http://www.elook.org/programming/c/exit)
+[exit() - Other standard C functions - C Programming Reference - eLook.org](http://web.archive.org/*/www.elook.org/programming/c/exit)
 
 # Comments
 

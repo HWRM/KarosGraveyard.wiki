@@ -133,7 +133,7 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
 
 [How to Make Resource Patches in Simple Shapes](MappingBasicShapes)
 
-[HW2 Mapping: Basic Shapes](http://forums.relicnews.com/showthread.php?t=20865)
+[HW2 Mapping: Basic Shapes](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20865)
 
 # Comments
 

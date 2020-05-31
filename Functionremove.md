@@ -2,7 +2,7 @@
 
 **remove(\<sFilename\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4))*  
+**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
 *"Deletes the file with the given name. If this function fails, it returns **nil**, plus a string describing the error."*
 
@@ -21,7 +21,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.4 I/O Facilities](http://www.lua.org/manual/4.0/manual.html#6.4)
+[LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
 # Comments
 

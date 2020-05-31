@@ -4,7 +4,7 @@ Funny what you can do with an hexeditor sometimes.
 The following files includes the core and corefragments HOD files with the salvage points changed to Latch points.  
 Now they can be salvaged for RU's.  
   
-[Download resource.zip](http://home.planet.nl/~duijn898/HW2/resource.zip)
+[Download resource.zip](http://web.archive.org/*/home.planet.nl/~duijn898/HW2/resource.zip)
 
 # Comments
 

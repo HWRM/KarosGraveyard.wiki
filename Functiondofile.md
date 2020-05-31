@@ -2,7 +2,7 @@
 
 **dofile(\<sFileName\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1))*  
+**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Receives a file name, opens the named file, and executes its contents as a Lua chunk, or as pre-compiled chunks. When called without arguments, **dofile** executes the contents of the standard input (**stdin**). If there is any error executing the file, then **dofile** returns **nil**. Otherwise, it returns the values returned by the chunk, or a non-**nil** value if the chunk returns no values. It issues an error when called with a non-string argument."*
 
@@ -21,7 +21,7 @@
 
 [Function Reference](FunctionReference)
 
-[LUA 4 Manual: 6.1 Basic Functions](http://www.lua.org/manual/4.0/manual.html#6.1)
+[LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
 # Comments
 
