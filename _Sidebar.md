@@ -1,6 +1,7 @@
 - **[Home](Home)**  
 - **[Search](https://github.com/hwrm/KarosGraveyard/search?q=Homeworld&type=Wikis)**  
-- **[Recently Updated Pages](https://github.com/hwrm/KarosGraveyard/search?o=desc&q=Homeworld&s=updated&type=Wikis)**  
+- **[Recent Changes](https://github.com/hwrm/KarosGraveyard/search?o=desc&q=Homeworld&s=updated&type=Wikis)**  
+- **[Revision History](https://github.com/hwrm/KarosGraveyard/wiki/_history)**  
 - **[Function Reference](FunctionReference)**  
 - **[Scope Reference](ScopeReference)**  
 - **[Variable Reference](VariableReference)**  
