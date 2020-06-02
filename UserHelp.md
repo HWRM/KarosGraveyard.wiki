@@ -1,0 +1,32 @@
+**Homeworld Remastered Karos Graveyard** : [UserHelp](UserHelp)
+
+
+## Add a Comment
+You can edit any page and leave a comment at the very bottom of the Comments section. Sign your comment with -- **UserName** (YYYY-MM-DD HH:MM) in [UTC](https://www.timeanddate.com/worldclock/timezone/utc). Please note that GitHub wiki's do not have comment notifications. So its best to comment on the [Karos Graveyard thread](CommingSoon!!!) on Gearbox Forums. Or you can chat on the #hwrm-modding channel of the official [Homeworld Discord](https://discordapp.com/invite/homeworld) chat server.
+
+
+## Change Notifications
+### Email Notifications
+You can setup hourly, daily, or weekly email notifications, to be notified if any page changes. Just watch the URL below with any website watcher, such as [Follow That Page](https://www.followthatpage.com).  
+URL: https://github.com/hwrm/KarosGraveyard/wiki/_history  
+
+### RSS Reader
+You can also setup an RSS reader to stay up to date when any page changes. Just follow the URL below with any RSS Reader that suports Atom, such as [Feedly](https://feedly.com).  
+URL: github.com/hwrm/KarosGraveyard/wiki.atom  
+
+
+## Viewing Changes
+### On the Website
+Use the [Recent Changes](https://github.com/hwrm/KarosGraveyard/search?o=desc&q=Homeworld&s=updated&type=Wikis) link to view a list of recently changed pages. Open the desired page and then click the "# revisions" link to view and compare the page's version history.  
+
+### In GitHub Desktop
+Download the [GitHub Desktop](https://desktop.github.com/) application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
+URL: https://github.com/hwrm/KarosGraveyard.wiki.git  
+Now click the History tab to view a list of commited changes, pages affected, and page contents changed.
+Periodically click Fetch origin to download the latest updates.  
+
+# Comments
+
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

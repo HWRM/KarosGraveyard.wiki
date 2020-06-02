@@ -14,7 +14,7 @@ pandoc FileName.html -f html-native_divs-native_spans -t gfm --wrap=none -s -o F
 ```powershell
 gci -r -i *.html |foreach{$md=$_.directoryname+"\"+$_.basename+".md";pandoc -f html-native_divs-native_spans -t gfm --wrap=none -s $_.name -o $md}
 ```
-6. Opened the directory containing all Markdown pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of find and replace operations on all pages as documented below. Note, if your still using Sublime Text or Notepad++, give VS Code a shot - its fantastic!
+6. Opened the directory containing all Markdown pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of find and replace operations on all pages as documented below.
 ```
 _Format_
 Action To Take:

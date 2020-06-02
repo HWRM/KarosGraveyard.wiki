@@ -4,6 +4,9 @@
 
 **General**
 
+- [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
+- [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums
+- [Encyclopedia Hiigara](https://homeworld.fandom.com/wiki/Main_Page) Wiki site on Homeworld series Ships, Missions, and Lore.
 - [RelicNews](http://web.archive.org/*/www.relicnews.com/) Homeworld 2 news and discussion.
 - [RelicNews Forums](http://web.archive.org/*/forums.relicnews.com/)
 - [RelicNews Lo-Fi Forums](http://web.archive.org/*/forums.relicnews.com/archive/index.php/) Archival, low-bandwidth version of the [RelicNews](RelicNews) forums.

@@ -352,7 +352,7 @@ Things you can do to bring it back:
   
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
-- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Edit: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
+- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
 - Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad\!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 
