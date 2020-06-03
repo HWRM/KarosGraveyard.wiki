@@ -25,7 +25,7 @@ And line 2 are combined.
    - List
      - List
 
-![Image](https://www.homeworldremastered.com/images/hw_rm_logo.png)
+![Image](https://steamcdn-a.akamaihd.net/steam/apps/244160/header.jpg?t=1573071664)
 
 [Global Link](https://www.homeworldremastered.com/)  
 [Local Link](ContributorHelp)  
