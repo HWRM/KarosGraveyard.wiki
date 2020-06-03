@@ -31,9 +31,10 @@ And line 2 are combined.
 [Local Link](ContributorHelp)  
 
 Use backslash to escape special characters \` \*
-  
+
+Code:    
 ```lua
-addMagneticField(NewShipType,<fieldname>, <radius>, <missile block percent>, <missile blocked effect>, <bullet block percent>, <bullet blocked effect>, <instant block percent>, <instant block effect>, <field effect>)
+addExampleFunction(ExampleType,<x>, <y>,)
 ```
 
 
