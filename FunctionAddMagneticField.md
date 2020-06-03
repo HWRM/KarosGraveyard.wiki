@@ -1,1 +1,1 @@
-addMagneticField(NewShipType,<fieldname>, <radius>, <missile block percent>, <missile blocked effect>, <bullet block percent>, <bullet blocked effect>, <instant block percent>, <instant block effect>, <field effect>)
+`addMagneticField(NewShipType,<fieldname>, <radius>, <missile block percent>, <missile blocked effect>, <bullet block percent>, <bullet blocked effect>, <instant block percent>, <instant block effect>, <field effect>)`
