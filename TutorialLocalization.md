@@ -19,13 +19,31 @@ Within each of these subdirectories, create a new text language file and save it
 A snipped example taken from "\\moddata\\locale\\english\\mp\_strikers.dat" (note that 8000-8999 is reserved space for game type mods):  
   
 
-`filerange 8000 8999 rangestart 8000 8999 8000 MP Strikers 1.5 8001 No combat capital ships allowed. 8010 Welcome to the MP Strikers Mod ! 8011 No combat capital ships are available for construction. 8012 Beware - the swarm is coming ! rangeend`
+```lua
+filerange 8000 8999
+rangestart 8000 8999
+8000 MP Strikers 1.5
+8001 No combat capital ships allowed.
+8010 Welcome to the MP Strikers Mod !
+8011 No combat capital ships are available for construction.
+8012 Beware - the swarm is coming !
+rangeend
+```
 
   
 And, its translated French cousin, courtesy of fil:  
   
 
-`filerange 8000 8999 rangestart 8000 8999 8000 Attaquants MP 1.5 8001 Aucun vaisseau de combat de classe "capitale" n'est autorisé. 8010 Bienvenue au Mod des Attaquants MP 8011 Aucune unité lourde de combat n'est disponible pour la construction. 8012 Attention -- Une formation arrive!! rangeend`
+```lua
+filerange 8000 8999
+rangestart 8000 8999
+8000 Attaquants MP 1.5
+8001 Aucun vaisseau de combat de classe "capitale" n'est autorisé.
+8010 Bienvenue au Mod des Attaquants MP
+8011 Aucune unité lourde de combat n'est disponible pour la construction.
+8012 Attention -- Une formation arrive!!
+rangeend
+```
 
   
   

@@ -9,34 +9,35 @@ Let's create a file named ATI.lua and put it in data:[LevelData](LevelData)\\\\A
   
 There we create a template called "Message" with the following script:  
 
-SCAR\_ATITemplates =  
-{  
-    Message =  
-    {  
-        {  
-            stringParam = 0,  
-            text =  
-            {  
-                colour = {1,1,1,1},  
-                dropshadow = 1,  
-                renderFlags = {"justifyLeft"},  
-                LODs =  
-                {  
-                    1, "SPSubtitleFont",  
-                }  
-            },  
-            placement2D =  
-            {  
-                factorX = -0.05,  
-                factorY = -1,  
-                minATIArea = 0,  
-                maxATIArea = 1,  
-                visibility = {},  
-            },  
-        },  
-    },  
+```lua
+SCAR_ATITemplates =
+{
+    Message =
+    {
+        {
+            stringParam = 0,
+            text =
+            {
+                colour = {1,1,1,1},
+                dropshadow = 1,
+                renderFlags = {"justifyLeft"},
+                LODs =
+                {
+                    1, "SPSubtitleFont",
+                }
+            },
+            placement2D =
+            {
+                factorX = -0.05,
+                factorY = -1,
+                minATIArea = 0,
+                maxATIArea = 1,
+                visibility = {},
+            },
+        },
+    },
 }
-
+```
   
 This is a simple format displaying white non-transparent text, justified on the left of the display rectangle, using the fonts of subtitles, with a drop shadow. The stringParam variable is used to enable the gamerule to set the text shown on screen by the display function.  
   
@@ -50,19 +51,21 @@ Then create a function that will display the text in the appropriate rectangle. 
   
 In the following example, the function is called with two arguments: the text and the rectangle (so it can be used to display different messages at different locations). In the example, it is being used to show a "welcome" message on the bottom center of the screen.  
 
-function OnInit()  
-    ATI\_LoadTemplates("data:LevelData\\\\ATI.lua")  
-    local message = "Welcome"  
-    local rect = {0.49, 0.2, 0, 0}  
-    Display\_Message(message, rect)  
-end  
-  
-function Display\_Message(message, rect)  
-    ATI\_Clear()  
-    ATI\_CreateParameters(1)  
-    ATI\_AddString(0, message)  
-    ATI\_Display2D("Message", rect, 0)  
+```lua
+function OnInit()
+    ATI_LoadTemplates("data:LevelData\\ATI.lua")
+    local message = "Welcome"
+    local rect = {0.49, 0.2, 0, 0}
+    Display_Message(message, rect)
 end
+
+function Display_Message(message, rect)
+    ATI_Clear()
+    ATI_CreateParameters(1)
+    ATI_AddString(0, message)
+    ATI_Display2D("Message", rect, 0)
+end
+```
 
   
 Note that text displayed that way is persistent. Therefore you must call the display function a second time with an empty string to clean up the screen, or call ATI\_Clear() in another chunk.  
@@ -72,55 +75,57 @@ Note that text displayed that way is persistent. Therefore you must call the dis
 To be able to change the colour of the text from the gamerule, we must use a second parameter in addition to the string parameter. First we modify the ATI script by cancelling the colour definition and referring to a colour parameter:  
   
 
-SCAR\_ATITemplates =  
-{  
-    Message =  
-    {  
-        {  
-            stringParam = 0,  
-            colourParam = 1,  
-            text =  
-            {  
-                --colour = {1,1,1,1},  
-                dropshadow = 1,  
-                renderFlags = {"justifyLeft"},  
-                LODs =  
-                {  
-                    1, "SPSubtitleFont",  
-                }  
-            },  
-            placement2D =  
-            {  
-                factorX = -0.05,  
-                factorY = -1,  
-                minATIArea = 0,  
-                maxATIArea = 1,  
-                visibility = {},  
-            },  
-        },  
-    },  
+```lua
+SCAR_ATITemplates =
+{
+    Message =
+    {
+        {
+            stringParam = 0,
+            colourParam = 1,
+            text =
+            {
+                --colour = {1,1,1,1},
+                dropshadow = 1,
+                renderFlags = {"justifyLeft"},
+                LODs =
+                {
+                    1, "SPSubtitleFont",
+                }
+            },
+            placement2D =
+            {
+                factorX = -0.05,
+                factorY = -1,
+                minATIArea = 0,
+                maxATIArea = 1,
+                visibility = {},
+            },
+        },
+    },
 }
-
+```
   
 Then we can display the text in whatever colour we like using ATI\_AddColour() in the game rule. To this end, we add another argument for colour to our Display\_Message() function:  
   
 
-function OnInit()  
-    ATI\_LoadTemplates("data:LevelData\\\\ATI.lua")  
-    local message = "Welcome in yellow"  
-    local rect = {0.49, 0.2, 0, 0}  
-    local colour = {1, 1, 0, 1}  
-    Display\_Message(message, rect, colour)  
-end  
-  
-function Display\_Message(message, rect, colour)  
-    ATI\_Clear()  
-    ATI\_CreateParameters(2)  
-    ATI\_AddString(0, message)  
-    ATI\_AddColour(1, colour)  
-    ATI\_Display2D("Message", rect, 0)  
+```lua
+function OnInit()
+    ATI_LoadTemplates("data:LevelData\\ATI.lua")
+    local message = "Welcome in yellow"
+    local rect = {0.49, 0.2, 0, 0}
+    local colour = {1, 1, 0, 1}
+    Display_Message(message, rect, colour)
 end
 
+function Display_Message(message, rect, colour)
+    ATI_Clear()
+    ATI_CreateParameters(2)
+    ATI_AddString(0, message)
+    ATI_AddColour(1, colour)
+    ATI_Display2D("Message", rect, 0)
+end
+```
   
   
 **Step 4: how to display several messages at the same time**  
@@ -128,50 +133,51 @@ end
 It is possible to have several messages displayed and periodically updated on screen. All messages must be kept together in the same function because ATI\_Clear() clears everything. Following is an example with a timer:  
   
 
-function OnInit()  
-    ATI\_LoadTemplates("data:LevelData\\\\campaign\\\\tutorial\\\\m02\\\\ATI.lua")  
-    message = {}  
-    rect = {}  
-    colour = {}  
-    rect\[1\] = {0.49, 0.2, 0, 0}  
-    rect\[2\] = {0.49, 0.3, 0, 0}  
-    colour\[1\] = {1, 1, 0, 1}  
-    colour\[2\] = {1, 0, 0, 1}  
-    iTime = 70  
-    Rule\_AddInterval("Rule\_Timer", 1)  
-    Rule\_AddInterval("Rule\_DisplayMessage", 1)  
-    Rule\_AddInterval("Rule\_Message", 2)  
-end  
-  
-function Rule\_Timer()  
-    iTime = iTime - 1  
-    if iTime \> 0 then  
-        local m = floor(iTime/60)  
-        local s = iTime - m\*60  
-        message\[1\] = format("REMAINING TIME: %02d:%02d", m, s)  
-    else  
-        message\[1\] = "TIMER OUT"  
-    end  
-end  
-  
-function Rule\_Message()  
-    if iTime \> 35 then  
-        message\[2\] = "You still have plenty of time."  
-    else  
-        message\[2\] = "Hurry up\!\!"  
-    end  
-end  
-  
-function Rule\_DisplayMessage()  
-    ATI\_Clear()  
-    for i, iCount in message do  
-        ATI\_CreateParameters(2)  
-        ATI\_AddString(0, message\[i\])  
-        ATI\_AddColour(1, colour\[i\])  
-        ATI\_Display2D("Message", rect\[i\], 0)  
-    end  
+```lua
+function OnInit()
+    ATI_LoadTemplates("data:LevelData\\campaign\\tutorial\\m02\\ATI.lua")
+    message = {}
+    rect = {}
+    colour = {}
+    rect[1] = {0.49, 0.2, 0, 0}
+    rect[2] = {0.49, 0.3, 0, 0}
+    colour[1] = {1, 1, 0, 1}
+    colour[2] = {1, 0, 0, 1}
+    iTime = 70
+    Rule_AddInterval("Rule_Timer", 1)
+    Rule_AddInterval("Rule_DisplayMessage", 1)
+    Rule_AddInterval("Rule_Message", 2)
 end
 
+function Rule_Timer()
+    iTime = iTime - 1
+    if iTime > 0 then
+        local m = floor(iTime/60)
+        local s = iTime - m*60
+        message[1] = format("REMAINING TIME: %02d:%02d", m, s)
+    else
+        message[1] = "TIMER OUT"
+    end
+end
+
+function Rule_Message()
+    if iTime > 35 then
+        message[2] = "You still have plenty of time."
+    else
+        message[2] = "Hurry up!!"
+    end
+end
+
+function Rule_DisplayMessage()
+    ATI_Clear()
+    for i, iCount in message do
+        ATI_CreateParameters(2)
+        ATI_AddString(0, message[i])
+        ATI_AddColour(1, colour[i])
+        ATI_Display2D("Message", rect[i], 0)
+    end
+end
+```
   
   
   

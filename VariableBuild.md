@@ -9,17 +9,17 @@ The variables defined in the entries in the build.lua file specify the different
   
 **Example**  
 
-`{`
-
-Type = Ship,  
-ThingToBuild = "Hgn\_IonTurret",  
-RequiredResearch = "PlatformIonWeapons",  
-RequiredShipSubSystems = "PlatformProduction",  
-DisplayPriority = 2,  
-DisplayedName = "$7064",  
-Description = "$7065",  
-
+```lua
+{
+Type = Ship,
+ThingToBuild = "Hgn_IonTurret",
+RequiredResearch = "PlatformIonWeapons",
+RequiredShipSubSystems = "PlatformProduction",
+DisplayPriority = 2,
+DisplayedName = "$7064",
+Description = "$7065",
 },
+```
 
   
 **Variables**  

@@ -60,75 +60,77 @@ possibly can reimplement kamikazie functionality with this (find the nearest att
 **Declaration**  
 This example puts the ship into a travel mode that increases speed but turns of the ability to attack, dock and use a HS inhibitor.  
 
-function SobGroup\_ModifySelected()  
-  --print("setting mode XXXX")  
-     
-  
-  local playerIndex = Universe\_CurrentPlayer()  
-  --print("current player is"..Universe\_CurrentPlayer())  
-  SobGroup\_Create("Selected"..playerIndex)  
-  SobGroup\_Clear("Selected"..playerIndex)  
-  SobGroup\_Create("SelectedTemp")  
-  SobGroup\_Clear("SelectedTemp")  
-  
-  local Num = SobGroup\_SplitGroup("SelectedTemp", "Player\_Ships"..playerIndex, SobGroup\_Count("Player\_Ships"..playerIndex))  
-  local i=0  
-  while (i\<Num) do     
-    if (SobGroup\_Selected("SelectedTemp"..i) ==1)then  
-        SobGroup\_SobGroupAdd("Selected"..playerIndex,"SelectedTemp"..i)  
-        end  
-        i=i+1  
-  end  
-  
-  SobGroup\_SetSpeed("Selected"..playerIndex, 2)  
-  
-  
-  --turn abilities on and off  
-  SobGroup\_AbilityActivate("Selected"..playerIndex, AB\_Targeting, 0)  
-  
-  
-  --use the following to selectivly scale subsystem attributes  
-  SobGroup\_SetHardPointHealth("Selected"..playerIndex, "Hardpoint\_Accuracy", 0)  
-   
-  --sets ship specific abilities on and off  
-  if(SobGroup\_CanDoAbility("Selected"..playerIndex, AB\_HyperspaceInhibitor)==1) then  
-        print("disable gravwell")  
-        SobGroup\_AbilityActivate("Selected"..playerIndex, AB\_HyperspaceInhibitor, 0)  
-  end  
-  if(SobGroup\_CanDoAbility("Selected"..playerIndex, AB\_AcceptDocking)==1) then  
-        print("Enable gravwell")  
-        SobGroup\_AbilityActivate("Selected"..playerIndex, AB\_AcceptDocking , 0)  
-  end  
-  Rule\_Remove("SobGroup\_ModifySelected")  
-end
+```lua
+function SobGroup_ModifySelected()
+  --print("setting mode XXXX")
+   
 
+  local playerIndex = Universe_CurrentPlayer()
+  --print("current player is"..Universe_CurrentPlayer())
+  SobGroup_Create("Selected"..playerIndex)
+  SobGroup_Clear("Selected"..playerIndex)
+  SobGroup_Create("SelectedTemp")
+  SobGroup_Clear("SelectedTemp")
+
+  local Num = SobGroup_SplitGroup("SelectedTemp", "Player_Ships"..playerIndex, SobGroup_Count("Player_Ships"..playerIndex))
+  local i=0
+  while (i<Num) do   
+    if (SobGroup_Selected("SelectedTemp"..i) ==1)then
+        SobGroup_SobGroupAdd("Selected"..playerIndex,"SelectedTemp"..i)
+        end
+        i=i+1
+  end
+
+  SobGroup_SetSpeed("Selected"..playerIndex, 2)
+
+
+  --turn abilities on and off
+  SobGroup_AbilityActivate("Selected"..playerIndex, AB_Targeting, 0)
+
+
+  --use the following to selectivly scale subsystem attributes
+  SobGroup_SetHardPointHealth("Selected"..playerIndex, "Hardpoint_Accuracy", 0)
+ 
+  --sets ship specific abilities on and off
+  if(SobGroup_CanDoAbility("Selected"..playerIndex, AB_HyperspaceInhibitor)==1) then
+        print("disable gravwell")
+        SobGroup_AbilityActivate("Selected"..playerIndex, AB_HyperspaceInhibitor, 0)
+  end
+  if(SobGroup_CanDoAbility("Selected"..playerIndex, AB_AcceptDocking)==1) then
+        print("Enable gravwell")
+        SobGroup_AbilityActivate("Selected"..playerIndex, AB_AcceptDocking , 0)
+  end
+  Rule_Remove("SobGroup_ModifySelected")
+end
+```
   
 This example makes all selected ships launch their shipholds  
   
 
-function LAUNCHALL\_EN()  
-print("performing LAUNCH ALL")  
-local playerIndex = Universe\_CurrentPlayer()  
-print("current player is "..Universe\_CurrentPlayer())  
-SobGroup\_Create("Selected"..playerIndex)  
-SobGroup\_Clear("Selected"..playerIndex)  
-SobGroup\_Create("SelectedTemp")  
-SobGroup\_Clear("SelectedTemp")  
-  
-local Num = SobGroup\_SplitGroup("SelectedTemp", "Player\_Ships"..playerIndex, SobGroup\_Count("Player\_Ships"..playerIndex))  
-local i=0  
-while (i\<Num) do     
-    if (SobGroup\_Selected("SelectedTemp"..i) ==1)then  
-        SobGroup\_SobGroupAdd("Selected"..playerIndex,"SelectedTemp"..i)  
-        end  
-        i=i+1  
-end  
-  
-SobGroup\_SetAutoLaunch("Selected"..playerIndex, ShipHoldLaunch)  
-  
-Rule\_Remove("LAUNCHALL\_EN")  
+```lua
+function LAUNCHALL_EN()
+print("performing LAUNCH ALL")
+local playerIndex = Universe_CurrentPlayer()
+print("current player is "..Universe_CurrentPlayer())
+SobGroup_Create("Selected"..playerIndex)
+SobGroup_Clear("Selected"..playerIndex)
+SobGroup_Create("SelectedTemp")
+SobGroup_Clear("SelectedTemp")
+
+local Num = SobGroup_SplitGroup("SelectedTemp", "Player_Ships"..playerIndex, SobGroup_Count("Player_Ships"..playerIndex))
+local i=0
+while (i<Num) do   
+    if (SobGroup_Selected("SelectedTemp"..i) ==1)then
+        SobGroup_SobGroupAdd("Selected"..playerIndex,"SelectedTemp"..i)
+        end
+        i=i+1
 end
 
+SobGroup_SetAutoLaunch("Selected"..playerIndex, ShipHoldLaunch)
+
+Rule_Remove("LAUNCHALL_EN")
+end
+```
   
   
 **Authors**  

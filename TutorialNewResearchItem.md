@@ -16,24 +16,24 @@ A research item can unlock a new ship, upgrade one of a ship's stats, add a new 
 
   
 
-`{`
-
-Name = "AttackBomberImprovedBombs",  
-RequiredResearch = "",  
-RequiredSubSystems = "Research | AdvancedResearch",  
-Cost = 1500,  
-Time = 45,  
-DisplayedName = "$7517",  
-DisplayPriority = 30,  
-Description = "$7518",  
-UpgradeType = Ability,  
-TargetType = Ship,  
-TargetName = "Hgn\_AttackBomber",  
-UpgradeName = "UseSpecialWeaponsInNormalAttack",  
-Icon = Icon\_Ability,  
-ShortDisplayedName = "$7208",  
-
+```lua
+{
+Name = "AttackBomberImprovedBombs",
+RequiredResearch = "",
+RequiredSubSystems = "Research | AdvancedResearch",
+Cost = 1500,
+Time = 45,
+DisplayedName = "$7517",
+DisplayPriority = 30,
+Description = "$7518",
+UpgradeType = Ability,
+TargetType = Ship,
+TargetName = "Hgn_AttackBomber",
+UpgradeName = "UseSpecialWeaponsInNormalAttack",
+Icon = Icon_Ability,
+ShortDisplayedName = "$7208",
 },
+```
 
   
 
@@ -53,24 +53,24 @@ See [Research Variables](VariableResearch) for complete definitions and possible
 
   
 
-`{`
-
-Name = "InterceptorAntiShipBombs",  
-RequiredResearch = "",  
-RequiredSubSystems = "Research | AdvancedResearch",  
-Cost = 1500,  
-Time = 45,  
-DisplayedName = "Interceptor Anti-Ship Bombs",  
-DisplayPriority = 1300,  
-Description = "\<b\>Description:\</b\> Allows the Interceptor to launch anti-ship bombs. \\n\\n\<b\>Prerequisites:\</b\> Research Module.",  
-UpgradeType = Ability,  
-TargetType = Ship,  
-TargetName = "Hgn\_Interceptor",  
-UpgradeName = "UseSpecialWeaponsInNormalAttack",  
-Icon = Icon\_Ability,  
-ShortDisplayedName = "Anti-Ship Bombs",  
-
+```lua
+{
+Name = "InterceptorAntiShipBombs",
+RequiredResearch = "",
+RequiredSubSystems = "Research | AdvancedResearch",
+Cost = 1500,
+Time = 45,
+DisplayedName = "Interceptor Anti-Ship Bombs",
+DisplayPriority = 1300,
+Description = "<b>Description:</b> Allows the Interceptor to launch anti-ship bombs. \n\n<b>Prerequisites:</b> Research Module.",
+UpgradeType = Ability,
+TargetType = Ship,
+TargetName = "Hgn_Interceptor",
+UpgradeName = "UseSpecialWeaponsInNormalAttack",
+Icon = Icon_Ability,
+ShortDisplayedName = "Anti-Ship Bombs",
 },
+```
 
   
 

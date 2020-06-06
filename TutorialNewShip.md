@@ -19,17 +19,17 @@ Note: if you don't add the ship to the build manager, the production modules wil
 
   
 
-`{`
-
-Type = Ship,  
-ThingToBuild = "Hgn\_SuperScout",  
-RequiredResearch = "",  
-RequiredShipSubSystems = "",  
-DisplayPriority = 11,  
-DisplayedName = "Super Scout",  
-Description = "\<b\>Description:\</b\> Normal scout copied for a tutorial. \\n\\n\<b\>Prerequisites:\</b\> None.",  
-
+```lua
+{
+Type = Ship,
+ThingToBuild = "Hgn_SuperScout",
+RequiredResearch = "",
+RequiredShipSubSystems = "",
+DisplayPriority = 11,
+DisplayedName = "Super Scout",
+Description = "<b>Description:</b> Normal scout copied for a tutorial. \n\n<b>Prerequisites:</b> None.",
 },
+```
 
   
   

@@ -21,25 +21,25 @@ Same process as [SobGroup\_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace).
   
 **Definition**  
 
-li\_Gindex = 0  
-function SobGroup\_ExitHyperSpaceDirection(Sobgroup, Angle)  
-     
-   local iNumberHyper = SobGroup\_SplitGroupReference("sg\_Hsplit", Sobgroup, Sobgroup, SobGroup\_Count(Sobgroup))  
-     
-    if iNumberHyper \>0 then  
-        for i = 1, iNumberHyper do  
-            local hyp\_table = SobGroup\_GetPosition("sg\_Hsplit"..i)  
-            hyp\_table\[1\] = 10 \* sin(Angle) + hyp\_table\[1\]  
-            hyp\_table\[3\] = 10 \* cos(Angle) + hyp\_table\[3\]  
-   
-            Volume\_AddSphere("vol\_exit"..li\_Gindex, hyp\_table, 10)  
-            SobGroup\_ExitHyperSpace("sg\_Hsplit"..i, "vol\_exit"..li\_Gindex)  
-            li\_Gindex = li\_Gindex + 1  
-        end  
-    end  
+```lua
+li_Gindex = 0
+function SobGroup_ExitHyperSpaceDirection(Sobgroup, Angle)
+   
+   local iNumberHyper = SobGroup_SplitGroupReference("sg_Hsplit", Sobgroup, Sobgroup, SobGroup_Count(Sobgroup))
+   
+    if iNumberHyper >0 then
+        for i = 1, iNumberHyper do
+            local hyp_table = SobGroup_GetPosition("sg_Hsplit"..i)
+            hyp_table[1] = 10 * sin(Angle) + hyp_table[1]
+            hyp_table[3] = 10 * cos(Angle) + hyp_table[3]
+ 
+            Volume_AddSphere("vol_exit"..li_Gindex, hyp_table, 10)
+            SobGroup_ExitHyperSpace("sg_Hsplit"..i, "vol_exit"..li_Gindex)
+            li_Gindex = li_Gindex + 1
+        end
+    end
 end
-
-  
+```  
   
 Note needs [Apollyon470s](Apollyon470s) [SobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 

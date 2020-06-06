@@ -21,12 +21,14 @@ A shortcut for the [createSOBGroup](FunctioncreateSOBGroup) and [addToSOBGroup](
   
 **Definition**  
 
-function addSOBGroup(sSobName, ...)  
-    createSOBGroup(sSobName)  
-    for i, iCount in arg do  
-        addToSOBGroup(iCount, sSobName)  
-    end  
+```lua
+function addSOBGroup(sSobName, ...)
+    createSOBGroup(sSobName)
+    for i, iCount in arg do
+        addToSOBGroup(iCount, sSobName)
+    end
 end
+```
 
   
   

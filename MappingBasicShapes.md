@@ -10,49 +10,42 @@ In the functions below, replace the **\#**'s with the desired numerical values. 
   
 
 **Cylinders:**
+```lua
+ru = #; type = "Text";
+radiusInner = #; radiusOuter = #; height = #;
+posX = #; posZ = #; posY = #; rotY = #; rotZ = #;
 
-  
-
-` ru = #; type = "Text"; radiusInner = #; radiusOuter = #; height = #; posX = #; posZ = #; posY = #; rotY = #; rotZ = #;  `
-
-for i = 0, ru, 1 do  
-
-r = random(radiusInner, radiusOuter); v = random(0, 360); h = random(-1\*height, height);  
-addAsteroid(type, {posX + cos(rotZ)\*(sin(rotY)\*h+cos(rotY)\*r\*cos(v))-sin(rotZ)\*r\*sin(v), posZ + cos(rotY)\*h-sin(rotY)\*r\*cos(v), posY + sin(rotZ)\*(sin(rotY)\*h+cos(rotY)\*r\*cos(v))+cos(rotZ)\*r\*sin(v)}, 100, 0, 0, 0, 0);  
-
+for i = 0, ru, 1 do
+r = random(radiusInner, radiusOuter); v = random(0, 360); h = random(-1*height, height);
+addAsteroid(type, {posX + cos(rotZ)*(sin(rotY)*h+cos(rotY)*r*cos(v))-sin(rotZ)*r*sin(v), posZ + cos(rotY)*h-sin(rotY)*r*cos(v), posY + sin(rotZ)*(sin(rotY)*h+cos(rotY)*r*cos(v))+cos(rotZ)*r*sin(v)}, 100, 0, 0, 0, 0);
 end
-
+```
   
   
-
 **Spheres:**
+```lua
+ru = #; type = "Text";
+radiusInner = #; radiusOuter = #;
+posX = #; posZ = #; posY = #;
 
-  
-
-` ru = #; type = "Text"; radiusInner = #; radiusOuter = #; posX = #; posZ = #; posY = #;  `
-
-for i = 0, ru, 1 do  
-r = random(radiusInner, radiusOuter); ø = random(0, 180); ø = random(0, 360);  
-addAsteroid(type, {posX + sqrt(r^2-(r\*cos(ø))^2)\*cos(ø), posZ + r\*cos(ø), posY + sqrt(r^2-(r\*cos(ø))^2)\*sin(ø)}, 100, 0, 0, 0, 0);  
-
+for i = 0, ru, 1 do
+r = random(radiusInner, radiusOuter); ø = random(0, 180); Ø = random(0, 360);
+addAsteroid(type, {posX + sqrt(r^2-(r*cos(ø))^2)*cos(Ø), posZ + r*cos(ø), posY + sqrt(r^2-(r*cos(ø))^2)*sin(Ø)}, 100, 0, 0, 0, 0);
 end
-
+```
   
   
-
 **Boxes:**
+```lua
+ru = #; type = "Text";
+length = #; height = #; width = #;
+posX = #; posZ = #; posY = #; rotY = #; rotZ = #;
 
-  
-
-` ru = #; type = "Text"; length = #; height = #; width = #; posX = #; posZ = #; posY = #; rotY = #; rotZ = #;  `
-
-for i = 0, ru, 1 do  
-
-l = random(-1\*length, length); w = random(-1\*width, width); h = random(-1\*height, height);  
-addAsteroid(type, {posX + cos(rotZ)\*(sin(rotY)\*h+cos(rotY)\*l)-sin(rotZ)\*w, posY + cos(rotY)\*h-sin(rotY)\*l, posZ + sin(rotZ)\*(sin(rotY)\*h+cos(rotY)\*l)+cos(rotZ)\*w}, 100, 0, 0, 0, 0);  
-
+for i = 0, ru, 1 do
+l = random(-1*length, length); w = random(-1*width, width); h = random(-1*height, height);
+addAsteroid(type, {posX + cos(rotZ)*(sin(rotY)*h+cos(rotY)*l)-sin(rotZ)*w, posY + cos(rotY)*h-sin(rotY)*l, posZ + sin(rotZ)*(sin(rotY)*h+cos(rotY)*l)+cos(rotZ)*w}, 100, 0, 0, 0, 0);
 end
-
+```
   
   
 **Unified Function**  

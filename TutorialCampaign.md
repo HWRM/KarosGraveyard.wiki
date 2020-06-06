@@ -80,74 +80,52 @@ Why "Ascension.Campaign" and not "Postmortem.Campaign"? This is because we are o
 
 Open the "Ascension.Campaign" file and enter this code in:  
 
-` -- This is the name of our campaign.  It is displayed to the left of the mission select screen. displayName = "Postmortem"  `
+```lua
+-- This is the name of our campaign. It is displayed to the left of the mission select screen.
+displayName = "Postmortem"
 
-\-- This creates the structure for the missions  
+-- This creates the structure for the missions
 Mission = {}
 
-  
+-- The first mission's details
+Mission[1] =
+{
+-- This tells the game to play the animatic prior to the game starting
+-- postload = function ()
+-- playAnimatic("data:animatics/A00.lua",1,1);
+-- end,
 
-\-- The first mission's details  
-Mission\[1\] =  
-{  
-
-\-- This tells the game to play the animatic prior to the game starting  
-\-- postload = function ()  
-\-- playAnimatic("data:animatics/A00.lua",1,1);  
-\-- end,
-
-  
-
-\-- Informs the game where to get the mission information from  
+-- Informs the game where to get the mission information from
 directory = "M01",
 
-  
+-- The name of the level to load
+level = "M01.level",
 
-\-- The name of the level to load  
-level = "M01.level",  
-
-  
-
-\-- Tells the game what to do when the mission is complete  
-postlevel = function ( bWin )  
-
-if bWin == 1 then  
-
-postLevelComplete()  
-
-end  
-
+-- Tells the game what to do when the mission is complete
+postlevel = function ( bWin )
+if bWin == 1 then
+postLevelComplete()
+end
 end,
 
-  
-
-\-- This is the title of the mission in the mission selection screen  
+-- This is the title of the mission in the mission selection screen
 displayName = "Mission One",
 
-  
-
-\-- This is the description of the mission in the mission selection screen  
-description = "The first Postmortem mission",  
-
+-- This is the description of the mission in the mission selection screen
+description = "The first Postmortem mission",
 }
 
-  
-
-Mission\[2\] =  
-{  
-
-directory = "M02",  
-level = "M02.level",  
-postlevel = function ()  
-
-postLevelComplete()  
-
-end,  
-displayName = "Mission Two",  
-description = "The second Postmortem mission",  
-
+Mission[2] =
+{
+directory = "M02",
+level = "M02.level",
+postlevel = function ()
+postLevelComplete()
+end,
+displayName = "Mission Two",
+description = "The second Postmortem mission",
 }
-
+```
   
 
 Why are the **postlevel** fields of Mission 1 and Mission 2 different? Well, Mission 1 checks to see if a certain value was set when the mission ended. If it's true it moves on to the next mission. Mission 2 moves on to the next mission regardless. At least that's my understanding of it; please correct me if I'm wrong.
@@ -191,81 +169,57 @@ To create a level that actually looks good, you have to have Maya, as well as th
   
 
 So, copy the following into "m01.level":  
+```lua
+function DetermChunk()
+addSquadron("Hgn_Mothership", "Hgn_Mothership", {1614, 141, 5229}, 0, {0, 0, 0}, 0, 1)
+addSphere("Mothership_EnterVolume", {1641, 101, 5231}, 488.991)
 
-`function DetermChunk()`
-
-addSquadron("Hgn\_Mothership", "Hgn\_Mothership", {1614, 141, 5229}, 0, {0, 0, 0}, 0, 1)  
-addSphere("Mothership\_EnterVolume", {1641, 101, 5231}, 488.991)
-
-  
-
-setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000})  
-createSOBGroup("MotherShip")  
-addToSOBGroup("Hgn\_Mothership", "MotherShip")  
-
+setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000})
+createSOBGroup("MotherShip")
+addToSOBGroup("Hgn_Mothership", "MotherShip")
 end -- End of deterministic function
 
-  
-
-function NonDetermChunk()  
-
-fogSetActive(0)  
-setGlareIntensity(0)  
-setLevelShadowColour(0, 0, 0, 1)  
-loadBackground("m03")  
-setSensorsManagerCameraDistances(12000, 60000)  
-setDefaultMusic("Data:sound/music/STAGING/STAGING\_04")  
-
+function NonDetermChunk()
+fogSetActive(0)
+setGlareIntensity(0)
+setLevelShadowColour(0, 0, 0, 1)
+loadBackground("m03")
+setSensorsManagerCameraDistances(12000, 60000)
+setDefaultMusic("Data:sound/music/STAGING/STAGING_04")
 end -- End of nondeterm function
 
-  
-  
 
-\-- HeaderInfo: max number of players allowed on this level  
+-- HeaderInfo: max number of players allowed on this level
 maxPlayers = 1;
 
-  
-
-\-- PlayerInfo: info on each possible player in this level  
-player = {};  
-player\[0\] =  
-{  
-
-id = 0,  
-name = , resources = 20000, raceID = 1, startPos = 1, }\#\# In "m02.level" copy this: \#\#function [DetermChunk](DetermChunk)() -- Player Startpoint. addPoint("[PlayerStartPoint](PlayerStartPoint)", {0, 0, 12300}, {0, 180, 0}) setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000}) end -- End of deterministic function function [NonDetermChunk](NonDetermChunk)() fogSetActive(0) setGlareIntensity(0) setLevelShadowColour(0, 0, 0, 1) loadBackground("m03") setSensorsManagerCameraDistances(12000, 60000) setDefaultMusic("Data:sound""/music/STAGING/STAGING\_04")  
-
+-- PlayerInfo: info on each possible player in this level
+player = {};
+player[0] =
+{
+id = 0,
+name = , resources = 20000, raceID = 1, startPos = 1, }## In "m02.level" copy this: ##function DetermChunk() -- Player Startpoint. addPoint("PlayerStartPoint", {0, 0, 12300}, {0, 180, 0}) setWorldBoundsInner({0, 0, 0}, {30000, 30000, 30000}) end -- End of deterministic function function NonDetermChunk() fogSetActive(0) setGlareIntensity(0) setLevelShadowColour(0, 0, 0, 1) loadBackground("m03") setSensorsManagerCameraDistances(12000, 60000) setDefaultMusic("Data:sound""/music/STAGING/STAGING_04")
 end -- End of nondeterm function
 
-  
-  
 
-\-- HeaderInfo: max number of players allowed on this level  
+-- HeaderInfo: max number of players allowed on this level
 maxPlayers = 1;
 
-  
-
-\-- PlayerInfo: info on each possible player in this level  
-player = {};  
-player\[0\] =  
-{  
-
-id = 0,  
-name = , resources = 20000, raceID = 1, startPos = 1, }\#\# In "m02.level" we just add a start point. \*\*\_\_Step Five: "TeamColour.lua"\_\_\*\* This sets up the colours that you want each side to have in your mission. While you don't need to have one, it is probably a good idea. This is the code you need: \#\#teamcolours = { \[0\] = -- The player number { { -- Team Colour (White) 255.0, 255.0, 255.0, }, { -- Stripe Colour (Black) 0.0, 0.0, 0.0, }, -- Badge to display "DATA:badges""/kiith naabal.tga",  
-
-{ -- Engine trail colour (I think. I haven't played with it)  
-
-255.0,  
-255.0,  
-255.0,  
-
-},  
-"data:/effect/trails/hgn\_trail\_clr.tga",  
-
-},  
-
+-- PlayerInfo: info on each possible player in this level
+player = {};
+player[0] =
+{
+id = 0,
+name = , resources = 20000, raceID = 1, startPos = 1, }## In "m02.level" we just add a start point. **__Step Five: "TeamColour.lua"__** This sets up the colours that you want each side to have in your mission. While you don't need to have one, it is probably a good idea. This is the code you need: ##teamcolours = { [0] = -- The player number { { -- Team Colour (White) 255.0, 255.0, 255.0, }, { -- Stripe Colour (Black) 0.0, 0.0, 0.0, }, -- Badge to display "DATA:badges""/kiith naabal.tga",
+{ -- Engine trail colour (I think. I haven't played with it)
+255.0,
+255.0,
+255.0,
+},
+"data:/effect/trails/hgn_trail_clr.tga",
+},
 }
 
-  
+```
 
 The colours are set up as a Red, Green, Blue format. Each colour goes from 0 to 255. You need to have the '.0' after each number, or else it won't work. In Relic's "SCAR.pdf", it looks like decimals can also be used, instead, although I haven't tried it yet. I've also been having a problem with one team colour in my SP campaign... as soon as I work out what it is I'll update this if it needs it.
 
@@ -280,13 +234,13 @@ Open up "m01.lua". For this mission we are going to set it up so that if the pla
 
 **Setup:**
 
-  
+```lua
+-- Imports the library files
+dofilepath("Data:scripts\\SCAR\\SCAR_Util.lua")
 
-` -- Imports the library files dofilepath("Data:scripts\\SCAR\\SCAR_Util.lua")  `
-
-\-- Sets the objectives  
-obj\_prim\_newobj\_id = 0
-
+-- Sets the objectives
+obj_prim_newobj_id = 0
+```
   
 
 We are setting a global constant called **ob\_prim\_newobj\_id**, so that we can refer to it at any point (just makes code tidier and easier to read).
@@ -298,16 +252,14 @@ We are setting a global constant called **ob\_prim\_newobj\_id**, so that we can
 
   
 
-`function OnInit()`
+```lua
+function OnInit()
+-- Adds the Rule_Init
+Rule_Add("Rule_Init")
 
-\-- Adds the Rule\_Init  
-Rule\_Add("Rule\_Init")
-
-  
-
-\-- OnInit isn't a rule so there is no need to remove it  
-
+-- OnInit isn't a rule so there is no need to remove it
 end
+```
 
   
 
@@ -320,57 +272,43 @@ The **[OnInit](OnInit)** function is a required function. This is where the game
 
   
 
-`function Rule_Init()`
+```lua
+function Rule_Init()
+-- Does one of those fancy Intel-tell-the-player-whats-going-on
+Event_Start( "IntelEvent_Intro" )
 
-\-- Does one of those fancy Intel-tell-the-player-whats-going-on  
-Event\_Start( "IntelEvent\_Intro" )
+-- Makes it easy on the player and gives them fighter production
+SobGroup_CreateSubSystem("MotherShip", "FighterProduction")
 
-  
+-- Tells the Mothership to exit hyperspace
+SobGroup_ExitHyperSpace ("MotherShip", "Mothership_EnterVolume")
 
-\-- Makes it easy on the player and gives them fighter production  
-SobGroup\_CreateSubSystem("MotherShip", "FighterProduction")
+-- Sets up the Win and Lose conditions
+Rule_Add( "Rule_Player_Wins" )
+Rule_Add( "Rule_Player_loses" )
 
-  
-
-\-- Tells the Mothership to exit hyperspace  
-SobGroup\_ExitHyperSpace ("MotherShip", "Mothership\_EnterVolume")
-
-  
-
-\-- Sets up the Win and Lose conditions  
-Rule\_Add( "Rule\_Player\_Wins" )  
-Rule\_Add( "Rule\_Player\_loses" )
-
-  
-
-\-- We only want this rule to play the once. So, remove it now.  
-Rule\_Remove( "Rule\_Init" )  
-
+-- We only want this rule to play the once. So, remove it now.
+Rule_Remove( "Rule_Init" )
 end
-
+```
   
   
 
 **Player Win Conditions:**
 
-  
 
-`function Rule_Player_Wins()`
+```lua
+function Rule_Player_Wins()
+-- Checks to see if the player has a squadron of Scouts
+if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 0 then
+-- Updates the objective
+Objective_SetState( obj_prim_newobj_id, OS_Complete )
 
-\-- Checks to see if the player has a squadron of Scouts  
-if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 0 then  
-
-\-- Updates the objective  
-Objective\_SetState( obj\_prim\_newobj\_id, OS\_Complete )
-
-  
-
-\-- Removes the rule  
-setMissionComplete( 1 )  
-
-end  
-
+-- Removes the rule
+setMissionComplete( 1 )
 end
+end
+```
 
   
 
@@ -383,22 +321,17 @@ end
 
   
 
-`function Rule_Player_Loses()`
+```lua
+function Rule_Player_Loses()
+if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_interceptor" )) > 0 then
+-- Updates the objective
+Objective_SetState( obj_prim_newobj_id, OS_Fail )
 
-if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_interceptor" )) \> 0 then  
-
-\-- Updates the objective  
-Objective\_SetState( obj\_prim\_newobj\_id, OS\_Fail )
-
-  
-
-\-- Removes the rule  
-setMissionComplete( 0 )  
-
-end  
-
+-- Removes the rule
+setMissionComplete( 0 )
 end
-
+end
+```
   
 
 The mission will end as soon as a scout or interceptor is built and is under the control of the player.
@@ -413,25 +346,21 @@ The next thing to do is to set up the events. Events are generally used for cut 
 **Introduction Intel Event:**
 
   
+```lua
+-- The most important line
+Events = {}
 
-` -- The most important line Events = {}  `
-
-Events.IntelEvent\_Intro =  
-{  
-
-{  
-
-{ "Sound\_EnableAllSpeech( 1 )", }, { "Sound\_EnterIntelEvent()", },  
-{ "Universe\_EnableSkip(1)", }, HW2\_LocationCardEvent( "Postmortem Tutorial", 5 ), }, { HW2\_Letterbox( 1 ), HW2\_Wait( 2 ), }, { HW2\_SubTitleEvent( Actor\_FleetCommand, "Welcome to my test mission", 5 ), }, { HW2\_Wait( 1 ), }, { { "obj\_prim\_newobj\_id = Objective\_Add( 'Scout building', OT\_Primary )", },  
-{ "Objective\_AddDescription( obj\_prim\_newobj\_id, 'Description')", }, HW2\_SubTitleEvent( Actor\_FleetIntel, "Build a scout squadron to win the mission", 4 ), }, { HW2\_Wait( 1 ), }, { HW2\_Letterbox( 0 ), HW2\_Wait( 2 ), { "Universe\_EnableSkip(0)", },  
-{ "Sound\_ExitIntelEvent()", }, }, }\#\# Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. \*\*\_\_Step Six: "m02.lua"\_\_\*\* Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: \#\#-- Makes it easy on the player and gives them fighter production SobGroup\_CreateSubSystem("[MotherShip](MotherShip)", "[FighterProduction](FighterProduction)") -- Tells the Mothership to exit hyperspace SobGroup\_ExitHyperSpace ("[MotherShip](MotherShip)", "Mothership\_EnterVolume")\#\# to: \#\#sobGroup\_LoadPersistantData("Hgn\_Mothership") Players\_Flagship = "[PlayerStartPoint](PlayerStartPoint)" SobGroup\_Create(Players\_Flagship) SobGroup\_FillShipsByType(Players\_Flagship, "Player\_Ships0", "Hgn\_Mothership")\#\# This loads the fleet from the last mission into the current mission. The ship name can be \#\#hgn\_mothership\#\#, \#\#hgn\_battlecruiser\#\# or \#\#hgn\_carrier\#\# (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 0 then\#\# to: \#\#if (Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn\_scout" ) ) \> 1 then\#\# At this point you should be able to run the SP campaign with the \*\*-overrideBigFile\*\* switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\\Bin\\Release\\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' \*\*\_\_Step Seven: Localizing Missions\_\_\*\* Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m01\\\\m01.dat", }, }\#\# In "M02\\datfiles.lua", add: \#\#Dictionaries = { { name = "locale:campaign\\\\ascension\\\\m02\\\\m02.dat", }, }\#\# Now that this is done, we need to go to the "locale\\English\\campaign\\ascension\\m01\\" directory and create the "m01.dat" file. Add these lines to the file: \#\#filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat  
-
+Events.IntelEvent_Intro =
+{
+{
+{ "Sound_EnableAllSpeech( 1 )", }, { "Sound_EnterIntelEvent()", },
+{ "Universe_EnableSkip(1)", }, HW2_LocationCardEvent( "Postmortem Tutorial", 5 ), }, { HW2_Letterbox( 1 ), HW2_Wait( 2 ), }, { HW2_SubTitleEvent( Actor_FleetCommand, "Welcome to my test mission", 5 ), }, { HW2_Wait( 1 ), }, { { "obj_prim_newobj_id = Objective_Add( 'Scout building', OT_Primary )", },
+{ "Objective_AddDescription( obj_prim_newobj_id, 'Description')", }, HW2_SubTitleEvent( Actor_FleetIntel, "Build a scout squadron to win the mission", 4 ), }, { HW2_Wait( 1 ), }, { HW2_Letterbox( 0 ), HW2_Wait( 2 ), { "Universe_EnableSkip(0)", },
+{ "Sound_ExitIntelEvent()", }, }, }## Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. **__Step Six: "m02.lua"__** Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: ##-- Makes it easy on the player and gives them fighter production SobGroup_CreateSubSystem("MotherShip", "FighterProduction") -- Tells the Mothership to exit hyperspace SobGroup_ExitHyperSpace ("MotherShip", "Mothership_EnterVolume")## to: ##sobGroup_LoadPersistantData("Hgn_Mothership") Players_Flagship = "PlayerStartPoint" SobGroup_Create(Players_Flagship) SobGroup_FillShipsByType(Players_Flagship, "Player_Ships0", "Hgn_Mothership")## This loads the fleet from the last mission into the current mission. The ship name can be ##hgn_mothership##, ##hgn_battlecruiser## or ##hgn_carrier## (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 0 then## to: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 1 then## At this point you should be able to run the SP campaign with the **-overrideBigFile** switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\Bin\Release\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' **__Step Seven: Localizing Missions__** Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\\ascension\\m01\\m01.dat", }, }## In "M02\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\\ascension\\m02\\m02.dat", }, }## Now that this is done, we need to go to the "locale\English\campaign\ascension\m01\" directory and create the "m01.dat" file. Add these lines to the file: ##filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat
 8000 Welcome to my localised test mission.
 
-  
-
 rangeend
-
+```
   
 
 The range 8000 to 8999 is reserved for Community mods - so there is no danger of screwing anything else up.

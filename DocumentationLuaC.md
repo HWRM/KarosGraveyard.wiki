@@ -7,44 +7,41 @@ There are several versions of [LuaC](LuaC): one (Thought's modified version) is 
 The third version is part of the Win32 binary distribution of Lua 4.0.1, and is probably the most official.  
   
 **Command-line options for the Thought's modified version:**  
-`  `
-
-usage: luac \[options\] \[filenames\]. Available options are:  
-\- process stdin  
-\-u undump  
-\-l list  
-\-o file output file (default is "luac.out")  
-\-p parse only  
-\-s strip debug information  
-\-t test code integrity  
-\-v show version information
-
+```lua
+usage: luac [options] [filenames]. Available options are:
+- process stdin
+-u undump
+-l list
+-o file output file (default is "luac.out")
+-p parse only
+-s strip debug information
+-t test code integrity
+-v show version information
+```
   
 **Command-line options for the second version:**  
-`  `
-
-usage: luac \[options\] \[filenames\]. Available options are:  
-\- process stdin  
-\-l list  
-\-o file output file (default is "luac.out")  
-\-p parse only  
-\-s strip debug information  
-\-t test code integrity  
-\-v show version information
-
+```lua
+usage: luac [options] [filenames]. Available options are:
+- process stdin
+-l list
+-o file output file (default is "luac.out")
+-p parse only
+-s strip debug information
+-t test code integrity
+-v show version information
+```
   
 **Command-line options for LuaC4:**  
-`  `
-
-usage: luac \[options\] \[filenames\]. Available options are:  
-\- process stdin  
-\-l list  
-\-o file output file (default is "luac.out")  
-\-p parse only  
-\-s strip debug information  
-\-t test code integrity  
-\-v show version information
-
+```lua
+usage: luac [options] [filenames]. Available options are:
+- process stdin
+-l list
+-o file output file (default is "luac.out")
+-p parse only
+-s strip debug information
+-t test code integrity
+-v show version information
+```
   
 **To Compile Files...**  
 

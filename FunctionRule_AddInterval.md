@@ -9,18 +9,13 @@ Note: the docs say once every 10 \* \<iFrameInterval\> game frames (variable bet
 
   
 **Example**  
-`  `
-
-function updateTimer()  
-
-...code...  
-
+```lua
+function updateTimer()
+...code...
 end
 
-  
-
-Rule\_AddInterval("updateTimer", 1)
-
+Rule_AddInterval("updateTimer", 1)
+```
   
   
 **Related Pages:**  

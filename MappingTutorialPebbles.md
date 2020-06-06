@@ -22,7 +22,12 @@ Pebbles:\*\*\_\_ the little brown specks which show up in sensors manager but do
 
 [PebbleType](PebbleType) **can be any of the following:**
 
-`Pebble_0 Pebble_1 Pebble_2 Pebble_3`  
+```lua
+Pebble_0
+Pebble_1
+Pebble_2
+Pebble_3
+```  
 Note: using Pebble\_3 crashes the game.
 
   
@@ -41,7 +46,12 @@ Clouds:\*\*\_\_ these do no type of damage whatsoever
 
 **[CloudType](CloudType)** can be any of the following:
 
-`Cloud_0 Cloud_NoRes Cloud_NoRes2 Cloud_NoRes3`  
+```lua
+Cloud_0
+Cloud_NoRes
+Cloud_NoRes2
+Cloud_NoRes3
+```  
 
 **R**, **G**, **B** is the RGB code (0 to 255).  
 Note: *"Colors are compounded when items overlap in the same locations. This intensifies the color effect. If you put two nebula's in the same location with different colors, the resulting color is a combination of the two with double the strength."* -iron\_man123  

@@ -22,10 +22,10 @@ Tip: don't name it "Test.level". HW2 does not like this for some reason.
   
 
 This is stuff that will show up in multiplayer menus in-game. Add in this text:
-
-  
-
-**`levelDesc = "xxx"; maxPlayers = y;`**
+```lua
+levelDesc = "xxx";
+maxPlayers = y;
+```
 
   
 
@@ -40,31 +40,26 @@ Tip: while still testing the level, you should set the name to "A" so that it wi
 
 Add in this text:
 
-  
+```lua
+player = {}
 
-**` player = {}  `**
-
-player\[0\] =  
-{  
-
-id = 0,  
-name = "Vaygr",  
-resources = 1500,  
-raceID = 2,  
-startPos = 1,  
-
-}  
-player\[1\] =  
-{  
-
-id = 1,  
-name = "Hiigaran",  
-resources = 1500,  
-raceID = 1,  
-startPos = 1,  
-
+player[0] =
+{
+id = 0,
+name = "Vaygr",
+resources = 1500,
+raceID = 2,
+startPos = 1,
 }
-
+player[1] =
+{
+id = 1,
+name = "Hiigaran",
+resources = 1500,
+raceID = 1,
+startPos = 1,
+}
+```
   
 
 If you want to have more than two players, just add extra players, and remember: **id** should always start at zero and increase by one for each additional player. **startPos** should always equal 1. **raceID** should oscillate between 1 and 2 (or more, if there are any additional races) like you see above. The other values should be mostly left alone, as they are handled by in-game selections.  

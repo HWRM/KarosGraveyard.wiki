@@ -35,18 +35,19 @@ For example:
 
   
 
-`local thisOne = {`
-
-Pebble\_0 = 3,  
-Pebble\_1 = 3,  
-Pebble\_2 = 2,  
-Asteroid\_1 = 3,  
-Asteroid\_2 = 2,  
-Asteroid\_3 = 1,  
-Asteroid\_4 = 0,  
-Asteroid\_5 = 0,  
-
+```lua
+local thisOne =
+{
+Pebble_0 = 3,
+Pebble_1 = 3,
+Pebble_2 = 2,
+Asteroid_1 = 3,
+Asteroid_2 = 2,
+Asteroid_3 = 1,
+Asteroid_4 = 0,
+Asteroid_5 = 0,
 }
+```
 
   
 
@@ -54,18 +55,19 @@ And:
 
   
 
-`local thatOne = {`
-
-Pebble\_0 = 0,  
-Pebble\_1 = 1,  
-Pebble\_2 = 3,  
-Asteroid\_1 = 1,  
-Asteroid\_2 = 0,  
-Asteroid\_3 = 2,  
-Asteroid\_4 = 1,  
-Asteroid\_5 = 3,  
-
+```lua
+local thatOne =
+{
+Pebble_0 = 0,
+Pebble_1 = 1,
+Pebble_2 = 3,
+Asteroid_1 = 1,
+Asteroid_2 = 0,
+Asteroid_3 = 2,
+Asteroid_4 = 1,
+Asteroid_5 = 3,
 }
+```
 
   
 

@@ -9,11 +9,11 @@ Returns true if the player is the local player.
   
 **Example**  
 
-`if (Player_IsLocal(iPlayer) == 1) then`  
-
-`Subtitle_Message("Display this text.", 30)`  
-
-`end`
+```lua
+if (Player_IsLocal(iPlayer) == 1) then
+Subtitle_Message("Display this text.", 30)
+end
+```
 
   
 **Arguments**  
@@ -23,16 +23,18 @@ Returns true if the player is the local player.
   
 **Definition**  
 
-\-------------------------------------------------------------------------------  
-\-- Returns true if the player is the local player.  
-\--  
-function Player\_IsLocal(iPlayer)  
-    if (iPlayer == FE\_GetCurrentPlayerIndex()) then  
-        return 1  
-    else  
-        return 0  
-    end  
+```lua
+-------------------------------------------------------------------------------
+-- Returns true if the player is the local player.
+--
+function Player_IsLocal(iPlayer)
+    if (iPlayer == FE_GetCurrentPlayerIndex()) then
+        return 1
+    else
+        return 0
+    end
 end
+```
 
   
 **Related Pages**  

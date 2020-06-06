@@ -5,16 +5,17 @@ In May 2020 all 1,088 pages of the original Karos Graveyard were fully reconstru
 
 1. Downloaded the Karos Graveyard [Offline CHM](https://www.moddb.com/games/homeworld-2/downloads/karosgraveyardchm), with content from September 2007.
 2. Opened the KarosGraveyard.CHM file with 7zip, and extracted all 1,088 HTML files.
-3. Used [Pandoc](https://pandoc.org/index.html) v2.9.2.1, to convert the HTML pages to GitHub's Markdown format.
-4. Ran the following command in PowerShell to test convert one page:
+3. 18 HTML files had odd encoding and had to be resaved in UTF-8. Some punchuation characters turned into question marks, and were later manually fixed.
+4. Used [Pandoc](https://pandoc.org/index.html) v2.9.2.1, to convert the HTML pages to GitHub's Markdown format.
+5. Ran the following command in PowerShell to test convert one page:
 ```powershell
 pandoc FileName.html -f html-native_divs-native_spans -t gfm --wrap=none -s -o FileName.md
 ```
-5. Ran the following command in PowerShell to convert all pages:
+6. Ran the following command in PowerShell to convert all pages:
 ```powershell
 gci -r -i *.html |foreach{$md=$_.directoryname+"\"+$_.basename+".md";pandoc -f html-native_divs-native_spans -t gfm --wrap=none -s $_.name -o $md}
 ```
-6. Opened the directory containing all Markdown pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of find and replace operations on all pages as documented below.
+7. Opened the directory containing all Markdown pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of find and replace operations on all pages as documented below.
 ```
 _Format_
 Action To Take:
@@ -70,9 +71,17 @@ Make old links usable:
 	(http://
 	(http://web.archive.org/*/
 ```
-7. Ran additional find and replace operations as needed.
-8. As of this writing, this conversion appears to have worked very effectively. The most notable loss seems to be the loss of HTML indent formatting. It did not appear possible to properly convert the old inconsistent HTML indents into Markdown bullet trees. Attempts produced significant inconsistencies and issues. Hence some pages may need to be manually formatted with Markdown bullet trees as needed.
-
+8. Ran additional find and replace operations as needed.
+9. Some multiple-line code formatting did not get converted well. Opened the directory containing all original HTML pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of RegEx find operations on all pages as documented below. Then manually corrected the code in the corresponding markdown files.
+```
+^[^t]*?</tt>
+manual fix
+^[^>]*?</tt>
+manual fix
+"code"
+manual fix
+```
+10. As of this writing, this conversion appears to have worked very effectively. The most notable loss seems to be the loss of HTML indent formatting. It did not appear possible to properly convert the old inconsistent HTML indents into Markdown bullet trees. Attempts produced significant inconsistencies and issues. Hence some pages may need to be manually formatted with Markdown bullet trees as needed.
 
 
 # Comments

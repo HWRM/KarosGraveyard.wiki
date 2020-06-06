@@ -9,25 +9,25 @@ The variables defined in the research.lua file specify the different items that 
   
 **Example**  
 
-`{`
-
-Name = "TorpedoFrigateMAXSPEEDUpgrade1",  
-RequiredResearch = "",  
-RequiredSubSystems = "Research | AdvancedResearch & FrigateProduction",  
-Cost = 500,  
-Time = 50,  
-DisplayedName = "$7575",  
-DisplayPriority = 303,  
-Description = "$7576",  
-UpgradeType = Modifier,  
-TargetType = Ship,  
-TargetName = "Hgn\_TorpedoFrigate",  
-UpgradeName = "MAXSPEED",  
-UpgradeValue = 1.2,  
-Icon = Icon\_Speed,  
-ShortDisplayedName = "$7244",  
-
+```lua
+{
+Name = "TorpedoFrigateMAXSPEEDUpgrade1",
+RequiredResearch = "",
+RequiredSubSystems = "Research | AdvancedResearch & FrigateProduction",
+Cost = 500,
+Time = 50,
+DisplayedName = "$7575",
+DisplayPriority = 303,
+Description = "$7576",
+UpgradeType = Modifier,
+TargetType = Ship,
+TargetName = "Hgn_TorpedoFrigate",
+UpgradeName = "MAXSPEED",
+UpgradeValue = 1.2,
+Icon = Icon_Speed,
+ShortDisplayedName = "$7244",
 },
+```
 
   
 **Variables**  
