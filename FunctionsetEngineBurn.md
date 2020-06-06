@@ -28,7 +28,7 @@ Note that Speedlow and Speedhigh control the opacity of the primary flare as wel
 
   
 
-Somebody update and show what [FlareMin](FlareMin) is\!
+Somebody update and show what [FlareMin](FlareMin) is!
 
   
 **Example**  

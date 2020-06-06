@@ -58,7 +58,7 @@ Finally, click on the **Ok** button.
 - \-freeMouse In windowed mode free the mouse from being constrained by the window boundaries.
 - \-noInt3 turns off debug code which exits the game with an error.-What? Use proper grammar please.
 - \-lowTex Unknown.
-- \-datapath \<path\> Sets the data path, where data will be loaded from. (Internally, by default, it is ..\\..\\Data\\)
+- \-datapath \<path\> Sets the data path, where data will be loaded from. (Internally, by default, it is ..\..\Data\ )
 - \-filelog Unknown.
 - \-logfiles \<path?\> Unknown.
 - \--produceHODMemoryInfo Unknown.
@@ -153,7 +153,7 @@ Finally, click on the **Ok** button.
 - \-d24 24-bit Colours
 - \-d36 36-bit Colours
 - \-fullscreen Starts the game in a full screen - is on by default
-- \-window -w \#1 -h \#2 Starts the game in a window, resolution \#1x\#2
+- \-window -w #1 -h #2 Starts the game in a window, resolution #1x#2
 - \-truecolour Uses 24-bit colour with sharper rendering
 - \-d3d Uses direct 3D
 - \-gl Forces [OpenGL](OpenGL)

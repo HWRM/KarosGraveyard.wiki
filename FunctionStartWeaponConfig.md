@@ -32,7 +32,7 @@ This function is called within a ".wepn" file, and defines the characteristics o
 16. **\<fBurstFireTime\>:** Duration of a burst, in seconds. Divide this value by **\<iFireTime\>** to determine how many shots are fired per burst.
 17. **\<fBurstWaitTime\>:** Delay between bursts, in seconds.
 18. **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. ([Band Box/Drag Attack](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=247193&highlight=ShootAtSecondaries#post247193))
-19. **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW\!**).
+19. **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW!**).
 20. **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
 21. **\<fMaxDeclinationSpeed\>:** Vertical tracking speed of the weapon.
 22. **\<fSpeedMultiplierWhenPointingAtTarget\>:** When the weapon is over the target ship, its speed is modified by this. Use a value smaller than 1 to make beams sweep slowly over the target.
@@ -91,7 +91,7 @@ I tested my theory and it proved correct as far as I could see...
 
 To whoever lsanca1-ar41-4-61-147-003.lsanca1.dsl-verizon.net is:  
   
-Please do not edit these pages if you are just going to screw up the values. You replaced part of the example with a bunch of garbage. That doesn't help the modding community. If you accidentally start editing page, \*DO NOT\* store the changes\!\!\!\! Just hit CANCEL\!\!\!\!\! Or, just hit the "Back" button on your browser. Thank you.
+Please do not edit these pages if you are just going to screw up the values. You replaced part of the example with a bunch of garbage. That doesn't help the modding community. If you accidentally start editing page, \*DO NOT\* store the changes!!!! Just hit CANCEL!!!!! Or, just hit the "Back" button on your browser. Thank you.
 
 \-- [RangerHW](RangerHW) (2003-11-30 17:04:08)
 

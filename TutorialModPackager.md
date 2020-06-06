@@ -45,7 +45,7 @@ This tutorial explains how to use Relic's Mod Packager.
 
   
 
-At this point, we're pretty well done. We just need to package the file\! I'm sure you can see how easy it is to package up a mod that only changes a few ships. Before you go on to the next step, save your work\!  
+At this point, we're pretty well done. We just need to package the file! I'm sure you can see how easy it is to package up a mod that only changes a few ships. Before you go on to the next step, save your work!  
 
 - Click **File** \> **Save**.
 - Type in a file name and select the location where you would like to save it. Click **Save**.
@@ -56,7 +56,7 @@ At this point, we're pretty well done. We just need to package the file\! I'm su
 
 - In the main window, click on **Archive** \> **Build Archive**.
 - Type in a file name and select the destination you would like the file saved to.
-- Click **Save** and let it rip\!
+- Click **Save** and let it rip!
 
   
 **Loading the Mod**  
@@ -73,7 +73,7 @@ If it is not a game type mod, copy the ".big" file into your "Homeworld2\\data" 
   
 **Conclusion**  
 
-Hopefully you'll find this tutorial useful. If you have any questions or concerns (or have found anything that we've missed), please post them in the discussion thread\!
+Hopefully you'll find this tutorial useful. If you have any questions or concerns (or have found anything that we've missed), please post them in the discussion thread!
 
   
   

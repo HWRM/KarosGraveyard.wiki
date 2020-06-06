@@ -2,7 +2,7 @@
 
 **Balcora Gate:**  
 
-Automatic translation utility, now with GUI\!
+Automatic translation utility, now with GUI!
 
   
 

@@ -40,7 +40,7 @@ Nevermind, it *can't* do both.
 
 \-- [MiKail](MiKail) (2005-10-08 10:03:24)
 
-I've tested it again: 1) I couldn't get a boolean 2) it fills a sobgroup with colliding ships but fails to empty it each time it is executed (\!) 3) in conclusion, this function is not scripter-friendly ;D. Unless you tested it with different results, I'll update the page with this info.
+I've tested it again: 1) I couldn't get a boolean 2) it fills a sobgroup with colliding ships but fails to empty it each time it is executed (!) 3) in conclusion, this function is not scripter-friendly ;D. Unless you tested it with different results, I'll update the page with this info.
 
 \-- [SunTzu](SunTzu) (2005-12-26 14:56:05)
 

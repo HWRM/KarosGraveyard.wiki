@@ -4,7 +4,7 @@
 
 04/21/06: Moved to new domain, upgraded to Wikka, and cleaned up lots of spam. You now need to have a user account to edit or comment on pages. Please report any problems on my [user page](ThoughtProcess). Thanks, --[Thought](ThoughtProcess)
 
-01/19/06: New, smaller front page\! :) -Mikail
+01/19/06: New, smaller front page! :) -Mikail
 
 01/19/06: The [Variable Reference](VariableReference) has been greatly expanded; and, there are 3 new [Scope](ScopeReference) pages. -Mikail
 
@@ -26,7 +26,7 @@
 
 12/22/04: **Moved to new server.**
 
-12/05/04: I have removed the Referrer functionality as it is being overly abused by spamsites. (25MB of referrers? Fucking idiots\!) -[Thought](ThoughtProcess)
+12/05/04: I have removed the Referrer functionality as it is being overly abused by spamsites. (25MB of referrers? Fucking idiots!) -[Thought](ThoughtProcess)
 
 11/04/04: Banned the idiot who nuked the front page. -[Thought](ThoughtProcess)
 
@@ -43,7 +43,7 @@ It has no comments.
 
 02/18/04: Upgraded the Wiki to a newer version. See Changes for more information. - Thought
 
-02/10/04: I have made this page publically editable, feel free to update\! - Thought
+02/10/04: I have made this page publically editable, feel free to update! - Thought
 
 # Comments
 

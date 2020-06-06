@@ -173,7 +173,7 @@ layout is Sphere, Cylinder, Nebula (Nebula is a sphere, see section below) Note:
 
 distribution refers to distribution file
 
-numResources is \# of resources
+numResources is # of resources
 
 radius is radius of cylinder or sphere
 

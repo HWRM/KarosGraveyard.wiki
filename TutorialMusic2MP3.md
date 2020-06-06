@@ -13,7 +13,7 @@ This is how I got the music out
 6.  I used [CDEX](http://web.archive.org/*/download.com.com/3000-2140-10226370.html?tag=lst-0-1) to convert the wav's to MP3's.
 
   
-Thats all folks\!\!\! There is probably an easier way, but since I had most of this stuff already, this worked out great for me.  
+Thats all folks!!! There is probably an easier way, but since I had most of this stuff already, this worked out great for me.  
   
 Note: instead of doubleclicking every file, build a playlist within Winamp (use the playlist "Add" feature to add a bunch of files, and hold down "ctrl" to multiselect files). Then select them all in Winamp and it'll write them all over to .mp3's while you're off doing something else. -Retro  
   
@@ -59,7 +59,7 @@ i cant seem to extract even tho i have the software, or does extracting simply m
 
 \-- 163.167.138.223 (2004-05-19 13:21:59)
 
-Finally worked except I got an error at Winamp: "Compressed AIFC files other than 4-bit IMA ADPCM are not supported."\!\! What can I do?  
+Finally worked except I got an error at Winamp: "Compressed AIFC files other than 4-bit IMA ADPCM are not supported."!! What can I do?  
   
 \-Please mail me to liquidpeanut@hotmail.com
 
@@ -109,7 +109,7 @@ o yah, here's my email: vortexelitevispf@yahoo.com
 
 \-- adsl-68-126-126-71.dsl.irvnca.pacbell.net (2004-07-25 19:43:18)
 
-Yo ppl, i did it it works now. Basically i installed winamp 5.0 and reinstalled the aif plugin into the plugins folder, went back to the HW extractor and saved the files to my hdd. After that i simply renamed the extensions to "aif" went back to the winamp and went to the preferences section. selected nullsoft disk writer plugin v.2.0c. I then went back to the file and played it in winamp, it produced it and its now playable, even with Windows Media player\!\! You guys should try this out. Thanks to the guy that suggested the winamp 5.0. Peace out
+Yo ppl, i did it it works now. Basically i installed winamp 5.0 and reinstalled the aif plugin into the plugins folder, went back to the HW extractor and saved the files to my hdd. After that i simply renamed the extensions to "aif" went back to the winamp and went to the preferences section. selected nullsoft disk writer plugin v.2.0c. I then went back to the file and played it in winamp, it produced it and its now playable, even with Windows Media player!! You guys should try this out. Thanks to the guy that suggested the winamp 5.0. Peace out
 
 \-- pD9550C54.dip.t-dialin.net (2004-08-22 06:43:10)
 

@@ -14,12 +14,12 @@ Another note about sound effects:
 - The length of the sound seems important. The AIFR encoder won't make a correct output file if the input wav is less than 1 second in playtime length.
 - Also, the Star Trek MOD guys found out that some sounds (especially the ION cannon) need to be several seconds in length, or pausing while one of these sounds is playing will crash the game.
 
-These are corner cases that we wouldn't have to deal with if the source for HW goes open source (hopefully\!)  
+These are corner cases that we wouldn't have to deal with if the source for HW goes open source (hopefully!)  
 The underwater sound can either be an incorrect header or just too low of a bitrate. Delphy's AIFR editor allows direct manipulation of the codecbitrate if you want to try to.  
   
 **Discussion:**  
 
-[Mamboman\!](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
+[Mamboman!](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
 
 # Comments
 

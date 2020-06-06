@@ -21,7 +21,7 @@
 - **Scripting**
       - [List of LUA-supporting text editors](http://web.archive.org/*/lua-users.org/wiki/LuaEditorSupport)
       - [SciTE](http://web.archive.org/*/www.scintilla.org/SciTE) A text editor with support for Lua syntax highlighting, as well as running scripts via a console.
-      - [Vm Merge](http://web.archive.org/*/lua-users.org/wiki/VmMerge) A very helpful utility\!
+      - [Vm Merge](http://web.archive.org/*/lua-users.org/wiki/VmMerge) A very helpful utility!
       - [thoughtdump.lua](http://web.archive.org/*/archives.hw2.info/data/leveldata/multiplayer/thoughtdump.lua) by Thought. A gametype for creating script dumps.
       - [ThoughtDump 1.x](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. An updated version of Thought's script.
       - [PrintNamespaces](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. Checks for known namespaces. To be used in case "ThoughtDump.lua" doesn't work. \[Not really that useful. -Mikail\]

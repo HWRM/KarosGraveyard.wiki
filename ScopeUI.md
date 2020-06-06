@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeUI](ScopeUI)
 
-**\#**  
+**#**  
 [\_ALERT](Function_ALERT) (UI, Gamerule, Autoexec, AI)  
 [\_ERRORMESSAGE](Function_ERRORMESSAGE) (UI, Gamerule, Autoexec, AI)  
   

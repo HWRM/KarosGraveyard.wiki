@@ -898,7 +898,7 @@
 [write](Functionwrite)  
 [writeto](Functionwriteto)  
   
-**\#**  
+**#**  
 [\_ALERT](Function_ALERT)  
 [\_ERRORMESSAGE](Function_ERRORMESSAGE)
 
@@ -908,7 +908,7 @@ Added a bunch of functions.
 
 \-- [NickersonM](NickersonM) (2003-10-23 01:27:29)
 
-Guys why did you create dummy pages for the unknown functions? It means now that no one knows what has and hasn't been done\!  
+Guys why did you create dummy pages for the unknown functions? It means now that no one knows what has and hasn't been done!  
   
 Any chance of removing the dummy pages?  
   
@@ -928,7 +928,7 @@ No, because all the [WikiPages](WikiPages) have names beginning with "Function".
 
 \-- [MiKail](MiKail) (2003-12-21 21:23:53)
 
-why dosn't someone go and knock on relic's door and ask them to stop the \#&\#@ and GIVE US ALL THE DAMNED INFO\!\!\!\!\!\!\!\!\!\!\!\!\!
+why dosn't someone go and knock on relic's door and ask them to stop the #&#@ and GIVE US ALL THE DAMNED INFO!!!!!!!!!!!!!
 
 \-- dialup3591.wnskvtao.sover.net (2004-01-03 15:21:33)
 

@@ -53,7 +53,7 @@ Note: a tutorial describing how to use "archive.exe" to build a ".big" file can 
 
   
 
-**IMPORTANT NOTE\!:**  
+**IMPORTANT NOTE!:**  
 
 The Homeworld 2 Toolkit REQUIRES a retail version of Homeworld 2 .
 

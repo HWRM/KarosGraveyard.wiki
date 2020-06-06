@@ -44,7 +44,7 @@
 
 [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
 
-[Relic Forums - Aborted Homeworld script by Peter Watts\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=81850)
+[Relic Forums - Aborted Homeworld script by Peter Watts!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=81850)
 
 [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=83943)
 

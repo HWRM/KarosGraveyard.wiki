@@ -34,7 +34,7 @@
 
 [Custom Map Background Objects](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27875) by evillejedi.
 
-[Glowing Ships\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34530) by MazerRackham.
+[Glowing Ships!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34530) by MazerRackham.
 
 [Map Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=40779) by Mikail.
 
@@ -42,7 +42,7 @@
 
 [Random Music Script](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=52251) by Mikail and evillejedi. Randomly plays music tracks from a playlist.
 
-[New Bentusi Voices\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64002) by nemesis11f.
+[New Bentusi Voices!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64002) by nemesis11f.
 
 [The EMP Minelayer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70931) by [ZatcH](ZaTcH).
 

@@ -15,9 +15,10 @@
 will produce the string:
 
   
-
-`"a string with \"quotes\" and \`  
-`  new line" `
+```
+"a string with \"quotes\" and \
+new line"
+```
 
   
 

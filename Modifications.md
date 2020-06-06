@@ -35,7 +35,7 @@ Please list only sites/lists, below, where the public can either upload their mo
   
 **Mods Index**  
 
-Add your modification below, please do not remove others, thank you :) \!\!
+Add your modification below, please do not remove others, thank you :) !!
 
   
 
@@ -122,7 +122,7 @@ Add your modification below, please do not remove others, thank you :) \!\!
   
 **Maps Index**  
 
-Add your maps below, please do not remove others, thank you :) \!\!
+Add your maps below, please do not remove others, thank you :) !!
 
   
 

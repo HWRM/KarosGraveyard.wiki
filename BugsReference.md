@@ -47,11 +47,11 @@
       - Starting fleets are per-race, only. Per-player-and-race starting fleets would be better. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=25411).
       - Collectors should be listed within the mothership's shiphold in the starting fleet luas rather than being listed seperately (...and having to resort to a crude hack to make them exit the shiphold as a result).
 - **Madstate**
-      - Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=55428). Quote from the RDN docs: *"NEVER create keyframes at frame 0\! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
+      - Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=55428). Quote from the RDN docs: *"NEVER create keyframes at frame 0! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
 - **UI**
       - On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911). Change the farClip value in "ui\\camera.lua".
       - Sometimes the "Edit Profile" menu doesn't leave the screen (e.g., when the host leaves the game setup screen while you're editing your profile). This happens with other menus, too.
-      - Very laggy\! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
+      - Very laggy! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
       - The level name isn't displayed in the game setup screen when joining a game with a custom level.
       - Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\\english\\scripts\\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikail
       - It would be nice to be able to view more than one thumbnail per map.

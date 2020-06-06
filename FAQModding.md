@@ -33,7 +33,7 @@ Please direct any comments or questions regarding this FAQ [here](http://web.arc
 26. *How do you decompile files extracted from "homeworld2.big"?*
 27. *How do I host websites/mods/images?*
 28. *How do you add the %HW2\_ROOT% environmental parameter, required by the RDN Tools and other modding tools, to your OS?*
-29. *Is There Any Modeling Tools For Freeee\!*
+29. *Is There Any Modeling Tools For Freeee!*
 30. *dam where can i get maya 3*
 31. *Has anyone put any HW1 ships into HW2??*
 32. *What are the [RDN Tools](RDNTools), and where can I find them?*
@@ -69,35 +69,35 @@ A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.ph
 
   
   
-**Question \#4**  
+**Question #4**  
 
 *Q: Where can I find scripting information or tutorials?*  
 A. Visit the [Home](Home) page.
 
   
   
-**Question \#5**  
+**Question #5**  
 
 *Q. How do I add new models to the game?*  
 A. Wait for Relic, Delphy, Pesimontis, Spooky, Thought, or others to release a tool to do so.
 
   
   
-**Question \#6**  
+**Question #6**  
 
 *Q. How do I make new thumbnails for maps?*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19412). Also read the last section of Malignus's [Mapping Tutorial](MappingTutorial).
 
   
   
-**Question \#7**  
+**Question #7**  
 
 *Q: When I try to run Pipakin's HardPoint Editor with GUI or his OBJ-\>HOD Importer, I get the following error: "The application failed to initialize properly (0xc0000135).Click on OK to terminate the application." What's wrong?*  
 A: You need to install Microsoft .NET 1.1 Framework. This is a Windows update, which you may get at <http://www.microsoft.com/>.
 
   
   
-**Question \#8**  
+**Question #8**  
 
 *Q. How do you take a buildable subsystem (specifically, let's say the hyperspace module) and make it so that a ship (specifically, let's say the carrier) has one when you build it (or, for that matter, when it hypers in at the beginning of the game)?*  
 A. Look for this line (in the corresponding ".ship" file):
@@ -112,21 +112,21 @@ and change the "0" to a "1". The 0 means that the ability is added by something 
 
   
   
-**Question \#9**  
+**Question #9**  
 
 *Q. Where do I find all these tools I keep hearing about?*  
 A. Visit the [Home](Home) page.
 
   
   
-**Question \#10**  
+**Question #10**  
 
 *Q. What denotes a comment in the script (lua) files \[lua, ship, wepn, events, etc.\]?*  
 A. "--" (without quotes) denotes a comment.
 
   
   
-**Question \#11**  
+**Question #11**  
 
 *Q. Can I use text (strings) in such things as:*
 
@@ -144,7 +144,7 @@ A: You may. Heres an example:
 
   
   
-**Question \#12**  
+**Question #12**  
 
 *Q. Why isn't my ship being displayed in the build manager?*  
 A. The possibilities include:  
@@ -160,7 +160,7 @@ A. The possibilities include:
 
   
   
-**Question \#13**  
+**Question #13**  
 
 *Q. How do I make the text in the **DisplayedName** or **Description** fields to be bold?*  
 A. Like this:
@@ -171,28 +171,28 @@ A. Like this:
 
   
   
-**Question \#14**  
+**Question #14**  
 
 *Q. How do i add/remove engine trails?*  
 A. Ok, so we are still working on adding them (doesn't always work)but to remove trails, go to the "\*.ship" or "\*. miss" file and find the line `setEngineTrail()`. You can either delete it or comment it out. Missiles still have trails sometimes when viewed from a distance, however.
 
   
   
-**Question \#15**  
+**Question #15**  
 
 *Q. How do I change the icon displayed for my new custom ship?*  
 A. Look in "shipicons.lua" and add an entry for your new ship.
 
   
   
-**Question \#16**  
+**Question #16**  
 
 *Q. What is the NIS folder for?*  
 A. NIS stands for **Non-Interactive Sequence**, these are much like the cinematics, but using the homeworld2 engine. (Much like the first campaign level -- when the Core is flying out to be connected with the Mothership).
 
   
   
-**Question \#17**  
+**Question #17**  
 
 *Q. I added "-overidebigfile" (without quotes) to the shortcut, but mods still dont work. What am I doing wrong?*  
 A. The command line is case sensative and should be written:
@@ -203,7 +203,7 @@ A. The command line is case sensative and should be written:
 
   
   
-**Question \#18**  
+**Question #18**  
 
 *Q. I made a new ship but Homeworld 2 keeps crashing out on me. What might be wrong?*  
 A. There are a number of things that could be wrong:  
@@ -216,7 +216,7 @@ A. There are a number of things that could be wrong:
 
   
   
-**Question \#19**  
+**Question #19**  
 
 *Q. How do I get that damned "Archive.exe" tool to work from the RDN tools kit?*  
 A. Read Jpaugh78's [Big File Creator Tutorial](TutorialBigFileCreator).  
@@ -224,14 +224,14 @@ Note: use [ModPackager](RDNTools) instead.
 
   
   
-**Question \#20**  
+**Question #20**  
 
 *Q. I use the ".xls" sheets and i get errors when I click the **create/update/etc** button saying there is a error and it has something to do with directory's i think.. How do i fix it?*  
 A. This is because the tools presume that you have followed their installation instructions to the letter and have done everything in the readme file. Therefore, the entire directory structure should, technically, exist. But if it doesn't, simply look at where the file is (for the "shiptunning.lua" it will be "homeworld2\\Data\\ship\\"). This gives you the exact location you need to make in your "homeworld2" root folder. So, for the ship tunning sheet, you would need to make a folder named "ship" in your "homeworld2\\Data\\" folder. For a subsystems folder, you have to create a folder called "subsystem"; and, for a weapons folder, you have to make a folder called "weapon", etc.).
 
   
   
-**Question \#21**  
+**Question #21**  
 
 *Q: I need an Excel file viewer, and I do not have any versions of MS Office. What alternatives are there?*  
 A: Next time, think about using google first.--  
@@ -244,7 +244,7 @@ Note: with the above, you will not be able to edit/create any excel files, but y
 
   
   
-**Question \#22**  
+**Question #22**  
 
 *Q. Can somebody please tell me how to make a shortcut to Homeworld 2 with that "-overrideBigFile" command line everybody keeps talking about?*  
 A. Go to the directory where you installed Homeworld 2 and go to the "homeworld2\\bin\\release\\" folder and find the file called "homeworld2.exe"
@@ -282,14 +282,14 @@ Finally, click on the **OK** button.
 
   
   
-**Question \#23**  
+**Question #23**  
 
 *Q. HOW THE HELL DO I UNPACK THE BIG FILES?*  
 A. Use one of these [Big Utilities](UtilityBIG).
 
   
   
-**Question \#24**  
+**Question #24**  
 
 *Q. I just downloaded a persons mod. How do I install it?*
 
@@ -344,7 +344,7 @@ A. Copy the ".big" or ".grm1" file into your "homeworld2\\Bin\\Gamerules\\" fold
 
   
   
-**Question \#25**  
+**Question #25**  
 
 *Q. Why does the game crash during bootup after mapping or modding?*  
 A. During boot the game seems to check the files, or whatever. If one or more particular file in the modification (lets say, for example, a ".level" file) has a heavy syntactical error, the game quits on startup.  
@@ -353,22 +353,22 @@ Things you can do to bring it back:
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
 - If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
-- Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad\!).
+- Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 
   
   
-**Question \#26**  
+**Question #26**  
 
 *Q. How do you decompile files extracted from "homeworld2.big"?*  
 A. Spooky's Big Extractor ([link](UtilityBIG)) can do this automatically. Otherwise, use [LuaDC](UtilityBIG).
 
   
   
-**Question \#27**  
+**Question #27**  
 
 *Q. How do I host websites/mods/images?*  
-A. If you have the resources, you can host your own website straight from your computer. [CJB](http://web.archive.org/*/www.cjb.net/) has a dandy IP updater free of charge so whenever your IP changes, you just update your account thru their program and the address gets linked to your computer. They also offer free URL redirection with some nice features\! Whatever hosting service you chosse you might look into these guys.  
+A. If you have the resources, you can host your own website straight from your computer. [CJB](http://web.archive.org/*/www.cjb.net/) has a dandy IP updater free of charge so whenever your IP changes, you just update your account thru their program and the address gets linked to your computer. They also offer free URL redirection with some nice features! Whatever hosting service you chosse you might look into these guys.  
 [Geocities](http://web.archive.org/*/www.geocities.com/) has it's good points, but not too good.  
 [Tripod](http://web.archive.org/*/www.tripod.com/) is also kinda good.  
 Then there's [Angelfire](http://web.archive.org/*/www.angelfire.lycos.com/). This one is used a lot. But make sure you don't just start a site to host images.  
@@ -376,48 +376,48 @@ Then there's [Angelfire](http://web.archive.org/*/www.angelfire.lycos.com/). Thi
 
   
   
-**Question \#28**  
+**Question #28**  
 
 *Q. How do you add the %HW2\_ROOT% environmental parameter, required by the [RDN Tools](RDNTools) and other modding tools, to your OS?*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   
   
-**Question \#29**  
+**Question #29**  
 
-*Q. Is There Any Modeling Tools For Freeee\!*  
+*Q. Is There Any Modeling Tools For Freeee!*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22744).
 
   
   
-**Question \#30**  
+**Question #30**  
 
 *Q. dam where can i get maya 3*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22547).
 
   
   
-**Question \#31**  
+**Question #31**  
 
 *Q. Has anyone put any HW1 ships into HW2??*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20745).
 
   
   
-**Question \#32**  
+**Question #32**  
 
 *Q. What are the [RDN Tools](RDNTools), and where can I find them?*  
 A. Go [here](RDNTools).
 
   
   
-**Question \#33**  
+**Question #33**  
 
 *Q. I cannot download programs from the [RDN](RDN). What gives?*  
 A. Disable any download accelerators, use IE 6, and you should be fine.
 
   
-**Question \#34**  
+**Question #34**  
 
 *Q. How do you register "comdl32.ocx" (needed in order for some VB6 apps to run properly)?*  
 A. From the **Start** menu choose **Run...** then type "cmd".  
@@ -428,36 +428,36 @@ Go the the "system32" directory you copied the OCX file to and type:
 If the file successfully registers a dialog box will appear telling you so... - Spooky
 
   
-**Question \#35**  
+**Question #35**  
 
 *Q. Which directory should I extract "English.big" into?*  
 A. "English.big" files go in your "data\\locale\\english\\" folder.  
 And, yes, the "-overrideBigFile" switch will work for that, too. - [ZuiljiN](ZuiljiN)
 
   
-**Question \#36**  
+**Question #36**  
 
 *Q. Where can I find new maps and mods to download and play?*  
 A. For starters, you can check out [this page](Modifications).
 
   
-**Question \#37**  
+**Question #37**  
 
 *Q. How do you convert Homeworld 2 music to mp3?*  
 A. See [this page](TutorialMusic2MP3).
 
   
-**Question \#38**  
+**Question #38**  
 
 *Q. Where can I find a few tutorials on how to use maya to get ships into HW2?*  
 A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
 [Rob's tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=28285)  
-[evillejedi's tutorial \#1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
-[evillejedi's tutorial \#2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
-[evillejedi's tutorial \#3](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_SHIP_IMPORT/TUTORIAL_SHIP_IMPORT.php)
+[evillejedi's tutorial #1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
+[evillejedi's tutorial #2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
+[evillejedi's tutorial #3](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_SHIP_IMPORT/TUTORIAL_SHIP_IMPORT.php)
 
   
-**Question \#**  
+**Question #**  
   
 **Related Pages:**  
 
@@ -481,7 +481,7 @@ It looks like outright sabotage to me. Perhaps we should restrict editing to reg
 
 \-- [TamerLane](TamerLane) (2004-03-11 12:37:12)
 
-Hey\! Where's the FAQ?
+Hey! Where's the FAQ?
 
 \-- proxymv.mov.vic.gov.au (2005-03-20 00:10:54)
 

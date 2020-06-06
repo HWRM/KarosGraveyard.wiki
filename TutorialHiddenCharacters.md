@@ -16,7 +16,7 @@ Create a new profile using one of the following names:
 `TheSoupNazi SoupNazi TunaCommander TheDutch Mecha DanTheMan PouttePoutte Poutte KirkPunch BizouBizou Motte`
 
   
-You may be walking down the street one day and see someone using one of the above names, posing as one of the game developers. Do not believe them\! They are imposters\!
+You may be walking down the street one day and see someone using one of the above names, posing as one of the game developers. Do not believe them! They are imposters!
 
 # Comments
 

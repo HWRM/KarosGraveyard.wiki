@@ -97,7 +97,7 @@ TF\_LUMINANCEALPHA"
 - [.HOD file format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15510)
 - [.big file format described in detail](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=87631)
 - [Complete .wepn file info](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20820)
-- [Delving the secrets of MADSTATE\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29077)
+- [Delving the secrets of MADSTATE!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29077)
 - [Homeworld 2 File Format Specs Request](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20959)
 - [HOD File Format (Regardless of type)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=99226)
 - [MAD File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=106665)

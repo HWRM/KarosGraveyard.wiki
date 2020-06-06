@@ -29,7 +29,7 @@ See "HW2\_DockLaunchLatchPathsRDNHelp.pdf" in the [RDN Toolkit](RDNTools) for he
 
 [Tutorials](Tutorials)
 
-[Hardpoint Editor Available\!\!\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777)
+[Hardpoint Editor Available!!!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777)
 
 [text-based dockpath editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22032)
 

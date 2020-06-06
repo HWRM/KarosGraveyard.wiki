@@ -149,7 +149,7 @@ C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\french\\mp\_str
 TOCEnd
 
   
-Happy modding \! Make your mods international so more people can play them.  
+Happy modding ! Make your mods international so more people can play them.  
   
 **Related Pages:**  
 

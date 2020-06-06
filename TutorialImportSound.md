@@ -7,7 +7,7 @@
 2.  Download the [AIFR Encoder](http://web.archive.org/*/www.kgcooper.com/jg/resources/aifr_encoder.zip) and put it in a folder. You'll have to do some thinking for yourself from here on.
 3.  Use the above program on the ".wav" file, with a 512 setting.
 4.  Download the [Relic Sound Tools](http://web.archive.org/*/www.kgcooper.com/jg/resources/rlc_sound_tools.exe) and open the ".aifr" file that resulted from the last step with this. Change to the proper settings and save. \[Make sure and read the [AIFR Encoder Documentation](DocumentationAIFREncoder). It gives some explanantion as to what the proper settings should be. - Mikail\]
-5.  Copy to the proper directory, rename to ".fda", and change scripts \[see next section\] if necessary\!
+5.  Copy to the proper directory, rename to ".fda", and change scripts \[see next section\] if necessary!
 
   
 Rock on.  
@@ -43,7 +43,7 @@ Save it.
 
 [Tutorials](Tutorials)
 
-[SOUND IMPORT HACKED\!\!\! Step-by-step info inside](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&postid=295798#post295798)
+[SOUND IMPORT HACKED!!! Step-by-step info inside](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&postid=295798#post295798)
 
 [AIFR Encoder Documentation](DocumentationAIFREncoder)
 

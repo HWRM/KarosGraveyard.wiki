@@ -7,7 +7,7 @@ I've had a couple of people ask me how to create a single player game. I'm still
 I'm going to assume that you have already completed the design documentation for your mod. If you have not or don't know what that is, I recommend that you head over to [www.gamedev.net](http://web.archive.org/*/www.gamedev.net/) and start reading some game design/storyline development articles. Most of them are pretty advanced, so they may go into more detail than is necessary for a mod. But, they give a general idea about what is needed.  
 (Someone has made a simplified version of Chris Taylor's (ala Dungeon Siege, Total Annihilation) **Design Document Template**, but I can't find the URL.) I'm also going to assume that you understand how LUA scripting works... or at least are smart enough to figure it out.  
   
-Because I don't feel very creative, I'm just going to expand upon the "Postmortem" Campaign in the [RDN Tools](RDNTools) SCAR documentation. Read this documentation before making your campaign. I'm also going to describe how to localize a campaign, though I recommend that you get a native speaker of the language you wish to translate to (Babel Fish ain't that grand - try translating English to German, and then back again - good for a laugh\!).  
+Because I don't feel very creative, I'm just going to expand upon the "Postmortem" Campaign in the [RDN Tools](RDNTools) SCAR documentation. Read this documentation before making your campaign. I'm also going to describe how to localize a campaign, though I recommend that you get a native speaker of the language you wish to translate to (Babel Fish ain't that grand - try translating English to German, and then back again - good for a laugh!).  
   
 Final note before we begin: we are going to override the single player campaign "Ascension". It is not ideal, but it's the best we've been able to do so far. I highly recommend that you create a new profile before you start testing your SP campaign.  
   
@@ -34,7 +34,7 @@ For each level you want to have in the campaign, you need to create a directory,
 
   
 
-You can name these directories whatever you want. I recommend the "m\#\#" format or something similar. Relic used the following:  
+You can name these directories whatever you want. I recommend the "m##" format or something similar. Relic used the following:  
 
 "LevelData\\Campaign\\Ascension\\m01\_tanis\\"  
 "LevelData\\Campaign\\Ascension\\m02\_hiigara\\"  

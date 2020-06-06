@@ -39,7 +39,7 @@
 
 [HW2 Modding IRC Channel](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=97789)
 
-**[Lua](http://web.archive.org/*/www.lua.org/)** The scripting language\!
+**[Lua](http://web.archive.org/*/www.lua.org/)** The scripting language!
 
 [Users' Group](http://web.archive.org/*/lua-users.org/)
 

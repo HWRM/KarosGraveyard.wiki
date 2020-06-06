@@ -115,7 +115,7 @@ Frigates - FF for a plain military frig.
 \[H-\]FFT = Torpedo Frigate - but in actual case should use "G" designation as well, T is better for gameplay reference.  
 \[H-\]FFI = Ion cannon Frigate  
 \[H-\]DFF = Defense Field Frigate, did not use "FFD" as it would mean "Drone Frigate" in this mod.  
-\[H-\]FFS = Support Frigate, "S" for easy gameplay reference. Otherwise inconsistent with "Strike vessel" below\!  
+\[H-\]FFS = Support Frigate, "S" for easy gameplay reference. Otherwise inconsistent with "Strike vessel" below!  
 \[H-\]MTR = Monitor
 
   

@@ -4,7 +4,7 @@
   
 **Description**  
 
-Adds a nebula to a ".level" file. These damage ships\!
+Adds a nebula to a ".level" file. These damage ships!
 
   
 **Example**  

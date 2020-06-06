@@ -44,7 +44,7 @@
 - [How to Add Reference and Reactive Fleets in Singleplayer](ReferenceFleets)
 - [Making Maps Programmatically -- Part 2](TutorialMappingProgrammatic2)
 - [Making maps programatically](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19265) Some tips on using Lua scripting to your advantage when making maps.
-- [Do-it-your-self RandomMap code here\! -Copy & Paste-](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19454) Directions on how to use random functions in your maps.
+- [Do-it-your-self RandomMap code here! -Copy & Paste-](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19454) Directions on how to use random functions in your maps.
 - [Homeworld 2 Background Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67383)
 
   
@@ -110,7 +110,7 @@
 **Modeling & Texturing Related**  
 
 - [How to Create New Ship Models](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20726) by pipakin.
-- [Modeling 101\!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22514) by FluxX.
+- [Modeling 101!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22514) by FluxX.
 - [Kitbashing with MS3D](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22990) by Slamoid.
 - [Alex's "Nose Theory" Ship Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23358) by Alex Drake.
 - [Maya Modeling Tutorials](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23401)
@@ -167,7 +167,7 @@ Added link to the Newbie Guide to HW2 Editing thread on the Relic Forums. Though
 
 \-- [RangerHW](RangerHW) (2003-10-20 12:04:25)
 
-Maybe the newbie stuff should be moved to its own section, e.g. Newbie Guide to the Universe or something. I stumbled across this purely by accident. Don't assume newbies will too\!
+Maybe the newbie stuff should be moved to its own section, e.g. Newbie Guide to the Universe or something. I stumbled across this purely by accident. Don't assume newbies will too!
 
 \-- [MiKail](MiKail) (2003-11-17 01:52:14)
 
@@ -175,7 +175,7 @@ Also, I think the campaign, mapping ship/subsystem/etc. headings should be given
 
 \-- [MiKail](MiKail) (2003-11-17 02:03:44)
 
-Above, I meant "Don't assume other newbies will too\!" ;)
+Above, I meant "Don't assume other newbies will too!" ;)
 
 \-- [MiKail](MiKail) (2003-11-17 02:04:39)
 

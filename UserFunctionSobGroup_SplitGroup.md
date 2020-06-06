@@ -136,7 +136,7 @@ It splits a [SobGroup](SobGroup) into individual [SobGroups](SobGroups). So 5 sh
 
 \-- [GreyGhost](GreyGhost) (2006-06-08 14:12:12)
 
-Thanks for the info\!
+Thanks for the info!
 
 \-- [MiKail](MiKail) (2006-07-03 01:26:17)
 

@@ -4,7 +4,7 @@
   
 **Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
-*"Issues an 'assertion failed\!' error when its argument \<vVariable\> is **nil**. This function is equivalent to the following Lua function:"*
+*"Issues an 'assertion failed!' error when its argument \<vVariable\> is **nil**. This function is equivalent to the following Lua function:"*
 
     function assert (v, m)
         if not v then
@@ -22,7 +22,7 @@
 **Arguments**  
 
 **\<vVariable\>**: any declared variable.  
-**\<sMessage\>**: optional message to print. The message 'assertion failed\!' is used by default.
+**\<sMessage\>**: optional message to print. The message 'assertion failed!' is used by default.
 
   
 **Related Functions**  
