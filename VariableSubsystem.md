@@ -6,7 +6,7 @@
 
 **\<SubSystemTable\> = StartSubSystemConfig()**  
 **\<SubSystemTable\>.\<Variable\> = \<Value\>**  
-(Can also be written as \<SubSystemTable\>\["\<Variable\>"\] = \<Value\>)
+(Can also be written as \<SubSystemTable\>["\<Variable\>"] = \<Value\>)
 
   
 **Description:**  

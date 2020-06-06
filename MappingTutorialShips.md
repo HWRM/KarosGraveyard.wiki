@@ -14,7 +14,7 @@
 
 Use **A**, **B** and **C** to rotate the ship. Some ships (like `vgr_planetkiller`) will need to be rotated. In the case of the planetkiller, set its A value to 270.
 
-**F** determines who controls it. If F is -1, no one controls it and it is capturable. If it is set to 0, player\[0\] controls it, if it is set to 1, player\[1\] controls it, etc.
+**F** determines who controls it. If F is -1, no one controls it and it is capturable. If it is set to 0, player[0] controls it, if it is set to 1, player[1] controls it, etc.
 
 **H** determines if the squadron should be created in hyperspace or in real space. It takes the values 1 or 0, respectively.
 

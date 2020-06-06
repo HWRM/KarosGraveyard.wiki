@@ -86,8 +86,8 @@ Visit [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php
   
 **Tactics & Formations**  
 
-- Previous Tactic \[
-- Next Tactic \]
+- Previous Tactic [
+- Next Tactic ]
 - Passive Tactics F2
 - Defensive Tactics F3
 - Aggressive Tactics F4
@@ -154,7 +154,7 @@ Visit [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php
   
 **Discussion:**  
 
-\[\[<http://forums.relicnews.com/showthread.php?s=&threadid=15289> \[219kb\] Full Listing of Keyboard Controls\]\]
+[Full Listing of Keyboard Controls](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15289)
 
 [Print & Cut HW2 Keyboard Diagram (Large Images)](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21881)
 

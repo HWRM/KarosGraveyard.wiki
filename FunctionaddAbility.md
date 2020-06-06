@@ -632,10 +632,10 @@ No additional arguments.
 **\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
 **\<fFieldRadius\>**: the radius within which other ships will be defended.  
 **\<fEnergyUsage\>**: amount of energy.  
-**\<fEnergyCutoff\>**: if the remaining energy is \<=\[maximum - this\] , you can disengage manually the ability.  
+**\<fEnergyCutoff\>**: if the remaining energy is \<=[maximum - this] , you can disengage manually the ability.  
 **\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).  
 **\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)  
-**\<fEnergyMinimum\>**: if the remaining energy is \>=\[maximum - this\] , you can engage the ability.  
+**\<fEnergyMinimum\>**: if the remaining energy is \>=[maximum - this] , you can engage the ability.  
 **\<sEffectName\>**: the name of the effect that determines the appearance of the field.
 
   

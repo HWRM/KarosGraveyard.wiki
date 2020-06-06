@@ -12,8 +12,8 @@ icons table
 
 LODs table  
 
-\[1\] float  
-\[2\] string path
+[1] float  
+[2] string path
 
 # Comments
 

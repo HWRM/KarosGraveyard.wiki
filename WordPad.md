@@ -4,30 +4,30 @@ levelDesc = "Hyperspace Arena"
 maxPlayers = 6  
 player = {}  
   
-player\[0\] = {  
+player[0] = {  
   
 id = 0,  
-name = , resources = 1500, raceID = 1, startPos = 1, } player\[1\] = { id = 1, name = ,  
+name = , resources = 1500, raceID = 1, startPos = 1, } player[1] = { id = 1, name = ,  
 resources = 1500,  
 raceID = 1,  
 startPos = 1,  
   
 }  
   
-player\[2\] = {  
+player[2] = {  
   
 id = 2,  
-name = , resources = 1500, raceID = 2, startPos = 1, } player\[3\] = { id = 3, name = ,  
+name = , resources = 1500, raceID = 2, startPos = 1, } player[3] = { id = 3, name = ,  
 resources = 1500,  
 raceID = 2,  
 startPos = 1,  
   
 }  
   
-player\[4\] = {  
+player[4] = {  
   
 id = 4,  
-name = , resources = 1500, raceID = 2, startPos = 1, } player\[5\] = { id = 5, name = ,  
+name = , resources = 1500, raceID = 2, startPos = 1, } player[5] = { id = 5, name = ,  
 resources = 1500,  
 raceID = 2,  
 startPos = 1,  

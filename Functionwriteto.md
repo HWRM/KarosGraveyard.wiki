@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionwriteto](Functionwriteto)
 
-**writeto(\[\<sFilename\>\])**  
+**writeto([\<sFilename\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 

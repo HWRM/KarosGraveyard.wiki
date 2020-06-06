@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionstrsub](Functionstrsub)
 
-**strsub(\<sString\>, \<iStart\> \[, \<iEnd\>\])**  
+**strsub(\<sString\>, \<iStart\> [, \<iEnd\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
 

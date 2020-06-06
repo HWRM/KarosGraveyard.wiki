@@ -8,12 +8,12 @@ Found in "data\\scripts\\specialattacks.lua".
   
 Attacks table  
 
-\[  
+[  
 
-\[1\] string  
-\[2\] string or localization ID  
+[1] string  
+[2] string or localization ID  
 
-\]
+]
 
 # Comments
 

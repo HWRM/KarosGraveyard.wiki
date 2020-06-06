@@ -33,7 +33,7 @@ Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is f
         local start_of_string
         local count = 65
         while not start_of_string and count < (65+26) do
-            start_of_string = strfind(filestring,strchar(count)..[[:\]])
+            start_of_string = strfind(filestring,strchar(count)..[[:]])
             count = count + 1
         end
         if start_of_string then

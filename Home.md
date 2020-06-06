@@ -22,7 +22,7 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 ### Scripting
 - [Translated (Decompiled) Scripts](TranslatedScripts2)
 - [Globals Dumps](GlobalsDumps)
-- [Scope Reference](ScopeReference) List of functions specific to scope. \[Overhauled 06/30/05. -Mikail\]
+- [Scope Reference](ScopeReference) List of functions specific to scope. [Overhauled 06/30/05. -Mikail]
 - [Function Reference](FunctionReference) List of functions regardless of scope ("environment").
 - [User-Created Functions](UserFunctionReference)
 - [Variable Reference](VariableReference)

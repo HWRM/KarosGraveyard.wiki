@@ -31,7 +31,7 @@ randSampContainer tells the sound shader to look for files in the directory with
   
 envelope table  
 
-\[  
+[  
 
 distance value at which the envelope points are set and the distance of the camera from the object that the sound is played  
 volume volume setting at this distance (interpolated)  
@@ -39,16 +39,16 @@ reverb allows for a reverb effect (and how much)(interpolated) used for echos
 duration allows the sound play duration to be lengthend or shortened  
 equalizer table  
 
-\[1\] these values are essentially a tap filter that controls what frequencies are present at this point, numbers to the left are lower frequency and to the right are higher, this allows bass rumbles for distant sfx  
-\[2\] number of unknown type  
-\[3\] number of unknown type  
-\[4\] number of unknown type  
-\[5\] number of unknown type  
-\[6\] number of unknown type  
-\[7\] number of unknown type  
-\[8\] number of unknown type  
+[1] these values are essentially a tap filter that controls what frequencies are present at this point, numbers to the left are lower frequency and to the right are higher, this allows bass rumbles for distant sfx  
+[2] number of unknown type  
+[3] number of unknown type  
+[4] number of unknown type  
+[5] number of unknown type  
+[6] number of unknown type  
+[7] number of unknown type  
+[8] number of unknown type  
 
-\]
+]
 
 # Comments
 

@@ -53,7 +53,7 @@ horizonNumberAspect float
   
 worldGraphics table  
 
-\[  
+[  
 
 scaleParam integer  
 colourParam integer  
@@ -72,7 +72,7 @@ scale table containing 3D vector
 visibility table containing 0 (zero) or strings beginning with "SVF\_"  
 invisibility table containing 0 (zero) or strings beginning with "SVF\_"  
 
-\]
+]
 
 # Comments
 

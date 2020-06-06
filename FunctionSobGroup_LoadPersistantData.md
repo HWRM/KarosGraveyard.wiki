@@ -4,7 +4,7 @@
   
 **Description**  
 
-Causes the persistant fleet to spawn at "[PlayerStartPoint](PlayerStartPoint)" in formation around *\[...presumably the first occurance of...\]* \<sShipType\>.
+Causes the persistant fleet to spawn at "[PlayerStartPoint](PlayerStartPoint)" in formation around *[...presumably the first occurance of...]* \<sShipType\>.
 
   
 **Example**  

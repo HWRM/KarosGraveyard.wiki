@@ -18,7 +18,7 @@
 
 [Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 
-[Homeworld Font (Download)](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip) \[Dead link. -Mikail\]
+[Homeworld Font (Download)](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip) [Dead link. -Mikail]
 
 ["Dust Wars" -Style Engine Trails](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20038) by Ammon Ra.
 

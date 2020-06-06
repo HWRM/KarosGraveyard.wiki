@@ -10,9 +10,9 @@
 
 [Ship Class Designators](ClassDesignators) by Alpha\_1. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17986)
 
-[The Big List](ErrorMessages) An incomplete list of all libraries, functions, variables and error messages. \[Needs work. -Mikail\]
+[The Big List](ErrorMessages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikail]
 
-[The Skinny on Game Recordings](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=49648) What we currently know about game recordings. \[Out of date (see below). -Mikail\]
+[The Skinny on Game Recordings](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=49648) What we currently know about game recordings. [Out of date (see below). -Mikail]
 
 [Recorded Games](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=74824) by [SnakeChiken](SnakeChiken). Working (somewhat) code re-enabling recorded games in HW2.
 

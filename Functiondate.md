@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functiondate](Functiondate)
 
-**date(\[\<sFormat\>\])**  
+**date([\<sFormat\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
 

@@ -8,11 +8,11 @@ From "data\\locale\\english\\localedat.lua".
   
 Dictionaries table  
 
-\[  
+[  
 
 name string path to "\*.dat" file  
 
-\]
+]
 
 # Comments
 

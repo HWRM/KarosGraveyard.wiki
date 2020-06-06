@@ -24,7 +24,7 @@ mostrecentsave string: most recent save-game name
 
 PlayerSlots table  
 
-\[\<iPlayerID\>\] table  
+[\<iPlayerID\>] table  
 
 difficulty integer  
 team integer  
@@ -34,7 +34,7 @@ position integer
 
 CPUSettings table  
 
-\[\<iPlayerID\>\]  
+[\<iPlayerID\>]  
 
 emblem string: path to "\*.tga" file.  
 stripecolour table: RGB components (integers: 0 to 255)  
@@ -53,7 +53,7 @@ teamcolour table: RGB components (integers: 0 to 255)
 emblem string: path to "\*.tga" file  
 colorswatches table  
 
-\[\<iIndex\>\] table: RGB components (integers: 0 to 255)  
+[\<iIndex\>] table: RGB components (integers: 0 to 255)  
 
 taskbar integer  
 chatname string: alias of player

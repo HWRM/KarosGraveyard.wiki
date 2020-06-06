@@ -74,7 +74,7 @@ Note: the demo version of PSP 3 doesn't expire or change any registry settings.
 
 This is slightly different than using Paint Shop Pro 4.  
 
-1.  Make your image and select the part of it you DO NOT want to be transparent using the magic wand \[I can't figure out how to feather or invert selections in PSP 3\]. Click **Image** \> **Add Mask** \> **This Window**. Check the **Current Selection** option.
+1.  Make your image and select the part of it you DO NOT want to be transparent using the magic wand [I can't figure out how to feather or invert selections in PSP 3]. Click **Image** \> **Add Mask** \> **This Window**. Check the **Current Selection** option.
 2.  Resize the image to 64 by 64 pixels. Then save the image as a 24-bit, uncompressed ".tga".
 
   

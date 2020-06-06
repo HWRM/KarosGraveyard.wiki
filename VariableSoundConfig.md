@@ -11,7 +11,7 @@ FALSE = 0
   
 MusicTuning table  
 
-\[  
+[  
 
 volMax float  
 volMin float  
@@ -20,7 +20,7 @@ distanceMax float
 distanceMin float  
 fadeTime float  
 
-\]
+]
 
   
 SensorsVolFactor float  

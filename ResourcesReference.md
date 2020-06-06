@@ -14,7 +14,7 @@
 
 [Logfiles Explained](DocumentationLogfiles)
 
-[List of ship hardpoints](ShipHardpoints) \[Needs work. -Mikail\]
+[List of ship hardpoints](ShipHardpoints) [Needs work. -Mikail]
 
 [Unused Dialogue](ReferenceUnusedDialogue)
 

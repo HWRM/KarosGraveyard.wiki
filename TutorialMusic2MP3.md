@@ -8,8 +8,8 @@ This is how I got the music out
 1.  I opened up the "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)\\Data\\Music.big" file with a [Big Extractor](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21054).
 2.  I downloaded and installed [Winamp 2.91](http://web.archive.org/*/classic.winamp.com/) (I don't think 3.0 works for this).
 3.  I downloaded the [AIF plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll), then placed it into Winamp's "Plugins" folder.
-4.  In Winamp, I went to options\>preferences\>plugins\>output, then selected "Nullsoft Disc Writer" \[sic\] as the output plugin.
-5.  I went back to the folder \[sic\] containing the Big Extractor \[sic\] and opened up the "**Music.big**" file. Then I doubleclicked on every file that had "aifr" as its extension. As I did this, each file was converted to a "**.wav**" file.
+4.  In Winamp, I went to options\>preferences\>plugins\>output, then selected "Nullsoft Disc Writer" [sic] as the output plugin.
+5.  I went back to the folder [sic] containing the Big Extractor [sic] and opened up the "**Music.big**" file. Then I doubleclicked on every file that had "aifr" as its extension. As I did this, each file was converted to a "**.wav**" file.
 6.  I used [CDEX](http://web.archive.org/*/download.com.com/3000-2140-10226370.html?tag=lst-0-1) to convert the wav's to MP3's.
 
   

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functiontonumber](Functiontonumber)
 
-**tonumber(\<Element\> \[, \<iBase\>\])**  
+**tonumber(\<Element\> [, \<iBase\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 

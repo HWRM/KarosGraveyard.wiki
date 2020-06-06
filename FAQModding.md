@@ -14,7 +14,7 @@ Please direct any comments or questions regarding this FAQ [here](http://web.arc
 7.  *When I try to run Pipakin's [HardPoint Editor with GUI](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=19777) or his [OBJ-\>HOD Importer](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=20048), I get the following error: "The application failed to initialize properly (0xc0000135). Click on OK to terminate the application." What's wrong?*
 8.  *How do you take a buildable subsystem (specifically, let's say the hyperspace module) and make it so that a ship (specifically, let's say the carrier) has one when you build it (or, for that matter, when it hypers in at the beginning of the game)?*
 9.  *Where do I find all these tools I keep hearing about?*
-10. *What denotes a comment in the script (lua) files \[lua, ship, wepn, events, etc.\]?*
+10. *What denotes a comment in the script (lua) files [lua, ship, wepn, events, etc.]?*
 11. *Can I use text (strings) in such things as: `NewShipType.displayedName = "$1784"`?*
 12. *Why isn't my ship being displayed in the build manager?*
 13. *How do I make the text in the **DisplayedName** or **Description** fields to be bold?*
@@ -121,7 +121,7 @@ A. Visit the [Home](Home) page.
   
 **Question #10**  
 
-*Q. What denotes a comment in the script (lua) files \[lua, ship, wepn, events, etc.\]?*  
+*Q. What denotes a comment in the script (lua) files [lua, ship, wepn, events, etc.]?*  
 A. "--" (without quotes) denotes a comment.
 
   
@@ -154,7 +154,7 @@ A. The possibilities include:
 - In your ".ship" file, you are using an incorrect **BuildFamily** and/or **DisplayFamily**. Look at other ship files of the same class (if the ship your making is of the capital class, then look at another capital class ".ship" file) to find the correct value(s) (search for **BuildFamily** or **DisplayFamily**).
 - In "build.lua", `ThingToBuild = "x"`, **x** should be the same as the filename of your ship. Note: values for **x** can all be in lower case.
 - Your ".ship" file and ".events" file, as well as the folder containing them, must all have the same name.
-- You havn't appended "-overrideBigFile" (without quotes) to your Homeworld 2 shortcut. Append (at the end) a space in the **target** box (which is located in the **Properties** of your shortcut \[rightclick your shortcut for **Properties**\], and then insert "-overrideBigFile" (without quotes).
+- You havn't appended "-overrideBigFile" (without quotes) to your Homeworld 2 shortcut. Append (at the end) a space in the **target** box (which is located in the **Properties** of your shortcut [rightclick your shortcut for **Properties**], and then insert "-overrideBigFile" (without quotes).
 - You can use the same **DisplayPriority** for ships in different families. For example, the Hiigaran scout and gunship corvette can both have a **DisplayPriority** of 1 because they are in different families (fighter and corvette, respectively).
 - It is research **DisplayPriority** values that cannot have the same value, except when you have 2 or more levels of research (e.g., armor 1 and armor 2) for the same ship.
 
@@ -352,7 +352,7 @@ Things you can do to bring it back:
   
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
-- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). \[Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.\]
+- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). [Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.]
 - Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 

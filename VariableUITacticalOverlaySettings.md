@@ -8,11 +8,11 @@ From "data\\ui\\tacticaloverlaysettings.lua".
   
 stage\<n\> table  
 
-\[  
+[  
 
 setting string. See the "Settings" section, below.  
 
-\]
+]
 
   
 

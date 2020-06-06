@@ -6,7 +6,7 @@
 
 **\<ShipTable\> = StartShipConfig()**  
 **\<ShipTable\>.\<Variable\> = \<Value\>**  
-(Can also be written as \<ShipTable\>\["\<Variable\>"\] = \<Value\>)
+(Can also be written as \<ShipTable\>["\<Variable\>"] = \<Value\>)
 
   
 **Description**  
@@ -73,7 +73,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 
 **Maximum Speeds**  
 
-- **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) \[Changed by [TheBlind](TheBlind)\]
+- **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by [TheBlind](TheBlind)]
 - **mainEngineMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second.
 - **rotationMaxSpeed = \<fSpeed\>**: Maximum turning speed in degrees/second.
 
@@ -93,8 +93,8 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 **Misc**  
 
 - **thrusterUsage = \<fPercent\>** Float value between 0 and 1.
-- **accelerationAngle = \<fAngle\>**: The angle (in degrees) of the forward cone of the ship that determines when a ship starts accelerating towards the goal. For fighter, this is usually a high number, because you want them to speed up immediately, while for a battlecruiser this is usually a low number, because the turning speed of the BC is so slow that you want to be pointing more at the target before it accelerates. \[Description by [TheDutch](TheDutch)\]
-- **mirrorAngle = \<fAngle\>**: The angle of the cone behind the ship. If you give a move order within this cone behind the ship, the ships will to a mirror-maneuver, which is also defined in the ship file. \[Description by [TheDutch](TheDutch)\]
+- **accelerationAngle = \<fAngle\>**: The angle (in degrees) of the forward cone of the ship that determines when a ship starts accelerating towards the goal. For fighter, this is usually a high number, because you want them to speed up immediately, while for a battlecruiser this is usually a low number, because the turning speed of the BC is so slow that you want to be pointing more at the target before it accelerates. [Description by [TheDutch](TheDutch)]
+- **mirrorAngle = \<fAngle\>**: The angle of the cone behind the ship. If you give a move order within this cone behind the ship, the ships will to a mirror-maneuver, which is also defined in the ship file. [Description by [TheDutch](TheDutch)]
 - **secondaryTurnAngle = \<fAngle\>**
 - **maxBankingAmount = \<fAngle\>**
 - **descendPitch = \<fAngle\>**: If set to 360, along with maxBankingAmount, ships can achieve rolls/dives/etc, however, depending on the ship, this can be really **undesirable.**
@@ -246,7 +246,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **[AlwaysInRenderList](AlwaysInRenderList) = \<bAlways\>**: 1 or 0, if set to 1 the ship will be always visible in the detector map even for enemies
 - **meshRenderLimit = \<fDistance\>**: The screenspace size that defines when the mesh stops rendering and only TO remains. The distance at which the ship disappears from view.
 - **dotRenderLimit = \<fDistance\>**: The camera distance at which the dot stops being rendered.
-- **visibleInSecondary = \<bVisible\>**: Relic User: Is this object's mesh visible when spotted with secondary sensors? 0 = Not visible in secondary sensors. 1 = Visible in secondary sensors. \[Need to verify.\]
+- **visibleInSecondary = \<bVisible\>**: Relic User: Is this object's mesh visible when spotted with secondary sensors? 0 = Not visible in secondary sensors. 1 = Visible in secondary sensors. [Need to verify.]
 - **minLOD = \<fLevel\>**: Minimum level of detail. Range: 0 - 1. Default: 0.1.
 - **goblinsStartFade = \<fDistance\>**: rsaville: at this distance the goblins will start to fade off the ship. The distance at which the ship's textures begin to fade.
 - **goblinsOff = \<fDistance\>**: rsaville: At this distance the goblins turn off. The distance at which the ship's textures disappear.
@@ -306,7 +306,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 
   
 
-- **deadSobFadeTime = \<fMultiplier\>**: Multiplier \[0..1\] that is used to compute the time it takes for a dead sob to fade out. The fade time is computed by multiplying this with sobDieTime.
+- **deadSobFadeTime = \<fMultiplier\>**: Multiplier [0..1] that is used to compute the time it takes for a dead sob to fade out. The fade time is computed by multiplying this with sobDieTime.
 
   
   

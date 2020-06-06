@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionsetlocale](Functionsetlocale)
 
-**setlocale(\<sLocale\> \[, \<sCategory\>\])**  
+**setlocale(\<sLocale\> [, \<sCategory\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
 

@@ -30,8 +30,8 @@ If you've created any functions that you feel are useful, and would like to shar
 - [Player\_BequeathResearch](UserFunctionPlayer_BequeathResearch) by Mikail. Grants all of Player 1's completed research to Player 2.
 - [Player\_BequeathRUs](UserFunctionPlayer_BequeathRUs) by Mikail. Transfers all of Player 1's RUs to Player 2.
 - [Universe\_SortTeams](UserFunctionUniverse_SortTeams) by Mikail. Sorts players based on their alliances, and stores the results in a table.
-- [addObjective](UserFunctionaddObjective) Adds the named objective from the "objectives" table. \[Modified version of the function found in the tutorial missions.\]
-- [completeObjective](UserFunctioncompleteObjective) Sets the named objective in the "objectives" table to "complete". \[Modified version of the function found in the tutorial missions.\]
+- [addObjective](UserFunctionaddObjective) Adds the named objective from the "objectives" table. [Modified version of the function found in the tutorial missions.]
+- [completeObjective](UserFunctioncompleteObjective) Sets the named objective in the "objectives" table to "complete". [Modified version of the function found in the tutorial missions.]
 - [SobGroup\_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by [SunTzu](SunTzu).
 - [Player\_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
 - [Universe\_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.

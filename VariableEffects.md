@@ -20,18 +20,18 @@ minimum float
 maximum float  
 markers table  
 
-\[1\] string  
+[1] string  
 
 events table  
 
 event1 table  
 
-\[  
+[  
 
-\[1\] string  
-\[2\] string list of paths  
+[1] string  
+[2] string list of paths  
 
-\]
+]
 
 # Comments
 

@@ -6,7 +6,7 @@
 
 **\<MissileTable\> = StartMissileConfig()**  
 **\<MissileTable\>.\<Variable\> = \<Value\>**  
-(Can also be written as \<MissileTable\>\["\<Variable\>"\] = \<Value\>)
+(Can also be written as \<MissileTable\>["\<Variable\>"] = \<Value\>)
 
   
 **Description:**  

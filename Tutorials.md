@@ -131,7 +131,7 @@
 **General Scripting Related**  
 
 - [How to Retrieve Values from within Different Files](TutorialTraverseTables) by Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24344)
-- [Lua 5 Tutorial](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. \[Note: HW2 uses Lua version 4; but, this tutorial may still be useful.\]
+- [Lua 5 Tutorial](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HW2 uses Lua version 4; but, this tutorial may still be useful.]
 - [Reading and Writing to Files](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29676) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=54872)
 - [How to Compile LUAs](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65785)

@@ -22,7 +22,7 @@ new line"
 
   
 
-Conversions can be applied to the n-th argument in the argument list, rather than the next unused argument. In this case, the conversion character % is replaced by the sequence %d$, where **d** is a decimal digit in the range \[1,9\], giving the position of the argument in the argument list. For instance, the call `format("%2$d -> %1$03d", 1, 34)` will result in "34 -\> 001". The same argument can be used in more than one conversion.  
+Conversions can be applied to the n-th argument in the argument list, rather than the next unused argument. In this case, the conversion character % is replaced by the sequence %d$, where **d** is a decimal digit in the range [1,9], giving the position of the argument in the argument list. For instance, the call `format("%2$d -> %1$03d", 1, 34)` will result in "34 -\> 001". The same argument can be used in more than one conversion.  
 The options **c**, **d**, **E**, **e**, **f**, **g**, **G**, **i**, **o**, **u**, **X**, and **x** all expect a number as argument, whereas **q** and **s** expect a string. The **\*** modifier can be simulated by building the appropriate format string. For example, "%\*g" can be simulated with `"%"..width.."g"`.  
 Neither the format string nor the string values to be formatted with `%s` can contain embedded zeros. `%q` handles string values with embedded zeros."
 

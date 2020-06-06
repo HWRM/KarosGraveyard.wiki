@@ -593,7 +593,7 @@ listEvents
 [goblinAlphaInterp](FunctiongoblinAlphaInterp)  
 [showNISDebug](FunctionshowNISDebug)  
 [Scar\_ReloadFile](FunctionScar_ReloadFile)  
-[Scar\_Reload](FunctionScar_Reload) Scar\_Reload Scar\_Reload\]\]\]\]  
+[Scar\_Reload](FunctionScar_Reload) Scar\_Reload Scar\_Reload]]]]  
 **Variables**  
 PS\_ModDown  
 PS\_ModUp  

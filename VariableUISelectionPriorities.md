@@ -13,13 +13,13 @@ ModeOrder table of unknown variables. *"This table specifies the order in which 
   
 MouseOverPriorities table. *"Selection priority modifiers are defined per-command mode (see 'MainUIDefines.h'). The command mode is determined by what's under the mouse before selection is performed."*  
 
-\[  
+[  
 
 mode unkown variable. *"As defined in 'MainUIDefines.h'."*  
 byType table. *"Table of pairs of SobTypes (see 'sobtypes.h') and modifiers."*  
 
-\[1\] unkown variable  
-\[2\] integer  
+[1] unkown variable  
+[2] integer  
 
 byOwner table. *"Table of pairs of SobOwners (see 'Selector.h') and modifiers."*  
 
@@ -30,18 +30,18 @@ byAbility table. *"Table of pairs of target abilities (see 'abilities.h') and mo
 
 AB\_Attack float  
 
-\]
+]
 
   
 BandBoxPriorities table. *"Similar selection priorities, but specific to band-boxing instead of mouse over."*  
 
-\[  
+[  
 
 mode unkown variable. *"As defined in 'MainUIDefines.h'."*  
 byType table. *"Table of pairs of SobTypes (see 'sobtypes.h') and modifiers."*  
 
-\[1\] unkown variable  
-\[2\] integer  
+[1] unkown variable  
+[2] integer  
 
 byOwner table. *"Table of pairs of SobOwners (see 'Selector.h') and modifiers."*  
 
@@ -52,7 +52,7 @@ byAbility table. *"Table of pairs of target abilities (see 'abilities.h') and mo
 
 AB\_Attack float  
 
-\]
+]
 
   
 MouseOverMix table. *"The above modifiers affect the priority defined int ShipTuning et al. The following constants are used according to the following function: `P = Psob * modifiers + dist2D * dist2DModifier + (depthLogMax - log(depth)) * depthModifier`."*  

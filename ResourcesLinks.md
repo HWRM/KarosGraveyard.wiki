@@ -15,7 +15,7 @@
 - [Homeworld Shipyards](http://web.archive.org/*/well-of-souls.com/homeworld/hws/)
 - [Homeworld Ladder](http://web.archive.org/*/www.homeworldladder.com/hwladder.php) A Competition Ladder for Homeworld 2. HWLadder is now defunct.
 - [RTSC Homeworld2](http://web.archive.org/*/www.rakrent.com/rtsc/rtsc_homeworld2.htm) Probably the best site to start learning about HW2.
-- [Homeworld Archives](http://web.archive.org/*/www.homeworldarchives.com/) \[Site no longer works. -Mikail\]
+- [Homeworld Archives](http://web.archive.org/*/www.homeworldarchives.com/) [Site no longer works. -Mikail]
 - [Homeworld IRC Chat](irc://irc.hwcommunity.com/homeworld)
 - [JST Online](http://web.archive.org/*/jstonline.homeworldarchives.com/)
 - [Homeworld Community](http://web.archive.org/*/www.hwcommunity.com/)
@@ -24,7 +24,7 @@
 - [Kali.net](http://web.archive.org/*/www.kali.net/) Online multiplayer game matchmaking service.
 - [Hamachi](http://web.archive.org/*/www.hamachi.cc/) Simulate a LAN over the internet.
 - [Homeworld Top Fan/Mod Sites - Post Your Suggestions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=71692)
-- [Relic Universe](http://web.archive.org/*/relicuniverse.com/) \[Dead link. -Mikail\]
+- [Relic Universe](http://web.archive.org/*/relicuniverse.com/) [Dead link. -Mikail]
 - [Vesta Fleetyards](http://web.archive.org/*/homeworld.star-fleet.org/)
 
 **Development**

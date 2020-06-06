@@ -10,7 +10,7 @@ currentRace integer
   
 Probabilities table  
 
-\[  
+[  
 
 name string  
 randomWeight float  
@@ -21,12 +21,12 @@ expWaveLength float
 minRepeatProximity float  
 expRepeatProximity float  
 
-\]
+]
 
   
 ChatterEvents table  
 
-\[  
+[  
 
 id variable of unknown type  
 name string  
@@ -34,15 +34,15 @@ probability string
 speechFile string  
 customFnc table  
 
-\[1\] string  
-\[2\] integer  
+[1] string  
+[2] integer  
 
 actor table  
 
-\[1\] string  
-\[2\] integer  
+[1] string  
+[2] integer  
 
-\]
+]
 
 # Comments
 

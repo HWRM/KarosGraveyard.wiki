@@ -8,12 +8,12 @@ Found in "data\\scripts\\flightmaneuvers.lua".
   
 flightManeuvers table  
 
-\[  
+[  
 
 name string  
 points table  
 
-\[  
+[  
 
 forward a table containing XYZ coordinates  
 up a table containing XYZ coordinates  
@@ -28,9 +28,9 @@ ignoreOrientation boolian
 accelerationMultiplier integer  
 rotationAccelerationMultiplier integer  
 
-\]  
+]  
 
-\]
+]
 
 # Comments
 

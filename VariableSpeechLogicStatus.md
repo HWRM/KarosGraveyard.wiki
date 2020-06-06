@@ -48,9 +48,9 @@ attackMap table
 
 \<SquadronName\> table  
 
-\[1\] string beginning with "STATUS\_"  
-\[2\] integer variable defined in "data\\soundscripts\\chatter.lua"  
-\[3\] integer variable defined in "data\\soundscripts\\chatter.lua"
+[1] string beginning with "STATUS\_"  
+[2] integer variable defined in "data\\soundscripts\\chatter.lua"  
+[3] integer variable defined in "data\\soundscripts\\chatter.lua"
 
   
 attackMapFC table  
@@ -69,9 +69,9 @@ ssMap table
 
 \<UpgradeID\> table  
 
-\[1\] string: "STATUS\_\_UnderAttack\_1"  
-\[2\] string: "STATUS\_\_Damaged\_1"  
-\[3\] string: "STATUS\_\_Destroyed\_1"
+[1] string: "STATUS\_\_UnderAttack\_1"  
+[2] string: "STATUS\_\_Damaged\_1"  
+[3] string: "STATUS\_\_Destroyed\_1"
 
 # Comments
 

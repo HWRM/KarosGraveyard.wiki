@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionaddTheme](FunctionaddTheme)
 
-**addTheme(\<iThemeNumber\>, \<tColour\>, \<fFadeIn\>, \<fFadeOut\> \[, \<iPlayerColour\>, \<sBitmapBaseName\>, \<iNumBitmaps\>\])**  
+**addTheme(\<iThemeNumber\>, \<tColour\>, \<fFadeIn\>, \<fFadeOut\> [, \<iPlayerColour\>, \<sBitmapBaseName\>, \<iNumBitmaps\>])**  
   
 **Description**  
 

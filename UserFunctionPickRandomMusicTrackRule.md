@@ -20,7 +20,7 @@ None.
 **Instructions**  
 
 Must be placed in a gamerules file.  
-To change to custom music, update the playlist table file names and update the **lengthTable** with the track lengths in seconds. Also, you can optionally have a plain text track name \[to do...\].
+To change to custom music, update the playlist table file names and update the **lengthTable** with the track lengths in seconds. Also, you can optionally have a plain text track name [to do...].
 
   
 

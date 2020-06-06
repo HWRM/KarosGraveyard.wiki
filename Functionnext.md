@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionnext](Functionnext)
 
-**next(\<tTable\>, \[\<Index\>\])**  
+**next(\<tTable\>, [\<Index\>])**  
   
 **Description**  
 

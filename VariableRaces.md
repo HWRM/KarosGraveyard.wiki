@@ -10,17 +10,17 @@ NotPlayable = 0
 Playable = 1  
 races table  
 
-\[  
+[  
 
-\[1\] string  
-\[2\] string  
-\[3\] string  
-\[4\] string  
-\[5\] float  
-\[6\] integer  
-\[7\] string  
+[1] string  
+[2] string  
+[3] string  
+[4] string  
+[5] float  
+[6] integer  
+[7] string  
 
-\]
+]
 
 # Comments
 

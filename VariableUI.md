@@ -89,8 +89,8 @@ pingTwkNewShipMaxScreenSize float
 pingTwkLabelFont string  
 pingTwkPointerStart table  
 
-\[1\] float  
-\[2\] float
+[1] float  
+[2] float
 
 pingTwkPointerOriginAlpha float
 
