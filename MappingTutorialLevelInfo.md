@@ -9,12 +9,12 @@ Create a series of directories in your "[Homeworld2](Homeworld2)\\Data\\" folder
 
   
   
-**2. Creating a �.level� File**  
+**2. Creating a ".level" File**  
   
 
-Open up [WordPad](WordPad). Save a new file as �**\<xxx\>.level**� where **\<xxx\>** is whatever you like.  
+Open up [WordPad](WordPad). Save a new file as "**\<xxx\>.level**" where **\<xxx\>** is whatever you like.  
 Tip: have Windows always open .level files in [WordPad](WordPad).  
-Tip: don�t name it "Test.level". HW2 does not like this for some reason.
+Tip: don't name it "Test.level". HW2 does not like this for some reason.
 
   
   
@@ -31,7 +31,7 @@ This is stuff that will show up in multiplayer menus in-game. Add in this text:
 
 Whatever you type instead of xxx will be the **level name** that is shown in-game.  
 The value you type in for y will be the **number of players** required to play the level.  
-Tip: while still testing the level, you should set the name to �A� so that it will be selected by default when you start a CPU skirmish (provided it�s a 2-player map, at any rate).
+Tip: while still testing the level, you should set the name to "A" so that it will be selected by default when you start a CPU skirmish (provided it's a 2-player map, at any rate).
 
   
   

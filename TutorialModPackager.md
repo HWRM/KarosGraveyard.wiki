@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialModPackager](TutorialModPackager)
 
-**How to Create a ".big" File Using ModPackager** by �berJumper and Mikail.  
+**How to Create a ".big" File Using ModPackager** by UberJumper and Mikail.  
   
 This tutorial explains how to use Relic's Mod Packager.  
   

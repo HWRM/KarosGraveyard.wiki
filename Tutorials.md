@@ -40,7 +40,7 @@
 **Mapping Related**  
 
 - [How to Make Maps for Homeworld 2](MappingTutorial) by Malignus. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19221)
-- [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by �berJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
+- [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
 - [How to Add Reference and Reactive Fleets in Singleplayer](ReferenceFleets)
 - [Making Maps Programmatically -- Part 2](TutorialMappingProgrammatic2)
 - [Making maps programatically](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19265) Some tips on using Lua scripting to your advantage when making maps.
@@ -85,7 +85,7 @@
 - [How to Convert Homeworld 2 Music to MP3](TutorialMusic2MP3) by gorillaman [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21181)
 - [How to Create a New UI Screen and Main Menu Item](TutorialNewUIScreen) by Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24345)
 - [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
-- [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by �berJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
+- [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
 - [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
 - [How to Display Text on Screen Using ATI Templates](TutorialATITextTemplate) by [SunTzu](SunTzu)
 - [How to Display Custom Ship Icons in Game](TutorialDisplayIconsInGame) by [SunTzu](SunTzu)
@@ -143,7 +143,7 @@
 
 [How to Create a ".big" File Using "archive.exe"](TutorialBigFileCreator) by jpaugh78, FrankDark, and Mikail. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
 
-[How to Create a ".big" File Using ModPackager](TutorialModPackager) by �berJumper and Mikail. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](RDNTools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
+[How to Create a ".big" File Using ModPackager](TutorialModPackager) by UberJumper and Mikail. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](RDNTools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
 
 [How to Use LuaC](DocumentationLuaC)
 

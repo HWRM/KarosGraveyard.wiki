@@ -17,7 +17,7 @@ Returns nothing
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: string Name of mesh animation from ".mad" file.  
-**\<sParam\>**: string Name of parameter. �[HorizontalRotation](HorizontalRotation)� and �[VerticalRotation](VerticalRotation)� are built-in animations that determine the rotation based on the ship's rotational thrust, similar to how the engine glow is parameterized.
+**\<sParam\>**: string Name of parameter. "[HorizontalRotation](HorizontalRotation)" and "[VerticalRotation](VerticalRotation)" are built-in animations that determine the rotation based on the ship's rotational thrust, similar to how the engine glow is parameterized.
 
   
 **Scope**  

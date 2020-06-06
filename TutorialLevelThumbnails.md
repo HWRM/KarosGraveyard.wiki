@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialLevelThumbnails](TutorialLevelThumbnails)
 
-**How to Create MP Level Thumbnails** by �berJumper. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23057)  
+**How to Create MP Level Thumbnails** by UberJumper. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23057)  
   
 The following tutorial explains how to create image thumbnails for your level files using Photoshop Elements (much cheaper than Real Photoshop). I've done this tutorial because none of the image software I have appears to save TGA files correctly for use as level thumbnails. I'll be looking into trying to get TGA files to work with Photoshop Elements as well (can't use it to create badges either).  
 Note: This is the method I had to use to do this, and the resulting dds and rot files are substantially smaller than the new TGA file method used in the HW Classic Game Rules modification.  

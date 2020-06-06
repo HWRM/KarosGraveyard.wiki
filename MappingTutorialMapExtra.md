@@ -5,7 +5,7 @@
 **10. Adding Map Info**  
   
 
-Once you�ve set the size, you have gotten to the **NonDetermChunk** part of the map. This consists of: setting the background image, picking the music, choosing shadow color, deciding how far out and in you can zoom the sensors manager camera, and picking whether you want fog or a lens flare. Add this text:
+Once you've set the size, you have gotten to the **NonDetermChunk** part of the map. This consists of: setting the background image, picking the music, choosing shadow color, deciding how far out and in you can zoom the sensors manager camera, and picking whether you want fog or a lens flare. Add this text:
 
   
 
@@ -17,7 +17,7 @@ Values for **X** can be any of the following:
 `m01, m02, m03, m04, m05, m06, m07, m08, m09, m10, m11, m12, m13, m14, m15, planet, quick, singlesun, stars, tanis, taniswstars, black, white`  
 Note: using "stars" as your background will cause the game to crash.  
 
-**Y** is one of the music directories, either �ambient� or �battle.� **Z** is the track name.
+**Y** is one of the music directories, either "ambient" or "battle". **Z** is the track name.
 
 Tracks in the Ambient directory include:
 
@@ -76,7 +76,7 @@ Many image editing applications do not have an option to explicitely save a ".tg
 
   
 
-For further instructions on how to create ".tga" files for Homeworld 2, read the [Badge Tutorial](TutorialBadges). Also, read �berJumper's [Muliplayer Map Thumbnail Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23057). It describes an alternate method of creating map thumbnails that you may find preferable.  
+For further instructions on how to create ".tga" files for Homeworld 2, read the [Badge Tutorial](TutorialBadges). Also, read UberJumper's [Muliplayer Map Thumbnail Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23057). It describes an alternate method of creating map thumbnails that you may find preferable.  
 Note: thumbnails will not transfer over [GameSpy](GameSpy).  
 Suggestion: mark the map's starting positions on the thumbnail using the [Homeworld font](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip).  
 Tip: for additional file-size savings, you can convert the ".tga" file to ".dds" using a [.DDS Converter](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236) (note: the ".tga" image must be 32-bits in this case). You can convert the ".dds" or ".tga" image to a ".rot" file using Spooky's [ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20162).

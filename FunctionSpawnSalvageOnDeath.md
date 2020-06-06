@@ -18,7 +18,7 @@ Note: there are (sometimes rather severe) radomizations applied to all arguments
 1.  [NewShipType](NewShipType)
 2.  The type of resource/salvage.
 3.  The number of chunks to spawn (integer).
-4.  The percent of the total ship RU value. the total value governed by build cost and multiplier in tuning.lua / If all chunks don�t add up to 100% the engine will re-assign percentages evenly
+4.  The percent of the total ship RU value. the total value governed by build cost and multiplier in tuning.lua / If all chunks don't add up to 100% the engine will re-assign percentages evenly
 5.  x-location
 6.  y-location All locations relative to the spawning ship
 7.  z-location

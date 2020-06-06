@@ -29,7 +29,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
 
 - ModPackager by Relic Entertainment.
       - [RDN Tools](RDNTools)
-      - [ModPackager Tutorial](TutorialModPackager) by �berJumper and Mikail.
+      - [ModPackager Tutorial](TutorialModPackager) by UberJumper and Mikail.
 
   
 

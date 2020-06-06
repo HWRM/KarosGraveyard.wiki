@@ -242,14 +242,14 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **nlipsRange = \<fRange\>**: If the camera distance is less than this entry, then the N-LIPS value is used.
 - **nlipsFar = \<fRange\>**: The second stage N-LIPS value. This is used when objects are within this distance.
 - **nlipsFarRange = \<fRange\>**: The camera distance at which the N-LIPS Far value kicks in. Between N-LIPS Range and N-LIPS Far Range, the nlips value is linearly interpolated between N-LIPS and N-LIPS Far.
-- **SMRepresentation = \<sRepresentation\>**: The appearance of the ship on the Sensor Manager. � Can be either [HardDot](HardDot) or Mesh -thesamonthemoon
+- **SMRepresentation = \<sRepresentation\>**: The appearance of the ship on the Sensor Manager. Can be either [HardDot](HardDot) or Mesh
 - **[AlwaysInRenderList](AlwaysInRenderList) = \<bAlways\>**: 1 or 0, if set to 1 the ship will be always visible in the detector map even for enemies
-- **meshRenderLimit = \<fDistance\>**: The screenspace size that defines when the mesh stops rendering and only TO remains. � The distance at which the ship disappears from view. - thesamonthemoon.
+- **meshRenderLimit = \<fDistance\>**: The screenspace size that defines when the mesh stops rendering and only TO remains. The distance at which the ship disappears from view.
 - **dotRenderLimit = \<fDistance\>**: The camera distance at which the dot stops being rendered.
-- **visibleInSecondary = \<bVisible\>**: Relic User: Is this object's mesh visible when spotted with secondary sensors? 0 = Not visible in secondary sensors. 1 = Visible in secondary sensors. � \[Need to verify.\]
+- **visibleInSecondary = \<bVisible\>**: Relic User: Is this object's mesh visible when spotted with secondary sensors? 0 = Not visible in secondary sensors. 1 = Visible in secondary sensors. \[Need to verify.\]
 - **minLOD = \<fLevel\>**: Minimum level of detail. Range: 0 - 1. Default: 0.1.
-- **goblinsStartFade = \<fDistance\>**: rsaville: at this distance the goblins will start to fade off the ship. � The distance at which the ship's textures begin to fade. -thesamonthemoon
-- **goblinsOff = \<fDistance\>**: rsaville: At this distance the goblins turn off. � The distance at which the ship's textures disappear. - thesamonthemoon
+- **goblinsStartFade = \<fDistance\>**: rsaville: at this distance the goblins will start to fade off the ship. The distance at which the ship's textures begin to fade.
+- **goblinsOff = \<fDistance\>**: rsaville: At this distance the goblins turn off. The distance at which the ship's textures disappear.
 - **upLOD = \<nDistance\>**: When the camera moves closer than this, increase the LOD. Not sure if it's a Float or an Int. Can be defined multiple times for multiple levels of detail; most ships have three upLOD and downLOD lines.
 - **downLOD = \<nDistance\>**: Similar to above, but **decreases** the LOD when the camera moves **farther** than the specified distance.
 - **detailLevel = \<fLevel\>**: LOD detail multiplier. Higher values = more detail. Lower values = less detail. Default = 0.5.

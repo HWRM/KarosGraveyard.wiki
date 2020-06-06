@@ -13,7 +13,7 @@
 - Open Called when a ship is in its open or "deployed" state.
 - Closed Called when ships are no longer open or "deployed".
 - CodeRed Called when a ship tries to fire its weapons.
-- CodeGreen Called when a ship is finished firing its weapons (there�s a delay before this is called)
+- CodeGreen Called when a ship is finished firing its weapons (there's a delay before this is called)
 - ResourceStart The ship is about to start resourcing, this is called when it starts to get in position.
 - ResourceDo The ship is in latch position and harvesting.
 - ResourceEnd The ship has launched from the resource and is about to head back.

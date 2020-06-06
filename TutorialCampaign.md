@@ -503,7 +503,7 @@ If you want any of the other supported languages you are going to have to use th
 
   
   
-**Step Nine: Coming Soon�**  
+**Step Nine: Coming Soon**  
   
   
 **Things Left to Do**  

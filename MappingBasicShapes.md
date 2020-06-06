@@ -32,8 +32,8 @@ end
 ` ru = #; type = "Text"; radiusInner = #; radiusOuter = #; posX = #; posZ = #; posY = #;  `
 
 for i = 0, ru, 1 do  
-r = random(radiusInner, radiusOuter); � = random(0, 180); � = random(0, 360);  
-addAsteroid(type, {posX + sqrt(r^2-(r\*cos(�))^2)\*cos(�), posZ + r\*cos(�), posY + sqrt(r^2-(r\*cos(�))^2)\*sin(�)}, 100, 0, 0, 0, 0);  
+r = random(radiusInner, radiusOuter); ø = random(0, 180); ø = random(0, 360);  
+addAsteroid(type, {posX + sqrt(r^2-(r\*cos(ø))^2)\*cos(ø), posZ + r\*cos(ø), posY + sqrt(r^2-(r\*cos(ø))^2)\*sin(ø)}, 100, 0, 0, 0, 0);  
 
 end
 

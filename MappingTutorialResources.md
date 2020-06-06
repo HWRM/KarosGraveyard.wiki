@@ -6,7 +6,7 @@
   
 
 The following objects must be placed in the **DetermChunk** portion of your level file.  
-These you can copy and paste into your maps. Just tweak the settings, assign coordinates, and voila�you have stuff in your map\!  
+These you can copy and paste into your maps. Just tweak the settings, assign coordinates, and voila you have stuff in your map\!  
 FYI: The word "Determ" in **DetermChunk** refers to [deterministic data](DictionaryDeterministic).
 
   
@@ -22,7 +22,7 @@ Asteroids:\*\*\_\_
 *Default values: `addAsteroid("Asteroid_3", {0.0, 0.0, 0.0,}, 100, 0, 0, 0, 0)`*  
   
 
-[AsteroidType](AsteroidType) ranges from `Asteroid_1` to `Asteroid_5`, with 1 being the smallest and 5 being the largest. Only 3, 4 and 5 are harvestable�1 and 2 are purely ornamental.  
+[AsteroidType](AsteroidType) ranges from `Asteroid_1` to `Asteroid_5`, with 1 being the smallest and 5 being the largest. Only 3, 4 and 5 are harvestable, 1 and 2 are purely ornamental.  
 
 RU is a multiplier applied to the default RU amount contained by each asteroid type. The larger the asteroid, the more RU it contains by default. An RU value of 100 means 100% of this default RU count, 70 is 70%, etc. A value of 0 means that the asteroid contains no resources, and is purely ornamental.
 

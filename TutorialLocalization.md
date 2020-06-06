@@ -25,7 +25,7 @@ A snipped example taken from "\\moddata\\locale\\english\\mp\_strikers.dat" (not
 And, its translated French cousin, courtesy of fil:  
   
 
-`filerange 8000 8999 rangestart 8000 8999 8000 Attaquants MP 1.5 8001 Aucun vaisseau de combat de classe "capitale" n'est autoris�. 8010 Bienvenue au Mod des Attaquants MP 8011 Aucune unit� lourde de combat n'est disponible pour la construction. 8012 Attention -- Une formation arrive!! rangeend`
+`filerange 8000 8999 rangestart 8000 8999 8000 Attaquants MP 1.5 8001 Aucun vaisseau de combat de classe "capitale" n'est autorisé. 8010 Bienvenue au Mod des Attaquants MP 8011 Aucune unité lourde de combat n'est disponible pour la construction. 8012 Attention -- Une formation arrive!! rangeend`
 
   
   
