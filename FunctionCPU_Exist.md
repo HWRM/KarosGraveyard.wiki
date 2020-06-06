@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_Exist](FunctionCPU_Exist)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_Exist](FunctionCPU_Exist)
 
-**CPU\_Exist(\<iPlayerIndex\>)**  
+**CPU_Exist(\<iPlayerIndex\>)**  
   
 **Description**  
 

@@ -19,19 +19,19 @@ LOD2 = AREA(32, 64)
 LOD3 = AREA(16, 32)  
 TINY = AREA(1, 1)  
   
-AVF\_NotVisible = 2048  
-AVF\_Visible = 4096  
+AVF_NotVisible = 2048  
+AVF_Visible = 4096  
   
-BPI\_BlobColour = 0  
-BPI\_FootColour = 1  
-BPI\_FootScale = 2  
-BPI\_EquatorColour = 3  
-BPI\_EquatorPosition = 4  
-BPI\_EquatorScale = 5  
-BPI\_RUCount = 7  
-BPI\_BlobName = 8  
-BPI\_BlobNameColour = 9  
-BPI\_NumberParams = 10  
+BPI_BlobColour = 0  
+BPI_FootColour = 1  
+BPI_FootScale = 2  
+BPI_EquatorColour = 3  
+BPI_EquatorPosition = 4  
+BPI_EquatorScale = 5  
+BPI_RUCount = 7  
+BPI_BlobName = 8  
+BPI_BlobNameColour = 9  
+BPI_NumberParams = 10  
   
 NoPriority = 0  
 LowPriority = 10  
@@ -76,8 +76,8 @@ position table containing XYZ coordinates
 scale table containing 3D vector  
 placementFlags table containing strings  
 visibility table containing numbers of some type  
-invisibility table containing strings beginning with "BVF\_"  
-invisibility1 table containing strings beginning with "BVF\_"
+invisibility table containing strings beginning with "BVF_"  
+invisibility1 table containing strings beginning with "BVF_"
 
 # Comments
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetInterfaceVisible](FunctionUI_SetInterfaceVisible)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetInterfaceVisible](FunctionUI_SetInterfaceVisible)
 
-**UI\_SetInterfaceVisible(?)**  
+**UI_SetInterfaceVisible(?)**  
   
 **Description**  
 

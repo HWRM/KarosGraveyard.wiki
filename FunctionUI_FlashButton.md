@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_FlashButton](FunctionUI_FlashButton)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_FlashButton](FunctionUI_FlashButton)
 
-**UI\_FlashButton(\<sScreenName\>, \<sButtonName\>, \<iNumberOfTimes\>)**  
+**UI_FlashButton(\<sScreenName\>, \<sButtonName\>, \<iNumberOfTimes\>)**  
   
 **Description**  
 
 Cause the button \<sButtonName\> on screen \<sScreenName\> to flash \<iNumberOfTimes\> times.  
-Stop the button from flashing using [UI\_StopFlashButton()](FunctionUI_StopFlashButton).
+Stop the button from flashing using [UI_StopFlashButton()](FunctionUI_StopFlashButton).
 
   
 **Example**  
@@ -22,7 +22,7 @@ Stop the button from flashing using [UI\_StopFlashButton()](FunctionUI_StopFlash
   
 **Related Pages:**  
 
-[UI\_StopFlashButton()](FunctionUI_StopFlashButton)
+[UI_StopFlashButton()](FunctionUI_StopFlashButton)
 
 [Function Reference](FunctionReference)
 

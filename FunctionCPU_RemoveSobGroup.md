@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_RemoveSobGroup](FunctionCPU_RemoveSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup)
 
-**CPU\_RemoveSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
+**CPU_RemoveSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
 **Description**  
 
 Removes the sobgroup \<sSobGroupName\> belonging to the CPU player \<iPlayerIndex\> from AI control.  
-This makes it possible to issue scripted orders to a sobgroup without the AI overriding them, and without having call the [CPU\_Enable](FunctionCPU_Enable) function.  
-Note: to restore AI control over a sobgroup, use the [CPU\_AddSobGroup](FunctionCPU_AddSobGroup) function.
+This makes it possible to issue scripted orders to a sobgroup without the AI overriding them, and without having call the [CPU_Enable](FunctionCPU_Enable) function.  
+Note: to restore AI control over a sobgroup, use the [CPU_AddSobGroup](FunctionCPU_AddSobGroup) function.
 
   
 **Example**  
@@ -24,9 +24,9 @@ Note: to restore AI control over a sobgroup, use the [CPU\_AddSobGroup](Function
 
 [Function Reference](FunctionReference)
 
-[CPU\_AddSobGroup](FunctionCPU_AddSobGroup)
+[CPU_AddSobGroup](FunctionCPU_AddSobGroup)
 
-[CPU\_Enable](FunctionCPU_Enable)
+[CPU_Enable](FunctionCPU_Enable)
 
 # Comments
 

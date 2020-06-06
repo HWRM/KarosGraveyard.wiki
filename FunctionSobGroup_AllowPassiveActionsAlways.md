@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AllowPassiveActionsAlways](FunctionSobGroup_AllowPassiveActionsAlways)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AllowPassiveActionsAlways](FunctionSobGroup_AllowPassiveActionsAlways)
 
-**SobGroup\_AllowPassiveActionsAlways(\<sSobGroupName\>, \<bSet\>)**  
+**SobGroup_AllowPassiveActionsAlways(\<sSobGroupName\>, \<bSet\>)**  
   
 **Description**  
 

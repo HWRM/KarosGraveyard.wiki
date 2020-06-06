@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_ResetFocused](FunctionCamera_ResetFocused)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_ResetFocused](FunctionCamera_ResetFocused)
 
-**Camera\_ResetFocused()**  
+**Camera_ResetFocused()**  
   
 **Description**  
 

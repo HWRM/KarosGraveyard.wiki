@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume\_AddCube](FunctionVolume_AddCube)
+**Homeworld Remastered Karos Graveyard** : [FunctionVolume_AddCube](FunctionVolume_AddCube)
 
-**Volume\_AddCube(\<sVolumeName\>, \<tPosition\>, \<f\_Length\>)**  
+**Volume_AddCube(\<sVolumeName\>, \<tPosition\>, \<f_Length\>)**  
   
 **Description**  
 
@@ -16,7 +16,7 @@ Creates a cube volume.
 
 **\<sVolumeName\>**: the name of volume.  
 **\<tPosition\>**: a table containing the cube's xyz coordinates.  
-**\<f\_Length\>**: the length of the cube's sides.
+**\<f_Length\>**: the length of the cube's sides.
 
   
 **Notes**  

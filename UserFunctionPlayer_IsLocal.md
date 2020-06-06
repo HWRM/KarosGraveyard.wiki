@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_IsLocal](UserFunctionPlayer_IsLocal)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_IsLocal](UserFunctionPlayer_IsLocal)
 
-**Player\_IsLocal()**  
+**Player_IsLocal()**  
   
 **Description**  
 

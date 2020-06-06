@@ -1,13 +1,13 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_LoadTemplates](FunctionATI_LoadTemplates)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_LoadTemplates](FunctionATI_LoadTemplates)
 
-**ATI\_LoadTemplates(\<sFileName\>)**  
+**ATI_LoadTemplates(\<sFileName\>)**  
   
 **Description**  
 
 Load one or more ATI templates from a particular script.  
-Contents of table **SCAR\_ATITemplates** will be loaded as ATI templates.  
-Contents of table **SCAR\_UIGraphic2D** will be loaded as **UIGraphic2Ds**.  
-Contents of table **SCAR\_UIGraphic3D** will be loaded as **UIGraphic3Ds**.  
+Contents of table **SCAR_ATITemplates** will be loaded as ATI templates.  
+Contents of table **SCAR_UIGraphic2D** will be loaded as **UIGraphic2Ds**.  
+Contents of table **SCAR_UIGraphic3D** will be loaded as **UIGraphic3Ds**.  
 Also loads **UIGraphics** if specified.
 
   
@@ -37,7 +37,7 @@ I can't understand the description.
 
 \-- [MiKail](MiKail) (2006-04-25 14:40:33)
 
-It is Relic's :D The function just loads tables from a script that are used to format text/graphics displayed with ATI\_ functions. There is an example of those tables in the resource race gametype in RDN documents.
+It is Relic's :D The function just loads tables from a script that are used to format text/graphics displayed with ATI_ functions. There is an example of those tables in the resource race gametype in RDN documents.
 
 \-- [SunTzu](SunTzu) (2006-04-26 13:21:35)
 

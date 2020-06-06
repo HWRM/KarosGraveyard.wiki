@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SubtitleWide](FunctionUI_SubtitleWide)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SubtitleWide](FunctionUI_SubtitleWide)
 
-**UI\_SubtitleWide()**  
+**UI_SubtitleWide()**  
   
 **Description**  
 

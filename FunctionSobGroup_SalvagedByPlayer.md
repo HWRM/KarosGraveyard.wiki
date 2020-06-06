@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SalvagedByPlayer](FunctionSobGroup_SalvagedByPlayer)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SalvagedByPlayer](FunctionSobGroup_SalvagedByPlayer)
 
-**SobGroup\_SalvagedByPlayer(\<sSobGroupName\>, \<iPlayerID\>)**  
+**SobGroup_SalvagedByPlayer(\<sSobGroupName\>, \<iPlayerID\>)**  
   
 **Description**  
 

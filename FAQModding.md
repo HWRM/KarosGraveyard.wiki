@@ -32,7 +32,7 @@ Please direct any comments or questions regarding this FAQ [here](http://web.arc
 25. *Why does the game crash during bootup after mapping or modding?*
 26. *How do you decompile files extracted from "homeworld2.big"?*
 27. *How do I host websites/mods/images?*
-28. *How do you add the %HW2\_ROOT% environmental parameter, required by the RDN Tools and other modding tools, to your OS?*
+28. *How do you add the %HW2_ROOT% environmental parameter, required by the RDN Tools and other modding tools, to your OS?*
 29. *Is There Any Modeling Tools For Freeee!*
 30. *dam where can i get maya 3*
 31. *Has anyone put any HW1 ships into HW2??*
@@ -378,7 +378,7 @@ Then there's [Angelfire](http://web.archive.org/*/www.angelfire.lycos.com/). Thi
   
 **Question #28**  
 
-*Q. How do you add the %HW2\_ROOT% environmental parameter, required by the [RDN Tools](RDNTools) and other modding tools, to your OS?*  
+*Q. How do you add the %HW2_ROOT% environmental parameter, required by the [RDN Tools](RDNTools) and other modding tools, to your OS?*  
 A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   

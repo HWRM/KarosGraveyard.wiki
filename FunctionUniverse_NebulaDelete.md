@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_NebulaDelete](FunctionUniverse_NebulaDelete)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_NebulaDelete](FunctionUniverse_NebulaDelete)
 
-**Universe\_NebulaDelete(\<sNebulaName\>, \<fFadeTime\>)**  
+**Universe_NebulaDelete(\<sNebulaName\>, \<fFadeTime\>)**  
   
 **Description**  
 

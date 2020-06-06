@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_CameraRotated](FunctionHW2_CameraRotated)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_CameraRotated](FunctionHW2_CameraRotated)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

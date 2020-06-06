@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetMaxSpeedMultiplier](FunctionSobGroup_SetMaxSpeedMultiplier)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetMaxSpeedMultiplier](FunctionSobGroup_SetMaxSpeedMultiplier)
 
-**SobGroup\_SetMaxSpeedMultiplier(\<sSobGroupName\>, \<fSpeed\>)**  
+**SobGroup_SetMaxSpeedMultiplier(\<sSobGroupName\>, \<fSpeed\>)**  
   
 **Description**  
 

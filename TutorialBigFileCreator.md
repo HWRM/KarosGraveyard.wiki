@@ -10,7 +10,7 @@ With some help from other people in the Relic Community, I have put together a s
   
 
 Note: if you did not install Homeworld 2 into "C:\\Program Files\\Sierra\\Homeworld2", then you will need to change all references to it so that they reflect the correct installation directory.  
-Note: if you've set up your HW2 Root, you can replace all references to the HW2 installation directory with %HW2\_ROOT%. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850) for more detailed instructions.
+Note: if you've set up your HW2 Root, you can replace all references to the HW2 installation directory with %HW2_ROOT%. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850) for more detailed instructions.
 
   
 Okay, before you do this tutorial, make sure you have copied the "archive.exe" tool into your "\\Homeworld2" directory. You can find it in "C:\\Program Files\\Relic Developer's Network\\tools\\bin".  
@@ -137,7 +137,7 @@ Thanks goes to FinalCat for actually figuring this out...but I helped him....kin
 - [Tutorials](Tutorials)
 - [RDN Tools](RDNTools)
 - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
-- [How to Add the HW2\_ROOT Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
+- [How to Add the HW2_ROOT Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
 
 # Comments
 

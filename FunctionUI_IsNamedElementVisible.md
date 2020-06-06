@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)
 
-**UI\_IsNamedElementVisible(\<sScreenName\>, \<sElementName\>)**  
+**UI_IsNamedElementVisible(\<sScreenName\>, \<sElementName\>)**  
   
 **Description**  
 

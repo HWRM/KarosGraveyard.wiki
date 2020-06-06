@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ResetAvoidanceIgnore](FunctionSobGroup_ResetAvoidanceIgnore)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ResetAvoidanceIgnore](FunctionSobGroup_ResetAvoidanceIgnore)
 
-**SobGroup\_ResetAvoidanceIgnore(\<sSobGroupName\>)**  
+**SobGroup_ResetAvoidanceIgnore(\<sSobGroupName\>)**  
   
 **Description**  
 
-Makes \<sSobGroupName1\> respect all collision boxes that have been ignored with [SobGroup\_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
+Makes \<sSobGroupName1\> respect all collision boxes that have been ignored with [SobGroup_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
 
   
 **Example**  

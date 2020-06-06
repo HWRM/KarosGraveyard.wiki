@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFOW\_RevealGroup](FunctionFOW_RevealGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionFOW_RevealGroup](FunctionFOW_RevealGroup)
 
-**FOW\_RevealGroup(\<sSobGroupName\>, \<iVisibility\>)**  
+**FOW_RevealGroup(\<sSobGroupName\>, \<iVisibility\>)**  
   
 **Description**  
 

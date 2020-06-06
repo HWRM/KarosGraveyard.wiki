@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_DoString](FunctionCPU_DoString)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_DoString](FunctionCPU_DoString)
 
-**CPU\_DoString(\<iPlayerIndex\>, \<sStringToEvaluate\>)**  
+**CPU_DoString(\<iPlayerIndex\>, \<sStringToEvaluate\>)**  
   
 **Description**  
 

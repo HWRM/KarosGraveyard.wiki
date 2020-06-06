@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FollowPath](FunctionSobGroup_FollowPath)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FollowPath](FunctionSobGroup_FollowPath)
 
-**SobGroup\_FollowPath(\<sSobGroupName\>, \<sPathName\>, \<bForward\>, \<bLoop\>, \<bAttackMove\>)**  
+**SobGroup_FollowPath(\<sSobGroupName\>, \<sPathName\>, \<bForward\>, \<bLoop\>, \<bAttackMove\>)**  
   
 **Description**  
 

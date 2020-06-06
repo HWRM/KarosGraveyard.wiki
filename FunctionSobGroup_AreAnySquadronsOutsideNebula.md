@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AreAnySquadronsOutsideNebula](FunctionSobGroup_AreAnySquadronsOutsideNebula)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnySquadronsOutsideNebula](FunctionSobGroup_AreAnySquadronsOutsideNebula)
 
-**SobGroup\_AreAnySquadronsOutsideNebula(\<sSobGroupName\>, \<sNebulaName\>)**  
+**SobGroup_AreAnySquadronsOutsideNebula(\<sSobGroupName\>, \<sNebulaName\>)**  
   
 **Description**  
 

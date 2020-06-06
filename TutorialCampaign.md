@@ -36,10 +36,10 @@ For each level you want to have in the campaign, you need to create a directory,
 
 You can name these directories whatever you want. I recommend the "m##" format or something similar. Relic used the following:  
 
-"LevelData\\Campaign\\Ascension\\m01\_tanis\\"  
-"LevelData\\Campaign\\Ascension\\m02\_hiigara\\"  
+"LevelData\\Campaign\\Ascension\\m01_tanis\\"  
+"LevelData\\Campaign\\Ascension\\m02_hiigara\\"  
 ...  
-"LevelData\\Campaign\\Ascension\\m15\_homeworld\\"
+"LevelData\\Campaign\\Ascension\\m15_homeworld\\"
 
   
 
@@ -243,7 +243,7 @@ obj_prim_newobj_id = 0
 ```
   
 
-We are setting a global constant called **ob\_prim\_newobj\_id**, so that we can refer to it at any point (just makes code tidier and easier to read).
+We are setting a global constant called **ob_prim_newobj_id**, so that we can refer to it at any point (just makes code tidier and easier to read).
 
   
   

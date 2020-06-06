@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_SquadronsQueued](FunctionStats_SquadronsQueued)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_SquadronsQueued](FunctionStats_SquadronsQueued)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

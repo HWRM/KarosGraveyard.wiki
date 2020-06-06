@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_MusicPlayType](FunctionSound_MusicPlayType)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_MusicPlayType](FunctionSound_MusicPlayType)
 
-**Sound\_MusicPlayType(\<sFileName\>, \<iType\>)**  
+**Sound_MusicPlayType(\<sFileName\>, \<iType\>)**  
   
 **Description**  
 
@@ -15,11 +15,11 @@ Will turn off any music that is already playing.
   
 **Arguments**  
 
-**\<sFileName\>**: filename of the music to play (e.g., "data:sound/music/ambient/amb\_14"). Note: no extension  
+**\<sFileName\>**: filename of the music to play (e.g., "data:sound/music/ambient/amb_14"). Note: no extension  
 **\<iType\>**: the index number of the music type.  
 Note: the following variables can be used in place of index numbers:  
 
-MUS\_Ambient, MUS\_Staging, MUS\_Battle  
+MUS_Ambient, MUS_Staging, MUS_Battle  
 
 Note: serves what purpose, I don't know
 

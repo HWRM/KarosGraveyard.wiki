@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_EnableCameraZoom](FunctionSensors_EnableCameraZoom)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_EnableCameraZoom](FunctionSensors_EnableCameraZoom)
 
-**Sensors\_EnableCameraZoom(\<bEnable\>)**  
+**Sensors_EnableCameraZoom(\<bEnable\>)**  
   
 **Description**  
 

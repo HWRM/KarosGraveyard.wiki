@@ -1,13 +1,13 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetTactics](FunctionSobGroup_GetTactics)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetTactics](FunctionSobGroup_GetTactics)
 
-**SobGroup\_GetTactics(\<sSobGroupName\>)**  
+**SobGroup_GetTactics(\<sSobGroupName\>)**  
   
 **Description**  
 
 Returns the tactics setting for \<sSobGroupName\>.
 
   
-\--Grey\_Ghost--  
+\--Grey_Ghost--  
 
 0=Aggressive  
 1=Defensive  

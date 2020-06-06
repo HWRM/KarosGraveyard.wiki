@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_NumberOfShips](UserFunctionPlayer_NumberOfShips)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_NumberOfShips](UserFunctionPlayer_NumberOfShips)
 
 ```lua
 -------------------------------------------------------------------------------

@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_StartEvent](FunctionFX_StartEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_StartEvent](FunctionFX_StartEvent)
 
-**FX\_StartEvent(\<sSobGroupName\>, \<sEventName\>)**  
+**FX_StartEvent(\<sSobGroupName\>, \<sEventName\>)**  
   
 **Description**  
 
-This command is used to trigger animation/FX events stored in ship ".event" files. The effect can be stopped with [FX\_StopEvent](FunctionFX_StopEvent)
+This command is used to trigger animation/FX events stored in ship ".event" files. The effect can be stopped with [FX_StopEvent](FunctionFX_StopEvent)
 
   
 **Example**  

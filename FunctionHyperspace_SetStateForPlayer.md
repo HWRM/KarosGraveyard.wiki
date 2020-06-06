@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace\_SetStateForPlayer](FunctionHyperspace_SetStateForPlayer)
+**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace_SetStateForPlayer](FunctionHyperspace_SetStateForPlayer)
 
-**Hyperspace\_SetStateForPlayer(\<iPlayerIndex\>, \<bHyperspaceState\>)**  
+**Hyperspace_SetStateForPlayer(\<iPlayerIndex\>, \<bHyperspaceState\>)**  
   
 **Description**  
 

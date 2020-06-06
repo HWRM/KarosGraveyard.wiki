@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_GetName](FunctionPlayer_GetName)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetName](FunctionPlayer_GetName)
 
-**Player\_GetName(\<iPlayerIndex\>)**  
+**Player_GetName(\<iPlayerIndex\>)**  
   
 **Description**  
 
 Returns the name of the player in wide string (userdata??) format.  
-Note: this appears to be unusable for anything except ATI\_AddWString().
+Note: this appears to be unusable for anything except ATI_AddWString().
 
   
 **Example**  

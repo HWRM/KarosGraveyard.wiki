@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ShowDialog](FunctionUI_ShowDialog)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ShowDialog](FunctionUI_ShowDialog)
 
-**UI\_ShowDialog(?)**  
+**UI_ShowDialog(?)**  
   
 **Description**  
 

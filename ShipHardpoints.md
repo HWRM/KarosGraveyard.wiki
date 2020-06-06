@@ -21,27 +21,27 @@ Might also be good to list what weapon is attached to the hardpoint by default, 
   
 **Hiigaran**  
 
-hgn\_assaultcorvette  
+hgn_assaultcorvette  
 
 - [EngineNozzle1](EngineNozzle1)
 - [EngineNozzle1](EngineNozzle1)
-- Weapon\_TurretTop\_Position
-- Weapon\_TurretTopSlave\_Position
-- Weapon\_TurretBottom\_Position
-- Weapon\_TurretBottomSlave\_Position
+- Weapon_TurretTop_Position
+- Weapon_TurretTopSlave_Position
+- Weapon_TurretBottom_Position
+- Weapon_TurretBottomSlave_Position
 
-hgn\_assaultcorvetteelite  
+hgn_assaultcorvetteelite  
 
 - dunno
 - dunno
 
-hgn\_assaultfrigate  
+hgn_assaultfrigate  
 
 - [EngineNozzle1](EngineNozzle1)
-- Weapon\_Top\_Position
-- Weapon\_TopSlave\_Position
-- Weapon\_Bottom\_Position
-- Weapon\_BottomSlave\_Position
+- Weapon_Top_Position
+- Weapon_TopSlave_Position
+- Weapon_Bottom_Position
+- Weapon_BottomSlave_Position
 - [CapturePoint0](CapturePoint0)
 - [RepairPoint0](RepairPoint0)
 - [RepairPoint1](RepairPoint1)
@@ -51,205 +51,205 @@ hgn\_assaultfrigate
 - [NavLightBridge](NavLightBridge)
 - [NavLightRLT1](NavLightRLT1)
 
-hgn\_attackbomber  
-hgn\_attackbomberelite  
-hgn\_battlecruiser  
-hgn\_battlecruiserionbeamturret  
-hgn\_carrier  
-hgn\_cloakingfrigate  
-hgn\_cloudexplode  
-hgn\_defensefieldfrigate  
-hgn\_destroyer  
-hgn\_dreadnaught  
-hgn\_drone\_frigate  
-hgn\_drone\_frigate\_2  
-hgn\_drone\_frigate\_3  
-hgn\_ecmprobe  
-hgn\_gunplatform  
-hgn\_gunturret  
-hgn\_hscore  
-hgn\_interceptor  
+hgn_attackbomber  
+hgn_attackbomberelite  
+hgn_battlecruiser  
+hgn_battlecruiserionbeamturret  
+hgn_carrier  
+hgn_cloakingfrigate  
+hgn_cloudexplode  
+hgn_defensefieldfrigate  
+hgn_destroyer  
+hgn_dreadnaught  
+hgn_drone_frigate  
+hgn_drone_frigate_2  
+hgn_drone_frigate_3  
+hgn_ecmprobe  
+hgn_gunplatform  
+hgn_gunturret  
+hgn_hscore  
+hgn_interceptor  
 
-- Weapon\_FrontGun
+- Weapon_FrontGun
 
-hgn\_ioncannonfrigate  
-hgn\_ionturret  
-hgn\_marinefrigate  
-hgn\_marinefrigate\_soban  
-hgn\_minelayercorvette  
-hgn\_mothership  
-hgn\_probe  
-hgn\_proximitysensor  
-hgn\_pulsarcorvette  
-hgn\_pulsarplatform  
-hgn\_resourcecollector  
-hgn\_resourcecontroller  
-hgn\_scout  
+hgn_ioncannonfrigate  
+hgn_ionturret  
+hgn_marinefrigate  
+hgn_marinefrigate_soban  
+hgn_minelayercorvette  
+hgn_mothership  
+hgn_probe  
+hgn_proximitysensor  
+hgn_pulsarcorvette  
+hgn_pulsarplatform  
+hgn_resourcecollector  
+hgn_resourcecontroller  
+hgn_scout  
 
-- Weapon\_Autogun
+- Weapon_Autogun
 
-hgn\_shipyard  
-hgn\_shipyard\_elohim  
-hgn\_shipyard\_spg  
-hgn\_supportfrigate  
-hgn\_targetdrone  
-hgn\_torpedofrigate
+hgn_shipyard  
+hgn_shipyard_elohim  
+hgn_shipyard_spg  
+hgn_supportfrigate  
+hgn_targetdrone  
+hgn_torpedofrigate
 
   
 **Vaygr**  
 
-vgr\_artillerycruiser  
-vgr\_assaultfrigate  
-vgr\_battlecruiser  
-vgr\_bomber  
-vgr\_carrier  
-vgr\_commandcorvette  
-vgr\_commstation  
-vgr\_destroyer  
-vgr\_heavymissilefrigate  
-vgr\_hyperspace\_platform  
-vgr\_infiltratorfrigate  
-vgr\_interceptor  
-vgr\_lancefighter  
-vgr\_lasercorvette  
-vgr\_listeningpost  
-vgr\_minelayercorvette  
-vgr\_missilecorvette  
-vgr\_mothership  
-vgr\_mothership\_makaan  
-vgr\_planetkiller  
-vgr\_planetkillermissile  
-vgr\_prisonstation  
-vgr\_probe  
-vgr\_probe\_ecm  
-vgr\_probe\_prox  
-vgr\_resourcecollector  
-vgr\_resourcecontroller  
-vgr\_scout  
-vgr\_shipyard  
-vgr\_transportfrigate  
-vgr\_weaponplatform\_gun  
-vgr\_weaponplatform\_missile
+vgr_artillerycruiser  
+vgr_assaultfrigate  
+vgr_battlecruiser  
+vgr_bomber  
+vgr_carrier  
+vgr_commandcorvette  
+vgr_commstation  
+vgr_destroyer  
+vgr_heavymissilefrigate  
+vgr_hyperspace_platform  
+vgr_infiltratorfrigate  
+vgr_interceptor  
+vgr_lancefighter  
+vgr_lasercorvette  
+vgr_listeningpost  
+vgr_minelayercorvette  
+vgr_missilecorvette  
+vgr_mothership  
+vgr_mothership_makaan  
+vgr_planetkiller  
+vgr_planetkillermissile  
+vgr_prisonstation  
+vgr_probe  
+vgr_probe_ecm  
+vgr_probe_prox  
+vgr_resourcecollector  
+vgr_resourcecontroller  
+vgr_scout  
+vgr_shipyard  
+vgr_transportfrigate  
+vgr_weaponplatform_gun  
+vgr_weaponplatform_missile
 
   
 **Keeper**  
 
-kpr\_attackdroid  
-kpr\_destroyer  
-kpr\_destroyerm10  
-kpr\_mover  
-kpr\_mover\_capture  
-kpr\_mover\_salvage  
-kpr\_sajuuk  
-kpr\_sajuuk\_nosensors
+kpr_attackdroid  
+kpr_destroyer  
+kpr_destroyerm10  
+kpr_mover  
+kpr_mover_capture  
+kpr_mover_salvage  
+kpr_sajuuk  
+kpr_sajuuk_nosensors
 
   
 **Megalith**  
 
-meg\_asteroid  
-meg\_asteroid\_nosubs  
-meg\_asteroidmp  
-meg\_balcoragate  
-meg\_bentus  
-meg\_bentus\_ruin\_1  
-meg\_bentus\_ruin\_10  
-meg\_bentus\_ruin\_11  
-meg\_bentus\_ruin\_2  
-meg\_bentus\_ruin\_3  
-meg\_bentus\_ruin\_4  
-meg\_bentus\_ruin\_5  
-meg\_bentus\_ruin\_6  
-meg\_bentus\_ruin\_7  
-meg\_bentus\_ruin\_8  
-meg\_bentus\_ruin\_9  
-meg\_bentus\_ruined  
-meg\_bentus\_ruins\_core\_1  
-meg\_bentus\_ruins\_core\_2  
-meg\_bentus\_ruins\_core\_3  
-meg\_bigred  
-meg\_chimera  
-meg\_dreadnaughtberth  
-meg\_foundry  
-meg\_foundrydebris\_chunk1  
-meg\_foundrydebris\_chunk2  
-meg\_foundrydebris\_chunk3  
-meg\_foundrydebris\_chunk4  
-meg\_foundrydebris\_flake1  
-meg\_foundrydebris\_flake2  
-meg\_foundrydebris\_flake3  
-meg\_foundrydebris\_flake4  
-meg\_gehenna\_1  
-meg\_gehenna\_2  
-meg\_gehenna\_3  
-meg\_gehenna\_4  
-meg\_gehenna\_5  
-meg\_gehenna\_6  
-meg\_gehenna\_7  
-meg\_misslefrigate  
-meg\_progenitorpowermodule  
-meg\_progenitorpowertrigger  
-meg\_progenitorpowertrigger\_noui  
-meg\_sajhulknose  
-meg\_sajhulknose\_ui  
-meg\_sajhulkpanels  
-meg\_sajhulkpanels\_ui  
-meg\_sajhulkturret  
-meg\_salvagecollector  
-meg\_tanis  
-meg\_tanisstructure\_medium  
-meg\_tanisstructure\_medium2  
-meg\_veildebris\_bit1  
-meg\_veildebris\_bit10  
-meg\_veildebris\_bit11  
-meg\_veildebris\_bit12  
-meg\_veildebris\_bit13  
-meg\_veildebris\_bit14  
-meg\_veildebris\_bit15  
-meg\_veildebris\_bit2  
-meg\_veildebris\_bit3  
-meg\_veildebris\_bit4  
-meg\_veildebris\_bit5  
-meg\_veildebris\_bit6  
-meg\_veildebris\_bit7  
-meg\_veildebris\_bit8  
-meg\_veildebris\_bit9  
-meg\_veildebris\_chunk\_lighthouse  
-meg\_veildebris\_chunk1  
-meg\_veildebris\_chunk1\_nd  
-meg\_veildebris\_chunk2  
-meg\_veildebris\_chunk2\_nd  
-meg\_veildebris\_chunk3  
-meg\_veildebris\_chunk3\_nd  
-meg\_veildebris\_chunk4  
-meg\_veildebris\_chunk4\_nd  
-meg\_veildebris\_chunk5  
-meg\_veildebris\_chunk5\_nd  
-meg\_veildebris\_flake1  
-meg\_veildebris\_flake10  
-meg\_veildebris\_flake2  
-meg\_veildebris\_flake3  
-meg\_veildebris\_flake4  
-meg\_veildebris\_flake5  
-meg\_veildebris\_flake6  
-meg\_veildebris\_flake7  
-meg\_veildebris\_flake8  
-meg\_veildebris\_flake9
+meg_asteroid  
+meg_asteroid_nosubs  
+meg_asteroidmp  
+meg_balcoragate  
+meg_bentus  
+meg_bentus_ruin_1  
+meg_bentus_ruin_10  
+meg_bentus_ruin_11  
+meg_bentus_ruin_2  
+meg_bentus_ruin_3  
+meg_bentus_ruin_4  
+meg_bentus_ruin_5  
+meg_bentus_ruin_6  
+meg_bentus_ruin_7  
+meg_bentus_ruin_8  
+meg_bentus_ruin_9  
+meg_bentus_ruined  
+meg_bentus_ruins_core_1  
+meg_bentus_ruins_core_2  
+meg_bentus_ruins_core_3  
+meg_bigred  
+meg_chimera  
+meg_dreadnaughtberth  
+meg_foundry  
+meg_foundrydebris_chunk1  
+meg_foundrydebris_chunk2  
+meg_foundrydebris_chunk3  
+meg_foundrydebris_chunk4  
+meg_foundrydebris_flake1  
+meg_foundrydebris_flake2  
+meg_foundrydebris_flake3  
+meg_foundrydebris_flake4  
+meg_gehenna_1  
+meg_gehenna_2  
+meg_gehenna_3  
+meg_gehenna_4  
+meg_gehenna_5  
+meg_gehenna_6  
+meg_gehenna_7  
+meg_misslefrigate  
+meg_progenitorpowermodule  
+meg_progenitorpowertrigger  
+meg_progenitorpowertrigger_noui  
+meg_sajhulknose  
+meg_sajhulknose_ui  
+meg_sajhulkpanels  
+meg_sajhulkpanels_ui  
+meg_sajhulkturret  
+meg_salvagecollector  
+meg_tanis  
+meg_tanisstructure_medium  
+meg_tanisstructure_medium2  
+meg_veildebris_bit1  
+meg_veildebris_bit10  
+meg_veildebris_bit11  
+meg_veildebris_bit12  
+meg_veildebris_bit13  
+meg_veildebris_bit14  
+meg_veildebris_bit15  
+meg_veildebris_bit2  
+meg_veildebris_bit3  
+meg_veildebris_bit4  
+meg_veildebris_bit5  
+meg_veildebris_bit6  
+meg_veildebris_bit7  
+meg_veildebris_bit8  
+meg_veildebris_bit9  
+meg_veildebris_chunk_lighthouse  
+meg_veildebris_chunk1  
+meg_veildebris_chunk1_nd  
+meg_veildebris_chunk2  
+meg_veildebris_chunk2_nd  
+meg_veildebris_chunk3  
+meg_veildebris_chunk3_nd  
+meg_veildebris_chunk4  
+meg_veildebris_chunk4_nd  
+meg_veildebris_chunk5  
+meg_veildebris_chunk5_nd  
+meg_veildebris_flake1  
+meg_veildebris_flake10  
+meg_veildebris_flake2  
+meg_veildebris_flake3  
+meg_veildebris_flake4  
+meg_veildebris_flake5  
+meg_veildebris_flake6  
+meg_veildebris_flake7  
+meg_veildebris_flake8  
+meg_veildebris_flake9
 
   
 **SP**  
 
-sp\_tanker  
-sp\_tanker2  
-sp\_tanker3  
-sp\_tanker4  
-sp\_tanker5  
-sp\_tanker6
+sp_tanker  
+sp_tanker2  
+sp_tanker3  
+sp_tanker4  
+sp_tanker5  
+sp_tanker6
 
   
 **Other**  
 
-neu\_soundtest  
-neu\_transport  
+neu_soundtest  
+neu_transport  
 borgcone
 
 # Comments

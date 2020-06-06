@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetTactics](FunctionSobGroup_SetTactics)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetTactics](FunctionSobGroup_SetTactics)
 
-**SobGroup\_SetTactics(\<sSobGroupName\>, \<iTactics\>)**  
+**SobGroup_SetTactics(\<sSobGroupName\>, \<iTactics\>)**  
   
 **Description**  
 

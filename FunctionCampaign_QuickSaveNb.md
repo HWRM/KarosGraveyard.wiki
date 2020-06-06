@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCampaign\_QuickSaveNb](FunctionCampaign_QuickSaveNb)
+**Homeworld Remastered Karos Graveyard** : [FunctionCampaign_QuickSaveNb](FunctionCampaign_QuickSaveNb)
 
-**Campaign\_QuickSaveNb(\<iId\>, \<sDescription\>)**  
+**Campaign_QuickSaveNb(\<iId\>, \<sDescription\>)**  
   
 **Description**  
 
@@ -10,7 +10,7 @@ Autosaves a campaign.
 **Example**  
 
 `local saveId = 1 Campaign_QuickSaveNb(saveId, "M01 %d Mission Start")`  
-Note: the output, in the example above, would be "AutoSave\_M01 1 Mission Start".
+Note: the output, in the example above, would be "AutoSave_M01 1 Mission Start".
 
   
 **Arguments**  
@@ -23,7 +23,7 @@ Note: the output, in the example above, would be "AutoSave\_M01 1 Mission Start"
 
 Only works in Campaign mode.  
 A "game saved" message will be displayed on the screen.  
-The string "Autosave\_" will be always be appended to the beginning of the description.
+The string "Autosave_" will be always be appended to the beginning of the description.
 
   
 **Scope**  

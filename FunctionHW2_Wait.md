@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_Wait](FunctionHW2_Wait)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Wait](FunctionHW2_Wait)
 
-**HW2\_Wait(\<fTime\>)**  
+**HW2_Wait(\<fTime\>)**  
   
 **Description**:  
 
 This function must be called from within an event table. It specifies the time after which the next item in the event table will be executed.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".  
-Note: use [Wait\_Start](FunctionWait_Start) and [Wait\_End](FunctionWait_End) or [Universe\_GameTime](FunctionUniverse_GameTime) or [Rule\_AddInterval](FunctionRule_AddInterval) to set up timed events outside event tables.
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".  
+Note: use [Wait_Start](FunctionWait_Start) and [Wait_End](FunctionWait_End) or [Universe_GameTime](FunctionUniverse_GameTime) or [Rule_AddInterval](FunctionRule_AddInterval) to set up timed events outside event tables.
 
   
 **Example**:  

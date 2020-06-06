@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_TakeDamage](FunctionSobGroup_TakeDamage)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_TakeDamage](FunctionSobGroup_TakeDamage)
 
-**SobGroup\_TakeDamage(\<sSobGroupName\>, \<fDamage\>)**  
+**SobGroup_TakeDamage(\<sSobGroupName\>, \<fDamage\>)**  
   
 **Description**  
 
 Causes \<fDamage\> amount of damage to all ships in \<sSobGroupName\>.  
-Note: this is a mirror function of [SobGroup\_SetHealth](FunctionSobGroup_SetHealth).
+Note: this is a mirror function of [SobGroup_SetHealth](FunctionSobGroup_SetHealth).
 
   
 **Example**  

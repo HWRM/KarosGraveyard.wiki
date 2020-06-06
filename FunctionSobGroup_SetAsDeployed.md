@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetAsDeployed](FunctionSobGroup_SetAsDeployed)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetAsDeployed](FunctionSobGroup_SetAsDeployed)
 
-**SobGroup\_SetAsDeployed(\<sSobGroupName\>)**  
+**SobGroup_SetAsDeployed(\<sSobGroupName\>)**  
   
 **Description**  
 

@@ -1,13 +1,13 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
 
-**SobGroup\_FormHyperspaceGate(\<sGate1Name\>, \<sGate2Name\>)**  
+**SobGroup_FormHyperspaceGate(\<sGate1Name\>, \<sGate2Name\>)**  
   
 **Description**  
 
 Forms a hyperspace link between \<sGate1Name\> and \<sGate2Name\>.  
 Note: the gates must already be deployed.  
 Note: deployment does not cost any RU.  
-Note: the linked gates remain independent sobGroups -- i.e., the order of the arguments used with the [SobGroup\_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate) function determines *which* of the two gates is considered the entryway, and which is considered the exit.
+Note: the linked gates remain independent sobGroups -- i.e., the order of the arguments used with the [SobGroup_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate) function determines *which* of the two gates is considered the entryway, and which is considered the exit.
 
   
 **Example**  
@@ -24,7 +24,7 @@ Note: the linked gates remain independent sobGroups -- i.e., the order of the ar
 
 [Function Reference](FunctionReference)
 
-[SobGroup\_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)
+[SobGroup_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 

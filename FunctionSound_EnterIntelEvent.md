@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_EnterIntelEvent](FunctionSound_EnterIntelEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_EnterIntelEvent](FunctionSound_EnterIntelEvent)
 
-**Sound\_EnterIntelEvent()**  
+**Sound_EnterIntelEvent()**  
   
 **Description**  
 

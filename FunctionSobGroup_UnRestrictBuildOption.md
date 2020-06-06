@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_UnRestrictBuildOption](FunctionSobGroup_UnRestrictBuildOption)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_UnRestrictBuildOption](FunctionSobGroup_UnRestrictBuildOption)
 
-**SobGroup\_UnRestrictBuildOption(\<sSobGroupName\>, \<sBuildTypeName\>)**  
+**SobGroup_UnRestrictBuildOption(\<sSobGroupName\>, \<sBuildTypeName\>)**  
   
 **Description**  
 

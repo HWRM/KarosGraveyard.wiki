@@ -61,7 +61,7 @@ In the shipicons.lua file, add an entry for the ship, pointing to the picture fi
   
 The texture refers to the mres file that was created at step 3.  
   
-textureUV\_TL indicates the top left coordinates of the box where the icon picture will be copied. textureUV\_WH determines the size of the box. The mapping is normalised in the 800x resolution. That way, mapping is done once and for all for every resolutions.  
+textureUV_TL indicates the top left coordinates of the box where the icon picture will be copied. textureUV_WH determines the size of the box. The mapping is normalised in the 800x resolution. That way, mapping is done once and for all for every resolutions.  
   
 [SunTzu](SunTzu)  
 9 June 2006

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetPlayerName](FunctionPlayer_SetPlayerName)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetPlayerName](FunctionPlayer_SetPlayerName)
 
-**Player\_SetPlayerName(\<iPlayerIndex\>, \<sPlayerName\>)**  
+**Player_SetPlayerName(\<iPlayerIndex\>, \<sPlayerName\>)**  
   
 **Description**  
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLOD\_SetEnabled](FunctionLOD_SetEnabled)
+**Homeworld Remastered Karos Graveyard** : [FunctionLOD_SetEnabled](FunctionLOD_SetEnabled)
 
 To be filled in later. -nickersonm
 

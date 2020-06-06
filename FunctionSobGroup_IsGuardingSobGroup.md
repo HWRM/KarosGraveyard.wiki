@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsGuardingSobGroup](FunctionSobGroup_IsGuardingSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsGuardingSobGroup](FunctionSobGroup_IsGuardingSobGroup)
 
-**SobGroup\_IsGuardingSobGroup(\<sGuardingSobGroupName\>, \<sTargetSobGroupName\>)**  
+**SobGroup_IsGuardingSobGroup(\<sGuardingSobGroupName\>, \<sTargetSobGroupName\>)**  
   
 **Description**  
 

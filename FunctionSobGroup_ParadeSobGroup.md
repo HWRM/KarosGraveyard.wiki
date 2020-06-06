@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ParadeSobGroup](FunctionSobGroup_ParadeSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ParadeSobGroup](FunctionSobGroup_ParadeSobGroup)
 
-**SobGroup\_ParadeSobGroup(\<sSobGroupName\>, \<sSobGroupParadeRoundName\>, \<iParadeMode\>)**  
+**SobGroup_ParadeSobGroup(\<sSobGroupName\>, \<sSobGroupParadeRoundName\>, \<iParadeMode\>)**  
   
 **Description**  
 

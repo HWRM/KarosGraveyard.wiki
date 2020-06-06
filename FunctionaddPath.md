@@ -14,7 +14,7 @@ Creates a path out of any number of points.
   
 **Arguments**  
 
-**\<sPathName\>**: the name of the path. Is referenced later by the [SobGroup\_FollowPath](FunctionSobGroup_FollowPath) function.  
+**\<sPathName\>**: the name of the path. Is referenced later by the [SobGroup_FollowPath](FunctionSobGroup_FollowPath) function.  
 **\<sPoint\>**: the name of the point. Is created using the [addPoint](FunctionaddPoint) function.
 
   
@@ -27,7 +27,7 @@ Creates a path out of any number of points.
 
 [addPoint](FunctionaddPoint)
 
-[SobGroup\_FollowPath](FunctionSobGroup_FollowPath)
+[SobGroup_FollowPath](FunctionSobGroup_FollowPath)
 
 [FunctionReference](FunctionReference)
 

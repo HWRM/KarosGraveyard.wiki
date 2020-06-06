@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetLabelTextHotkey](FunctionUI_SetLabelTextHotkey)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetLabelTextHotkey](FunctionUI_SetLabelTextHotkey)
 
-**UI\_SetLabelTextHotkey(\<sScreenName\>, \<sElementName\>, \<sTextLabel\>, \<iKeyNumber?\>)**  
+**UI_SetLabelTextHotkey(\<sScreenName\>, \<sElementName\>, \<sTextLabel\>, \<iKeyNumber?\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_StopEffectOnBackground](FunctionFX_StopEffectOnBackground)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEffectOnBackground](FunctionFX_StopEffectOnBackground)
 
-**FX\_StopEffectOnBackground(\<iIndex\>)**  
+**FX_StopEffectOnBackground(\<iIndex\>)**  
   
 **Description**  
 

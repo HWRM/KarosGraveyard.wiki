@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetElementVisible](FunctionUI_SetElementVisible)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementVisible](FunctionUI_SetElementVisible)
 
-**UI\_SetElementVisible(\<sScreenName\>, \<sElementName\>, \<bVisibility\>)**  
+**UI_SetElementVisible(\<sScreenName\>, \<sElementName\>, \<bVisibility\>)**  
   
 **Description**  
 

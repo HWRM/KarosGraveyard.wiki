@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)
 
-**Camera\_FocusVolumeKeepingEyePosition(\<sVolumeName\>)**  
+**Camera_FocusVolumeKeepingEyePosition(\<sVolumeName\>)**  
   
 **Description**  
 

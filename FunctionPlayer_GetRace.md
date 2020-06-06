@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_GetRace](FunctionPlayer_GetRace)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetRace](FunctionPlayer_GetRace)
 
-**Player\_GetRace(\<iPlayerIndex\>)**  
+**Player_GetRace(\<iPlayerIndex\>)**  
   
 **Description**  
 
 Returns the index number of the race of the player.  
-Note: Player\_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entry in the races table in "race.lua".
+Note: Player_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entry in the races table in "race.lua".
 
   
 **Example**  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FillUnion](FunctionSobGroup_FillUnion)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillUnion](FunctionSobGroup_FillUnion)
 
-**SobGroup\_FillUnion(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
+**SobGroup_FillUnion(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
 

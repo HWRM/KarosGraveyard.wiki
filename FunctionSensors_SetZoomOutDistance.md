@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_SetZoomOutDistance](FunctionSensors_SetZoomOutDistance)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_SetZoomOutDistance](FunctionSensors_SetZoomOutDistance)
 
-**Sensors\_SetZoomOutDistance(\<fDistance\>)**  
+**Sensors_SetZoomOutDistance(\<fDistance\>)**  
   
 **Description**  
 
 Sets the sensors manager zoom out distance.  
 The distance will be fixed somewhere between the min and max values of the SM.  
-These can be modified using [Sensors\_SetCameraMinMax](FunctionSensors_SetCameraMinMax).
+These can be modified using [Sensors_SetCameraMinMax](FunctionSensors_SetCameraMinMax).
 
   
 **Example**  

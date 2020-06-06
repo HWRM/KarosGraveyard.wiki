@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_ExitToWindows](FunctionFE_ExitToWindows)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_ExitToWindows](FunctionFE_ExitToWindows)
 
-**FE\_ExitToWindows()**  
+**FE_ExitToWindows()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_NumberOfAwakeShips](FunctionPlayer_NumberOfAwakeShips)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_NumberOfAwakeShips](FunctionPlayer_NumberOfAwakeShips)
 
-**Player\_NumberOfAwakeShips(\<iPlayerIndex\>)**  
+**Player_NumberOfAwakeShips(\<iPlayerIndex\>)**  
   
 **Description**  
 

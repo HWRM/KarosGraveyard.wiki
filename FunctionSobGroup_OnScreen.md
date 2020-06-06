@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_OnScreen](FunctionSobGroup_OnScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_OnScreen](FunctionSobGroup_OnScreen)
 
-**SobGroup\_OnScreen(\<sSobGroupName\>)**  
+**SobGroup_OnScreen(\<sSobGroupName\>)**  
   
 **Description**  
 

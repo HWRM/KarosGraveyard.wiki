@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle\_IsMessageDone](FunctionSubtitle_IsMessageDone)
+**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_IsMessageDone](FunctionSubtitle_IsMessageDone)
 
-**Subtitle\_IsMessageDone()**  
+**Subtitle_IsMessageDone()**  
   
 **Description**  
 

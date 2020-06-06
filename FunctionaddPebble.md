@@ -16,10 +16,10 @@ Adds a pebble (the little brown specks which show up in sensors manager but do n
 
 **\<sPebbleType\>**: the type of pebble being added. Can be any of the following:  
 
-"Pebble\_0"  
-"Pebble\_1"  
-"Pebble\_2"  
-"Pebble\_3" crashes the game  
+"Pebble_0"  
+"Pebble_1"  
+"Pebble_2"  
+"Pebble_3" crashes the game  
 
 **\<tPosition\>**: a table containing the pebble's X, Z, and Y coordinates.  
 **?**: dunno.  

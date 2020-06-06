@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_ManagerIsUp](FunctionSensors_ManagerIsUp)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_ManagerIsUp](FunctionSensors_ManagerIsUp)
 
-**Sensors\_ManagerIsUp()**  
+**Sensors_ManagerIsUp()**  
   
 **Description**  
 

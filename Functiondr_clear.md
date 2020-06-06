@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondr\_clear](Functiondr_clear)
+**Homeworld Remastered Karos Graveyard** : [Functiondr_clear](Functiondr_clear)
 
-**dr\_clear(sName)**  
+**dr_clear(sName)**  
 
 Used in timer script. Clears text element sName from screen.
 
@@ -12,9 +12,9 @@ Used in timer script. Clears text element sName from screen.
   
 **Related Pages:**  
 
-[dr\_setautoclear](Functiondr_setautoclear)
+[dr_setautoclear](Functiondr_setautoclear)
 
-[dr\_text2d](Functiondr_text2d)
+[dr_text2d](Functiondr_text2d)
 
 [Function Reference](FunctionReference)
 

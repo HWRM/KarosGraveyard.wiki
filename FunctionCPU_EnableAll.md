@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_EnableAll](FunctionCPU_EnableAll)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_EnableAll](FunctionCPU_EnableAll)
 
-**CPU\_EnableAll(\<bEnable\>)**  
+**CPU_EnableAll(\<bEnable\>)**  
   
 **Description**  
 
 Enables/disables the AI for all CPU players.  
-Note: this function doesn't affect sobgroups removed using [CPU\_RemoveSobGroup](FunctionCPU_RemoveSobGroup).
+Note: this function doesn't affect sobgroups removed using [CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup).
 
   
 **Example**  

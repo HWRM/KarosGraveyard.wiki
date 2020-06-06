@@ -28,7 +28,7 @@ Returns nothing
 
 [Function Reference](FunctionReference)
 
-[HW2\_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
+[HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
 # Comments
 

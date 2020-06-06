@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_OwnedBy](FunctionSobGroup_OwnedBy)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_OwnedBy](FunctionSobGroup_OwnedBy)
 
-**SobGroup\_OwnedBy(\<sSobGroupName\>)**  
+**SobGroup_OwnedBy(\<sSobGroupName\>)**  
   
 **Description**  
 

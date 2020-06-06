@@ -14,15 +14,15 @@ LOD3 = AREA(16, 32)
 TINY = AREA(1, 1)  
 INFINITE = 100000000000000000000.0  
   
-PPI\_PingSize = 0  
-PPI\_Label = 1  
-PPI\_FootScale = 2  
-PPI\_FootColour = 3  
-PPI\_Description0 = 4  
-PPI\_Description1 = 5  
-PPI\_Description2 = 6  
-PPI\_Description3 = 7  
-PPN\_NumberParams = 8  
+PPI_PingSize = 0  
+PPI_Label = 1  
+PPI_FootScale = 2  
+PPI_FootColour = 3  
+PPI_Description0 = 4  
+PPI_Description1 = 5  
+PPI_Description2 = 6  
+PPI_Description3 = 7  
+PPN_NumberParams = 8  
   
 [NoPriority](NoPriority) = 0  
 [LowPriority](LowPriority) = 10  
@@ -78,8 +78,8 @@ maxWidth float
 maxHeight float  
 minATIArea float  
 maxATIArea float  
-visibility table containing strings beginning with "PVF\_"  
-invisibility table containing strings beginning with "PVF\_"  
+visibility table containing strings beginning with "PVF_"  
+invisibility table containing strings beginning with "PVF_"  
 placementFlags table containing two strings
 
 # Comments

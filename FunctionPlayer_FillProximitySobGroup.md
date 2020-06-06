@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_FillProximitySobGroup](FunctionPlayer_FillProximitySobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_FillProximitySobGroup](FunctionPlayer_FillProximitySobGroup)
 
-**Player\_FillProximitySobGroup(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sSobGroupName\>, \<fDistance\>)**  
+**Player_FillProximitySobGroup(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sSobGroupName\>, \<fDistance\>)**  
   
 **Description**  
 

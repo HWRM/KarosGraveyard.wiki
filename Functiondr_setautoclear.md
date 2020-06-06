@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondr\_setautoclear](Functiondr_setautoclear)
+**Homeworld Remastered Karos Graveyard** : [Functiondr_setautoclear](Functiondr_setautoclear)
 
-**dr\_setautoclear(sName, bClear)**  
+**dr_setautoclear(sName, bClear)**  
 
 Used in timer script. Automatically clears text element sName after the next game frame if bClear is true, does not automatically clear text element if bClear is false.
 
@@ -12,9 +12,9 @@ Used in timer script. Automatically clears text element sName after the next gam
   
 **Related Pages:**  
 
-[dr\_clear](Functiondr_clear)
+[dr_clear](Functiondr_clear)
 
-[dr\_text2d](Functiondr_text2d)
+[dr_text2d](Functiondr_text2d)
 
 [Function Reference](FunctionReference)
 

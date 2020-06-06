@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_TotalKillsInRUs](FunctionStats_TotalKillsInRUs)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalKillsInRUs](FunctionStats_TotalKillsInRUs)
 
-**Stats\_TotalKillsInRUs(\<iPlayerIndex\>)**  
+**Stats_TotalKillsInRUs(\<iPlayerIndex\>)**  
   
 **Description**  
 

@@ -105,8 +105,8 @@
 - "Fleet Defense" is mispelled in the description for the Defense Field Frigate.
 - The description for the Hgn Gun Turret should say "StaticDefense" instead of "StatiMinelayer".
 - There's a typo in "ShipTuning.xls". The string "RepairAbility" should be "MinelayerAbility" in the **Minelayer Ability** section.
-- 'data\\scripts\\scar\\scar\_util.lua' contains many instances of poorly-formed strings.
-- The 'vgr\_prisonstation' (as well as its special sensors module) is missing an icon in 'shipicons.lua'.
+- 'data\\scripts\\scar\\scar_util.lua' contains many instances of poorly-formed strings.
+- The 'vgr_prisonstation' (as well as its special sensors module) is missing an icon in 'shipicons.lua'.
 - If you zoom in real close to a ship, the level light source will shine through the model.
 - Level glare set using the [setGlareIntensity](FunctionsetGlareIntensity) function doesn't work with all graphics chipsets/drivers. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94053).
 - **Tech Sharing**
@@ -118,7 +118,7 @@
       - Players still drop and game desync all too frequently for other reasons.
 - **Game Loading**
       - Games often freeze in multiplayer when initially loading.
-- The function "SobGroup\_FillSubstract" is mispelled.
+- The function "SobGroup_FillSubstract" is mispelled.
 
   
 **Related Pages**  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetMadState](FunctionSobGroup_SetMadState)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetMadState](FunctionSobGroup_SetMadState)
 
-**SobGroup\_SetMadState(\<sSobGroupName\>, \<sStateName\>)**  
+**SobGroup_SetMadState(\<sSobGroupName\>, \<sStateName\>)**  
   
 **Description**  
 

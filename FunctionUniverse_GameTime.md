@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_GameTime](FunctionUniverse_GameTime)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_GameTime](FunctionUniverse_GameTime)
 
-**Universe\_GameTime()**  
+**Universe_GameTime()**  
   
 **Description**  
 

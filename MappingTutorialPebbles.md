@@ -9,7 +9,7 @@ While it is true that the following objects may also be placed within the **[Det
 
   
 
-Pebbles:\*\*\_\_ the little brown specks which show up in sensors manager but do nothing
+Pebbles:\*\*__ the little brown specks which show up in sensors manager but do nothing
 
   
 
@@ -28,12 +28,12 @@ Pebble_1
 Pebble_2
 Pebble_3
 ```  
-Note: using Pebble\_3 crashes the game.
+Note: using Pebble_3 crashes the game.
 
   
   
 
-Clouds:\*\*\_\_ these do no type of damage whatsoever
+Clouds:\*\*__ these do no type of damage whatsoever
 
   
 
@@ -54,7 +54,7 @@ Cloud_NoRes3
 ```  
 
 **R**, **G**, **B** is the RGB code (0 to 255).  
-Note: *"Colors are compounded when items overlap in the same locations. This intensifies the color effect. If you put two nebula's in the same location with different colors, the resulting color is a combination of the two with double the strength."* -iron\_man123  
+Note: *"Colors are compounded when items overlap in the same locations. This intensifies the color effect. If you put two nebula's in the same location with different colors, the resulting color is a combination of the two with double the strength."* -iron_man123  
 Note: *"Clouds, dust clouds, and nebulae are only colored on the side that is lit by the local lighsources. Seen from the other side, they will appear to be black."* -bobthedog  
 
 **A** is the alpha transparency (0 to 1).

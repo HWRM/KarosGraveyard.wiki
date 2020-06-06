@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionMainUI\_UserEventData](FunctionMainUI_UserEventData)
+**Homeworld Remastered Karos Graveyard** : [FunctionMainUI_UserEventData](FunctionMainUI_UserEventData)
 
 To be filled in later. -nickersonm
 

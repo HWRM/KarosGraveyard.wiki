@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsShipNearPoint](FunctionSobGroup_IsShipNearPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsShipNearPoint](FunctionSobGroup_IsShipNearPoint)
 
-**SobGroup\_IsShipNearPoint(\<sSobGroupName\>, \<sVolumeName\>, \<fDistance\>)**  
+**SobGroup_IsShipNearPoint(\<sSobGroupName\>, \<sVolumeName\>, \<fDistance\>)**  
   
 **Description**  
 

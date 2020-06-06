@@ -21,24 +21,24 @@ If you've created any functions that you feel are useful, and would like to shar
 **Gametype (Singleplayer & Multiplayer) Functions**  
 
 - [PickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule) by [EvilleJedi](EvilleJedi). Starting point for music player with playlist.
-- [SobGroup\_SplitGroup](UserFunctionSobGroup_SplitGroup) by [Apollyon470](Apollyon470). Splits sobgroups.
-- [SobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) by [Apollyon470](Apollyon470).
-- [SobGroup\_ModifiySelected](UserFunctionSobGroup_ModifiySelected) by [EvilleJedi](EvilleJedi).
-- [Player\_Team](UserFunctionPlayer_Team) by Mikail. Returns the team number that a player belongs to.
-- [Player\_NumberOfShips](UserFunctionPlayer_NumberOfShips) by Mikail. Counts the number of ships, regardless of type, in a player's fleet.
-- [Player\_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch) by Mikail. Restricts all research for a given player.
-- [Player\_BequeathResearch](UserFunctionPlayer_BequeathResearch) by Mikail. Grants all of Player 1's completed research to Player 2.
-- [Player\_BequeathRUs](UserFunctionPlayer_BequeathRUs) by Mikail. Transfers all of Player 1's RUs to Player 2.
-- [Universe\_SortTeams](UserFunctionUniverse_SortTeams) by Mikail. Sorts players based on their alliances, and stores the results in a table.
+- [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup) by [Apollyon470](Apollyon470). Splits sobgroups.
+- [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) by [Apollyon470](Apollyon470).
+- [SobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected) by [EvilleJedi](EvilleJedi).
+- [Player_Team](UserFunctionPlayer_Team) by Mikail. Returns the team number that a player belongs to.
+- [Player_NumberOfShips](UserFunctionPlayer_NumberOfShips) by Mikail. Counts the number of ships, regardless of type, in a player's fleet.
+- [Player_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch) by Mikail. Restricts all research for a given player.
+- [Player_BequeathResearch](UserFunctionPlayer_BequeathResearch) by Mikail. Grants all of Player 1's completed research to Player 2.
+- [Player_BequeathRUs](UserFunctionPlayer_BequeathRUs) by Mikail. Transfers all of Player 1's RUs to Player 2.
+- [Universe_SortTeams](UserFunctionUniverse_SortTeams) by Mikail. Sorts players based on their alliances, and stores the results in a table.
 - [addObjective](UserFunctionaddObjective) Adds the named objective from the "objectives" table. [Modified version of the function found in the tutorial missions.]
 - [completeObjective](UserFunctioncompleteObjective) Sets the named objective in the "objectives" table to "complete". [Modified version of the function found in the tutorial missions.]
-- [SobGroup\_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by [SunTzu](SunTzu).
-- [Player\_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
-- [Universe\_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.
-- [Player\_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
-- [Player\_ActivateGravwellOnSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
+- [SobGroup_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by [SunTzu](SunTzu).
+- [Player_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
+- [Universe_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.
+- [Player_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
+- [Player_ActivateGravwellOnSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
 - [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
-- [SobGroup\_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection) by Mostly\_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
+- [SobGroup_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection) by Mostly_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
 
   
 **Level Functions**  

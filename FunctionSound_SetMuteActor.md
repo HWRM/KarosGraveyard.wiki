@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_SetMuteActor](FunctionSound_SetMuteActor)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_SetMuteActor](FunctionSound_SetMuteActor)
 
-**Sound\_SetMuteActor(\<sActorName\>)**  
+**Sound_SetMuteActor(\<sActorName\>)**  
   
 **Description**  
 
@@ -16,7 +16,7 @@ Un-mutes when called with an empty string.
   
 **Arguments**  
 
-**\<sActorName\>**: name of an actor as a quoted string or empty string. Note: Valid actor names used in the Ascension campaign are "Fleet" and "All\_". It might be possible to use other variables referenced in [the speech command script](VariableSpeechLogicCommands).
+**\<sActorName\>**: name of an actor as a quoted string or empty string. Note: Valid actor names used in the Ascension campaign are "Fleet" and "All_". It might be possible to use other variables referenced in [the speech command script](VariableSpeechLogicCommands).
 
   
 **Scope**  

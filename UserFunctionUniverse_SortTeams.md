@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse\_SortTeams](UserFunctionUniverse_SortTeams)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse_SortTeams](UserFunctionUniverse_SortTeams)
 
 **Description**  
   

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsInControlGroup](FunctionSobGroup_IsInControlGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsInControlGroup](FunctionSobGroup_IsInControlGroup)
 
-**SobGroup\_IsInControlGroup(size\_t ctrlGroup, \<sSobGroupName\>)**  
+**SobGroup_IsInControlGroup(size_t ctrlGroup, \<sSobGroupName\>)**  
   
 **Description**  
 

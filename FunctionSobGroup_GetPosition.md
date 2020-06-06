@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetPosition](FunctionSobGroup_GetPosition)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetPosition](FunctionSobGroup_GetPosition)
 
-**SobGroup\_GetPosition(\<sSobGroupName\>)**  
+**SobGroup_GetPosition(\<sSobGroupName\>)**  
   
 **Description**  
 
@@ -30,9 +30,9 @@ Coordinates are returned in XYZ order. It's the handedness of the coordinate sys
 
 \-- [MiKail](MiKail) (2007-01-10 01:46:22)
 
-Starting with, using the example on the page, sob\_position[1] to ..[3]
+Starting with, using the example on the page, sob_position[1] to ..[3]
 
-\-- Mostly\_harmless (2007-01-29 10:28:19)
+\-- Mostly_harmless (2007-01-29 10:28:19)
 
 # Page Status
 Updated Formatting? Initial  

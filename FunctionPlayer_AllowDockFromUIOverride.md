@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_AllowDockFromUIOverride](FunctionPlayer_AllowDockFromUIOverride)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_AllowDockFromUIOverride](FunctionPlayer_AllowDockFromUIOverride)
 
-**Player\_AllowDockFromUIOverride(\<iPlayerIndex\>, \<sShipType\>)**  
+**Player_AllowDockFromUIOverride(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
 

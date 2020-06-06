@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_BequeathResearch](UserFunctionPlayer_BequeathResearch)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_BequeathResearch](UserFunctionPlayer_BequeathResearch)
 
 **Description**  
 Transfers all of [Player1](Player1)'s completed research to [Player2](Player2).  

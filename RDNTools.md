@@ -141,10 +141,10 @@ This RDN Homeworld 2 update contains the source code for our Maya plug-ins, for 
 **Installation Instructions**  
   
 
-1.  Make sure the **HW2\_ROOT** environment variable is defined and points to the directory where [Homeworld2](Homeworld2) is installed (e.g. "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)"). This is done [in Windows XP] by clicking on **Control Panel** \> **System** \> **Advanced** \> **Environment Variables** and adding **HW2\_ROOT** as a new **System Variable**.
+1.  Make sure the **HW2_ROOT** environment variable is defined and points to the directory where [Homeworld2](Homeworld2) is installed (e.g. "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)"). This is done [in Windows XP] by clicking on **Control Panel** \> **System** \> **Advanced** \> **Environment Variables** and adding **HW2_ROOT** as a new **System Variable**.
 2.  Copy the contents of the RDN package into the "[Homeworld2](Homeworld2)" directory, if you haven't already done so. You should find a "Tools", "Maya", and "Documents" directory in the "[Homeworld2](Homeworld2)" directory, afterwards.
-3.  Follow the instructions found in "Documents\\HW2\_Maya\_Install\_Doc.doc".
-4.  Follow the instructions found in "Documents\\HW2\_PhotoshopActionInstallation.doc".
+3.  Follow the instructions found in "Documents\\HW2_Maya_Install_Doc.doc".
+4.  Follow the instructions found in "Documents\\HW2_PhotoshopActionInstallation.doc".
 5.  Unarchive the core files into the "Data" directory by executing the following in the **Windows Command Prompt**:
 
   
@@ -153,7 +153,7 @@ This RDN Homeworld 2 update contains the source code for our Maya plug-ins, for 
 
   
 
-Note: for further details regarding the setup and usage of the HW2\_ROOT environmental variable, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
+Note: for further details regarding the setup and usage of the HW2_ROOT environmental variable, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
 
   
   

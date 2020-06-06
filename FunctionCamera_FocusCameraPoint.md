@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusCameraPoint](FunctionCamera_FocusCameraPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusCameraPoint](FunctionCamera_FocusCameraPoint)
 
-**Camera\_FocusCameraPoint(\<sCameraPoint\>, \<fDistance\>, \<fTime\>)**  
+**Camera_FocusCameraPoint(\<sCameraPoint\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
 

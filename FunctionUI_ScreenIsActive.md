@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ScreenIsActive](FunctionUI_ScreenIsActive)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ScreenIsActive](FunctionUI_ScreenIsActive)
 
-**UI\_ScreenIsActive(\<sScreenName\>)**  
+**UI_ScreenIsActive(\<sScreenName\>)**  
   
 **Description**  
 

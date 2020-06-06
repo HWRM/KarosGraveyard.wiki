@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddWString](FunctionATI_AddWString)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddWString](FunctionATI_AddWString)
 
-**ATI\_AddWString(\<iATIIndex\>, \<sParameter\>)**  
+**ATI_AddWString(\<iATIIndex\>, \<sParameter\>)**  
   
 **Description**  
 

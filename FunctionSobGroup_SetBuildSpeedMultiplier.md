@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetBuildSpeedMultiplier](FunctionSobGroup_SetBuildSpeedMultiplier)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetBuildSpeedMultiplier](FunctionSobGroup_SetBuildSpeedMultiplier)
 
-**SobGroup\_SetBuildSpeedMultiplier(\<sSobGroupName\>, \<fNewMultiplier\>)**  
+**SobGroup_SetBuildSpeedMultiplier(\<sSobGroupName\>, \<fNewMultiplier\>)**  
   
 **Description**  
 

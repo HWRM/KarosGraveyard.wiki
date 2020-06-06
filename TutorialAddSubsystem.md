@@ -18,7 +18,7 @@ You also want to look for something like this:
 `StartShipHardPointConfig(NewShipType,"Generic 1", "HardpointGeneric1", "System", "Generic", "Destroyable", "", "Hgn_C_Module_Research", "Hgn_C_Module_Hyperspace", "Hgn_C_Module_PlatformControl","Hgn_C_Module_CloakGenerator", "Hgn_C_Module_HyperspaceInhibitor", "Hgn_C_Module_FireControl", "Hgn_C_Module_ResearchAdvanced", "Hgn_C_Module_BuildSpeed")`
 
   
-and change "\<modulename\>" to the name of the subsystem you want to be there when the ship is built (e.g. "Hgn\_C\_Module\_Hyperspace").  
+and change "\<modulename\>" to the name of the subsystem you want to be there when the ship is built (e.g. "Hgn_C_Module_Hyperspace").  
   
 **Related Pages**  
 

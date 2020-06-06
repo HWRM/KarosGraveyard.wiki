@@ -84,16 +84,16 @@ Finally, click on the **Ok** button.
 - \-texLoadAlwaysROT Forces loading of ROT files
 - \-noMipMap Disables mip-mapping. does not seem to work -EJ
 - \-hardwareCursor enable hardware cursor.
-- \-fragment\_program \<int\> Seems to disable scar and utility scripts in some cases
-- \-nv\_reg\_combiners2 \<int\> Unknown. Nvidea shader spec for old cards -SC
-- \-nv\_reg\_combiners\_up \<int\> Unknown. Nvidea Shader spec only -SC
-- \-nv\_reg\_combiners \<int\> Unknown. Nvidea shader all of above Nvidea cards
-- \-env\_combine\_up \<int\> Unknown. ATI range cards -SC
-- \-ATI\_combine3 \<int\> Unknown. ATI range cards -SC
-- \-env\_combine4 \<int\> Unknown. ATI range cards -SC
-- \-env\_combine3 \<int\> Unknown. ATI Range Cards -SC
-- \-env\_crossbar2 \<int\> Unknown.
-- \-env\_combine2 \<int\> Unknown. ATI range cards -SC
+- \-fragment_program \<int\> Seems to disable scar and utility scripts in some cases
+- \-nv_reg_combiners2 \<int\> Unknown. Nvidea shader spec for old cards -SC
+- \-nv_reg_combiners_up \<int\> Unknown. Nvidea Shader spec only -SC
+- \-nv_reg_combiners \<int\> Unknown. Nvidea shader all of above Nvidea cards
+- \-env_combine_up \<int\> Unknown. ATI range cards -SC
+- \-ATI_combine3 \<int\> Unknown. ATI range cards -SC
+- \-env_combine4 \<int\> Unknown. ATI range cards -SC
+- \-env_combine3 \<int\> Unknown. ATI Range Cards -SC
+- \-env_crossbar2 \<int\> Unknown.
+- \-env_combine2 \<int\> Unknown. ATI range cards -SC
 - \-GameRules \<str\> Brings the requested gamerule to the top of the list, in skirmishes and MP (handy if you're doing alot of editing). Requires the gamerule filename, without the extension.
 - \-gameendexec \<str\> Unknown.
 - \-scriptFile \<file?\> Unknown.
@@ -106,8 +106,8 @@ Finally, click on the **Ok** button.
 - \-noHSClip Unknown.
 - \-noHSRender Unknown. May turn off Hyperspace effect rendering?
 - \-noBattleScar Unknown. May disable battle scar effects (scorch marks etc.)?
-- \-battleScar\_noHealthCap Unknown.
-- \-battleScar\_noTriCap Unknown.
+- \-battleScar_noHealthCap Unknown.
+- \-battleScar_noTriCap Unknown.
 - \-syncCheckingLevel \<int\> Unknown.
 - \-noWinLose \<bool\> Unknown.
 - \-outOfSync \<int\> Unknown.
@@ -270,7 +270,7 @@ Finally, click on the **Ok** button.
 
 \-starfield
 
-\-luaplayer\_console
+\-luaplayer_console
 
 # Comments
 
@@ -294,7 +294,7 @@ Added campaign and starting level
 
 \-- asn-npk-57d7.adsl.wanadoo.nl (2004-03-02 17:07:02)
 
-Added definations for ATI\_combine and nv command lines
+Added definations for ATI_combine and nv command lines
 
 \-- belf-cache-3.server.ntli.net (2006-02-25 03:18:12)
 

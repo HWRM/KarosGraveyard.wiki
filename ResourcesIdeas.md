@@ -8,7 +8,7 @@
 
 [HW1 to HW2 Map Conversion](TutorialHW1Resources) by Mikail.
 
-[Ship Class Designators](ClassDesignators) by Alpha\_1. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17986)
+[Ship Class Designators](ClassDesignators) by Alpha_1. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17986)
 
 [The Big List](ErrorMessages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikail]
 

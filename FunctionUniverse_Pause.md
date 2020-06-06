@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_Pause](FunctionUniverse_Pause)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_Pause](FunctionUniverse_Pause)
 
-**Universe\_Pause(\<bPause\>, \<fNumSeconds\>)**  
+**Universe_Pause(\<bPause\>, \<fNumSeconds\>)**  
   
 **Description**  
 

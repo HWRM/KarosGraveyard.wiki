@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_AllowClicks](FunctionUniverse_AllowClicks)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowClicks](FunctionUniverse_AllowClicks)
 
-**Universe\_AllowClicks(\<bEnable\>)**  
+**Universe_AllowClicks(\<bEnable\>)**  
   
 **Description**  
 

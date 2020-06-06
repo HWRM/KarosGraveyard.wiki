@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule\_Exists](FunctionRule_Exists)
+**Homeworld Remastered Karos Graveyard** : [FunctionRule_Exists](FunctionRule_Exists)
 
-**Rule\_Exists(\<sRuleName\>)**  
+**Rule_Exists(\<sRuleName\>)**  
   
 **Description**  
 

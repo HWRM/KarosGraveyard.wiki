@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_PreviousScreen](FunctionUI_PreviousScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_PreviousScreen](FunctionUI_PreviousScreen)
 
-**UI\_PreviousScreen(\<rTransitionType\>)**  
+**UI_PreviousScreen(\<rTransitionType\>)**  
   
 **Description**  
 
-Loads the screen previously set using [UI\_SetPreviousScreen()](FunctionUI_SetPreviousScreen).
+Loads the screen previously set using [UI_SetPreviousScreen()](FunctionUI_SetPreviousScreen).
 
   
 **Example**  
@@ -19,7 +19,7 @@ Loads the screen previously set using [UI\_SetPreviousScreen()](FunctionUI_SetPr
   
 **Related Pages:**  
 
-[UI\_SetPreviousScreen()](FunctionUI_SetPreviousScreen)
+[UI_SetPreviousScreen()](FunctionUI_SetPreviousScreen)
 
 [Function Reference](FunctionReference)
 

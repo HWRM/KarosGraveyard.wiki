@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_FocusOnLastEvent](FunctionFE_FocusOnLastEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_FocusOnLastEvent](FunctionFE_FocusOnLastEvent)
 
-**FE\_FocusOnLastEvent()**  
+**FE_FocusOnLastEvent()**  
   
 **Description**  
 

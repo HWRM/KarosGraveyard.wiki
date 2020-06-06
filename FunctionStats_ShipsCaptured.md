@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_ShipsCaptured](FunctionStats_ShipsCaptured)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_ShipsCaptured](FunctionStats_ShipsCaptured)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

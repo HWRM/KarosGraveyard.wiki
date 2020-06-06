@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsBuilding](FunctionSobGroup_IsBuilding)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsBuilding](FunctionSobGroup_IsBuilding)
 
-**SobGroup\_IsBuilding(\<sSobGroupName\>, \<sItemName\>)**  
+**SobGroup_IsBuilding(\<sSobGroupName\>, \<sItemName\>)**  
   
 **Description**  
 

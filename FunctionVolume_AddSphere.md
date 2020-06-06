@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume\_AddSphere](FunctionVolume_AddSphere)
+**Homeworld Remastered Karos Graveyard** : [FunctionVolume_AddSphere](FunctionVolume_AddSphere)
 
-**Volume\_AddSphere(\<sVolumeName\>, \<tPosition\>, \<fRadius\>)**  
+**Volume_AddSphere(\<sVolumeName\>, \<tPosition\>, \<fRadius\>)**  
   
 **Description**  
 

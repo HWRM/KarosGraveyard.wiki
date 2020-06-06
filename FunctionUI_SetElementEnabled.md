@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetElementEnabled](FunctionUI_SetElementEnabled)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementEnabled](FunctionUI_SetElementEnabled)
 
-**UI\_SetElementEnabled(\<sScreenName\>, \<sButtonName\>, \<bEnable\>)**  
+**UI_SetElementEnabled(\<sScreenName\>, \<sButtonName\>, \<bEnable\>)**  
   
 **Description**  
 

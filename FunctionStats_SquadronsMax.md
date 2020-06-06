@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_SquadronsMax](FunctionStats_SquadronsMax)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_SquadronsMax](FunctionStats_SquadronsMax)
 
-**Stats\_SquadronsMax(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
+**Stats_SquadronsMax(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
 

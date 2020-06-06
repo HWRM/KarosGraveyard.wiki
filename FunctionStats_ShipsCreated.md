@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_ShipsCreated](FunctionStats_ShipsCreated)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_ShipsCreated](FunctionStats_ShipsCreated)
 
-**Stats\_ShipsCreated(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
+**Stats_ShipsCreated(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
 
 Returns the number of ships of type \<iShipTypeNumber\> ever created/built by player \<iPlayerIndex\>. The function seems to work with subsystems too.  
-It's used in Mission 1 to determine when you've built Fighter Module and Interceptors/Bombers. [LuaDC](LuaDC) does not decompile it correctly. -[Grey\_Ghost](Grey_Ghost)
+It's used in Mission 1 to determine when you've built Fighter Module and Interceptors/Bombers. [LuaDC](LuaDC) does not decompile it correctly. -[Grey_Ghost](Grey_Ghost)
 
   
 **Example**  

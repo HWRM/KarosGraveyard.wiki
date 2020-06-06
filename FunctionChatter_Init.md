@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionChatter\_Init](FunctionChatter_Init)
+**Homeworld Remastered Karos Graveyard** : [FunctionChatter_Init](FunctionChatter_Init)
 
 Defined in "data\\soundscripts\\speechlogic\\chatter.lua".
 

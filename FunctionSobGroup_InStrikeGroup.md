@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_InStrikeGroup](FunctionSobGroup_InStrikeGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_InStrikeGroup](FunctionSobGroup_InStrikeGroup)
 
-**SobGroup\_InStrikeGroup(\<sSobGroupName\>)**  
+**SobGroup_InStrikeGroup(\<sSobGroupName\>)**  
   
 **Description**  
 

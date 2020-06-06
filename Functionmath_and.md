@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [Functionmath\_and](Functionmath_and)
+**Homeworld Remastered Karos Graveyard** : [Functionmath_and](Functionmath_and)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

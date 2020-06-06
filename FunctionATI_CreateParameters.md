@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_CreateParameters](FunctionATI_CreateParameters)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_CreateParameters](FunctionATI_CreateParameters)
 
-**ATI\_CreateParameters(\<iLength\>)**  
+**ATI_CreateParameters(\<iLength\>)**  
   
 **Description**  
 
-Create a parameter list to be filled out and passed to [ATI\_Display2D](FunctionATI_Display2D) and [ATI\_Display3D](FunctionATI_Display3D).
+Create a parameter list to be filled out and passed to [ATI_Display2D](FunctionATI_Display2D) and [ATI_Display3D](FunctionATI_Display3D).
 
   
 **Example**  
@@ -14,14 +14,14 @@ Create a parameter list to be filled out and passed to [ATI\_Display2D](Function
   
 **Arguments**  
 
-**\<iLength\>**: the length of the parameter list. In other words, the number of parameters passed to the ATI\_Display function.
+**\<iLength\>**: the length of the parameter list. In other words, the number of parameters passed to the ATI_Display function.
 
   
 **Related Pages:**  
 
-[ATI\_Display2D](FunctionATI_Display2D)
+[ATI_Display2D](FunctionATI_Display2D)
 
-[ATI\_Display3D](FunctionATI_Display3D)
+[ATI_Display3D](FunctionATI_Display3D)
 
 [Function Reference](FunctionReference)
 

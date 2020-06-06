@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_Kill](FunctionPlayer_Kill)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_Kill](FunctionPlayer_Kill)
 
-**Player\_Kill(\<iPlayerIndex\>)**  
+**Player_Kill(\<iPlayerIndex\>)**  
   
 **Description**  
 

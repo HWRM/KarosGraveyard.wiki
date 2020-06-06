@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_ToggleSpeech](FunctionSound_ToggleSpeech)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_ToggleSpeech](FunctionSound_ToggleSpeech)
 
 To be filled in later. -nickersonm
 

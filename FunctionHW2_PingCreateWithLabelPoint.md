@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_PingCreateWithLabelPoint](FunctionHW2_PingCreateWithLabelPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_PingCreateWithLabelPoint](FunctionHW2_PingCreateWithLabelPoint)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

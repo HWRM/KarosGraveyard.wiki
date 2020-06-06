@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference)
 
-**SobGroup\_SplitGroupReference(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<sReferenceSobGroup\>, \<iNumberToSplit\>)**  
+**SobGroup_SplitGroupReference(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<sReferenceSobGroup\>, \<iNumberToSplit\>)**  
   
 **Description**  
 
-Splits the sobgroup \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup\_Count(\<sSobGroupToSplit\>)) individual \* sobgroups, beginning at the center of \<sReferenceSobGroup\>. Used in conjunction with **SobGroup\_SplitGroup()** this virtually guarantees sobgroups consisting of individual ships/squadrons.  
+Splits the sobgroup \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup_Count(\<sSobGroupToSplit\>)) individual \* sobgroups, beginning at the center of \<sReferenceSobGroup\>. Used in conjunction with **SobGroup_SplitGroup()** this virtually guarantees sobgroups consisting of individual ships/squadrons.  
 Returns the number of sobgroups created.  
 Individual sobgroups are accessed by **"SobGroupOut"..\<iIndex\>**, where \<iIndex\> is the index number of the sobgroup, starting with 0.  
 Will return multiple ships in a single sobgroup if:  
@@ -12,7 +12,7 @@ Will return multiple ships in a single sobgroup if:
 1.  they are in a squadron (i.e. a wing of fighters), or
 2.  they happen to be the same distance (within .2 meters) from the sobgroup's average position.
 
-Try running **SobGroup\_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
+Try running **SobGroup_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
 
   
 **Example**  
@@ -107,7 +107,7 @@ end
   
 **Related Functions**  
 
-- [SobGroup\_SplitGroup](UserFunctionSobGroup_SplitGroup)
+- [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup)
 
   
 **Related Pages:**  

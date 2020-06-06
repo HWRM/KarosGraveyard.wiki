@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_PlayerIsInSensorRange](FunctionSobGroup_PlayerIsInSensorRange)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_PlayerIsInSensorRange](FunctionSobGroup_PlayerIsInSensorRange)
 
-**SobGroup\_PlayerIsInSensorRange(\<sSobGroupName\>, \<iPlayerID\>)**  
+**SobGroup_PlayerIsInSensorRange(\<sSobGroupName\>, \<iPlayerID\>)**  
   
 **Description**  
 

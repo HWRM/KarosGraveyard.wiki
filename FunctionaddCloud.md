@@ -17,10 +17,10 @@ Adds a cloud to a ".level" file.
 **\<sObjName\>**: name of the cloud.  
 **\<sCloudType\>**: the type of cloud. Can be any of the following:  
 
-"Cloud\_0"  
-"Cloud\_NoRes"  
-"Cloud\_NoRes2"  
-"Cloud\_NoRes3"  
+"Cloud_0"  
+"Cloud_NoRes"  
+"Cloud_NoRes2"  
+"Cloud_NoRes3"  
 
 **\<tPosition\>**: a table containing the cloud's X, Z, and Y coordinates.  
 **\<tColor\>**: a table containing the cloud's red, green, and blue color values, as well as its opacity (alpha). Color values must be a between 0 and 255. Opacity (alpha) must be a value between 0 and 1.  
@@ -30,7 +30,7 @@ Adds a cloud to a ".level" file.
   
 **Notes**  
 
-Colors are compounded when items overlap in the same locations. This intensifies the color effect. If you put two nebula's in the same location with different colors, the resulting color is a combination of the two with double the strength. -iron\_man123  
+Colors are compounded when items overlap in the same locations. This intensifies the color effect. If you put two nebula's in the same location with different colors, the resulting color is a combination of the two with double the strength. -iron_man123  
 Clouds, dust clouds, and nebulae are only colored on the side that is lit by the local lighsources. Seen from the other side, they will appear to be black. -bobthedog
 
   

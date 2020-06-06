@@ -6,20 +6,20 @@ From "bin\\driverconfig.lua".
 -----
 
   
-[GL\_disabledEmulatedFeatures](FunctionGL_disabledEmulatedFeatures)  
-[GL\_dllIsOlder](FunctionGL_dllIsOlder)  
-[GL\_getAssumedDriverDLL](FunctionGL_getAssumedDriverDLL)  
-[GL\_getOpenGLVersion](FunctionGL_getOpenGLVersion)  
-[GL\_haveExtension](FunctionGL_haveExtension)  
-[GL\_isRenderer](FunctionGL_isRenderer)  
-[GL\_isVendor](FunctionGL_isVendor)  
-[GL\_osNT](FunctionGL_osNT)  
-[GL\_setAssumedDriverDLL](FunctionGL_setAssumedDriverDLL)  
-[GL\_setAssumedDriverVersion](FunctionGL_setAssumedDriverVersion)  
-[GL\_setCan](FunctionGL_setCan)  
-[GL\_setEmulated](FunctionGL_setEmulated)  
-[GL\_suppressDriverError](FunctionGL_suppressDriverError)  
-[GL\_workedAroundBadDriver](FunctionGL_workedAroundBadDriver)
+[GL_disabledEmulatedFeatures](FunctionGL_disabledEmulatedFeatures)  
+[GL_dllIsOlder](FunctionGL_dllIsOlder)  
+[GL_getAssumedDriverDLL](FunctionGL_getAssumedDriverDLL)  
+[GL_getOpenGLVersion](FunctionGL_getOpenGLVersion)  
+[GL_haveExtension](FunctionGL_haveExtension)  
+[GL_isRenderer](FunctionGL_isRenderer)  
+[GL_isVendor](FunctionGL_isVendor)  
+[GL_osNT](FunctionGL_osNT)  
+[GL_setAssumedDriverDLL](FunctionGL_setAssumedDriverDLL)  
+[GL_setAssumedDriverVersion](FunctionGL_setAssumedDriverVersion)  
+[GL_setCan](FunctionGL_setCan)  
+[GL_setEmulated](FunctionGL_setEmulated)  
+[GL_suppressDriverError](FunctionGL_suppressDriverError)  
+[GL_workedAroundBadDriver](FunctionGL_workedAroundBadDriver)
 
 # Comments
 

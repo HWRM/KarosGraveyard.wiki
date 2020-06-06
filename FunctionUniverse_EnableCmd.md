@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_EnableCmd](FunctionUniverse_EnableCmd)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_EnableCmd](FunctionUniverse_EnableCmd)
 
-**Universe\_EnableCmd(\<bEnable\>, \<iCommand\>)**  
+**Universe_EnableCmd(\<bEnable\>, \<iCommand\>)**  
   
 **Description**  
 

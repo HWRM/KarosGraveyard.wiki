@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing\_AddSobGroup](FunctionPing_AddSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionPing_AddSobGroup](FunctionPing_AddSobGroup)
 
-**Ping\_AddSobGroup(\<sPingName\>, \<sTemplateName\>, \<sSobGroupName\>)**  
+**Ping_AddSobGroup(\<sPingName\>, \<sTemplateName\>, \<sSobGroupName\>)**  
   
 **Description**  
 

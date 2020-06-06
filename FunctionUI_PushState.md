@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_PushState](FunctionUI_PushState)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_PushState](FunctionUI_PushState)
 
-**UI\_PushState(?)**  
+**UI_PushState(?)**  
   
 **Description**  
 

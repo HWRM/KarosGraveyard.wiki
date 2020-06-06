@@ -72,7 +72,7 @@
 - [How to make weapons pick different target?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=89511)
 - [How to enable collision damage](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=91724)
 - [How to build the same subsystem more than once](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92297)
-- [Adding the Kpr\_Sajuuk to the player's fleet](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92767)
+- [Adding the Kpr_Sajuuk to the player's fleet](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92767)
 - [How to make your weapons fire at the enemy missiles?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94584)
 - [How to edit ships - the quick and dirty guide](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=76627) by Moe.
 
@@ -153,7 +153,7 @@
 
 [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22850) by ZeroSF.
 
-[Adding HW2\_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](RDNTools) and other modding utilities to know which directory Homeworld 2 is installed in.)
+[Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](RDNTools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 
 [Maya Plugs and getting shaders to work right.](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26790)
 

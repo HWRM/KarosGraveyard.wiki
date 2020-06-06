@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetCaptureAlwaysDisables](FunctionSobGroup_SetCaptureAlwaysDisables)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetCaptureAlwaysDisables](FunctionSobGroup_SetCaptureAlwaysDisables)
 
-**SobGroup\_SetCaptureAlwaysDisables(\<sSobGroupName\>, \<bAlwaysDisable\>)**  
+**SobGroup_SetCaptureAlwaysDisables(\<sSobGroupName\>, \<bAlwaysDisable\>)**  
   
 **Description**  
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_Reload](FunctionSound_Reload)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_Reload](FunctionSound_Reload)
 
 To be filled in later. -nickersonm
 

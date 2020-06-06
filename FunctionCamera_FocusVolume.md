@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusVolume](FunctionCamera_FocusVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusVolume](FunctionCamera_FocusVolume)
 
-**Camera\_FocusVolume(\<sVolumeName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
+**Camera_FocusVolume(\<sVolumeName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
 
-Obsolete, use [Camera\_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer).
+Obsolete, use [Camera_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer).
 
   
 **Example**  

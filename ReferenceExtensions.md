@@ -71,10 +71,10 @@ Files with these extensions are not valid Lua files:
 
   
 
-TF\_RGBA32  
-TF\_DXT1\_NOALPHA  
-TF\_DXT3  
-TF\_DXT5
+TF_RGBA32  
+TF_DXT1_NOALPHA  
+TF_DXT3  
+TF_DXT5
 
   
 
@@ -82,11 +82,11 @@ Other possible texture formats that are not implemented yet:
 
   
 
-TF\_RGBA16\_4444  
-TF\_RGB24  
-TF\_LUMINANCE  
-TF\_ALPHA  
-TF\_LUMINANCEALPHA"
+TF_RGBA16_4444  
+TF_RGB24  
+TF_LUMINANCE  
+TF_ALPHA  
+TF_LUMINANCEALPHA"
 
   
 **Useful Threads:**  

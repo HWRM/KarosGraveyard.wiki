@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_GatheredRUDustCloud](FunctionStats_GatheredRUDustCloud)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_GatheredRUDustCloud](FunctionStats_GatheredRUDustCloud)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

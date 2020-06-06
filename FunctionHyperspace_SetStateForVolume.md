@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace\_SetStateForVolume](FunctionHyperspace_SetStateForVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace_SetStateForVolume](FunctionHyperspace_SetStateForVolume)
 
-**Hyperspace\_SetStateForVolume(\<sVolumeName\>, \<bHyperspaceState\>)**  
+**Hyperspace_SetStateForVolume(\<sVolumeName\>, \<bHyperspaceState\>)**  
   
 **Description**  
 

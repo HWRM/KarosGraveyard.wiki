@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_SubsystemsBuilt](FunctionStats_SubsystemsBuilt)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_SubsystemsBuilt](FunctionStats_SubsystemsBuilt)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

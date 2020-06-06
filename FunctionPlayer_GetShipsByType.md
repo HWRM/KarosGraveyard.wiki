@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_GetShipsByType](FunctionPlayer_GetShipsByType)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetShipsByType](FunctionPlayer_GetShipsByType)
 
-**Player\_GetShipsByType (\<iPlayerIndex\>, \<sShipType\>)**  
+**Player_GetShipsByType (\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
 
 Creates a runtime [SobGroup](SobGroup) with only the ships of \<sShipType\> from \<iPlayerIndex\>. Returns only awake ships (ie not docked or in hyperspace).  
-Note: it is the same function as [Player\_FillShipsByType](FunctionPlayer_FillShipsByType) except that it returns a runtime group. It is more convenient for issuing a complex query on a player's fleet (see second example). --SunTzu
+Note: it is the same function as [Player_FillShipsByType](FunctionPlayer_FillShipsByType) except that it returns a runtime group. It is more convenient for issuing a complex query on a player's fleet (see second example). --SunTzu
 
   
 **Examples**  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AreAnyOfTheseTypes](FunctionSobGroup_AreAnyOfTheseTypes)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnyOfTheseTypes](FunctionSobGroup_AreAnyOfTheseTypes)
 
-**SobGroup\_AreAnyOfTheseTypes(\<sSobGroupName\>, \<sShipTypes\>)**  
+**SobGroup_AreAnyOfTheseTypes(\<sSobGroupName\>, \<sShipTypes\>)**  
   
 **Description**  
 
@@ -15,7 +15,7 @@ Returns true if any ship in \<sSobGroupName\> is any of the specified ships.
 **Arguments**  
 
 **\<sSobGroupName\>:** the name of the sobgroup.  
-**\<sShipTypes\>**: a comma separated list of ships (e.g., "Hgn\_Scout, Hgn\_AssaultFrigate, Vgr\_Interceptor") where each entry is a ship type.
+**\<sShipTypes\>**: a comma separated list of ships (e.g., "Hgn_Scout, Hgn_AssaultFrigate, Vgr_Interceptor") where each entry is a ship type.
 
   
 **Related Pages:**  

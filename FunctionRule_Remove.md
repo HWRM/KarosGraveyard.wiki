@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule\_Remove](FunctionRule_Remove)
+**Homeworld Remastered Karos Graveyard** : [FunctionRule_Remove](FunctionRule_Remove)
 
-**Rule\_Remove(\<sRuleName\>)**  
+**Rule_Remove(\<sRuleName\>)**  
   
 **Description**  
 

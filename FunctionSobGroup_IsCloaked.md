@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsCloaked](FunctionSobGroup_IsCloaked)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsCloaked](FunctionSobGroup_IsCloaked)
 
-**SobGroup\_IsCloaked(\<sSobGroupName\>)**  
+**SobGroup_IsCloaked(\<sSobGroupName\>)**  
   
 **Description**  
 

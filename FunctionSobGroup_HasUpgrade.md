@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_HasUpgrade](FunctionSobGroup_HasUpgrade)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_HasUpgrade](FunctionSobGroup_HasUpgrade)
 
-**SobGroup\_HasUpgrade(\<sSobGroupName\>, \<sUpgradeName\>)**  
+**SobGroup_HasUpgrade(\<sSobGroupName\>, \<sUpgradeName\>)**  
   
 **Description**  
 

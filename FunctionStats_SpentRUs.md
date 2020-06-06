@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_SpentRUs](FunctionStats_SpentRUs)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_SpentRUs](FunctionStats_SpentRUs)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

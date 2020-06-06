@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_MakeSelectable](FunctionSobGroup_MakeSelectable)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_MakeSelectable](FunctionSobGroup_MakeSelectable)
 
-**SobGroup\_MakeSelectable(\<sSobgroupName\>,\<bFlag\>)**  
+**SobGroup_MakeSelectable(\<sSobgroupName\>,\<bFlag\>)**  
   
 **Description**  
 

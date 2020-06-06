@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_Retire](FunctionFE_Retire)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_Retire](FunctionFE_Retire)
 
-**FE\_Retire(\<sStringToEvaluate\>)**  
+**FE_Retire(\<sStringToEvaluate\>)**  
   
 **Description**  
 
@@ -9,7 +9,7 @@ Evaluates a string as a chunk before retiring the player's fleet and exiting the
   
 **Example**  
 
-\#FE\_Retire("UI\_HideScreen('DiplomacyScreen')")`   Arguments `
+\#FE_Retire("UI_HideScreen('DiplomacyScreen')")`   Arguments `
 
 **\<sStringToEvaluate\>**: the string to evaluate.
 

@@ -99,7 +99,7 @@ The [Variable Reference](VariableReference) pages use two main styles of formatt
 ### Placeholders
 Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders begin with a lower-case letter indicating the type of variable. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:  
 - **ThingToBuild = \<sUnitName\>**  
-- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn\_IonTurret" or "Hgn\_Intercepter".  
+- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn_IonTurret" or "Hgn_Intercepter".  
 
 Variable types examples:  
 - \<sString\>  

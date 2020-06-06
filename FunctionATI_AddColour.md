@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddColour](FunctionATI_AddColour)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddColour](FunctionATI_AddColour)
 
-**ATI\_AddColour(\<iATIIndex\>, \<tParameter\>)**  
+**ATI_AddColour(\<iATIIndex\>, \<tParameter\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionProfile\_UnlockAll](FunctionProfile_UnlockAll)
+**Homeworld Remastered Karos Graveyard** : [FunctionProfile_UnlockAll](FunctionProfile_UnlockAll)
 
-**Profile\_UnlockAll(?)**  
+**Profile_UnlockAll(?)**  
   
 **Description**  
 

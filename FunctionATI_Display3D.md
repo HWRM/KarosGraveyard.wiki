@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_Display3D](FunctionATI_Display3D)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_Display3D](FunctionATI_Display3D)
 
-**ATI\_Display3D(\<stemplateName\>, \<v3Position\>, \<v3Scale\>, \<real32ScreenSize\>, \<iVisibility\>)**  
+**ATI_Display3D(\<stemplateName\>, \<v3Position\>, \<v3Scale\>, \<real32ScreenSize\>, \<iVisibility\>)**  
   
 **Description**  
 

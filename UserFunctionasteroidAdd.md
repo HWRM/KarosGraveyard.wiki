@@ -26,7 +26,7 @@ Warning: there's a statistical likelihood that some asteroids might overlap, res
   
 **Comments**  
 
-Just like in Homeworld 1, this function uses resource distributions. In the following block of code you must set the relative amounts of each type of asteroid or pebble within a distribution table. For, example, for every three "Pebble\_0"s you have one "Asteroid\_3". Or, for every two "Asteroid\_2"s you have five "Pebble\_1"s. You can store any number of distribution tables in your ".level" file by copying it once, and then pasting and renaming it each time.  
+Just like in Homeworld 1, this function uses resource distributions. In the following block of code you must set the relative amounts of each type of asteroid or pebble within a distribution table. For, example, for every three "Pebble_0"s you have one "Asteroid_3". Or, for every two "Asteroid_2"s you have five "Pebble_1"s. You can store any number of distribution tables in your ".level" file by copying it once, and then pasting and renaming it each time.  
 Note: distribution tables must also be declared within the **DetermChunk()** function, and must be declared before any functions that refer to them.
 
   

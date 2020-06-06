@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ClassDesignators](ClassDesignators)
 
-**HW2 Class Designators** by Alpha\_1.  
+**HW2 Class Designators** by Alpha_1.  
   
 Okay I think it is about time we settle on the abriviations of the different ships/mods in the game. I'll start off with what I use and anyone wanting to suggest a better one pipe right up.  
   

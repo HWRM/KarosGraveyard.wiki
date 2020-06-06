@@ -6,9 +6,9 @@
 
 Returns the type of game currently being played. Returned values correspond to one of the following variables:  
 
-GR\_MULTIPLAYER = 3  
-GR\_SKIRMISH = 2  
-GR\_CAMPAIGN = 1
+GR_MULTIPLAYER = 3  
+GR_SKIRMISH = 2  
+GR_CAMPAIGN = 1
 
   
 **Example**  

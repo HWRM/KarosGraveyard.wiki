@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondr\_setdisplay](Functiondr_setdisplay)
+**Homeworld Remastered Karos Graveyard** : [Functiondr_setdisplay](Functiondr_setdisplay)
 
 To be filled in later. -nickersonm
 

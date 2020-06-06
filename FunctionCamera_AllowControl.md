@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_AllowControl](FunctionCamera_AllowControl)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AllowControl](FunctionCamera_AllowControl)
 
-**Camera\_AllowControl(\<bEnable\>)**  
+**Camera_AllowControl(\<bEnable\>)**  
   
 **Description**  
 

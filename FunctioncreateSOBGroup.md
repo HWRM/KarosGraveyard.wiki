@@ -5,7 +5,7 @@
 **Description**  
 
 Creates an empty sobgroup. This function can only be used in ".level" files.  
-Note: use [SobGroup\_Create](FunctionSobGroup_Create) to create sobgroups in gamerule scripts.
+Note: use [SobGroup_Create](FunctionSobGroup_Create) to create sobgroups in gamerule scripts.
 
   
 **Example**  

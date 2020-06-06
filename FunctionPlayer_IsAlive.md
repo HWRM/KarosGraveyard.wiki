@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_IsAlive](FunctionPlayer_IsAlive)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_IsAlive](FunctionPlayer_IsAlive)
 
-**Player\_IsAlive(\<iPlayerIndex\>)**  
+**Player_IsAlive(\<iPlayerIndex\>)**  
   
 **Description**  
 

@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective\_GetState](FunctionObjective_GetState)
+**Homeworld Remastered Karos Graveyard** : [FunctionObjective_GetState](FunctionObjective_GetState)
 
-**Objective\_GetState(\<iObjectiveIndex\>)**  
+**Objective_GetState(\<iObjectiveIndex\>)**  
   
 **Description**  
 
-Returns the current state of an objective as an index number. The index numbers correspond to the OS\_Off, OS\_Incomplete, OS\_Complete, and OS\_Failed variables.
+Returns the current state of an objective as an index number. The index numbers correspond to the OS_Off, OS_Incomplete, OS_Complete, and OS_Failed variables.
 
   
 **Example**  
@@ -14,7 +14,7 @@ Returns the current state of an objective as an index number. The index numbers 
   
 **Arguments**  
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective\_Add](FunctionObjective_Add)).
+**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).
 
   
 **Scope**  

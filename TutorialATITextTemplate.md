@@ -68,7 +68,7 @@ end
 ```
 
   
-Note that text displayed that way is persistent. Therefore you must call the display function a second time with an empty string to clean up the screen, or call ATI\_Clear() in another chunk.  
+Note that text displayed that way is persistent. Therefore you must call the display function a second time with an empty string to clean up the screen, or call ATI_Clear() in another chunk.  
   
 **Step 3: how to customise colour**  
   
@@ -106,7 +106,7 @@ SCAR_ATITemplates =
 }
 ```
   
-Then we can display the text in whatever colour we like using ATI\_AddColour() in the game rule. To this end, we add another argument for colour to our Display\_Message() function:  
+Then we can display the text in whatever colour we like using ATI_AddColour() in the game rule. To this end, we add another argument for colour to our Display_Message() function:  
   
 
 ```lua
@@ -130,7 +130,7 @@ end
   
 **Step 4: how to display several messages at the same time**  
   
-It is possible to have several messages displayed and periodically updated on screen. All messages must be kept together in the same function because ATI\_Clear() clears everything. Following is an example with a timer:  
+It is possible to have several messages displayed and periodically updated on screen. All messages must be kept together in the same function because ATI_Clear() clears everything. Following is an example with a timer:  
   
 
 ```lua
@@ -199,7 +199,7 @@ Colour customisation added
 
 \-- [SunTzu](SunTzu) (2006-06-21 17:16:32)
 
-does the ATI\_Clear() only clear the current ATI template (in this case message?) \<br /\>  
+does the ATI_Clear() only clear the current ATI template (in this case message?) \<br /\>  
 If I added a message and then a timer, the timer updating every second and the message updating programatically, will it clear the message everytime the timer is updated? I'd like to see an example of a regularly updated ATI as well as a periodic update (interval rule and a single rule)
 
 \-- [EvilleJedi](EvilleJedi) (2006-06-25 15:34:14)

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeMadstate](ScopeMadstate)
 
-**\<sShipName\>\_\<sState\>\_\<sEvent\>** *(Information taken from HW2\_Madstate.pdf)*  
+**\<sShipName\>_\<sState\>_\<sEvent\>** *(Information taken from HW2_Madstate.pdf)*  
   
 **ShipNames**  
 
@@ -38,7 +38,7 @@
 - NIS02 Called by the NIS.
 
   
-**Events** (Information taken from HW2\_Madstate.pdf)  
+**Events** (Information taken from HW2_Madstate.pdf)  
 
 - OnSet Called when the specific state is set by the game code.
 - OnPause Called when the animation associated with the state pauses.

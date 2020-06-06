@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_LoadPersistantData](FunctionSobGroup_LoadPersistantData)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_LoadPersistantData](FunctionSobGroup_LoadPersistantData)
 
-**SobGroup\_LoadPersistantData(\<sShipType\>)**  
+**SobGroup_LoadPersistantData(\<sShipType\>)**  
   
 **Description**  
 

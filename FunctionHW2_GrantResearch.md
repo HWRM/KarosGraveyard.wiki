@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_GrantResearch](FunctionHW2_GrantResearch)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_GrantResearch](FunctionHW2_GrantResearch)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

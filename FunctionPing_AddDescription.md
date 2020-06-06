@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing\_AddDescription](FunctionPing_AddDescription)
+**Homeworld Remastered Karos Graveyard** : [FunctionPing_AddDescription](FunctionPing_AddDescription)
 
-**Ping\_AddDescription(\<iPingIndex\>, \<iLineNum\>, \<sDescription\>)**  
+**Ping_AddDescription(\<iPingIndex\>, \<iLineNum\>, \<sDescription\>)**  
   
 **Description**  
 

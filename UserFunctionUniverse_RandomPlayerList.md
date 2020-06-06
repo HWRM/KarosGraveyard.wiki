@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse\_RandomPlayerList](UserFunctionUniverse_RandomPlayerList)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse_RandomPlayerList](UserFunctionUniverse_RandomPlayerList)
 
-**Universe\_RandomPlayerList()**  
+**Universe_RandomPlayerList()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints)
 
-**FX\_PlayEffectBetweenPoints(\<sEffectName\>, \<sVolumeName1\>, \<sVolumeName2\>, \<fScale\>)**  
+**FX_PlayEffectBetweenPoints(\<sEffectName\>, \<sVolumeName1\>, \<sVolumeName2\>, \<fScale\>)**  
   
 **Description**  
 

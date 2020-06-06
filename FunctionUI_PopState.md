@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_PopState](FunctionUI_PopState)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_PopState](FunctionUI_PopState)
 
-**UI\_PopState(?)**  
+**UI_PopState(?)**  
   
 **Description**  
 

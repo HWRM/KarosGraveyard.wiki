@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_GatheredRUSalvage](FunctionStats_GatheredRUSalvage)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_GatheredRUSalvage](FunctionStats_GatheredRUSalvage)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

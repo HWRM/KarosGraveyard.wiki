@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection)
 
-**SobGroup\_ExitHyperSpaceDirection(\<sSobGroupName\>, \<fRotation\>)**  
+**SobGroup_ExitHyperSpaceDirection(\<sSobGroupName\>, \<fRotation\>)**  
   
 **Description**  
 
 Here is a script to trigger a sobgroup to exit from hyperspace at a specific rotation on the z plane ( hw2 y plane). So 90 will point east.  
-Same process as [SobGroup\_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace).
+Same process as [SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace).
 
   
 **Example**  
@@ -41,7 +41,7 @@ function SobGroup_ExitHyperSpaceDirection(Sobgroup, Angle)
 end
 ```  
   
-Note needs [Apollyon470s](Apollyon470s) [SobGroup\_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
+Note needs [Apollyon470s](Apollyon470s) [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
 # Comments
 

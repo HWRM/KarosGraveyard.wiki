@@ -33,7 +33,7 @@ In autoexec.lua, add the following:
 
 [addSphere](FunctionaddSphere)
 
-[Volume\_AddSphere](FunctionVolume_AddSphere)
+[Volume_AddSphere](FunctionVolume_AddSphere)
 
 # Comments
 

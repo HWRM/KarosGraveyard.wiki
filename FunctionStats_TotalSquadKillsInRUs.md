@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_TotalSquadKillsInRUs](FunctionStats_TotalSquadKillsInRUs)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalSquadKillsInRUs](FunctionStats_TotalSquadKillsInRUs)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

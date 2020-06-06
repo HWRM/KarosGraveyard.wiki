@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FillCompare](FunctionSobGroup_FillCompare)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillCompare](FunctionSobGroup_FillCompare)
 
-**SobGroup\_FillCompare(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
+**SobGroup_FillCompare(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
 

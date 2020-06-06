@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLOD\_SetDesiredFPS](FunctionLOD_SetDesiredFPS)
+**Homeworld Remastered Karos Graveyard** : [FunctionLOD_SetDesiredFPS](FunctionLOD_SetDesiredFPS)
 
 To be filled in later. -nickersonm
 

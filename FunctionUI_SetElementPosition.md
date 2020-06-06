@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetElementPosition](FunctionUI_SetElementPosition)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementPosition](FunctionUI_SetElementPosition)
 
-**UI\_SetElementPosition(?)**  
+**UI_SetElementPosition(?)**  
   
 **Description**  
 

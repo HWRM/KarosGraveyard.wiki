@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLOD\_SetAllowGoblins](FunctionLOD_SetAllowGoblins)
+**Homeworld Remastered Karos Graveyard** : [FunctionLOD_SetAllowGoblins](FunctionLOD_SetAllowGoblins)
 
 To be filled in later. -nickersonm
 

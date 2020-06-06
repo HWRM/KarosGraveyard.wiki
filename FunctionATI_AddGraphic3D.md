@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddGraphic3D](FunctionATI_AddGraphic3D)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddGraphic3D](FunctionATI_AddGraphic3D)
 
-**ATI\_AddGraphic3D(\<iATIIndex\>, \<sParameter\>)**  
+**ATI_AddGraphic3D(\<iATIIndex\>, \<sParameter\>)**  
   
 **Description**  
 
@@ -15,7 +15,7 @@ Add a 3D graphic parameter.
 **Arguments**  
 
 **\<iATIIndex\>**: the index number of the parameter.  
-**\<sParameter\>**: the name of the graphic loaded using [ATI\_LoadTemplates](FunctionATI_LoadTemplates).
+**\<sParameter\>**: the name of the graphic loaded using [ATI_LoadTemplates](FunctionATI_LoadTemplates).
 
   
 **Scope**  
@@ -25,7 +25,7 @@ Add a 3D graphic parameter.
   
 **Related Pages:**  
 
-[ATI\_LoadTemplates](FunctionATI_LoadTemplates)
+[ATI_LoadTemplates](FunctionATI_LoadTemplates)
 
 [Function Reference](FunctionReference)
 

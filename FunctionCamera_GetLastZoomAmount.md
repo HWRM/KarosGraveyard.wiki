@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_GetLastZoomAmount](FunctionCamera_GetLastZoomAmount)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_GetLastZoomAmount](FunctionCamera_GetLastZoomAmount)
 
-**Camera\_GetLastZoomAmount()**  
+**Camera_GetLastZoomAmount()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag)
 
-**SobGroup\_SetSwitchOwnerFlag(\<sSobGroupName\>, \<bEnable\>)**  
+**SobGroup_SetSwitchOwnerFlag(\<sSobGroupName\>, \<bEnable\>)**  
   
 **Description**  
 

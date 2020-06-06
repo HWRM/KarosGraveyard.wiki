@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle\_Add](FunctionSubtitle_Add)
+**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_Add](FunctionSubtitle_Add)
 
-**Subtitle\_Add(\<iActor\>, \<sText\>, \<fTime\>)**  
+**Subtitle_Add(\<iActor\>, \<sText\>, \<fTime\>)**  
   
 **Description**  
 
-Displays at the left top of the screen an actor's image along with the specified text or pre-defined string. See [HW2\_SubTitleEvent](FunctionHW2_SubTitleEvent) for an equivalent function to be called from within an event table.
+Displays at the left top of the screen an actor's image along with the specified text or pre-defined string. See [HW2_SubTitleEvent](FunctionHW2_SubTitleEvent) for an equivalent function to be called from within an event table.
 
   
 **Example**  
@@ -18,17 +18,17 @@ Displays at the left top of the screen an actor's image along with the specified
 **\<iActor\>:** the index number of the actor; it corresponds to iThemeNumber in [addTheme](FunctionaddTheme).  
 Note: you can use the following variables in place of the actor's index number:  
 
-Actor\_LocationCard  
-Actor\_Talorn  
-Actor\_AllShips3  
-Actor\_AllShips2  
-Actor\_AllShips  
-Actor\_Bentusi  
-Actor\_Chimera  
-Actor\_Keeper  
-Actor\_Makaan  
-Actor\_FleetCommand  
-Actor\_FleetIntel  
+Actor_LocationCard  
+Actor_Talorn  
+Actor_AllShips3  
+Actor_AllShips2  
+Actor_AllShips  
+Actor_Bentusi  
+Actor_Chimera  
+Actor_Keeper  
+Actor_Makaan  
+Actor_FleetCommand  
+Actor_FleetIntel  
 
 **\<sText\>:** the text you want to be displayed; it can be a quoted string or the index of a localised string.  
 **\<fTime\>:** the time in seconds that the subtitle should remain on the screen.

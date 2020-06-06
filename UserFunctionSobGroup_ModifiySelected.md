@@ -1,16 +1,16 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_ModifiySelected](UserFunctionSobGroup_ModifiySelected)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected)
 
-**SobGroup\_ModifySelected()**  
+**SobGroup_ModifySelected()**  
   
 **Description**  
-Aplies modifiers to the players currently selected units based upon a key press. Similar to HW1s unit aggression settings. Used in conjunction with innate subsystems any modifiable value or ability can be modified with a key press ( FunctionSobGroup\_IsDoingAbility , [ModifiableValues](ModifiableValues) ) since the calculation is triggered and not a timed event it has a much smaller performance impact  
+Aplies modifiers to the players currently selected units based upon a key press. Similar to HW1s unit aggression settings. Used in conjunction with innate subsystems any modifiable value or ability can be modified with a key press ( FunctionSobGroup_IsDoingAbility , [ModifiableValues](ModifiableValues) ) since the calculation is triggered and not a timed event it has a much smaller performance impact  
   
-Uses the SobGroup\_ModifySelected Functions to operate on the ships that a player has currently selected, these must be referenced for the script to work.  
+Uses the SobGroup_ModifySelected Functions to operate on the ships that a player has currently selected, these must be referenced for the script to work.  
   
 **Example**  
 in The oninit() or ruleinit() function  
 
-UI\_BindKeyEvent(F1KEY, "SobGroup\_ModifySelected")
+UI_BindKeyEvent(F1KEY, "SobGroup_ModifySelected")
 
   
 **Arguments**  
@@ -51,7 +51,7 @@ Retreat, selected ships enter travel mode and head towards the nearest mothershi
   
   
 **Notes**  
-should be called with UI\_BindKeyEvent(), another UIBind function or an AI player script  
+should be called with UI_BindKeyEvent(), another UIBind function or an AI player script  
 May not work in Multiplayer games, this has not been tested, a workaround is available, at a performance cost.  
 If used in conjunction with an external array of current ship values this could be used for many things such as ship crews, experience, ship names etc.  
   

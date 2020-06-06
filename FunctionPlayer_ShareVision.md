@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_ShareVision](FunctionPlayer_ShareVision)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_ShareVision](FunctionPlayer_ShareVision)
 
-**Player\_ShareVision(\<iPlayer1\>, \<iPlayer2\>, \<bVisible\>)**  
+**Player_ShareVision(\<iPlayer1\>, \<iPlayer2\>, \<bVisible\>)**  
   
 **Description**  
 

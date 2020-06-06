@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_DestroyEffectOnBackground](FunctionFX_DestroyEffectOnBackground)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_DestroyEffectOnBackground](FunctionFX_DestroyEffectOnBackground)
 
-**FX\_DestroyEffectOnBackground(\<iIndex\>)**  
+**FX_DestroyEffectOnBackground(\<iIndex\>)**  
   
 **Description**  
 

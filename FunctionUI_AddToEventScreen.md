@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_AddToEventScreen](FunctionUI_AddToEventScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_AddToEventScreen](FunctionUI_AddToEventScreen)
 
-**UI\_AddToEventScreen(\<sIndexString\>)**  
+**UI_AddToEventScreen(\<sIndexString\>)**  
   
 **Description**  
 

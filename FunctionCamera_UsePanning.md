@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_UsePanning](FunctionCamera_UsePanning)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_UsePanning](FunctionCamera_UsePanning)
 
-**Camera\_UsePanning(\<bPanning\>)**  
+**Camera_UsePanning(\<bPanning\>)**  
   
 **Description**  
 

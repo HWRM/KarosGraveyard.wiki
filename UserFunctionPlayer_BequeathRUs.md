@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_BequeathRUs](UserFunctionPlayer_BequeathRUs)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_BequeathRUs](UserFunctionPlayer_BequeathRUs)
 
 **Description**  
 Transfers all of Player 1's RUs to Player 2.  

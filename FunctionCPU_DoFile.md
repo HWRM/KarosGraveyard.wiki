@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_DoFile](FunctionCPU_DoFile)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_DoFile](FunctionCPU_DoFile)
 
-**CPU\_DoFile(?)**  
+**CPU_DoFile(?)**  
   
 **Description**  
 

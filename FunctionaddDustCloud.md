@@ -14,18 +14,18 @@ Adds a Dust Cloud to a ".level" file. These obscure sensors and can be charged w
   
 **Arguments**  
 
-**\<sObjName\>**: the name of the dust cloud object. Note: the name is for future use with [SobGroup\_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud). If you add several dustclouds with the same name they are treated as a single dustcloud by this function.  
+**\<sObjName\>**: the name of the dust cloud object. Note: the name is for future use with [SobGroup_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud). If you add several dustclouds with the same name they are treated as a single dustcloud by this function.  
 **\<sDustCloudType\>**: the type of Dust Cloud. May be any of the following:  
 
-"DustCloud\_0"  
-"DustCloud\_NoRes"  
-"DustCloud\_NoRes\_M05"  
-"DustCloud\_NoRes2"  
-"DustCloud\_NoRes2\_M05"  
-"DustCloud\_NoRes3"  
-"DustCloud\_NoRes3\_M05"  
-"DustCloud\_NoRes\_NoCharge"  
-"DustCloud\_Teal"  
+"DustCloud_0"  
+"DustCloud_NoRes"  
+"DustCloud_NoRes_M05"  
+"DustCloud_NoRes2"  
+"DustCloud_NoRes2_M05"  
+"DustCloud_NoRes3"  
+"DustCloud_NoRes3_M05"  
+"DustCloud_NoRes_NoCharge"  
+"DustCloud_Teal"  
 
 **\<tPosition\>**: a table containing the cloud's X, Z, and Y coordinates.  
 **\<tColor\>**: a table containing the cloud's red, green, and blue color values, as well as its opacity (alpha). Color values must be a between 0 and 255. Opacity (alpha) must be a value between 0 and 1.  

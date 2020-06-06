@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_SetAvoidance](FunctionUniverse_SetAvoidance)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_SetAvoidance](FunctionUniverse_SetAvoidance)
 
-**Universe\_SetAvoidance(\<bEnable\>)**  
+**Universe_SetAvoidance(\<bEnable\>)**  
   
 **Description**  
 

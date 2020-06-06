@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle\_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)
+**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)
 
-**Subtitle\_TimeCounterEnd()  
+**Subtitle_TimeCounterEnd()  
   
 Description**:  
 
-Removes the subtitle at the bottom of the screen created with [Subtitle\_TimeCounter](FunctionSubtitle_TimeCounter).
+Removes the subtitle at the bottom of the screen created with [Subtitle_TimeCounter](FunctionSubtitle_TimeCounter).
 
   
 **Example**:  

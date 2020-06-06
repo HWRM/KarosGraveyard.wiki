@@ -6,10 +6,10 @@ Unitcaps files can be found in the "data\\scripts\\unitcaps\\" directory.
 -----
 
   
-[UC\_Family](FunctionUC_Family)  
-[UC\_FamilyOverride](FunctionUC_FamilyOverride)  
-[UC\_ShipType](FunctionUC_ShipType)  
-[UC\_ShipTypeOverride](FunctionUC_ShipTypeOverride)
+[UC_Family](FunctionUC_Family)  
+[UC_FamilyOverride](FunctionUC_FamilyOverride)  
+[UC_ShipType](FunctionUC_ShipType)  
+[UC_ShipTypeOverride](FunctionUC_ShipTypeOverride)
 
 # Comments
 

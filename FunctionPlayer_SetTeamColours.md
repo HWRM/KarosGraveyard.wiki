@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetTeamColours](FunctionPlayer_SetTeamColours)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetTeamColours](FunctionPlayer_SetTeamColours)
 
-**Player\_SetTeamColours(\<iPlayerIndex\>, \<tBaseColour\>, \<tStripeColour\>)**  
+**Player_SetTeamColours(\<iPlayerIndex\>, \<tBaseColour\>, \<tStripeColour\>)**  
   
 **Description**  
 

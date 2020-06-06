@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI)
 
-**Camera\_SetLetterboxStateNoUI(\<bState\>, \<fNumSeconds\>)**  
+**Camera_SetLetterboxStateNoUI(\<bState\>, \<fNumSeconds\>)**  
   
 **Description**  
 

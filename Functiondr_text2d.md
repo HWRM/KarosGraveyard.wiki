@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondr\_text2d](Functiondr_text2d)
+**Homeworld Remastered Karos Graveyard** : [Functiondr_text2d](Functiondr_text2d)
 
-**dr\_text2d(sName, fX, fY, sText, iColourR, iColourG, iColourB)**  
+**dr_text2d(sName, fX, fY, sText, iColourR, iColourG, iColourB)**  
 
 Draws 2d text on the screen. Used in timer script.
 
@@ -23,9 +23,9 @@ Draws 2d text on the screen. Used in timer script.
   
 **Related Pages:**  
 
-[dr\_clear](Functiondr_clear)
+[dr_clear](Functiondr_clear)
 
-[dr\_setautoclear](Functiondr_setautoclear)
+[dr_setautoclear](Functiondr_setautoclear)
 
 [Function Reference](FunctionReference)
 

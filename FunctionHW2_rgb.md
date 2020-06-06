@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_rgb](FunctionHW2_rgb)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_rgb](FunctionHW2_rgb)
 
-**HW2\_rgb(, , )**  
+**HW2_rgb(, , )**  
   
 **Description**  
 
-Converts standard RGB color components to an integer value required by the [EventPointer\_AddSobGroup](FunctionEventPointer_AddSobGroup) function.  
-Note: this function is defined in "\\[Homeworld2](Homeworld2)\\Data\\Scripts\\SCAR\\SCAR\_Util.lua".
+Converts standard RGB color components to an integer value required by the [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup) function.  
+Note: this function is defined in "\\[Homeworld2](Homeworld2)\\Data\\Scripts\\SCAR\\SCAR_Util.lua".
 
   
 **Example**  
@@ -24,7 +24,7 @@ Note: this function is defined in "\\[Homeworld2](Homeworld2)\\Data\\Scripts\\SC
 
 [Function Reference](FunctionReference)
 
-[EventPointer\_AddSobGroup](FunctionEventPointer_AddSobGroup)
+[EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup)
 
 # Comments
 

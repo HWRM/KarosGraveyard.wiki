@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetInterfaceEnabled](FunctionUI_SetInterfaceEnabled)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetInterfaceEnabled](FunctionUI_SetInterfaceEnabled)
 
-**UI\_SetInterfaceEnabled(?)**  
+**UI_SetInterfaceEnabled(?)**  
   
 **Description**  
 

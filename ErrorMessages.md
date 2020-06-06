@@ -131,9 +131,9 @@ Possibly the same functions as luagamemainui.
 [GetGameRubric](functionGetGameRubric)  
 ???[dumpPlayBalanceStats](FunctiondumpPlayBalanceStats)  
 **Variables**  
-GR\_MULTIPLAYER GR\_MULTIPLAYER  
-GR\_SKIRMISH GR\_SKIRMISH  
-GR\_CAMPAIGN GR\_CAMPAIGN
+GR_MULTIPLAYER GR_MULTIPLAYER  
+GR_SKIRMISH GR_SKIRMISH  
+GR_CAMPAIGN GR_CAMPAIGN
 
   
   
@@ -144,14 +144,14 @@ GR\_CAMPAIGN GR\_CAMPAIGN
 [bind3](Functionbind3)  
 [bind2](Functionbind2)  
 [bind1](Functionbind1)  
-[MainUI\_UserEventData2](FunctionMainUI_UserEventData2)  
-[MainUI\_UserEventData](FunctionMainUI_UserEventData)  
-[MainUI\_UserEvent](FunctionMainUI_UserEvent)  
-[MainUI\_PopAllEnabledCommandStates](FunctionMainUI_PopAllEnabledCommandStates)  
-[MainUI\_PopEnabledCommandState](FunctionMainUI_PopEnabledCommandState)  
-[MainUI\_PushEnabledCommandState](FunctionMainUI_PushEnabledCommandState)  
-[MainUI\_DisableCommand](FunctionMainUI_DisableCommand)  
-[MainUI\_DisableAllCommands](FunctionMainUI_DisableAllCommands)
+[MainUI_UserEventData2](FunctionMainUI_UserEventData2)  
+[MainUI_UserEventData](FunctionMainUI_UserEventData)  
+[MainUI_UserEvent](FunctionMainUI_UserEvent)  
+[MainUI_PopAllEnabledCommandStates](FunctionMainUI_PopAllEnabledCommandStates)  
+[MainUI_PopEnabledCommandState](FunctionMainUI_PopEnabledCommandState)  
+[MainUI_PushEnabledCommandState](FunctionMainUI_PushEnabledCommandState)  
+[MainUI_DisableCommand](FunctionMainUI_DisableCommand)  
+[MainUI_DisableAllCommands](FunctionMainUI_DisableAllCommands)
 
   
 **???** *???*  
@@ -162,66 +162,66 @@ GR\_CAMPAIGN GR\_CAMPAIGN
 [AddLocalizedText](FunctionAddLocalizedText)  
 [SetSpeechFolder](FunctionSetSpeechFolder)  
 **Variables**  
-Actor\_LocationCard  
-Actor\_Talorn  
-Actor\_AllShips3  
-Actor\_AllShips2  
-Actor\_AllShips  
-Actor\_Bentusi  
-Actor\_Chimera  
-Actor\_Keeper  
-Actor\_Makaan  
-Actor\_FleetCommand  
-Actor\_FleetIntel
+Actor_LocationCard  
+Actor_Talorn  
+Actor_AllShips3  
+Actor_AllShips2  
+Actor_AllShips  
+Actor_Bentusi  
+Actor_Chimera  
+Actor_Keeper  
+Actor_Makaan  
+Actor_FleetCommand  
+Actor_FleetIntel
 
   
 **statlogging** *???* (Autoexec, UI, Gamerule, AI)  
 
 **Functions**  
-[Stats\_ShipsCapturedInRUs](FunctionStats_ShipsCapturedInRUs)  
-[Stats\_ShipsLostInRUs](FunctionStats_ShipsLostInRUs)  
-[Stats\_ShipsCreatedInRUs](FunctionStats_ShipsCreatedInRUs)  
-[Stats\_SquadronsMax](FunctionStats_SquadronsMax)  
-[Stats\_SquadronsQueued](FunctionStats_SquadronsQueued)  
-[Stats\_SquadronsActive](FunctionStats_SquadronsActive)  
-[Stats\_ShipsCaptured](FunctionStats_ShipsCaptured)  
-[Stats\_ShipsFirstBuilt](FunctionStats_ShipsFirstBuilt)  
-[Stats\_ShipsLost](FunctionStats_ShipsLost)  
-[Stats\_ShipsCreated](FunctionStats_ShipsCreated)  
-[Stats\_SubsystemsBuiltInRUs](FunctionStats_SubsystemsBuiltInRUs)  
-[Stats\_HarvestersBuiltInRUs](FunctionStats_HarvestersBuiltInRUs)  
-[Stats\_BuildShipsBuiltInRUs](FunctionStats_BuildShipsBuiltInRUs)  
-[Stats\_TotalShipsBuiltInRUs](FunctionStats_TotalShipsBuiltInRUs)  
-[Stats\_TotalSquadLossesInRUs](FunctionStats_TotalSquadLossesInRUs)  
-[Stats\_TotalSquadKillsInRUs](FunctionStats_TotalSquadKillsInRUs)  
-[Stats\_TotalLossesInRUs](FunctionStats_TotalLossesInRUs)  
-[Stats\_TotalKillsInRUs](FunctionStats_TotalKillsInRUs)  
-[Stats\_OwnShipsCapturedInRUs](FunctionStats_OwnShipsCapturedInRUs)  
-[Stats\_EnemyShipsCapturedInRUs](FunctionStats_EnemyShipsCapturedInRUs)  
-[Stats\_SubsystemsBuilt](FunctionStats_SubsystemsBuilt)  
-[Stats\_HarvestersBuilt](FunctionStats_HarvestersBuilt)  
-[Stats\_BuildShipsBuilt](FunctionStats_BuildShipsBuilt)  
-[Stats\_TotalShipsBuilt](FunctionStats_TotalShipsBuilt)  
-[Stats\_TributeDonated](FunctionStats_TributeDonated)  
-[Stats\_TributeReceived](FunctionStats_TributeReceived)  
-[Stats\_GatheredRUSalvage](FunctionStats_GatheredRUSalvage)  
-[Stats\_GatheredRUNebula](FunctionStats_GatheredRUNebula)  
-[Stats\_GatheredRUDustCloud](FunctionStats_GatheredRUDustCloud)  
-[Stats\_GatheredRUAsteroid](FunctionStats_GatheredRUAsteroid)  
-[Stats\_GatheredRUs](FunctionStats_GatheredRUs)  
-[Stats\_SpentRUs](FunctionStats_SpentRUs)  
-[Stats\_TimeKilled](FunctionStats_TimeKilled)  
-[Stats\_TotalLosses](FunctionStats_TotalLosses)  
-[Stats\_TotalKills](FunctionStats_TotalKills)  
-[Stats\_OwnShipsCaptured](FunctionStats_OwnShipsCaptured)  
-[Stats\_EnemyShipsCaptured](FunctionStats_EnemyShipsCaptured)  
-[Stats\_ResearchRUValue](FunctionStats_ResearchRUValue)  
-[Stats\_ResearchCount](FunctionStats_ResearchCount)  
-[Stats\_ResearchTotal](FunctionStats_ResearchTotal)  
-[Stats\_DumpFramesToDisk](FunctionStats_DumpFramesToDisk)  
-[Stats\_PlayerAt](FunctionStats_PlayerAt)  
-[Stats\_PlayerCount](FunctionStats_PlayerCount)  
-[Stats\_TotalDuration](FunctionStats_TotalDuration)
+[Stats_ShipsCapturedInRUs](FunctionStats_ShipsCapturedInRUs)  
+[Stats_ShipsLostInRUs](FunctionStats_ShipsLostInRUs)  
+[Stats_ShipsCreatedInRUs](FunctionStats_ShipsCreatedInRUs)  
+[Stats_SquadronsMax](FunctionStats_SquadronsMax)  
+[Stats_SquadronsQueued](FunctionStats_SquadronsQueued)  
+[Stats_SquadronsActive](FunctionStats_SquadronsActive)  
+[Stats_ShipsCaptured](FunctionStats_ShipsCaptured)  
+[Stats_ShipsFirstBuilt](FunctionStats_ShipsFirstBuilt)  
+[Stats_ShipsLost](FunctionStats_ShipsLost)  
+[Stats_ShipsCreated](FunctionStats_ShipsCreated)  
+[Stats_SubsystemsBuiltInRUs](FunctionStats_SubsystemsBuiltInRUs)  
+[Stats_HarvestersBuiltInRUs](FunctionStats_HarvestersBuiltInRUs)  
+[Stats_BuildShipsBuiltInRUs](FunctionStats_BuildShipsBuiltInRUs)  
+[Stats_TotalShipsBuiltInRUs](FunctionStats_TotalShipsBuiltInRUs)  
+[Stats_TotalSquadLossesInRUs](FunctionStats_TotalSquadLossesInRUs)  
+[Stats_TotalSquadKillsInRUs](FunctionStats_TotalSquadKillsInRUs)  
+[Stats_TotalLossesInRUs](FunctionStats_TotalLossesInRUs)  
+[Stats_TotalKillsInRUs](FunctionStats_TotalKillsInRUs)  
+[Stats_OwnShipsCapturedInRUs](FunctionStats_OwnShipsCapturedInRUs)  
+[Stats_EnemyShipsCapturedInRUs](FunctionStats_EnemyShipsCapturedInRUs)  
+[Stats_SubsystemsBuilt](FunctionStats_SubsystemsBuilt)  
+[Stats_HarvestersBuilt](FunctionStats_HarvestersBuilt)  
+[Stats_BuildShipsBuilt](FunctionStats_BuildShipsBuilt)  
+[Stats_TotalShipsBuilt](FunctionStats_TotalShipsBuilt)  
+[Stats_TributeDonated](FunctionStats_TributeDonated)  
+[Stats_TributeReceived](FunctionStats_TributeReceived)  
+[Stats_GatheredRUSalvage](FunctionStats_GatheredRUSalvage)  
+[Stats_GatheredRUNebula](FunctionStats_GatheredRUNebula)  
+[Stats_GatheredRUDustCloud](FunctionStats_GatheredRUDustCloud)  
+[Stats_GatheredRUAsteroid](FunctionStats_GatheredRUAsteroid)  
+[Stats_GatheredRUs](FunctionStats_GatheredRUs)  
+[Stats_SpentRUs](FunctionStats_SpentRUs)  
+[Stats_TimeKilled](FunctionStats_TimeKilled)  
+[Stats_TotalLosses](FunctionStats_TotalLosses)  
+[Stats_TotalKills](FunctionStats_TotalKills)  
+[Stats_OwnShipsCaptured](FunctionStats_OwnShipsCaptured)  
+[Stats_EnemyShipsCaptured](FunctionStats_EnemyShipsCaptured)  
+[Stats_ResearchRUValue](FunctionStats_ResearchRUValue)  
+[Stats_ResearchCount](FunctionStats_ResearchCount)  
+[Stats_ResearchTotal](FunctionStats_ResearchTotal)  
+[Stats_DumpFramesToDisk](FunctionStats_DumpFramesToDisk)  
+[Stats_PlayerAt](FunctionStats_PlayerAt)  
+[Stats_PlayerCount](FunctionStats_PlayerCount)  
+[Stats_TotalDuration](FunctionStats_TotalDuration)
 
   
 **???** *???*  
@@ -289,23 +289,23 @@ HEAVYFUSIONMISSILELAUNCHERBC
 **???** *???* (AI)  
 
 **Variables**  
-player\_total  
-player\_max  
-player\_min  
-player\_all  
-player\_ally  
-player\_enemy  
+player_total  
+player_max  
+player_min  
+player_all  
+player_ally  
+player_enemy  
 These look like variables.  
-Player\_Self  
-Player\_IsEnemy  
-PlayersMilitary\_AntiFrigate  
-PlayersMilitary\_AntiCorvette  
-PlayersMilitary\_AntiFighter  
-PlayersMilitary\_Threat  
-PlayersMilitary\_Total  
-PlayersMilitary\_Frigate  
-PlayersMilitary\_Corvette  
-PlayersMilitary\_Fighter  
+Player_Self  
+Player_IsEnemy  
+PlayersMilitary_AntiFrigate  
+PlayersMilitary_AntiCorvette  
+PlayersMilitary_AntiFighter  
+PlayersMilitary_Threat  
+PlayersMilitary_Total  
+PlayersMilitary_Frigate  
+PlayersMilitary_Corvette  
+PlayersMilitary_Fighter  
 [PlayersUnitTypeCount](PlayersUnitTypeCount)  
 [PlayersMilitaryPopulation](PlayersMilitaryPopulation)  
 [PlayersPopulation](PlayersPopulation)  
@@ -354,51 +354,51 @@ These look like functions.
 [getLevelOfDifficulty](FunctiongetLevelOfDifficulty)  
 [getRace](FunctiongetRace)  
 **Variables**  
-LT\_STRING  
-LT\_NUMBER  
-LT\_TABLE  
+LT_STRING  
+LT_NUMBER  
+LT_TABLE  
 CPUPLAYER
 
   
 **luacpu** *???* (Gamerule)  
 
 **Functions**  
-[CPU\_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)  
-[CPU\_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)  
-[CPU\_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)  
-[CPU\_SetDefendTargetPriority](FunctionCPU_SetDefendTargetPriority)  
-[CPU\_SetAttackTargetPriority](FunctionCPU_SetAttackTargetPriority)  
-[CPU\_AddDefendSobGroup](FunctionCPU_AddDefendSobGroup)  
+[CPU_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)  
+[CPU_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)  
+[CPU_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)  
+[CPU_SetDefendTargetPriority](FunctionCPU_SetDefendTargetPriority)  
+[CPU_SetAttackTargetPriority](FunctionCPU_SetAttackTargetPriority)  
+[CPU_AddDefendSobGroup](FunctionCPU_AddDefendSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[CPU\_RemoveDefendTarget](FunctionCPU_RemoveDefendTarget)  
-[CPU\_AddDefendTarget](FunctionCPU_AddDefendTarget)  
-[CPU\_RemoveSobGroup](FunctionCPU_RemoveSobGroup)  
+[CPU_RemoveDefendTarget](FunctionCPU_RemoveDefendTarget)  
+[CPU_AddDefendTarget](FunctionCPU_AddDefendTarget)  
+[CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[CPU\_AddSobGroup](FunctionCPU_AddSobGroup)  
+[CPU_AddSobGroup](FunctionCPU_AddSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[CPU\_DoFile](FunctionCPU_DoFile)  
-[CPU\_DoString](FunctionCPU_DoString)  
-[CPU\_EnableAll](FunctionCPU_EnableAll)  
-[CPU\_Enable](FunctionCPU_Enable)  
-[CPU\_GetVarString](FunctionCPU_GetVarString)  
-[CPU\_GetVar](FunctionCPU_GetVar)  
-[CPU\_IsDebugFlagSet](FunctionCPU_IsDebugFlagSet)  
-[CPU\_SetDebugFlag](FunctionCPU_SetDebugFlag)  
-[CPU\_GetDebugFlag](FunctionCPU_GetDebugFlag)  
-[CPU\_SetDebugMode](FunctionCPU_SetDebugMode)  
-[CPU\_SetDebugPlayer](FunctionCPU_SetDebugPlayer)  
-[CPU\_SetDebug](FunctionCPU_SetDebug)  
-[CPU\_Exist](FunctionCPU_Exist)  
+[CPU_DoFile](FunctionCPU_DoFile)  
+[CPU_DoString](FunctionCPU_DoString)  
+[CPU_EnableAll](FunctionCPU_EnableAll)  
+[CPU_Enable](FunctionCPU_Enable)  
+[CPU_GetVarString](FunctionCPU_GetVarString)  
+[CPU_GetVar](FunctionCPU_GetVar)  
+[CPU_IsDebugFlagSet](FunctionCPU_IsDebugFlagSet)  
+[CPU_SetDebugFlag](FunctionCPU_SetDebugFlag)  
+[CPU_GetDebugFlag](FunctionCPU_GetDebugFlag)  
+[CPU_SetDebugMode](FunctionCPU_SetDebugMode)  
+[CPU_SetDebugPlayer](FunctionCPU_SetDebugPlayer)  
+[CPU_SetDebug](FunctionCPU_SetDebug)  
+[CPU_Exist](FunctionCPU_Exist)  
 **Variables**  
-TT\_Refinery  
-TT\_Builder  
-TT\_MotherShip
+TT_Refinery  
+TT_Builder  
+TT_MotherShip
 
   
 **luanis** *???* (Gamerule)  
@@ -417,19 +417,19 @@ TT\_MotherShip
 [NISLoad](FunctionNISLoad)  
 [NISSeekForward](FunctionNISSeekForward)  
 [NISSeek](FunctionNISSeek)  
-[NISHandle\_Invalid](FunctionNISHandle_Invalid)
+[NISHandle_Invalid](FunctionNISHandle_Invalid)
 
   
 **luanisdebug** *???*  
 
 **Functions**  
-[NISDebug\_ShowInfo](FunctionNISDebug_ShowInfo)  
-[NISDebug\_PauseToggle](FunctionNISDebug_PauseToggle)  
-[NISDebug\_CameraRelease](FunctionNISDebug_CameraRelease)  
-[NISDebug\_RewindLots](FunctionNISDebug_RewindLots)  
-[NISDebug\_Rewind](FunctionNISDebug_Rewind)  
-[NISDebug\_PlayRelative](FunctionNISDebug_PlayRelative)  
-[NISDebug\_Play](FunctionNISDebug_Play)
+[NISDebug_ShowInfo](FunctionNISDebug_ShowInfo)  
+[NISDebug_PauseToggle](FunctionNISDebug_PauseToggle)  
+[NISDebug_CameraRelease](FunctionNISDebug_CameraRelease)  
+[NISDebug_RewindLots](FunctionNISDebug_RewindLots)  
+[NISDebug_Rewind](FunctionNISDebug_Rewind)  
+[NISDebug_PlayRelative](FunctionNISDebug_PlayRelative)  
+[NISDebug_Play](FunctionNISDebug_Play)
 
   
 **???** *???*  
@@ -506,27 +506,27 @@ listEvents
 **LuaMenuSupport** *"MenuSupport.cpp"* (Autoexec, UI, Gamerule)  
 
 **Functions**  
-[UI\_SubtitleWide](FunctionUI_SubtitleWide)  
-[UI\_SubtitleNarrow](FunctionUI_SubtitleNarrow)  
-[FE\_FocusOnLastEvent](FunctionFE_FocusOnLastEvent)  
-[UI\_StartGameWithSelectedLevel](FunctionUI_StartGameWithSelectedLevel)  
-[FE\_TaskbarIgnoreProfilePhase](FunctionFE_TaskbarIgnoreProfilePhase)  
-[FE\_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)  
-[FE\_NextTutorial](FunctionFE_NextTutorial)  
-[FE\_Retire](FunctionFE_Retire)  
-[FE\_LoadGameScreen\_RecordedGame](FunctionFE_LoadGameScreen_RecordedGame)  
-[FE\_LoadGameScreen\_Campaign](FunctionFE_LoadGameScreen_Campaign)  
-[FE\_SaveGameScreen\_Campaign](FunctionFE_SaveGameScreen_Campaign)  
-[FE\_LoadGameScreen](FunctionFE_LoadGameScreen)  
-[FE\_SaveGameScreen](FunctionFE_SaveGameScreen)  
-[FE\_RestartGame](FunctionFE_RestartGame)  
-[FE\_ExitToWindows](FunctionFE_ExitToWindows)  
-[FE\_ExitToMainMenu](FunctionFE_ExitToMainMenu)  
-[Profile\_UnlockMovies](FunctionProfile_UnlockMovies) singleplayer only  
-[Profile\_UnlockAll](FunctionProfile_UnlockAll) singleplayer only  
-[Profile\_SetMissionsComplete](FunctionProfile_SetMissionsComplete) singleplayer only  
-[Profile\_SetSingleMissionComplete](FunctionProfile_SetSingleMissionComplete) singleplayer only  
-[FE\_ExitToMainMenuYes](FunctionFE_ExitToMainMenuYes) Only in the demo.
+[UI_SubtitleWide](FunctionUI_SubtitleWide)  
+[UI_SubtitleNarrow](FunctionUI_SubtitleNarrow)  
+[FE_FocusOnLastEvent](FunctionFE_FocusOnLastEvent)  
+[UI_StartGameWithSelectedLevel](FunctionUI_StartGameWithSelectedLevel)  
+[FE_TaskbarIgnoreProfilePhase](FunctionFE_TaskbarIgnoreProfilePhase)  
+[FE_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)  
+[FE_NextTutorial](FunctionFE_NextTutorial)  
+[FE_Retire](FunctionFE_Retire)  
+[FE_LoadGameScreen_RecordedGame](FunctionFE_LoadGameScreen_RecordedGame)  
+[FE_LoadGameScreen_Campaign](FunctionFE_LoadGameScreen_Campaign)  
+[FE_SaveGameScreen_Campaign](FunctionFE_SaveGameScreen_Campaign)  
+[FE_LoadGameScreen](FunctionFE_LoadGameScreen)  
+[FE_SaveGameScreen](FunctionFE_SaveGameScreen)  
+[FE_RestartGame](FunctionFE_RestartGame)  
+[FE_ExitToWindows](FunctionFE_ExitToWindows)  
+[FE_ExitToMainMenu](FunctionFE_ExitToMainMenu)  
+[Profile_UnlockMovies](FunctionProfile_UnlockMovies) singleplayer only  
+[Profile_UnlockAll](FunctionProfile_UnlockAll) singleplayer only  
+[Profile_SetMissionsComplete](FunctionProfile_SetMissionsComplete) singleplayer only  
+[Profile_SetSingleMissionComplete](FunctionProfile_SetSingleMissionComplete) singleplayer only  
+[FE_ExitToMainMenuYes](FunctionFE_ExitToMainMenuYes) Only in the demo.
 
   
 **luagameio** *??? "MenuSupport.cpp"* (UI, Autoexec)  
@@ -547,14 +547,14 @@ listEvents
 [ClearAllControlGroups](FunctionClearAllControlGroups)  
 [ClearSelectedFromControlGroups](FunctionClearSelectedFromControlGroups)  
 [SelectNextIdleHarvester](FunctionSelectNextIdleHarvester)  
-[Pebble\_Distribute](FunctionPebble_Distribute)  
-[Enable\_Pebble\_Distribution](FunctionEnable_Pebble_Distribution)  
-[Camera\_PanCmd](FunctionCamera_PanCmd)  
-[UI\_ToggleScreenGameRubrick](FunctionUI_ToggleScreenGameRubrick)  
-[LODFX\_ForceFull](FunctionLODFX_ForceFull)  
-[LOD\_SetAllowGoblins](FunctionLOD_SetAllowGoblins)  
-[LOD\_SetDesiredFPS](FunctionLOD_SetDesiredFPS)  
-[LOD\_SetEnabled](FunctionLOD_SetEnabled)  
+[Pebble_Distribute](FunctionPebble_Distribute)  
+[Enable_Pebble_Distribution](FunctionEnable_Pebble_Distribution)  
+[Camera_PanCmd](FunctionCamera_PanCmd)  
+[UI_ToggleScreenGameRubrick](FunctionUI_ToggleScreenGameRubrick)  
+[LODFX_ForceFull](FunctionLODFX_ForceFull)  
+[LOD_SetAllowGoblins](FunctionLOD_SetAllowGoblins)  
+[LOD_SetDesiredFPS](FunctionLOD_SetDesiredFPS)  
+[LOD_SetEnabled](FunctionLOD_SetEnabled)  
 [RecorderFastForwardToggle](FunctionRecorderFastForwardToggle)  
 [RecorderPauseUniverse](FunctionRecorderPauseUniverse)  
 [RecorderSwitchPlayer](FunctionRecorderSwitchPlayer)  
@@ -566,10 +566,10 @@ listEvents
 [SelectBuildFacility](FunctionSelectBuildFacility)  
 [ClearTOSettings](FunctionClearTOSettings)  
 [SetTOSettings](FunctionSetTOSettings)  
-[Sound\_ToggleSpeech](FunctionSound_ToggleSpeech)  
-[Sound\_ToggleMusic](FunctionSound_ToggleMusic)  
-[Sound\_Reload](FunctionSound_Reload)  
-[gamemisc\_dumprules](Functiongamemisc_dumprules)  
+[Sound_ToggleSpeech](FunctionSound_ToggleSpeech)  
+[Sound_ToggleMusic](FunctionSound_ToggleMusic)  
+[Sound_Reload](FunctionSound_Reload)  
+[gamemisc_dumprules](Functiongamemisc_dumprules)  
 [leaveStrikeGroup](FunctionleaveStrikeGroup)  
 [formStrikeGroup](FunctionformStrikeGroup)  
 [pause](Functionpause)  
@@ -592,16 +592,16 @@ listEvents
 [toggleNavLights](FunctiontoggleNavLights)  
 [goblinAlphaInterp](FunctiongoblinAlphaInterp)  
 [showNISDebug](FunctionshowNISDebug)  
-[Scar\_ReloadFile](FunctionScar_ReloadFile)  
-[Scar\_Reload](FunctionScar_Reload) Scar\_Reload Scar\_Reload]]]]  
+[Scar_ReloadFile](FunctionScar_ReloadFile)  
+[Scar_Reload](FunctionScar_Reload) Scar_Reload Scar_Reload]]]]  
 **Variables**  
-PS\_ModDown  
-PS\_ModUp  
-PS\_Right  
-PS\_Left  
-PS\_Down  
-PS\_Up  
-TO\_RallyPointsAll
+PS_ModDown  
+PS_ModUp  
+PS_Right  
+PS_Left  
+PS_Down  
+PS_Up  
+TO_RallyPointsAll
 
   
 **lualoadlevel** *"LuaLoadLevel.cpp"* (Level)  
@@ -759,137 +759,137 @@ Move
 **luauserinterface** *???* (Autoexec, UI, Gamerule)  
 
 **Functions**  
-[UI\_AddToEventScreen](FunctionUI_AddToEventScreen)  
-[UI\_ClearEventScreen](FunctionUI_ClearEventScreen)  
-[UI\_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)  
-[UI\_IsScreenActive](FunctionUI_IsScreenActive)  
-[UI\_PlaySound](FunctionUI_PlaySound)  
-[UI\_ScreenIsActive](FunctionUI_ScreenIsActive)  
-[UI\_SetElementPosition](FunctionUI_SetElementPosition)  
-[UI\_SetElementSize](FunctionUI_SetElementSize)  
-[UI\_GetScreenID](FunctionUI_GetScreenID)  
-[UI\_GetCurrentScreenID](FunctionUI_GetCurrentScreenID)  
-[UI\_SetPreviousScreen](FunctionUI_SetPreviousScreen)  
-[UI\_SetNextScreen](FunctionUI_SetNextScreen)  
-[UI\_PreviousScreen](FunctionUI_PreviousScreen)  
-[UI\_NextScreen](FunctionUI_NextScreen)  
-[UI\_DialogCancelID](FunctionUI_DialogCancelID)  
-[UI\_DialogAcceptID](FunctionUI_DialogAcceptID)  
-[UI\_DialogAccept](FunctionUI_DialogAccept)  
-[UI\_DialogCancel](FunctionUI_DialogCancel)  
-[UI\_ShowDialog](FunctionUI_ShowDialog)  
-[UI\_PopState](FunctionUI_PopState)  
-[UI\_PushState](FunctionUI_PushState)  
-[UI\_SetInterfaceVisible](FunctionUI_SetInterfaceVisible)  
-[UI\_SetInterfaceEnabled](FunctionUI_SetInterfaceEnabled)  
-[UI\_SetScreenVisible](FunctionUI_SetScreenVisible)  
-[UI\_SetScreenEnabled](FunctionUI_SetScreenEnabled)  
-[UI\_SetButtonPressed](FunctionUI_SetButtonPressed)  
-[UI\_StopFlashButton](FunctionUI_StopFlashButton)  
-[UI\_FlashButton](FunctionUI_FlashButton)  
-[UI\_ExitApp](FunctionUI_ExitApp)  
-[UI\_GiveFocus](FunctionUI_GiveFocus)  
-[UI\_SetElementVisible](FunctionUI_SetElementVisible)  
-[UI\_SetElementEnabled](FunctionUI_SetElementEnabled)  
-[UI\_ReloadCurrentScreen](FunctionUI_ReloadCurrentScreen)  
-[UI\_ReloadScreen](FunctionUI_ReloadScreen)  
-[UI\_ReloadAllScreens](FunctionUI_ReloadAllScreens)  
-[UI\_SetLabelTextHotkey](FunctionUI_SetLabelTextHotkey)  
-[UI\_SetTextLabelText](FunctionUI_SetTextLabelText)  
-[UI\_SetButtonTextHotkey](FunctionUI_SetButtonTextHotkey)  
-[UI\_ToggleScreenElement](FunctionUI_ToggleScreenElement)  
-[UI\_ToggleScreen](FunctionUI_ToggleScreen)  
-[UI\_HideScreen](FunctionUI_HideScreen)  
-[UI\_ShowScreen](FunctionUI_ShowScreen)
+[UI_AddToEventScreen](FunctionUI_AddToEventScreen)  
+[UI_ClearEventScreen](FunctionUI_ClearEventScreen)  
+[UI_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)  
+[UI_IsScreenActive](FunctionUI_IsScreenActive)  
+[UI_PlaySound](FunctionUI_PlaySound)  
+[UI_ScreenIsActive](FunctionUI_ScreenIsActive)  
+[UI_SetElementPosition](FunctionUI_SetElementPosition)  
+[UI_SetElementSize](FunctionUI_SetElementSize)  
+[UI_GetScreenID](FunctionUI_GetScreenID)  
+[UI_GetCurrentScreenID](FunctionUI_GetCurrentScreenID)  
+[UI_SetPreviousScreen](FunctionUI_SetPreviousScreen)  
+[UI_SetNextScreen](FunctionUI_SetNextScreen)  
+[UI_PreviousScreen](FunctionUI_PreviousScreen)  
+[UI_NextScreen](FunctionUI_NextScreen)  
+[UI_DialogCancelID](FunctionUI_DialogCancelID)  
+[UI_DialogAcceptID](FunctionUI_DialogAcceptID)  
+[UI_DialogAccept](FunctionUI_DialogAccept)  
+[UI_DialogCancel](FunctionUI_DialogCancel)  
+[UI_ShowDialog](FunctionUI_ShowDialog)  
+[UI_PopState](FunctionUI_PopState)  
+[UI_PushState](FunctionUI_PushState)  
+[UI_SetInterfaceVisible](FunctionUI_SetInterfaceVisible)  
+[UI_SetInterfaceEnabled](FunctionUI_SetInterfaceEnabled)  
+[UI_SetScreenVisible](FunctionUI_SetScreenVisible)  
+[UI_SetScreenEnabled](FunctionUI_SetScreenEnabled)  
+[UI_SetButtonPressed](FunctionUI_SetButtonPressed)  
+[UI_StopFlashButton](FunctionUI_StopFlashButton)  
+[UI_FlashButton](FunctionUI_FlashButton)  
+[UI_ExitApp](FunctionUI_ExitApp)  
+[UI_GiveFocus](FunctionUI_GiveFocus)  
+[UI_SetElementVisible](FunctionUI_SetElementVisible)  
+[UI_SetElementEnabled](FunctionUI_SetElementEnabled)  
+[UI_ReloadCurrentScreen](FunctionUI_ReloadCurrentScreen)  
+[UI_ReloadScreen](FunctionUI_ReloadScreen)  
+[UI_ReloadAllScreens](FunctionUI_ReloadAllScreens)  
+[UI_SetLabelTextHotkey](FunctionUI_SetLabelTextHotkey)  
+[UI_SetTextLabelText](FunctionUI_SetTextLabelText)  
+[UI_SetButtonTextHotkey](FunctionUI_SetButtonTextHotkey)  
+[UI_ToggleScreenElement](FunctionUI_ToggleScreenElement)  
+[UI_ToggleScreen](FunctionUI_ToggleScreen)  
+[UI_HideScreen](FunctionUI_HideScreen)  
+[UI_ShowScreen](FunctionUI_ShowScreen)
 
   
 **??? LuaRuleSystem** *???* (Autoexec, UI, Gamerule)  
 
 **Functions**  
-[Rule\_Exists](FunctionRule_Exists)  
-[Rule\_AddInterval](FunctionRule_AddInterval)  
-[Rule\_Remove](FunctionRule_Remove)  
-[Rule\_Add](FunctionRule_Add)
+[Rule_Exists](FunctionRule_Exists)  
+[Rule_AddInterval](FunctionRule_AddInterval)  
+[Rule_Remove](FunctionRule_Remove)  
+[Rule_Add](FunctionRule_Add)
 
   
 **??? ScarEventSystem** *???* (Gamerule)  
 
 **Functions**  
-[Event\_Stop](FunctionEvent_Stop)  
-[Event\_IsDone](FunctionEvent_IsDone)  
-[Event\_Start](FunctionEvent_Start)
+[Event_Stop](FunctionEvent_Stop)  
+[Event_IsDone](FunctionEvent_IsDone)  
+[Event_Start](FunctionEvent_Start)
 
   
 **luacamera** *"LuaCamera.cpp"* (Autoexec, Gamerule)  
 
 **Functions**  
-[Camera\_AllowControl](FunctionCamera_AllowControl)  
-[Camera\_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)  
+[Camera_AllowControl](FunctionCamera_AllowControl)  
+[Camera_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)  
 
 "could not find volume (%s)"  
 
-[Camera\_AltFocusWithVolume](FunctionCamera_AltFocusWithVolume)  
+[Camera_AltFocusWithVolume](FunctionCamera_AltFocusWithVolume)  
 
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[Camera\_AltFocus](FunctionCamera_AltFocus)  
-[Camera\_GetLastZoomAmount](FunctionCamera_GetLastZoomAmount)  
-[Camera\_Interpolate](FunctionCamera_Interpolate)  
-[Camera\_ZoomClose](FunctionCamera_ZoomClose)  
-[Camera\_GetDistanceToSobGroup](FunctionCamera_GetDistanceToSobGroup)  
+[Camera_AltFocus](FunctionCamera_AltFocus)  
+[Camera_GetLastZoomAmount](FunctionCamera_GetLastZoomAmount)  
+[Camera_Interpolate](FunctionCamera_Interpolate)  
+[Camera_ZoomClose](FunctionCamera_ZoomClose)  
+[Camera_GetDistanceToSobGroup](FunctionCamera_GetDistanceToSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[Camera\_IsFocused](FunctionCamera_IsFocused)  
-[Camera\_PlayerHasFocused](FunctionCamera_PlayerHasFocused)  
+[Camera_IsFocused](FunctionCamera_IsFocused)  
+[Camera_PlayerHasFocused](FunctionCamera_PlayerHasFocused)  
 
 "could not find sobgroup (%s)"  
 
-[Camera\_ResetFocused](FunctionCamera_ResetFocused)  
-[Camera\_UsePanning](FunctionCamera_UsePanning)  
-[Camera\_PlayerHasPanned](FunctionCamera_PlayerHasPanned)  
-[Camera\_ResetPanned](FunctionCamera_ResetPanned)  
-[Camera\_PlayerHasRotated](FunctionCamera_PlayerHasRotated)  
-[Camera\_ResetRotated](FunctionCamera_ResetRotated)  
-[Camera\_UseCameraPoint](FunctionCamera_UseCameraPoint)  
+[Camera_ResetFocused](FunctionCamera_ResetFocused)  
+[Camera_UsePanning](FunctionCamera_UsePanning)  
+[Camera_PlayerHasPanned](FunctionCamera_PlayerHasPanned)  
+[Camera_ResetPanned](FunctionCamera_ResetPanned)  
+[Camera_PlayerHasRotated](FunctionCamera_PlayerHasRotated)  
+[Camera_ResetRotated](FunctionCamera_ResetRotated)  
+[Camera_UseCameraPoint](FunctionCamera_UseCameraPoint)  
 
 "Invalid name here"  
 
-[Camera\_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI)  
-[Camera\_SetLetterboxState](FunctionCamera_SetLetterboxState)  
-[Camera\_FocusRestore](FunctionCamera_FocusRestore)  
-[Camera\_FocusSave](FunctionCamera_FocusSave)  
-[Camera\_FocusCancel](FunctionCamera_FocusCancel)  
-[Camera\_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer)  
+[Camera_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI)  
+[Camera_SetLetterboxState](FunctionCamera_SetLetterboxState)  
+[Camera_FocusRestore](FunctionCamera_FocusRestore)  
+[Camera_FocusSave](FunctionCamera_FocusSave)  
+[Camera_FocusCancel](FunctionCamera_FocusCancel)  
+[Camera_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer)  
 
 "Invalid distance: %.3f"  
 "Invalid Time value %f:"  
 "could not find volume (%s)"  
 
-[Camera\_FocusVolume](FunctionCamera_FocusVolume)  
+[Camera_FocusVolume](FunctionCamera_FocusVolume)  
 
-"Obsolete use Camera\_FocusVolumeWithBuffer"  
+"Obsolete use Camera_FocusVolumeWithBuffer"  
 
-[Camera\_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)  
+[Camera_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)  
 
 "Invalid Distance:%.3f"  
 "Invalid Time value %f:"  
 "could not find sobgroup (%s)"  
 
-[Camera\_FocusSobGroup](FunctionCamera_FocusSobGroup)
+[Camera_FocusSobGroup](FunctionCamera_FocusSobGroup)
 
   
 **luauniverse** *"LuaUniverse.cpp"* (Gamerule, Autoexec)  
 
 **Functions**  
-[Universe\_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)  
-[Universe\_GetWorldBounds](FunctionUniverse_GetWorldBounds)  
-[Volume\_Delete](FunctionVolume_Delete)  
-[Volume\_AddCube](FunctionVolume_AddCube)  
-[Volume\_AddSphere](FunctionVolume_AddSphere)  
+[Universe_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)  
+[Universe_GetWorldBounds](FunctionUniverse_GetWorldBounds)  
+[Volume_Delete](FunctionVolume_Delete)  
+[Volume_AddCube](FunctionVolume_AddCube)  
+[Volume_AddSphere](FunctionVolume_AddSphere)  
 [SetStartFleetSuffix](FunctionSetStartFleetSuffix)  
-[Preload\_Ship](FunctionPreload_Ship)  
+[Preload_Ship](FunctionPreload_Ship)  
 [GetMultiplierForExtraRU](FunctionGetMultiplierForExtraRU)  
 [GetMultiplierForExtraShips](FunctionGetMultiplierForExtraShips)  
 [GetActualPlayerFleetExtraRU](FunctionGetActualPlayerFleetExtraRU)  
@@ -900,25 +900,25 @@ Move
 [GetShipId](FunctionGetShipId)  
 [GetResearchId](FunctionGetResearchId)  
 [RandomIntMax](FunctionRandomIntMax)  
-[EventPointer\_Remove](FunctionEventPointer_Remove)  
-[EventPointer\_AddSubSystemFromSobGroup](FunctionEventPointer_AddSubSystemFromSobGroup)  
+[EventPointer_Remove](FunctionEventPointer_Remove)  
+[EventPointer_AddSubSystemFromSobGroup](FunctionEventPointer_AddSubSystemFromSobGroup)  
 
 "could not find subsystem (%s) on sobgroup (%s)"  
 "could not find sobgroup (%s)"  
 
-[EventPointer\_AddSobGroup](FunctionEventPointer_AddSobGroup)  
+[EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup)  
 
 "sobgroup is empty (%s)"  
 "could not find sobgroup (%s)"  
 
-[EventPointer\_AddVolume](FunctionEventPointer_AddVolume)  
+[EventPointer_AddVolume](FunctionEventPointer_AddVolume)  
 
 "invalid radius (%d)"  
 "could not find volume (%s)"  
 
-[FOW\_ForceUpdate](FunctionFOW_ForceUpdate)  
-[Wait\_End](FunctionWait_End)  
-[Wait\_Start](FunctionWait_Start)  
+[FOW_ForceUpdate](FunctionFOW_ForceUpdate)  
+[Wait_End](FunctionWait_End)  
+[Wait_Start](FunctionWait_Start)  
 [BreakAlliance](FunctionBreakAlliance)  
 [SetAlliance](FunctionSetAlliance)  
 
@@ -928,230 +928,230 @@ Move
 
 "Invalid player id, player0:%d, player1:%d"  
 
-[Universe\_AllowClicks](FunctionUniverse_AllowClicks)  
-[Universe\_GetCurrentMoveHeight](FunctionUniverse_GetCurrentMoveHeight)  
-[Universe\_MoveRestrictToVolume](FunctionUniverse_MoveRestrictToVolume)  
-[Universe\_AllowSelect](FunctionUniverse_AllowSelect)  
-[Universe\_IsPiePlateActive](FunctionUniverse_IsPiePlateActive)  
-[Universe\_EnableCmd](FunctionUniverse_EnableCmd)  
+[Universe_AllowClicks](FunctionUniverse_AllowClicks)  
+[Universe_GetCurrentMoveHeight](FunctionUniverse_GetCurrentMoveHeight)  
+[Universe_MoveRestrictToVolume](FunctionUniverse_MoveRestrictToVolume)  
+[Universe_AllowSelect](FunctionUniverse_AllowSelect)  
+[Universe_IsPiePlateActive](FunctionUniverse_IsPiePlateActive)  
+[Universe_EnableCmd](FunctionUniverse_EnableCmd)  
 
 "Cannot disable [CancelCommand](CancelCommand)"  
 
-[Universe\_Fade](FunctionUniverse_Fade)  
-[Universe\_FadeNebula](FunctionUniverse_FadeNebula)  
+[Universe_Fade](FunctionUniverse_Fade)  
+[Universe_FadeNebula](FunctionUniverse_FadeNebula)  
 
 "could not find nebula (%s)"  
 
-[Universe\_AllowPlayerOrders](FunctionUniverse_AllowPlayerOrders)  
-[Universe\_NebulaDelete](FunctionUniverse_NebulaDelete)  
-[Universe\_EnableSkip](FunctionUniverse_EnableSkip)  
-[Universe\_SetAvoidance](FunctionUniverse_SetAvoidance)  
-[Universe\_SlowDown](FunctionUniverse_SlowDown)  
-[Universe\_Pause](FunctionUniverse_Pause)  
-[Universe\_PlayerCount](FunctionUniverse_PlayerCount)  
-[Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer)  
-[Universe\_GameTime](FunctionUniverse_GameTime)  
-[Universe\_LockXZ](FunctionUniverse_LockXZ)  
+[Universe_AllowPlayerOrders](FunctionUniverse_AllowPlayerOrders)  
+[Universe_NebulaDelete](FunctionUniverse_NebulaDelete)  
+[Universe_EnableSkip](FunctionUniverse_EnableSkip)  
+[Universe_SetAvoidance](FunctionUniverse_SetAvoidance)  
+[Universe_SlowDown](FunctionUniverse_SlowDown)  
+[Universe_Pause](FunctionUniverse_Pause)  
+[Universe_PlayerCount](FunctionUniverse_PlayerCount)  
+[Universe_CurrentPlayer](FunctionUniverse_CurrentPlayer)  
+[Universe_GameTime](FunctionUniverse_GameTime)  
+[Universe_LockXZ](FunctionUniverse_LockXZ)  
 
 "could not find volume (%s)"  
 
-[MUI\_TempWaypointCommand](FunctionMUI_TempWaypointCommand)  
-[MUI\_ScuttleCommand](FunctionMUI_ScuttleCommand)  
-[MUI\_DeployMinesCommand](FunctionMUI_DeployMinesCommand)  
-[MUI\_SensorPingCommand](FunctionMUI_SensorPingCommand)  
-[MUI\_CaptureCommand](FunctionMUI_CaptureCommand)  
-[MUI\_CloakCommand](FunctionMUI_CloakCommand)  
-[MUI\_DefenseFieldCommand](FunctionMUI_DefenseFieldCommand)  
-[MUI\_MilitaryCommand](FunctionMUI_MilitaryCommand)  
-[MUI\_MoveAttackCommand](FunctionMUI_MoveAttackCommand)  
-[MUI\_DropMinesCommand](FunctionMUI_DropMinesCommand)  
-[MUI\_RetireCommand](FunctionMUI_RetireCommand)  
-[MUI\_SetRallyObject](FunctionMUI_SetRallyObject)  
-[MUI\_SetRallyPoint](FunctionMUI_SetRallyPoint)  
-[MUI\_SpecialAttackCommand](FunctionMUI_SpecialAttackCommand)  
-[MUI\_RepairCommand](FunctionMUI_RepairCommand)  
-[MUI\_HyperspaceCommand](FunctionMUI_HyperspaceCommand)  
-[MUI\_FocusHomeCommand](FunctionMUI_FocusHomeCommand)  
-[MUI\_SelectAllVisibleCommand](FunctionMUI_SelectAllVisibleCommand)  
-[MUI\_OrderFeedbackCommand](FunctionMUI_OrderFeedbackCommand)  
-[MUI\_SensorsManagerToggleCommand](FunctionMUI_SensorsManagerToggleCommand)  
-[MUI\_ZoomCommand](FunctionMUI_ZoomCommand)  
-[MUI\_FocusModifierCommand](FunctionMUI_FocusModifierCommand)  
-[MUI\_ControlModifierCommand](FunctionMUI_ControlModifierCommand)  
-[MUI\_ShiftModifierCommand](FunctionMUI_ShiftModifierCommand)  
-[MUI\_HarvestCommand](FunctionMUI_HarvestCommand)  
-[MUI\_ParadeCommand](FunctionMUI_ParadeCommand)  
-[MUI\_GuardCommand](FunctionMUI_GuardCommand)  
-[MUI\_DockCommand](FunctionMUI_DockCommand)  
-[MUI\_TacticalOverlayToggleCommand](FunctionMUI_TacticalOverlayToggleCommand)  
-[MUI\_SetSelectionCommand](FunctionMUI_SetSelectionCommand)  
-[MUI\_SelectGroupCommand](FunctionMUI_SelectGroupCommand)  
-[MUI\_CreateGroupCommand](FunctionMUI_CreateGroupCommand)  
-[MUI\_StopCommand](FunctionMUI_StopCommand)  
-[MUI\_MoveCommand](FunctionMUI_MoveCommand)  
-[MUI\_AttackCommand](FunctionMUI_AttackCommand)  
-[MUI\_PreviousFocusCommand](FunctionMUI_PreviousFocusCommand)  
-[MUI\_NextFocusCommand](FunctionMUI_NextFocusCommand)  
-[MUI\_FocusCommand](FunctionMUI_FocusCommand)  
-[MUI\_DeleteCommand](FunctionMUI_DeleteCommand)  
-[MUI\_WaypointModeCommand](FunctionMUI_WaypointModeCommand)  
-[MUI\_WaypointCommand](FunctionMUI_WaypointCommand)  
-[MUI\_CancelCommand](FunctionMUI_CancelCommand)
+[MUI_TempWaypointCommand](FunctionMUI_TempWaypointCommand)  
+[MUI_ScuttleCommand](FunctionMUI_ScuttleCommand)  
+[MUI_DeployMinesCommand](FunctionMUI_DeployMinesCommand)  
+[MUI_SensorPingCommand](FunctionMUI_SensorPingCommand)  
+[MUI_CaptureCommand](FunctionMUI_CaptureCommand)  
+[MUI_CloakCommand](FunctionMUI_CloakCommand)  
+[MUI_DefenseFieldCommand](FunctionMUI_DefenseFieldCommand)  
+[MUI_MilitaryCommand](FunctionMUI_MilitaryCommand)  
+[MUI_MoveAttackCommand](FunctionMUI_MoveAttackCommand)  
+[MUI_DropMinesCommand](FunctionMUI_DropMinesCommand)  
+[MUI_RetireCommand](FunctionMUI_RetireCommand)  
+[MUI_SetRallyObject](FunctionMUI_SetRallyObject)  
+[MUI_SetRallyPoint](FunctionMUI_SetRallyPoint)  
+[MUI_SpecialAttackCommand](FunctionMUI_SpecialAttackCommand)  
+[MUI_RepairCommand](FunctionMUI_RepairCommand)  
+[MUI_HyperspaceCommand](FunctionMUI_HyperspaceCommand)  
+[MUI_FocusHomeCommand](FunctionMUI_FocusHomeCommand)  
+[MUI_SelectAllVisibleCommand](FunctionMUI_SelectAllVisibleCommand)  
+[MUI_OrderFeedbackCommand](FunctionMUI_OrderFeedbackCommand)  
+[MUI_SensorsManagerToggleCommand](FunctionMUI_SensorsManagerToggleCommand)  
+[MUI_ZoomCommand](FunctionMUI_ZoomCommand)  
+[MUI_FocusModifierCommand](FunctionMUI_FocusModifierCommand)  
+[MUI_ControlModifierCommand](FunctionMUI_ControlModifierCommand)  
+[MUI_ShiftModifierCommand](FunctionMUI_ShiftModifierCommand)  
+[MUI_HarvestCommand](FunctionMUI_HarvestCommand)  
+[MUI_ParadeCommand](FunctionMUI_ParadeCommand)  
+[MUI_GuardCommand](FunctionMUI_GuardCommand)  
+[MUI_DockCommand](FunctionMUI_DockCommand)  
+[MUI_TacticalOverlayToggleCommand](FunctionMUI_TacticalOverlayToggleCommand)  
+[MUI_SetSelectionCommand](FunctionMUI_SetSelectionCommand)  
+[MUI_SelectGroupCommand](FunctionMUI_SelectGroupCommand)  
+[MUI_CreateGroupCommand](FunctionMUI_CreateGroupCommand)  
+[MUI_StopCommand](FunctionMUI_StopCommand)  
+[MUI_MoveCommand](FunctionMUI_MoveCommand)  
+[MUI_AttackCommand](FunctionMUI_AttackCommand)  
+[MUI_PreviousFocusCommand](FunctionMUI_PreviousFocusCommand)  
+[MUI_NextFocusCommand](FunctionMUI_NextFocusCommand)  
+[MUI_FocusCommand](FunctionMUI_FocusCommand)  
+[MUI_DeleteCommand](FunctionMUI_DeleteCommand)  
+[MUI_WaypointModeCommand](FunctionMUI_WaypointModeCommand)  
+[MUI_WaypointCommand](FunctionMUI_WaypointCommand)  
+[MUI_CancelCommand](FunctionMUI_CancelCommand)
 
   
 **luaplayer** *"LuaPlayer.cpp"* (Gamerule)  
 
 **Functions**  
-[Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)  
+[Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)  
 
 "could not get player %d"  
 
-[Player\_AllowDockFromUIOverride](FunctionPlayer_AllowDockFromUIOverride)  
+[Player_AllowDockFromUIOverride](FunctionPlayer_AllowDockFromUIOverride)  
 
 "unable to find player %d"  
 
-[Player\_GetName](FunctionPlayer_GetName)  
-[Player\_GetRace](FunctionPlayer_GetRace)  
+[Player_GetName](FunctionPlayer_GetName)  
+[Player_GetRace](FunctionPlayer_GetRace)  
 
 "could not get player %d"  
 
-[Player\_GetRU](FunctionPlayer_GetRU)  
+[Player_GetRU](FunctionPlayer_GetRU)  
 
 "could not find player (%d)"  
 
-[Player\_HasQueuedBuild](FunctionPlayer_HasQueuedBuild)  
+[Player_HasQueuedBuild](FunctionPlayer_HasQueuedBuild)  
 
 "unable to find player %d"  
 "could not identify ship (%s)"  
 
-[Player\_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)  
+[Player_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)  
 
 "could not find player %d"  
 
-[Player\_GrantAllResearch](FunctionPlayer_GrantAllResearch)  
+[Player_GrantAllResearch](FunctionPlayer_GrantAllResearch)  
 
 "unable to find player %d"  
 
-[Player\_InstantlyGatherAllResources](FunctionPlayer_InstantlyGatherAllResources)  
+[Player_InstantlyGatherAllResources](FunctionPlayer_InstantlyGatherAllResources)  
 
 "could not get player %d"  
 
-[Player\_NumberOfAwakeShips](FunctionPlayer_NumberOfAwakeShips)  
+[Player_NumberOfAwakeShips](FunctionPlayer_NumberOfAwakeShips)  
 
 "could not get player %d"  
 
-[Player\_InstantDockAndParade](FunctionPlayer_InstantDockAndParade)  
+[Player_InstantDockAndParade](FunctionPlayer_InstantDockAndParade)  
 
 "could not find any ships in (%s)"  
 "sob group was empty (%s)"  
 "could not find sobgroup (%s)"  
 "could not get player %d"  
 
-[Player\_ShareVision](FunctionPlayer_ShareVision)  
+[Player_ShareVision](FunctionPlayer_ShareVision)  
 
 "no player with index %d"  
 
-[Player\_SetPlayerName](FunctionPlayer_SetPlayerName)  
+[Player_SetPlayerName](FunctionPlayer_SetPlayerName)  
 
 "unable to find player %d"  
 
-[Player\_FillSobGroupInVolume](FunctionPlayer_FillSobGroupInVolume)  
+[Player_FillSobGroupInVolume](FunctionPlayer_FillSobGroupInVolume)  
 
 "could not find volume (%s)"  
 "unable to find player %d"  
 "could not find sobgroup (%s)"  
 
-[Player\_SetBadgeTexture](FunctionPlayer_SetBadgeTexture)  
+[Player_SetBadgeTexture](FunctionPlayer_SetBadgeTexture)  
 
 "unable to find player %d"  
 
-[Player\_SetTeamColours](FunctionPlayer_SetTeamColours)  
+[Player_SetTeamColours](FunctionPlayer_SetTeamColours)  
 
 "unable to find player %d"  
 
-[Player\_FillProximitySobGroup](FunctionPlayer_FillProximitySobGroup)  
+[Player_FillProximitySobGroup](FunctionPlayer_FillProximitySobGroup)  
 
 "could not find player (%d)"  
 "could not find sobgroup (%s)"  
 
-[Player\_IsShipInVolume](FunctionPlayer_IsShipInVolume)  
+[Player_IsShipInVolume](FunctionPlayer_IsShipInVolume)  
 
 "could not find volume (%s)"  
 "could not find player (%d)"  
 
-[Player\_GetShipsByType](FunctionPlayer_GetShipsByType)  
+[Player_GetShipsByType](FunctionPlayer_GetShipsByType)  
 
 "unable to find player %d"  
 
-[Player\_FillShipsByType](FunctionPlayer_FillShipsByType)  
+[Player_FillShipsByType](FunctionPlayer_FillShipsByType)  
 
 "unable to find player %d"  
 "could not find sobgroup (%s)"  
 
-[Player\_SetDefaultShipTactic](FunctionPlayer_SetDefaultShipTactic)  
+[Player_SetDefaultShipTactic](FunctionPlayer_SetDefaultShipTactic)  
 
 "unable to find player %d"  
 
-[Player\_HasShipWithBuildQueue](FunctionPlayer_HasShipWithBuildQueue)  
+[Player_HasShipWithBuildQueue](FunctionPlayer_HasShipWithBuildQueue)  
 
 "unable to find player %d"  
 
-[Player\_Kill](FunctionPlayer_Kill)  
+[Player_Kill](FunctionPlayer_Kill)  
 
 "unable to find player %d"  
 
-[Player\_IsAlive](FunctionPlayer_IsAlive)  
+[Player_IsAlive](FunctionPlayer_IsAlive)  
 
 "unable to find player %d"  
 
-[Player\_SetBounty](FunctionPlayer_SetBounty)  
-[Player\_SetRU](FunctionPlayer_SetRU)  
+[Player_SetBounty](FunctionPlayer_SetBounty)  
+[Player_SetRU](FunctionPlayer_SetRU)  
 
 "could not find player (%d)"  
 
-[Player\_UnrestrictBuildOption](FunctionPlayer_UnrestrictBuildOption)  
+[Player_UnrestrictBuildOption](FunctionPlayer_UnrestrictBuildOption)  
 
 "unable to unrestrict (%s)"  
 "unable to find player %d"  
 
-[Player\_RestrictBuildOption](FunctionPlayer_RestrictBuildOption)  
+[Player_RestrictBuildOption](FunctionPlayer_RestrictBuildOption)  
 
 "unable to restrict (%s)"  
 "unable to find player %d"  
 
-[Player\_GrantResearchOption](FunctionPlayer_GrantResearchOption)  
+[Player_GrantResearchOption](FunctionPlayer_GrantResearchOption)  
 
 "unable to grant (%s)"  
 "could not find research item (%s)"  
 "unable to find player %d"  
 
-[Player\_UnrestrictResearchOption](FunctionPlayer_UnrestrictResearchOption)  
+[Player_UnrestrictResearchOption](FunctionPlayer_UnrestrictResearchOption)  
 
 "unable to unrestrict (%s)"  
 "could not find research to unrestrict (%s)"  
 "unable to find player %d"  
 
-[Player\_RestrictResearchOption](FunctionPlayer_RestrictResearchOption)  
+[Player_RestrictResearchOption](FunctionPlayer_RestrictResearchOption)  
 
 "unable to restrict (%s)"  
 "could not find research to restrict (%s)"  
 "unable to find player %d"  
 
-[Player\_HasResearch](FunctionPlayer_HasResearch)  
+[Player_HasResearch](FunctionPlayer_HasResearch)  
 
 "could not find player %d"  
 
-[Player\_CanResearch](FunctionPlayer_CanResearch)  
+[Player_CanResearch](FunctionPlayer_CanResearch)  
 
 "could not find player %d"  
 
-[Player\_CancelResearch](FunctionPlayer_CancelResearch)  
+[Player_CancelResearch](FunctionPlayer_CancelResearch)  
 
 "unable to cancel (%s)"  
 "could not find research item (%s)"  
 "unable to find player %d"  
 
-[Player\_Research](FunctionPlayer_Research)  
+[Player_Research](FunctionPlayer_Research)  
 
 "unable to start (%s)"  
 "could not find research item (%s)"  
@@ -1168,39 +1168,39 @@ Move
 **Functions**  
 [OnInit](FunctionOnInit)  
 [OnStartOrLoad](FunctionOnStartOrLoad)  
-[UI\_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)  
-[UI\_BindKeyEvent](FunctionUI_BindKeyEvent)
+[UI_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)  
+[UI_BindKeyEvent](FunctionUI_BindKeyEvent)
 
   
 **luafx** *"LuaFX.cpp"* (Gamerule)  
 
 **Functions**  
-[FX\_Lights](FunctionFX_Lights)  
-[FX\_StopEvent](FunctionFX_StopEvent)  
+[FX_Lights](FunctionFX_Lights)  
+[FX_StopEvent](FunctionFX_StopEvent)  
 
 "could not find sobgroup (%s)"  
 
-[FX\_StartEvent](FunctionFX_StartEvent)  
+[FX_StartEvent](FunctionFX_StartEvent)  
 
 "could not find sobgroup (%s)"  
 
-[FX\_DestroyEffectOnBackground](FunctionFX_DestroyEffectOnBackground)  
-[FX\_StopEffectOnBackground](FunctionFX_StopEffectOnBackground)  
-[FX\_PlayEffectOnBackgroundVolume](FunctionFX_PlayEffectOnBackgroundVolume)  
+[FX_DestroyEffectOnBackground](FunctionFX_DestroyEffectOnBackground)  
+[FX_StopEffectOnBackground](FunctionFX_StopEffectOnBackground)  
+[FX_PlayEffectOnBackgroundVolume](FunctionFX_PlayEffectOnBackgroundVolume)  
 
 "could not find object to spawn effect from (%s)"  
 
-[FX\_PlayEffectOnBackground](FunctionFX_PlayEffectOnBackground)  
-[FX\_FlushLod](FunctionFX_FlushLod)  
-[FX\_Flush](FunctionFX_Flush)  
-[FX\_StopEffect](FunctionFX_StopEffect)  
-[FX\_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints)  
+[FX_PlayEffectOnBackground](FunctionFX_PlayEffectOnBackground)  
+[FX_FlushLod](FunctionFX_FlushLod)  
+[FX_Flush](FunctionFX_Flush)  
+[FX_StopEffect](FunctionFX_StopEffect)  
+[FX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints)  
 
 "could not spawn effect (%s)"  
 "could not find object to spawn effect to (%s)"  
 "could not find object to spawn effect from (%s)"  
 
-[FX\_PlayEffect](FunctionFX_PlayEffect)  
+[FX_PlayEffect](FunctionFX_PlayEffect)  
 
 "could not find object to spawn effect from (%s)"  
 "could not spawn effect (%s)"
@@ -1215,27 +1215,27 @@ Move
 **luasound** *"LuaSound.cpp"* (Gamerule, Level)  
 
 **Functions**  
-[Sound\_SFXPlay3D](FunctionSound_SFXPlay3D)  
+[Sound_SFXPlay3D](FunctionSound_SFXPlay3D)  
 
 "could not find volume (%s)"  
 
-[Sound\_SFXPlay3DPos](FunctionSound_SFXPlay3DPos)  
-[Sound\_SetMuteActor](FunctionSound_SetMuteActor)  
-[Sound\_ExitIntelEvent](FunctionSound_ExitIntelEvent)  
-[Sound\_EnterIntelEvent](FunctionSound_EnterIntelEvent)  
-[Sound\_EnableAllSpeech](FunctionSound_EnableAllSpeech)  
-[Sound\_StingerPlay](FunctionSound_StingerPlay)  
-[Sound\_MusicPlayType](FunctionSound_MusicPlayType)  
-[Sound\_MusicPlay](FunctionSound_MusicPlay)  
-[Sound\_SpeechSubtitlePath](FunctionSound_SpeechSubtitlePath)  
-[Sound\_SpeechPlay](FunctionSound_SpeechPlay)  
+[Sound_SFXPlay3DPos](FunctionSound_SFXPlay3DPos)  
+[Sound_SetMuteActor](FunctionSound_SetMuteActor)  
+[Sound_ExitIntelEvent](FunctionSound_ExitIntelEvent)  
+[Sound_EnterIntelEvent](FunctionSound_EnterIntelEvent)  
+[Sound_EnableAllSpeech](FunctionSound_EnableAllSpeech)  
+[Sound_StingerPlay](FunctionSound_StingerPlay)  
+[Sound_MusicPlayType](FunctionSound_MusicPlayType)  
+[Sound_MusicPlay](FunctionSound_MusicPlay)  
+[Sound_SpeechSubtitlePath](FunctionSound_SpeechSubtitlePath)  
+[Sound_SpeechPlay](FunctionSound_SpeechPlay)  
 [setDefaultMusic](FunctionsetDefaultMusic)  
 [setMusicPath](FunctionsetMusicPath)  
 **Variables**  
-MUS\_Stinger  
-MUS\_Battle  
-MUS\_Staging  
-MUS\_Ambient
+MUS_Stinger  
+MUS_Battle  
+MUS_Staging  
+MUS_Ambient
 
   
 **luafog** *"LuaFog.cpp"* (Level)  
@@ -1264,60 +1264,60 @@ MUS\_Ambient
 **???** *???* (Autoexec, UI)  
 
 **Functions**  
-[dr\_clear](Functiondr_clear)  
-[dr\_setautoclear](Functiondr_setautoclear)  
-[dr\_text2d](Functiondr_text2d)  
-[dr\_setdisplay](Functiondr_setdisplay)
+[dr_clear](Functiondr_clear)  
+[dr_setautoclear](Functiondr_setautoclear)  
+[dr_text2d](Functiondr_text2d)  
+[dr_setdisplay](Functiondr_setdisplay)
 
   
 **luaATI** *"LuaATI.cpp"* (Gamerule)  
 
 **Functions**  
-[ATI\_Clear](FunctionATI_Clear)  
-[ATI\_Display3D](FunctionATI_Display3D)  
-[ATI\_Display2D](FunctionATI_Display2D)  
-[ATI\_AddGraphic3D](FunctionATI_AddGraphic3D)  
-[ATI\_AddGraphic2D](FunctionATI_AddGraphic2D)  
-[ATI\_AddScale](FunctionATI_AddScale)  
-[ATI\_AddPosition](FunctionATI_AddPosition)  
-[ATI\_AddWString](FunctionATI_AddWString)  
-[ATI\_AddString](FunctionATI_AddString)  
-[ATI\_AddColour](FunctionATI_AddColour)  
-[ATI\_AddFloat](FunctionATI_AddFloat)  
-[ATI\_CreateParameters](FunctionATI_CreateParameters)  
-[ATI\_LoadTemplates](FunctionATI_LoadTemplates)
+[ATI_Clear](FunctionATI_Clear)  
+[ATI_Display3D](FunctionATI_Display3D)  
+[ATI_Display2D](FunctionATI_Display2D)  
+[ATI_AddGraphic3D](FunctionATI_AddGraphic3D)  
+[ATI_AddGraphic2D](FunctionATI_AddGraphic2D)  
+[ATI_AddScale](FunctionATI_AddScale)  
+[ATI_AddPosition](FunctionATI_AddPosition)  
+[ATI_AddWString](FunctionATI_AddWString)  
+[ATI_AddString](FunctionATI_AddString)  
+[ATI_AddColour](FunctionATI_AddColour)  
+[ATI_AddFloat](FunctionATI_AddFloat)  
+[ATI_CreateParameters](FunctionATI_CreateParameters)  
+[ATI_LoadTemplates](FunctionATI_LoadTemplates)
 
   
 **luahyperspace** *"LuaHyperspace.cpp"* (Gamerule)  
 
 **Functions**  
-[Hyperspace\_SetStateForVolume](FunctionHyperspace_SetStateForVolume)  
+[Hyperspace_SetStateForVolume](FunctionHyperspace_SetStateForVolume)  
 
 "could not find volume (%s)"  
 
-[Hyperspace\_SetStateForPlayer](FunctionHyperspace_SetStateForPlayer)
+[Hyperspace_SetStateForPlayer](FunctionHyperspace_SetStateForPlayer)
 
   
 **luaping** *"LuaPing.cpp"* (Gamerule)  
 
 **Functions**  
-[Ping\_AddDescription](FunctionPing_AddDescription)  
+[Ping_AddDescription](FunctionPing_AddDescription)  
 
 "invalid [PingID](PingID)"  
 
-[Ping\_LabelVisible](FunctionPing_LabelVisible)  
+[Ping_LabelVisible](FunctionPing_LabelVisible)  
 
 "invalid [PingID](PingID)"  
 
-[Ping\_Remove](FunctionPing_Remove)  
+[Ping_Remove](FunctionPing_Remove)  
 
 "invalid [PingID](PingID)"  
 
-[Ping\_AddSobGroup](FunctionPing_AddSobGroup)  
+[Ping_AddSobGroup](FunctionPing_AddSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[Ping\_AddPoint](FunctionPing_AddPoint)  
+[Ping_AddPoint](FunctionPing_AddPoint)  
 
 "could not find volume (%s)"
 
@@ -1326,320 +1326,320 @@ MUS\_Ambient
 **luasensor** *"LuaSensor.cpp"* (Gamerule)  
 
 **Functions**  
-[Sensors\_EnableToggle](FunctionSensors_EnableToggle)  
-[Sensors\_FlashWorldPlane](FunctionSensors_FlashWorldPlane)  
-[Sensors\_EnableCameraZoom](FunctionSensors_EnableCameraZoom)  
-[Sensors\_SetZoomOutDistance](FunctionSensors_SetZoomOutDistance)  
-[Sensors\_SetCameraMinMax](FunctionSensors_SetCameraMinMax)  
-[Sensors\_Switch](FunctionSensors_Switch)  
-[Sensors\_ManagerIsUp](FunctionSensors_ManagerIsUp)  
-[Sensors\_Toggle](FunctionSensors_Toggle)  
+[Sensors_EnableToggle](FunctionSensors_EnableToggle)  
+[Sensors_FlashWorldPlane](FunctionSensors_FlashWorldPlane)  
+[Sensors_EnableCameraZoom](FunctionSensors_EnableCameraZoom)  
+[Sensors_SetZoomOutDistance](FunctionSensors_SetZoomOutDistance)  
+[Sensors_SetCameraMinMax](FunctionSensors_SetCameraMinMax)  
+[Sensors_Switch](FunctionSensors_Switch)  
+[Sensors_ManagerIsUp](FunctionSensors_ManagerIsUp)  
+[Sensors_Toggle](FunctionSensors_Toggle)  
 
   
 **luateamactions** *"LuaSobGroupActions.cpp"* (Gamerule)  
 
 **Functions**  
-[ShipHoldLaunch](FunctionShipHoldLaunch) this is not a function but a setting for the SobGroup\_SetAutoLaunch function  
+[ShipHoldLaunch](FunctionShipHoldLaunch) this is not a function but a setting for the SobGroup_SetAutoLaunch function  
 [ShipHoldStayDockedAlways](FunctionShipHoldStayDockedAlways) same remark  
 [ShipHoldStayDockedUpToLimit](FunctionShipHoldStayDockedUpToLimit) same remark  
-[SobGroup\_AbilityActivate](FunctionSobGroup_AbilityActivate)  
+[SobGroup_AbilityActivate](FunctionSobGroup_AbilityActivate)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AllowPassiveActionsAlways](FunctionSobGroup_AllowPassiveActionsAlways)  
+[SobGroup_AllowPassiveActionsAlways](FunctionSobGroup_AllowPassiveActionsAlways)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Attack](FunctionSobGroup_Attack)  
+[SobGroup_Attack](FunctionSobGroup_Attack)  
 
 "could not find sobgroup (%s)"  
 "bad player index %d"  
 
-[SobGroup\_AttackPlayer](FunctionSobGroup_AttackPlayer)  
+[SobGroup_AttackPlayer](FunctionSobGroup_AttackPlayer)  
 
 "could not find player (%d)"  
 "could not find sobgroup (%s)"  
 "bad player index %d"  
 
-[SobGroup\_AttackSobGroupHardPoint](FunctionSobGroup_AttackSobGroupHardPoint)  
+[SobGroup_AttackSobGroupHardPoint](FunctionSobGroup_AttackSobGroupHardPoint)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AutoEngineGlow](FunctionSobGroup_AutoEngineGlow)  
+[SobGroup_AutoEngineGlow](FunctionSobGroup_AutoEngineGlow)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)  
+[SobGroup_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_CaptureSobGroup](FunctionSobGroup_CaptureSobGroup)  
+[SobGroup_CaptureSobGroup](FunctionSobGroup_CaptureSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ChangePower](FunctionSobGroup_ChangePower)  
+[SobGroup_ChangePower](FunctionSobGroup_ChangePower)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Clear](FunctionSobGroup_Clear)  
+[SobGroup_Clear](FunctionSobGroup_Clear)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Create](FunctionSobGroup_Create)  
-[SobGroup\_CreateShip](FunctionSobGroup_CreateShip)  
+[SobGroup_Create](FunctionSobGroup_Create)  
+[SobGroup_CreateShip](FunctionSobGroup_CreateShip)  
 
 "could not create a ship in sobgroup (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_CreateSubSystem](FunctionSobGroup_CreateSubSystem)  
+[SobGroup_CreateSubSystem](FunctionSobGroup_CreateSubSystem)  
 
 "either Ship doesn't have slots, slots are full, or trying to build a Race Specific subsystem"  
 "could not create Subsystem (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_DeployMines](FunctionSobGroup_DeployMines)  
+[SobGroup_DeployMines](FunctionSobGroup_DeployMines)  
 
 "no mine layer squadrons in group (%s)"  
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_DeSelectAll](FunctionSobGroup_DeSelectAll)  
-[SobGroup\_Despawn](FunctionSobGroup_Despawn)  
+[SobGroup_DeSelectAll](FunctionSobGroup_DeSelectAll)  
+[SobGroup_Despawn](FunctionSobGroup_Despawn)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_DockSobGroup](FunctionSobGroup_DockSobGroup)  
+[SobGroup_DockSobGroup](FunctionSobGroup_DockSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)  
+[SobGroup_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)  
-[SobGroup\_DoDamageProximitySobGroup](FunctionSobGroup_DoDamageProximitySobGroup)  
+[SobGroup_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)  
+[SobGroup_DoDamageProximitySobGroup](FunctionSobGroup_DoDamageProximitySobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_EnterHyperSpace](FunctionSobGroup_EnterHyperSpace)  
+[SobGroup_EnterHyperSpace](FunctionSobGroup_EnterHyperSpace)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)  
+[SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)  
 
 "Trying to bring squad "%s" in Sob Group "%s" out of hyperspace but it's not in hyperspace"  
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ExitHyperSpaceSobGroup](FunctionSobGroup_ExitHyperSpaceSobGroup)  
+[SobGroup_ExitHyperSpaceSobGroup](FunctionSobGroup_ExitHyperSpaceSobGroup)  
 
 "Trying to bring squad "%s" in Sob Group "%s" out of hyperspace but it's not in hyperspace"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillBattleScar](FunctionSobGroup_FillBattleScar)  
+[SobGroup_FillBattleScar](FunctionSobGroup_FillBattleScar)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillBattleScar\_Debug](FunctionSobGroup_FillBattleScar_Debug)  
-[SobGroup\_FillCompare](FunctionSobGroup_FillCompare)  
+[SobGroup_FillBattleScar_Debug](FunctionSobGroup_FillBattleScar_Debug)  
+[SobGroup_FillCompare](FunctionSobGroup_FillCompare)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillShipsByType](FunctionSobGroup_FillShipsByType)  
+[SobGroup_FillShipsByType](FunctionSobGroup_FillShipsByType)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillSubstract](FunctionSobGroup_FillSubstract)  
+[SobGroup_FillSubstract](FunctionSobGroup_FillSubstract)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillUnion](FunctionSobGroup_FillUnion)  
+[SobGroup_FillUnion](FunctionSobGroup_FillUnion)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FollowPath](FunctionSobGroup_FollowPath)  
+[SobGroup_FollowPath](FunctionSobGroup_FollowPath)  
 
 "could not find AI path (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ForceStayDockedIfDocking](FunctionSobGroup_ForceStayDockedIfDocking)  
+[SobGroup_ForceStayDockedIfDocking](FunctionSobGroup_ForceStayDockedIfDocking)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FormHyperSpaceGate](FunctionSobGroup_FormHyperspaceGate)  
+[SobGroup_FormHyperSpaceGate](FunctionSobGroup_FormHyperspaceGate)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FormStrikeGroup](FunctionSobGroup_FormStrikeGroup)  
+[SobGroup_FormStrikeGroup](FunctionSobGroup_FormStrikeGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetHardPointHealth](FunctionSobGroup_GetHardPointHealth)  
+[SobGroup_GetHardPointHealth](FunctionSobGroup_GetHardPointHealth)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GuardSobGroup](FunctionSobGroup_GuardSobGroup)  
+[SobGroup_GuardSobGroup](FunctionSobGroup_GuardSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_InWorldBound](FunctionSobGroup_InWorldBound)  
-[SobGroup\_IsSelectable](FunctionSobGroup_IsSelectable)  
-[SobGroup\_Kamikaze](FunctionSobGroup_Kamikaze)  
+[SobGroup_InWorldBound](FunctionSobGroup_InWorldBound)  
+[SobGroup_IsSelectable](FunctionSobGroup_IsSelectable)  
+[SobGroup_Kamikaze](FunctionSobGroup_Kamikaze)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Launch](FunctionSobGroup_Launch)  
+[SobGroup_Launch](FunctionSobGroup_Launch)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_LoadPersistantData](FunctionSobGroup_LoadPersistantData)  
-[SobGroup\_MakeSelectable](FunctionSobGroup_MakeSelectable)  
+[SobGroup_LoadPersistantData](FunctionSobGroup_LoadPersistantData)  
+[SobGroup_MakeSelectable](FunctionSobGroup_MakeSelectable)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_MakeUntargeted](FunctionSobGroup_MakeUntargeted)  
-[SobGroup\_ManualEngineGlow](FunctionSobGroup_ManualEngineGlow)  
+[SobGroup_MakeUntargeted](FunctionSobGroup_MakeUntargeted)  
+[SobGroup_ManualEngineGlow](FunctionSobGroup_ManualEngineGlow)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Move](FunctionSobGroup_Move)  
+[SobGroup_Move](FunctionSobGroup_Move)  
 
 "could not find sobgroup (%s)"  
 "could not find object to move to (%s)"  
 "bad player index %d"  
 
-[SobGroup\_MoveToSobGroup](FunctionSobGroup_MoveToSobGroup)  
+[SobGroup_MoveToSobGroup](FunctionSobGroup_MoveToSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_OwnedBy](FunctionSobGroup_OwnedBy)  
+[SobGroup_OwnedBy](FunctionSobGroup_OwnedBy)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ParadeSobGroup](FunctionSobGroup_ParadeSobGroup)  
-[SobGroup\_RemoveType](FunctionSobGroup_RemoveType)  
+[SobGroup_ParadeSobGroup](FunctionSobGroup_ParadeSobGroup)  
+[SobGroup_RemoveType](FunctionSobGroup_RemoveType)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_RepairSobGroup](FunctionSobGroup_RepairSobGroup)  
+[SobGroup_RepairSobGroup](FunctionSobGroup_RepairSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_ResetAvoidanceIgnore](FunctionSobGroup_ResetAvoidanceIgnore)  
+[SobGroup_ResetAvoidanceIgnore](FunctionSobGroup_ResetAvoidanceIgnore)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Resource](FunctionSobGroup_Resource)  
+[SobGroup_Resource](FunctionSobGroup_Resource)  
 
 "could not find sobgroup (%s)"  
 "bad player index %d"  
 
-[SobGroup\_RestrictBuildOption](FunctionSobGroup_RestrictBuildOption)  
+[SobGroup_RestrictBuildOption](FunctionSobGroup_RestrictBuildOption)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SalvageSobGroup](FunctionSobGroup_SalvageSobGroup)  
+[SobGroup_SalvageSobGroup](FunctionSobGroup_SalvageSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SelectSobGroup](FunctionSobGroup_SelectSobGroup)  
+[SobGroup_SelectSobGroup](FunctionSobGroup_SelectSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetAsDeployed](FunctionSobGroup_SetAsDeployed)  
+[SobGroup_SetAsDeployed](FunctionSobGroup_SetAsDeployed)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetAutoLaunch](FunctionSobGroup_SetAutoLaunch)  
+[SobGroup_SetAutoLaunch](FunctionSobGroup_SetAutoLaunch)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetBuildSpeedMultiplier](FunctionSobGroup_SetBuildSpeedMultiplier)  
+[SobGroup_SetBuildSpeedMultiplier](FunctionSobGroup_SetBuildSpeedMultiplier)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetCaptureAlwaysDisables](FunctionSobGroup_SetCaptureAlwaysDisables)  
+[SobGroup_SetCaptureAlwaysDisables](FunctionSobGroup_SetCaptureAlwaysDisables)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetCaptureState](FunctionSobGroup_SetCaptureState)  
+[SobGroup_SetCaptureState](FunctionSobGroup_SetCaptureState)  
 
 "could not find sobgroup (%s)"  
 "bad capture state %d"  
 
-[SobGroup\_SetDisplayedRestrictedModuleSlot](FunctionSobGroup_SetDisplayedRestrictedModuleSlot)  
+[SobGroup_SetDisplayedRestrictedModuleSlot](FunctionSobGroup_SetDisplayedRestrictedModuleSlot)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetFiredAtSobGroup](FunctionSobGroup_SetFiredAtSobGroup)  
+[SobGroup_SetFiredAtSobGroup](FunctionSobGroup_SetFiredAtSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetHardPointHealth](FunctionSobGroup_SetHardPointHealth)  
+[SobGroup_SetHardPointHealth](FunctionSobGroup_SetHardPointHealth)  
 
 "new health value (%f) is wrong, should be between 0 and 1"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetHealth](FunctionSobGroup_SetHealth)  
+[SobGroup_SetHealth](FunctionSobGroup_SetHealth)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetInvulnerability](FunctionSobGroup_SetInvulnerability)  
+[SobGroup_SetInvulnerability](FunctionSobGroup_SetInvulnerability)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetInvulnerabilityOfHardPoint](FunctionSobGroup_SetInvulnerabilityOfHardPoint)  
+[SobGroup_SetInvulnerabilityOfHardPoint](FunctionSobGroup_SetInvulnerabilityOfHardPoint)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetMadState](FunctionSobGroup_SetMadState)  
+[SobGroup_SetMadState](FunctionSobGroup_SetMadState)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag)  
+[SobGroup_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetTactics](FunctionSobGroup_SetTactics)  
+[SobGroup_SetTactics](FunctionSobGroup_SetTactics)  
 
 "could not find sobgroup (%s)"  
 "illegal tactics value (%d)"  
 
-[SobGroup\_SetTeamColours](FunctionSobGroup_SetTeamColours)  
+[SobGroup_SetTeamColours](FunctionSobGroup_SetTeamColours)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SobGroupAdd](FunctionSobGroup_SobGroupAdd)  
+[SobGroup_SobGroupAdd](FunctionSobGroup_SobGroupAdd)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Spawn](FunctionSobGroup_Spawn)  
+[SobGroup_Spawn](FunctionSobGroup_Spawn)  
 
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SpawnNewShipInSobGroup](FunctionSobGroup_SpawnNewShipInSobGroup)  
+[SobGroup_SpawnNewShipInSobGroup](FunctionSobGroup_SpawnNewShipInSobGroup)  
 
 "failed to create a squadron of (%s)"  
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Stop](FunctionSobGroup_Stop)  
+[SobGroup_Stop](FunctionSobGroup_Stop)  
 
 "could not find sobgroup (%s)"  
 "bad player index %d"  
 
-[SobGroup\_SwitchOwner](FunctionSobGroup_SwitchOwner)  
+[SobGroup_SwitchOwner](FunctionSobGroup_SwitchOwner)  
 
 "could not find sobgroup (%s)"  
 "bad player index %d"  
 
-[SobGroup\_TakeDamage](FunctionSobGroup_TakeDamage)  
-[SobGroup\_UnRestrictBuildOption](FunctionSobGroup_UnRestrictBuildOption)  
+[SobGroup_TakeDamage](FunctionSobGroup_TakeDamage)  
+[SobGroup_UnRestrictBuildOption](FunctionSobGroup_UnRestrictBuildOption)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)  
+[SobGroup_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)  
 
 "could not find sobgroup (%s)"
 
@@ -1648,199 +1648,199 @@ MUS\_Ambient
 **luateamquery** *"LuaSobGroupQuery.cpp"* (Gamerule)  
 
 **Functions**  
-[FOW\_RevealGroup](FunctionFOW_RevealGroup)  
-[SobGroup\_AreAllInHyperspace](FunctionSobGroup_AreAllInHyperspace)  
+[FOW_RevealGroup](FunctionFOW_RevealGroup)  
+[SobGroup_AreAllInHyperspace](FunctionSobGroup_AreAllInHyperspace)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AreAllInRealSpace](FunctionSobGroup_AreAllInRealSpace)  
+[SobGroup_AreAllInRealSpace](FunctionSobGroup_AreAllInRealSpace)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AreAnyFromTheseAttackFamilies](FunctionSobGroup_AreAnyFromTheseAttackFamilies)  
+[SobGroup_AreAnyFromTheseAttackFamilies](FunctionSobGroup_AreAnyFromTheseAttackFamilies)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AreAnyOfTheseTypes](FunctionSobGroup_AreAnyOfTheseTypes)  
+[SobGroup_AreAnyOfTheseTypes](FunctionSobGroup_AreAnyOfTheseTypes)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud)  
-
-"could not find sobgroup (%s)"  
-...another argument???  
-
-[SobGroup\_AreAnySquadronsInsideNebula](FunctionSobGroup_AreAnySquadronsInsideNebula)  
+[SobGroup_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud)  
 
 "could not find sobgroup (%s)"  
 ...another argument???  
 
-[SobGroup\_AreAnySquadronsOutsideDustCloud](FunctionSobGroup_AreAnySquadronsOutsideDustCloud)  
+[SobGroup_AreAnySquadronsInsideNebula](FunctionSobGroup_AreAnySquadronsInsideNebula)  
 
 "could not find sobgroup (%s)"  
 ...another argument???  
 
-[SobGroup\_AreAnySquadronsOutsideNebula](FunctionSobGroup_AreAnySquadronsOutsideNebula)  
+[SobGroup_AreAnySquadronsOutsideDustCloud](FunctionSobGroup_AreAnySquadronsOutsideDustCloud)  
 
 "could not find sobgroup (%s)"  
 ...another argument???  
 
-[SobGroup\_AssignedToGroup](FunctionSobGroup_AssignedToGroup)  
+[SobGroup_AreAnySquadronsOutsideNebula](FunctionSobGroup_AreAnySquadronsOutsideNebula)  
+
+"could not find sobgroup (%s)"  
+...another argument???  
+
+[SobGroup_AssignedToGroup](FunctionSobGroup_AssignedToGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_CanDoAbility](FunctionSobGroup_CanDoAbility)  
+[SobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Count](FunctionSobGroup_Count)  
+[SobGroup_Count](FunctionSobGroup_Count)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_CountByPlayer](FunctionSobGroup_CountByPlayer)  
-[SobGroup\_Empty](FunctionSobGroup_Empty)  
+[SobGroup_CountByPlayer](FunctionSobGroup_CountByPlayer)  
+[SobGroup_Empty](FunctionSobGroup_Empty)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_FillProximitySobGroup](FunctionSobGroup_FillProximitySobGroup)  
+[SobGroup_FillProximitySobGroup](FunctionSobGroup_FillProximitySobGroup)  
 
 "could not find sobgroup (%s)"  
 "bad distance value %f, should be \>= 0"  
 
-[SobGroup\_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume)  
+[SobGroup_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume)  
 
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetActualSpeed](FunctionSobGroup_GetActualSpeed)  
+[SobGroup_GetActualSpeed](FunctionSobGroup_GetActualSpeed)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetAttackers](FunctionSobGroup_GetAttackers)  
+[SobGroup_GetAttackers](FunctionSobGroup_GetAttackers)  
 
 "could not find sobgroup (%s)"  
 "could not find sobgroup (%s), trying to create it"  
 
-[SobGroup\_GetPosition](FunctionSobGroup_GetPosition)  
-[SobGroup\_GetSobGroupBeingCapturedGroup](FunctionSobGroup_GetSobGroupBeingCapturedGroup)  
+[SobGroup_GetPosition](FunctionSobGroup_GetPosition)  
+[SobGroup_GetSobGroupBeingCapturedGroup](FunctionSobGroup_GetSobGroupBeingCapturedGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSobGroupCapturingGroup](FunctionSobGroup_GetSobGroupCapturingGroup)  
+[SobGroup_GetSobGroupCapturingGroup](FunctionSobGroup_GetSobGroupCapturingGroup)  
 
 "could not find sobgroup (%s), trying to create it"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSobGroupDockedWithGroup](FunctionSobGroup_GetSobGroupDockedWithGroup)  
+[SobGroup_GetSobGroupDockedWithGroup](FunctionSobGroup_GetSobGroupDockedWithGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSobGroupRepairingGroup](FunctionSobGroup_GetSobGroupRepairingGroup)  
+[SobGroup_GetSobGroupRepairingGroup](FunctionSobGroup_GetSobGroupRepairingGroup)  
 
 "could not find sobgroup (%s), trying to create it"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSobGroupSalvagingGroup](FunctionSobGroup_GetSobGroupSalvagingGroup)  
+[SobGroup_GetSobGroupSalvagingGroup](FunctionSobGroup_GetSobGroupSalvagingGroup)  
 
 "could not find sobgroup (%s), trying to create it"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSpeed](FunctionSobGroup_GetSpeed)  
+[SobGroup_GetSpeed](FunctionSobGroup_GetSpeed)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GetSquadronsInsideDustCloud](FunctionSobGroup_GetSquadronsInsideDustCloud)  
+[SobGroup_GetSquadronsInsideDustCloud](FunctionSobGroup_GetSquadronsInsideDustCloud)  
 
 "could not find sobgroup (%s)"  
 "could not find [DustCloud](DustCloud) (%s)"  
 
-[SobGroup\_GetSquadronsInsideNebula](FunctionSobGroup_GetSquadronsInsideNebula)  
+[SobGroup_GetSquadronsInsideNebula](FunctionSobGroup_GetSquadronsInsideNebula)  
 
 "could not find sobgroup (%s)"  
 "could not find nebula (%s)"  
 
-[SobGroup\_GetTactics](FunctionSobGroup_GetTactics)  
+[SobGroup_GetTactics](FunctionSobGroup_GetTactics)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_GroupInGroup](FunctionSobGroup_GroupInGroup)  
+[SobGroup_GroupInGroup](FunctionSobGroup_GroupInGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_HasFiredAtSobGroup](FunctionSobGroup_HasFiredAtSobGroup)  
-[SobGroup\_HasUpgrade](FunctionSobGroup_HasUpgrade)  
+[SobGroup_HasFiredAtSobGroup](FunctionSobGroup_HasFiredAtSobGroup)  
+[SobGroup_HasUpgrade](FunctionSobGroup_HasUpgrade)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Health](FunctionSobGroup_Health)  
+[SobGroup_Health](FunctionSobGroup_Health)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_HealthPercentage](FunctionSobGroup_HealthPercentage)  
+[SobGroup_HealthPercentage](FunctionSobGroup_HealthPercentage)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_InStrikeGroup](FunctionSobGroup_InStrikeGroup)  
+[SobGroup_InStrikeGroup](FunctionSobGroup_InStrikeGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsBuilding](FunctionSobGroup_IsBuilding)  
+[SobGroup_IsBuilding](FunctionSobGroup_IsBuilding)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsCloaked](FunctionSobGroup_IsCloaked)  
-[SobGroup\_IsDocked](FunctionSobGroup_IsDocked)  
+[SobGroup_IsCloaked](FunctionSobGroup_IsCloaked)  
+[SobGroup_IsDocked](FunctionSobGroup_IsDocked)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsDockedSobGroup](FunctionSobGroup_IsDockedSobGroup)  
-[SobGroup\_IsDoingAbility](FunctionSobGroup_IsDoingAbility)  
+[SobGroup_IsDockedSobGroup](FunctionSobGroup_IsDockedSobGroup)  
+[SobGroup_IsDoingAbility](FunctionSobGroup_IsDoingAbility)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsGateDeployed](FunctionSobGroup_IsGateDeployed)  
+[SobGroup_IsGateDeployed](FunctionSobGroup_IsGateDeployed)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsGuardingSobGroup](FunctionSobGroup_IsGuardingSobGroup)  
+[SobGroup_IsGuardingSobGroup](FunctionSobGroup_IsGuardingSobGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsInControlGroup](FunctionSobGroup_IsInControlGroup)  
+[SobGroup_IsInControlGroup](FunctionSobGroup_IsInControlGroup)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsInVolume](FunctionSobGroup_IsInVolume)  
+[SobGroup_IsInVolume](FunctionSobGroup_IsInVolume)  
 
 "could not find volume (%s)"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_IsShipNearPoint](FunctionSobGroup_IsShipNearPoint)  
-[SobGroup\_OnScreen](FunctionSobGroup_OnScreen)  
+[SobGroup_IsShipNearPoint](FunctionSobGroup_IsShipNearPoint)  
+[SobGroup_OnScreen](FunctionSobGroup_OnScreen)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_PlayerIsInSensorRange](FunctionSobGroup_PlayerIsInSensorRange)  
-[SobGroup\_ResearchModuleExistOrSelected](FunctionSobGroup_ResearchModuleExistOrSelected)  
-[SobGroup\_SalvagedByPlayer](FunctionSobGroup_SalvagedByPlayer)  
+[SobGroup_PlayerIsInSensorRange](FunctionSobGroup_PlayerIsInSensorRange)  
+[SobGroup_ResearchModuleExistOrSelected](FunctionSobGroup_ResearchModuleExistOrSelected)  
+[SobGroup_SalvagedByPlayer](FunctionSobGroup_SalvagedByPlayer)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Selected](FunctionSobGroup_Selected)  
+[SobGroup_Selected](FunctionSobGroup_Selected)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SetMaxSpeedMultiplier](FunctionSobGroup_SetMaxSpeedMultiplier)  
-[SobGroup\_SetSpeed](FunctionSobGroup_SetSpeed)  
+[SobGroup_SetMaxSpeedMultiplier](FunctionSobGroup_SetMaxSpeedMultiplier)  
+[SobGroup_SetSpeed](FunctionSobGroup_SetSpeed)  
 
 "bad speed (%f), should be \>= 0"  
 "could not find sobgroup (%s)"  
 
-[SobGroup\_SubSystemSelected](FunctionSobGroup_SubSystemSelected)  
+[SobGroup_SubSystemSelected](FunctionSobGroup_SubSystemSelected)  
 
 "could not find sobgroup (%s)"  
 
-[SobGroup\_Count](FunctionSobGroup_Count)  
+[SobGroup_Count](FunctionSobGroup_Count)  
 
 "could not find sobgroup (%s)"
 
@@ -1849,33 +1849,33 @@ MUS\_Ambient
 **luaobjectives** *"LuaObjectives.cpp"* (Gamerule)  
 
 **Functions**  
-[Objective\_Select](FunctionObjective_Select)  
-[Objective\_AddDescription](FunctionObjective_AddDescription)  
-[Objective\_SetState](FunctionObjective_SetState)  
-[Objective\_GetState](FunctionObjective_GetState)  
-[Objective\_Add](FunctionObjective_Add)
+[Objective_Select](FunctionObjective_Select)  
+[Objective_AddDescription](FunctionObjective_AddDescription)  
+[Objective_SetState](FunctionObjective_SetState)  
+[Objective_GetState](FunctionObjective_GetState)  
+[Objective_Add](FunctionObjective_Add)
 
   
   
 **luasubtitle** *"LuaSubtitle.cpp"* (Gamerule)  
 
 **Functions**  
-[Subtitle\_IsMessageDone](FunctionSubtitle_IsMessageDone)  
-[Subtitle\_Message](FunctionSubtitle_Message)  
-[Subtitle\_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)  
-[Subtitle\_TimeCounter](FunctionSubtitle_TimeCounter)  
-[LocationCard\_IsDone](FunctionLocationCard_IsDone)  
-[Subtitle\_IsDone](FunctionSubtitle_IsDone)  
+[Subtitle_IsMessageDone](FunctionSubtitle_IsMessageDone)  
+[Subtitle_Message](FunctionSubtitle_Message)  
+[Subtitle_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)  
+[Subtitle_TimeCounter](FunctionSubtitle_TimeCounter)  
+[LocationCard_IsDone](FunctionLocationCard_IsDone)  
+[Subtitle_IsDone](FunctionSubtitle_IsDone)  
 [LocationCard](FunctionLocationCard)  
-[Subtitle\_Add](FunctionSubtitle_Add)
+[Subtitle_Add](FunctionSubtitle_Add)
 
   
   
 **luacampaign** *"LuaCampaign.cpp"* (Gamerule)  
 
 **Functions**  
-[Campaign\_QuickSaveNb](FunctionCampaign_QuickSaveNb)  
-[Campaign\_QuickSave](FunctionCampaign_QuickSave)  
+[Campaign_QuickSaveNb](FunctionCampaign_QuickSaveNb)  
+[Campaign_QuickSave](FunctionCampaign_QuickSave)  
 
 "Invalid Description"  
 
@@ -2039,7 +2039,7 @@ MUS\_Ambient
 **luaobjectives** *"LuaObjectives.cpp"* (Gamerule)  
 **luaping** *"LuaPing.cpp"* (Gamerule)  
 **luaplayer** *"LuaPlayer.cpp"* (Gamerule)  
-**luaplayer\_console** *???* (Autoexec)  
+**luaplayer_console** *???* (Autoexec)  
 **luarender** *???* (Autoexec)  
 **luasensor** *"LuaSensor.cpp"* (Gamerule)  
 **luashadow** *"LuaShadow.cpp"* (Gamerule)  

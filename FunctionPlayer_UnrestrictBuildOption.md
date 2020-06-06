@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_UnrestrictBuildOption](FunctionPlayer_UnrestrictBuildOption)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_UnrestrictBuildOption](FunctionPlayer_UnrestrictBuildOption)
 
-**Player\_UnrestrictBuildOption(\<iPlayerIndex\>, \<sBuildOption\>)**  
+**Player_UnrestrictBuildOption(\<iPlayerIndex\>, \<sBuildOption\>)**  
   
 **Description**  
 

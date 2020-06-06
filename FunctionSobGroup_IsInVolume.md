@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsInVolume](FunctionSobGroup_IsInVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsInVolume](FunctionSobGroup_IsInVolume)
 
-**SobGroup\_IsInVolume(\<sSobGroupName\>, \<sVolumeName\>)**  
+**SobGroup_IsInVolume(\<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
 
 Returns true if \<sSobGroupName\> is colliding with \<sVolumeName\>.  
-Note: Sleeping ships, such as those docked within a ship in the Volume, **will** return true -Grey\_Ghost
+Note: Sleeping ships, such as those docked within a ship in the Volume, **will** return true -Grey_Ghost
 
   
 **Example**  

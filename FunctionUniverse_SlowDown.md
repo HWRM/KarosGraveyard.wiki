@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_SlowDown](FunctionUniverse_SlowDown)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_SlowDown](FunctionUniverse_SlowDown)
 
-**Universe\_SlowDown(\<fFactor\>, \<fNumSeconds\>)**  
+**Universe_SlowDown(\<fFactor\>, \<fNumSeconds\>)**  
   
 **Description**  
 

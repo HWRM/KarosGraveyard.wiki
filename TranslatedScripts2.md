@@ -16,7 +16,7 @@
 **Single Files**  
 
 - [Data\\leveldata\\multiplayer\\Deathmatch.lua](ResourceDeathmatch) by Mikail. A working, decompiled "Deathmatch.lua".
-- [Data\\leveldata\\campaign\\ascension\\m01\_tanis\\m01\_tanis.lua](ReferenceSampleCampaignLUA) by Mikail. A tidied-up version of Mission 1's ".lua" file.
+- [Data\\leveldata\\campaign\\ascension\\m01_tanis\\m01_tanis.lua](ReferenceSampleCampaignLUA) by Mikail. A tidied-up version of Mission 1's ".lua" file.
 - [Data\\ui\\newui\\ingamemenu.lua](ResourceIngamemenu) by Mikail. A working, decompiled "ingamemenu.lua".
 - [Data\\ai\\Default.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20678)
 - [Data\\ai\\ClassDef.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19578)

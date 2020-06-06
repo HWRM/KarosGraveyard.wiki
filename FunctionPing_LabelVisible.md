@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing\_LabelVisible](FunctionPing_LabelVisible)
+**Homeworld Remastered Karos Graveyard** : [FunctionPing_LabelVisible](FunctionPing_LabelVisible)
 
-**Ping\_LabelVisible(\<iPingIndex\>, \<bVisible\>)**  
+**Ping_LabelVisible(\<iPingIndex\>, \<bVisible\>)**  
   
 **Description**  
 
@@ -9,7 +9,7 @@ Sets the visibility of the text label for the ping with the given ID.
   
 **Example**  
 
-`Ping_LabelVisible(pingid, 1)` Note: example taken from scar\_util functions
+`Ping_LabelVisible(pingid, 1)` Note: example taken from scar_util functions
 
   
 **Arguments**  

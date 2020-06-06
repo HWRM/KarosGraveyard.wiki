@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SwitchOwner](FunctionSobGroup_SwitchOwner)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SwitchOwner](FunctionSobGroup_SwitchOwner)
 
-**SobGroup\_SwitchOwner(\<sSobGroupName\>, \<iPlayerIndex\>)**  
+**SobGroup_SwitchOwner(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
 **Description**  
 
 Switches ownership of \<sSobGroupName\> to \<iPlayerIndex\>.  
-Note: The ships in \<sSobGroupName\> are removed from \<sSobGroupName\> unless this effect is disabled with [SobGroup\_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag).
+Note: The ships in \<sSobGroupName\> are removed from \<sSobGroupName\> unless this effect is disabled with [SobGroup_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag).
 
   
 **Example**  

@@ -23,12 +23,12 @@ byType table. *"Table of pairs of SobTypes (see 'sobtypes.h') and modifiers."*
 
 byOwner table. *"Table of pairs of SobOwners (see 'Selector.h') and modifiers."*  
 
-SOS\_Friendly float  
-SOS\_Enemy float  
+SOS_Friendly float  
+SOS_Enemy float  
 
 byAbility table. *"Table of pairs of target abilities (see 'abilities.h') and modifiers."*  
 
-AB\_Attack float  
+AB_Attack float  
 
 ]
 
@@ -45,12 +45,12 @@ byType table. *"Table of pairs of SobTypes (see 'sobtypes.h') and modifiers."*
 
 byOwner table. *"Table of pairs of SobOwners (see 'Selector.h') and modifiers."*  
 
-SOS\_Friendly float  
-SOS\_Enemy float  
+SOS_Friendly float  
+SOS_Enemy float  
 
 byAbility table. *"Table of pairs of target abilities (see 'abilities.h') and modifiers."*  
 
-AB\_Attack float  
+AB_Attack float  
 
 ]
 

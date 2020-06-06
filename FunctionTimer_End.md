@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer\_End](FunctionTimer_End)
+**Homeworld Remastered Karos Graveyard** : [FunctionTimer_End](FunctionTimer_End)
 
-**Timer\_End(\<Index\>)**  
+**Timer_End(\<Index\>)**  
   
 **Description**  
 
-Ends a countdown timer. Relic function included in the SCAR\_Util.lua file.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+Ends a countdown timer. Relic function included in the SCAR_Util.lua file.  
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example**  

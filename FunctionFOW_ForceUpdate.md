@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFOW\_ForceUpdate](FunctionFOW_ForceUpdate)
+**Homeworld Remastered Karos Graveyard** : [FunctionFOW_ForceUpdate](FunctionFOW_ForceUpdate)
 
-**FOW\_ForceUpdate()**  
+**FOW_ForceUpdate()**  
   
 **Description**  
 

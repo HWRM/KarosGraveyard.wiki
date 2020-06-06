@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_IsShipInVolume](FunctionPlayer_IsShipInVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_IsShipInVolume](FunctionPlayer_IsShipInVolume)
 
-**Player\_IsShipInVolume(\<iPlayerIndex\>, \<sVolumeName\>)**  
+**Player_IsShipInVolume(\<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
 

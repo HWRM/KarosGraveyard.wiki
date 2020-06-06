@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_GetCurrentMoveHeight](FunctionUniverse_GetCurrentMoveHeight)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_GetCurrentMoveHeight](FunctionUniverse_GetCurrentMoveHeight)
 
-**Universe\_GetCurrentMoveHeight()**  
+**Universe_GetCurrentMoveHeight()**  
   
 **Description**  
 

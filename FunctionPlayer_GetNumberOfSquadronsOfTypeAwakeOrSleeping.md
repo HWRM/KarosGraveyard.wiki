@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)
 
-**Player\_GetNumberOfSquadronsOfTypeAwakeOrSleeping(\<iPlayerIndex\>, \<sShipType\>)**  
+**Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
 

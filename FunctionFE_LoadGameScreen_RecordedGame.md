@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_LoadGameScreen\_RecordedGame](FunctionFE_LoadGameScreen_RecordedGame)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_LoadGameScreen_RecordedGame](FunctionFE_LoadGameScreen_RecordedGame)
 
-**FE\_LoadGameScreen\_RecordedGame()**  
+**FE_LoadGameScreen_RecordedGame()**  
   
 **Description**  
 

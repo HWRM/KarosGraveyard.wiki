@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_Letterbox](FunctionHW2_Letterbox)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Letterbox](FunctionHW2_Letterbox)
 
-**HW2\_LetterBox(\<bSwitch)**  
+**HW2_LetterBox(\<bSwitch)**  
   
 **Description:**  
 
-This function must be called from within an event table. It enables/disables the letterbox mode (usually appears when speech is spoken). Use [Camera\_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI) for switching between letterbox modes from a normal chunk.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+This function must be called from within an event table. It enables/disables the letterbox mode (usually appears when speech is spoken). Use [Camera_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI) for switching between letterbox modes from a normal chunk.  
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Arguments:**  

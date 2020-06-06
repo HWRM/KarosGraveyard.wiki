@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ChangePower](FunctionSobGroup_ChangePower)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ChangePower](FunctionSobGroup_ChangePower)
 
-**SobGroup\_ChangePower(\<sSobGroupName\>, \<sJointName\>, \<bWeaponPower\>)**  
+**SobGroup_ChangePower(\<sSobGroupName\>, \<sJointName\>, \<bWeaponPower\>)**  
   
 **Description**  
 

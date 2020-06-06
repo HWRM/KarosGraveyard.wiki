@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetSquadronsInsideNebula](FunctionSobGroup_GetSquadronsInsideNebula)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSquadronsInsideNebula](FunctionSobGroup_GetSquadronsInsideNebula)
 
-**SobGroup\_GetSquadronsInsideNebula(\<sSobGroupName\>, \<sNebulaName\>, \<iPlayerIndex\>)**  
+**SobGroup_GetSquadronsInsideNebula(\<sSobGroupName\>, \<sNebulaName\>, \<iPlayerIndex\>)**  
   
 **Description**  
 

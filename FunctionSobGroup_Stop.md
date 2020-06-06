@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Stop](FunctionSobGroup_Stop)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Stop](FunctionSobGroup_Stop)
 
-**SobGroup\_Stop(\<iPlayerIndex\>, \<sSobGroupName\>)**  
+**SobGroup_Stop(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
 **Description**  
 

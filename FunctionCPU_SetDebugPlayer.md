@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_SetDebugPlayer](FunctionCPU_SetDebugPlayer)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDebugPlayer](FunctionCPU_SetDebugPlayer)
 
-**CPU\_SetDebugPlayer(?)**  
+**CPU_SetDebugPlayer(?)**  
   
 **Description**  
 

@@ -7,7 +7,7 @@ This tutorial shows how to create a completely new ship, instead of replacing an
 **1. Create the new ship**  
   
 
-First download LeftHandBlack's [Data.zip](ArchiveDataZip) and extract it to a folder on the desktop. If you do not have a [.BIG extractor](UtilityBIG), get one, and extract ship\\hgn\_scout\\hgn\_scout.hod to the data\\ship\\hgn\_scout folder on your desktop. Then open up data\\ship and find the folder named hgn\_scout. Copy this folder and rename the new one to be hgn\_superscout. Then open the new folder and rename all the files from hgn\_scout to hgn\_superscout. Make sure that the files and the folder name are **exactly** the same. Now open up hgn\_superscout.ship in Notepad or Textpad (**not** Wordpad) and change the line `NewShipType.displayedName = "$1500"` to `NewShipType.displayedName = "Super Scout"`. This is the name of the ship that will appear in the game.
+First download LeftHandBlack's [Data.zip](ArchiveDataZip) and extract it to a folder on the desktop. If you do not have a [.BIG extractor](UtilityBIG), get one, and extract ship\\hgn_scout\\hgn_scout.hod to the data\\ship\\hgn_scout folder on your desktop. Then open up data\\ship and find the folder named hgn_scout. Copy this folder and rename the new one to be hgn_superscout. Then open the new folder and rename all the files from hgn_scout to hgn_superscout. Make sure that the files and the folder name are **exactly** the same. Now open up hgn_superscout.ship in Notepad or Textpad (**not** Wordpad) and change the line `NewShipType.displayedName = "$1500"` to `NewShipType.displayedName = "Super Scout"`. This is the name of the ship that will appear in the game.
 
   
   

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)
 
-**Player\_HasQueuedResearch(\<iPlayerIndex\>, \<sResearch\>)**  
+**Player_HasQueuedResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
 

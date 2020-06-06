@@ -1,16 +1,16 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEvent\_Stop](FunctionEvent_Stop)
+**Homeworld Remastered Karos Graveyard** : [FunctionEvent_Stop](FunctionEvent_Stop)
 
-**Event\_Stop(sEventName)**  
+**Event_Stop(sEventName)**  
   
 **Description**  
 
-Stops an 'event' started with Event\_Start.  
+Stops an 'event' started with Event_Start.  
 Mainly used in tutorial.
 
   
 **Example**  
 
-Event\_Stop("intelevent\_intro\_taskbar\_active")
+Event_Stop("intelevent_intro_taskbar_active")
 
   
 **Arguments**  

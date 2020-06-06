@@ -32,7 +32,7 @@
 [NewShipType](NewShipType)  
   
 **P**  
-[Player\_Ships](DictionaryPlayer_Ships)  
+[Player_Ships](DictionaryPlayer_Ships)  
   
 **R**  
 [reference fleets](ReferenceFleets)  

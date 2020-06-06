@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_StopEffect](FunctionFX_StopEffect)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEffect](FunctionFX_StopEffect)
 
-**FX\_StopEffect(\<iIndex\>)**  
+**FX_StopEffect(\<iIndex\>)**  
   
 **Description**  
 
-Stops the effect previously created by [FX\_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
+Stops the effect previously created by [FX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
 
   
 **Example**  
@@ -14,7 +14,7 @@ Stops the effect previously created by [FX\_PlayEffectBetweenPoints](FunctionFX_
   
 **Arguments**  
 
-**\<iIndex\>**: the index number of the event returned by [FX\_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
+**\<iIndex\>**: the index number of the event returned by [FX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
 
   
 **Scope**  

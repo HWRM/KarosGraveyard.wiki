@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_RestartGame](FunctionFE_RestartGame)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_RestartGame](FunctionFE_RestartGame)
 
-**FE\_RestartGame(\<bConfirm\>)**  
+**FE_RestartGame(\<bConfirm\>)**  
   
 **Description**  
 

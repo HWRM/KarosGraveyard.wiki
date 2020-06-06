@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_AddDefendTarget](FunctionCPU_AddDefendTarget)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_AddDefendTarget](FunctionCPU_AddDefendTarget)
 
-**CPU\_AddDefendTarget(\<iPlayerIndex\>, \<sVolumeName\>, \<fPriority\>)**  
+**CPU_AddDefendTarget(\<iPlayerIndex\>, \<sVolumeName\>, \<fPriority\>)**  
   
 **Description**  
 

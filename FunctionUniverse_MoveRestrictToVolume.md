@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_MoveRestrictToVolume](FunctionUniverse_MoveRestrictToVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_MoveRestrictToVolume](FunctionUniverse_MoveRestrictToVolume)
 
-**Universe\_MoveRestrictToVolume(\<bEnable\>, \<sVolumeName\>)**  
+**Universe_MoveRestrictToVolume(\<bEnable\>, \<sVolumeName\>)**  
   
 **Description**  
 

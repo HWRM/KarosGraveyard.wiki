@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_SpeechSubtitlePath](FunctionSound_SpeechSubtitlePath)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_SpeechSubtitlePath](FunctionSound_SpeechSubtitlePath)
 
-**Sound\_SpeechSubtitlePath(\<sSpeechFolderPath\>)**  
+**Sound_SpeechSubtitlePath(\<sSpeechFolderPath\>)**  
   
 **Description**  
 

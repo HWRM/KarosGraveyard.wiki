@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_InWorldBound](FunctionSobGroup_InWorldBound)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_InWorldBound](FunctionSobGroup_InWorldBound)
 
-**SobGroup\_InWorldBound(\<sSobGroupName\>, \<iBoundaries\>)**  
+**SobGroup_InWorldBound(\<sSobGroupName\>, \<iBoundaries\>)**  
   
 **Description**  
 

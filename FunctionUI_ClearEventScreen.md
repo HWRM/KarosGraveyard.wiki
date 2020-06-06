@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ClearEventScreen](FunctionUI_ClearEventScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ClearEventScreen](FunctionUI_ClearEventScreen)
 
-**UI\_ClearEventScreen()**  
+**UI_ClearEventScreen()**  
   
 **Description**  
 

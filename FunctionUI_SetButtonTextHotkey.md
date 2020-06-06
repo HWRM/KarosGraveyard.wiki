@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetButtonTextHotkey](FunctionUI_SetButtonTextHotkey)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetButtonTextHotkey](FunctionUI_SetButtonTextHotkey)
 
-**UI\_SetButtonTextHotkey(\<sScreenName\>, \<sButtonName\>, \<sButtonText\>, \<iButtonNumber?\>)**  
+**UI_SetButtonTextHotkey(\<sScreenName\>, \<sButtonName\>, \<sButtonText\>, \<iButtonNumber?\>)**  
   
 **Description**  
 

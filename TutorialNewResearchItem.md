@@ -94,11 +94,11 @@ If the research item adds a new ability to a ship via research, continue with th
 **New Ability Steps**  
   
 
-6\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn\_interceptor".
+6\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn_interceptor".
 
   
 
-7\. Open the "\<TargetName\>.ship" file with a text editor. E.g., "hgn\_interceptor.ship".
+7\. Open the "\<TargetName\>.ship" file with a text editor. E.g., "hgn_interceptor.ship".
 
   
 
@@ -120,11 +120,11 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 **New Weapon Steps**  
   
 
-10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\\weapon\\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon\\hgn\_antishipbomblauncher".
+10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\\weapon\\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon\\hgn_antishipbomblauncher".
 
   
 
-11\. Open the corresponding ".wepn" file with a text editor. E.g., "hgn\_antishipbomblauncher.wepn".
+11\. Open the corresponding ".wepn" file with a text editor. E.g., "hgn_antishipbomblauncher.wepn".
 
   
 
@@ -140,19 +140,19 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 
   
 
-15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\\weapon" directory. You will now have a copy named "Copy of \<weapon\_dir\>", where \<weapon\_dir\> is the individual weapon's directory name. E.g., copy the "hgn\_antishipbomblauncher" directory, and paste it to "E:\\[Homeworld2](Homeworld2)\\data\\weapon". This will result in a new directory named "Copy of hgn\_antishipbomblauncher".
+15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\\weapon" directory. You will now have a copy named "Copy of \<weapon_dir\>", where \<weapon_dir\> is the individual weapon's directory name. E.g., copy the "hgn_antishipbomblauncher" directory, and paste it to "E:\\[Homeworld2](Homeworld2)\\data\\weapon". This will result in a new directory named "Copy of hgn_antishipbomblauncher".
 
   
 
-16\. Rename the new directory to something that corresponds to your weapon, while removing **Copy of** from the name. Sometimes, simply adding a `2` (or higher number) at the end of the name is good enough. E.g., rename "Copy of hgn\_antishipbomblauncher" to "hgn\_interceptorbomblauncher".
+16\. Rename the new directory to something that corresponds to your weapon, while removing **Copy of** from the name. Sometimes, simply adding a `2` (or higher number) at the end of the name is good enough. E.g., rename "Copy of hgn_antishipbomblauncher" to "hgn_interceptorbomblauncher".
 
   
 
-17\. Go to the new weapon's directory, and rename the ".wepn" file to the same name chosen in the previous step. E.g., rename "hgn\_antishipbomblauncher.wepn" to "hgn\_interceptorbomblauncher.wepn".
+17\. Go to the new weapon's directory, and rename the ".wepn" file to the same name chosen in the previous step. E.g., rename "hgn_antishipbomblauncher.wepn" to "hgn_interceptorbomblauncher.wepn".
 
   
 
-18\. Open the ".wepn" file with a text editor. E.g., "hgn\_interceptorbomblauncher.wepn".
+18\. Open the ".wepn" file with a text editor. E.g., "hgn_interceptorbomblauncher.wepn".
 
   
 
@@ -168,11 +168,11 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 
   
 
-21\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn\_interceptor".
+21\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn_interceptor".
 
   
 
-22\. Open the "\<TargetName\>.ship" file with a text editor. E.g., "hgn\_interceptor.ship".
+22\. Open the "\<TargetName\>.ship" file with a text editor. E.g., "hgn_interceptor.ship".
 
   
 
@@ -196,7 +196,7 @@ Note: There is actually more that should be edited for best results when adding 
 
   
 
-\<Special\_Attack\_Name\> is the name of the special attack as defined in the specialattacks.lua file. E.g.:
+\<Special_Attack_Name\> is the name of the special attack as defined in the specialattacks.lua file. E.g.:
 
   
 

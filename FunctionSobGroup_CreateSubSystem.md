@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_CreateSubSystem](FunctionSobGroup_CreateSubSystem)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CreateSubSystem](FunctionSobGroup_CreateSubSystem)
 
-**SobGroup\_CreateSubSystem(\<sSobGroupName\>, \<sSubSystemNameOrType\>)**  
+**SobGroup_CreateSubSystem(\<sSobGroupName\>, \<sSubSystemNameOrType\>)**  
   
 **Description:**  
 

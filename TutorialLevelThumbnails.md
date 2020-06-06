@@ -34,7 +34,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 - Click **Edit** \> **Paste**, and use the **Move** tool to move the thumbnail overtop of the original picture.
 - Click **File** \> **Save As...**
 - Select **DDS** from the file type box.
-- Name the file the same as your ".level" name + "\_thumb" (ex: "2p\_foundry.level" needs a file called "2p\_foundry\_thumb.dds")
+- Name the file the same as your ".level" name + "_thumb" (ex: "2p_foundry.level" needs a file called "2p_foundry_thumb.dds")
 - When prompted for the options on the DDS file, select **DTX1 - 1 Bit Alpha** (this works)
 - Click **Save**  
     Note: if you don't have Photoshop, then you could also create a 32-bit .TGA image and convert it using the .DDS converter, found [here](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236). -Mikail
@@ -46,7 +46,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 - Click **File** \> **Create From File**
 - Select the DDS file you want to turn into a ROT file.
 - Click **Open**. The ROT file will automatically be created.
-- Find the ROT file, and rename it to remove the "\_NEW" part so you're left with "\<[LevelName](LevelName)\>\_thumb.ROT", where **\<[LevelName](LevelName)\>** is the name of your level.
+- Find the ROT file, and rename it to remove the "_NEW" part so you're left with "\<[LevelName](LevelName)\>_thumb.ROT", where **\<[LevelName](LevelName)\>** is the name of your level.
 - Place the ROT file in the same directory as the ".level" file.
 
   

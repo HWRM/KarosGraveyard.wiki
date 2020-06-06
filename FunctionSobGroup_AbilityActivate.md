@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AbilityActivate](FunctionSobGroup_AbilityActivate)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AbilityActivate](FunctionSobGroup_AbilityActivate)
 
-**SobGroup\_AbilityActivate(\<sSobGroupName\>, \<iAbilityIndex\>, \<bActivate\>)**  
+**SobGroup_AbilityActivate(\<sSobGroupName\>, \<iAbilityIndex\>, \<bActivate\>)**  
   
 **Description**  
 
@@ -16,7 +16,7 @@ Note: only works if the ship has the ability.
 **Arguments**  
 
 **\<sSobGroupName\>:** the name of the [SobGroup](SobGroup).  
-**\<iAbilityIndex\>:** the index number of the ability. See [SobGroup\_CanDoAbility](FunctionSobGroup_CanDoAbility) for a list of abilities  
+**\<iAbilityIndex\>:** the index number of the ability. See [SobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility) for a list of abilities  
 **\<bActivate\>:** 0 is disable, 1 is enable.
 
   
@@ -29,7 +29,7 @@ Note: only works if the ship has the ability.
 
 [Function Reference](FunctionReference)
 
-[SobGroup\_CanDoAbility](FunctionSobGroup_CanDoAbility)
+[SobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 

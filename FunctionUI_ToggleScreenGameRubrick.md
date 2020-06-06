@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ToggleScreenGameRubrick](FunctionUI_ToggleScreenGameRubrick)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ToggleScreenGameRubrick](FunctionUI_ToggleScreenGameRubrick)
 
-**UI\_ToggleScreenGameRubrick(\<sScreenName\>, \<sScreenOrElementName\>, \<bToggle\>, \<iType\>)**  
+**UI_ToggleScreenGameRubrick(\<sScreenName\>, \<sScreenOrElementName\>, \<bToggle\>, \<iType\>)**  
   
 **Description**  
 

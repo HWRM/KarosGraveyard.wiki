@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_Fade](FunctionUniverse_Fade)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_Fade](FunctionUniverse_Fade)
 
-**Universe\_Fade(\<fPercentage\>, \<fTime\>)**  
+**Universe_Fade(\<fPercentage\>, \<fTime\>)**  
   
 **Description**  
 

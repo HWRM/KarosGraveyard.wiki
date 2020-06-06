@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_Interpolate](FunctionCamera_Interpolate)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_Interpolate](FunctionCamera_Interpolate)
 
-**Camera\_Interpolate(\<sFromCameraPoint\>, \<sToCameraPoint\>, \<fTransitTime\>)**  
+**Camera_Interpolate(\<sFromCameraPoint\>, \<sToCameraPoint\>, \<fTransitTime\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_CountByPlayer](FunctionSobGroup_CountByPlayer)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CountByPlayer](FunctionSobGroup_CountByPlayer)
 
-**SobGroup\_CountByPlayer(\<sSobGroupName\>, \<iPlayerIndex\>)**  
+**SobGroup_CountByPlayer(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
 **Description**  
 

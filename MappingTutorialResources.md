@@ -11,7 +11,7 @@ FYI: The word "Determ" in **DetermChunk** refers to [deterministic data](Diction
 
   
 
-Asteroids:\*\*\_\_
+Asteroids:\*\*__
 
   
 
@@ -31,7 +31,7 @@ Default asteroid stats: Level 3 asteroids have 9000 RU, level 4s have 18,000 RU,
   
   
 
-Salvageable Debris:\*\*\_\_
+Salvageable Debris:\*\*__
 
   
 
@@ -42,14 +42,14 @@ Salvageable Debris:\*\*\_\_
 *Default values: `addSalvage("Slv_Chunk_Lrg03", {0.0, 0.0, 0.0,}, 100, 0, 0, 0, 0)`*  
   
 
-**[ChunkType](ChunkType)** ranges from `Slv_Chunk_Lrg01` to `Slv_Chunk_Lrg05`, with 1 being the smallest and 5 being the largest. You can also put in Slv\_Chunk\_Sml01 through to 08.
+**[ChunkType](ChunkType)** ranges from `Slv_Chunk_Lrg01` to `Slv_Chunk_Lrg05`, with 1 being the smallest and 5 being the largest. You can also put in Slv_Chunk_Sml01 through to 08.
 
 **RU** is a multiplier applied to the default RU amount contained in each debris chunk. This works the same as with asteroids.
 
   
   
 
-Dust Clouds:\*\*\_\_ these obscure sensors and can be charged with ion beams
+Dust Clouds:\*\*__ these obscure sensors and can be charged with ion beams
 
   
 
@@ -63,7 +63,7 @@ Dust Clouds:\*\*\_\_ these obscure sensors and can be charged with ion beams
 [DustCloudType](DustCloudType) **can be any of the following:**
 
 `DustCloud_0 DustCloud_NoRes DustCloud_NoRes_M05 DustCloud_NoRes2 DustCloud_NoRes2_M05 DustCloud_NoRes3 DustCloud_NoRes3_M05 DustCloud_NoRes_NoCharge DustCloud_Teal`  
-Note: using DustCloud\_NoRes\_NoCharge crashes the game.  
+Note: using DustCloud_NoRes_NoCharge crashes the game.  
 
 R**,** G**,** B is the RGB code (0 to 255).
 
@@ -74,7 +74,7 @@ Size is the dust cloud's diameter.
   
   
 
-Nebulae:\*\*\_\_ these damage ships!
+Nebulae:\*\*__ these damage ships!
 
   
 
@@ -96,7 +96,7 @@ Nebulae:\*\*\_\_ these damage ships!
 **Size** is the dust cloud's diameter.  
 Note: for the [NebulaType](NebulaType), "nebula" is often mispelled "nebual".  
 Note: nebulae are only colored on the side that is lit by the local lighsources. -bobthedog  
-Note: the misty fog will only be seen when looking toward the center of the nebula in a 90 degree arch left or right of center. If you look at a object in the nebula, away from the center of the nebula, the misty effect disappears. So this makes populating a map difficult, where all visable directions show a fog effect. You will need to put many nebulas, where the center is on the edge of the map and not in the center of the map. -iron\_man123  
+Note: the misty fog will only be seen when looking toward the center of the nebula in a 90 degree arch left or right of center. If you look at a object in the nebula, away from the center of the nebula, the misty effect disappears. So this makes populating a map difficult, where all visable directions show a fog effect. You will need to put many nebulas, where the center is on the edge of the map and not in the center of the map. -iron_man123  
 Note: damage is done at about 200 HP per second. And, damage can't stack (i.e., overlapping several nebulae does not inflict more damage), though the effect of a dustcloud or nebula on an object's detectability via sensors *does* stack (i.e., overlapping several dust clouds or nebulae *does* make an object harder to detect using sensors).
 
   

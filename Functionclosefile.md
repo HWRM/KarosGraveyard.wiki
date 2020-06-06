@@ -4,7 +4,7 @@
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
-*"This function closes the given file. It does not modify either **\_INPUT** or **\_OUTPUT**."*
+*"This function closes the given file. It does not modify either **_INPUT** or **_OUTPUT**."*
 
   
 **Example**  

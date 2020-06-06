@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionProfile\_UnlockMovies](FunctionProfile_UnlockMovies)
+**Homeworld Remastered Karos Graveyard** : [FunctionProfile_UnlockMovies](FunctionProfile_UnlockMovies)
 
-**Profile\_UnlockMovies(?)**  
+**Profile_UnlockMovies(?)**  
   
 **Description**  
 

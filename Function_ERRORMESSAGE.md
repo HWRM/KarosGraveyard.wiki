@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [Function\_ERRORMESSAGE](Function_ERRORMESSAGE)
+**Homeworld Remastered Karos Graveyard** : [Function_ERRORMESSAGE](Function_ERRORMESSAGE)
 
 To be filled in later. -nickersonm
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ExitApp](FunctionUI_ExitApp)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ExitApp](FunctionUI_ExitApp)
 
-**UI\_ExitApp()**  
+**UI_ExitApp()**  
   
 **Description**  
 

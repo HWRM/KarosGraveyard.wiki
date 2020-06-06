@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_TotalShipsBuilt](FunctionStats_TotalShipsBuilt)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalShipsBuilt](FunctionStats_TotalShipsBuilt)
 
-**Stats\_TotalShipsBuilt(\<iPlayerIndex\>)**  
+**Stats_TotalShipsBuilt(\<iPlayerIndex\>)**  
   
 **Description**  
 

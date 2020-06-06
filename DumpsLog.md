@@ -16,7 +16,7 @@ data\\leveldata\\multiplayer\\deathmatch.lua *[can dump]*
 dofilepath  
 globals  
 **didn't work**  
-The 'HW2\_' functions seem to only work in campaigns, for some reason.
+The 'HW2_' functions seem to only work in campaigns, for some reason.
 
   
 \*.level *[can't dump]*  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_PlaySound](FunctionUI_PlaySound)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_PlaySound](FunctionUI_PlaySound)
 
-**UI\_PlaySound(?)**  
+**UI_PlaySound(?)**  
   
 **Description**  
 

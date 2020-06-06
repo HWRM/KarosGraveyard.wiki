@@ -40,11 +40,11 @@ letterboxAspect float
 smWorldplaneFlashOnTime float  
 smWorldplaneFlashOffTime float  
   
-SPI\_WorldPlaneScale = 1  
-SPI\_HorizonLineScale = 2  
-SPI\_HorizonOrigin = 3  
-SPI\_WorldPlaneColour = 4  
-SPI\_WorldLineColour = 5  
+SPI_WorldPlaneScale = 1  
+SPI_HorizonLineScale = 2  
+SPI_HorizonOrigin = 3  
+SPI_WorldPlaneColour = 4  
+SPI_WorldLineColour = 5  
   
 horizonRadius float  
 horizonHeight float  
@@ -69,8 +69,8 @@ placement3D table
 placementFlags table containing strings  
 position table containing XYZ coordinates  
 scale table containing 3D vector  
-visibility table containing 0 (zero) or strings beginning with "SVF\_"  
-invisibility table containing 0 (zero) or strings beginning with "SVF\_"  
+visibility table containing 0 (zero) or strings beginning with "SVF_"  
+invisibility table containing 0 (zero) or strings beginning with "SVF_"  
 
 ]
 

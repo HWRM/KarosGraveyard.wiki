@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetBounty](FunctionPlayer_SetBounty)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetBounty](FunctionPlayer_SetBounty)
 
-**Player\_SetBounty(\<iPlayerIndex\>, \<iMultiplier\>)**  
+**Player_SetBounty(\<iPlayerIndex\>, \<iMultiplier\>)**  
   
 **Description**  
 

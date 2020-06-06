@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_GetWorldBounds](FunctionUniverse_GetWorldBounds)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_GetWorldBounds](FunctionUniverse_GetWorldBounds)
 
-**[Universe\_GetWorldBounds](FunctionUniverse_GetWorldBounds)()**  
+**[Universe_GetWorldBounds](FunctionUniverse_GetWorldBounds)()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_HealthPercentage](FunctionSobGroup_HealthPercentage)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_HealthPercentage](FunctionSobGroup_HealthPercentage)
 
-**SobGroup\_HealthPercentage(\<sSobGroupName\>)**  
+**SobGroup_HealthPercentage(\<sSobGroupName\>)**  
   
 **Description**  
 

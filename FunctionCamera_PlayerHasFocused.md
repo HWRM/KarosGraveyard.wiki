@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_PlayerHasFocused](FunctionCamera_PlayerHasFocused)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_PlayerHasFocused](FunctionCamera_PlayerHasFocused)
 
-**Camera\_PlayerHasFocused(\<sSobGroupName\>)**  
+**Camera_PlayerHasFocused(\<sSobGroupName\>)**  
   
 **Description**  
 

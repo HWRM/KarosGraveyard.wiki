@@ -4,7 +4,7 @@
   
 I've created some functions that allow you to create simply shaped RU patches. I've made the variables to be similar to those used by HW1. So, if you have experience making maps for HW1, this will be a lot easier for you.  
   
-In the functions below, replace the **#**'s with the desired numerical values. **ru** is the number of asteroids. **type** is the type of asteroid, e.g. **"Asteroid\_2"**. **posX**, **posZ**, and **posY** are the coordinates of the patch's center. **rotY** and **rotZ** are the angles of rotation around, firstly, the Y-axis and, secondly, the Z-axis (the object is rotated around the Y-axis first, and the Z-axis second). The other variables should be self-explanatory.  
+In the functions below, replace the **#**'s with the desired numerical values. **ru** is the number of asteroids. **type** is the type of asteroid, e.g. **"Asteroid_2"**. **posX**, **posZ**, and **posY** are the coordinates of the patch's center. **rotY** and **rotZ** are the angles of rotation around, firstly, the Y-axis and, secondly, the Z-axis (the object is rotated around the Y-axis first, and the Z-axis second). The other variables should be self-explanatory.  
   
 **Basic Shape Functions**  
   

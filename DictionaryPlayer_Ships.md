@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [DictionaryPlayer\_Ships](DictionaryPlayer_Ships)
+**Homeworld Remastered Karos Graveyard** : [DictionaryPlayer_Ships](DictionaryPlayer_Ships)
 
-**Player\_Ships**  
+**Player_Ships**  
   
 The name of a sobgroup, always followed by the index number of a player, containing all the active (i.e., not docked or in hyperspace) ships belonging to that player.  
   

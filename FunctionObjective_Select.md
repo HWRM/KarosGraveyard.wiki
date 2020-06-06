@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective\_Select](FunctionObjective_Select)
+**Homeworld Remastered Karos Graveyard** : [FunctionObjective_Select](FunctionObjective_Select)
 
-**Objective\_Select(\<iObjectiveIndex\>)**  
+**Objective_Select(\<iObjectiveIndex\>)**  
   
 **Description**  
 
@@ -14,7 +14,7 @@ Makes an objective selectable in the Objective List.
   
 **Arguments**  
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective\_Add](FunctionObjective_Add)).
+**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).
 
   
 **Scope**  

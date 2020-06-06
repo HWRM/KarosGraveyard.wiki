@@ -4,7 +4,7 @@
   
 **Description**  
 
-Sets the specified state within the ship's MADState class. Will not trigger a call to the corresponding **\_OnSet** Lua function. This is useful for making the setting of a state dependent upon an animation completing, or reaching a pause point.  
+Sets the specified state within the ship's MADState class. Will not trigger a call to the corresponding **_OnSet** Lua function. This is useful for making the setting of a state dependent upon an animation completing, or reaching a pause point.  
 Returns nothing.
 
   

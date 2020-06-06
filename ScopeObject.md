@@ -6,8 +6,8 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 -----
 
   
-**\_**  
-[\_ERRORMESSAGE](Function_ERRORMESSAGE)  
+**_**  
+[_ERRORMESSAGE](Function_ERRORMESSAGE)  
   
 **A**  
 [addAbility](FunctionaddAbility)  
@@ -57,7 +57,7 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
   
 **M**  
 [mc](Functionmc) defined in "data\\scripts\\utilityfunctions.lua"  
-[mc\_init](Functionmc_init) defined in "data\\scripts\\utilityfunctions.lua"  
+[mc_init](Functionmc_init) defined in "data\\scripts\\utilityfunctions.lua"  
   
 **N**  
 [newtag](Functionnewtag)  
@@ -65,8 +65,8 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [nextvar](Functionnextvar)  
   
 **P**  
-[p\_import](Functionp_import) defined in "data\\scripts\\utilityfunctions.lua"  
-[p\_setpath](Functionp_setpath) defined in "data\\scripts\\utilityfunctions.lua"  
+[p_import](Functionp_import) defined in "data\\scripts\\utilityfunctions.lua"  
+[p_setpath](Functionp_setpath) defined in "data\\scripts\\utilityfunctions.lua"  
 [print](Functionprint)  
 [printShipsFile](FunctionprintShipsFile) defined in "data\\scripts\\utilityfunctions.lua"  
   

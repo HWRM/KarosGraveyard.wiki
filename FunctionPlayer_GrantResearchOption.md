@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_GrantResearchOption](FunctionPlayer_GrantResearchOption)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GrantResearchOption](FunctionPlayer_GrantResearchOption)
 
-**Player\_GrantResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
+**Player_GrantResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
 

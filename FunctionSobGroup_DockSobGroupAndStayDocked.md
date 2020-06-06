@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_DockSobGroupAndStayDocked](FunctionSobGroup_DockSobGroupAndStayDocked)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DockSobGroupAndStayDocked](FunctionSobGroup_DockSobGroupAndStayDocked)
 
-**SobGroup\_DockSobGroupAndStayDocked(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
+**SobGroup_DockSobGroupAndStayDocked(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
   
 **Description**  
 

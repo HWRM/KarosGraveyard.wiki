@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_IsRunTimeSobGroupEmpty](FunctionHW2_IsRunTimeSobGroupEmpty)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_IsRunTimeSobGroupEmpty](FunctionHW2_IsRunTimeSobGroupEmpty)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

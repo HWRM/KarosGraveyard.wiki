@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_AltFocusWithVolume](FunctionCamera_AltFocusWithVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AltFocusWithVolume](FunctionCamera_AltFocusWithVolume)
 
-**Camera\_AltFocusWithVolume(\<sSobGroupName\>, \<bCloseZoom\>, \<sVolumeName\>)**  
+**Camera_AltFocusWithVolume(\<sSobGroupName\>, \<bCloseZoom\>, \<sVolumeName\>)**  
   
 **Description**  
 
-Same as Camera\_AltFocus, except a volume can be added to the focus.
+Same as Camera_AltFocus, except a volume can be added to the focus.
 
   
 **Example**  

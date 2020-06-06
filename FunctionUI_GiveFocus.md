@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_GiveFocus](FunctionUI_GiveFocus)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_GiveFocus](FunctionUI_GiveFocus)
 
-**UI\_GiveFocus(\<sFieldName\>, \<sScreenName\>)**  
+**UI_GiveFocus(\<sFieldName\>, \<sScreenName\>)**  
   
 **Description**  
 

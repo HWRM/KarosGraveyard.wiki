@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_GrantBuild](FunctionHW2_GrantBuild)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_GrantBuild](FunctionHW2_GrantBuild)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

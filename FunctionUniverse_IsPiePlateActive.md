@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_IsPiePlateActive](FunctionUniverse_IsPiePlateActive)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_IsPiePlateActive](FunctionUniverse_IsPiePlateActive)
 
-**Universe\_IsPiePlateActive()**  
+**Universe_IsPiePlateActive()**  
   
 **Description**  
 

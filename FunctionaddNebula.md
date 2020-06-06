@@ -17,19 +17,19 @@ Adds a nebula to a ".level" file. These damage ships!
 **\<sNebulaName\>**: the name of the nebula.  
 **\<sNebulaType\>**: the type of nebula. Can be any of the following:  
 
-"M05\_DustCloud\_Nebula"  
-"M05\_NebualDustCloud\_NoRes"  
-"M05\_NebualDustCloud\_NoRes2"  
-"M05\_NebualDustCloud\_NoRes3"  
-"M07\_Foundry\_Radiation"  
-"M08\_NoDamage\_Radiation"  
-"M11\_Bentusi\_Debris"  
-"M11\_Bentusi\_Radiation"  
-"MP\_Bentusi\_Radiation"  
-"Nebula01\_Cream"  
-"Nebula01\_Teal"  
-"Nebula\_0"  
-"Nebula\_Hiding"  
+"M05_DustCloud_Nebula"  
+"M05_NebualDustCloud_NoRes"  
+"M05_NebualDustCloud_NoRes2"  
+"M05_NebualDustCloud_NoRes3"  
+"M07_Foundry_Radiation"  
+"M08_NoDamage_Radiation"  
+"M11_Bentusi_Debris"  
+"M11_Bentusi_Radiation"  
+"MP_Bentusi_Radiation"  
+"Nebula01_Cream"  
+"Nebula01_Teal"  
+"Nebula_0"  
+"Nebula_Hiding"  
 "Radiation"  
 
 **\<tPosition\>**: a table containing the nebula's X, Z, and Y coordinates.  

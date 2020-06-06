@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddPosition](FunctionATI_AddPosition)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddPosition](FunctionATI_AddPosition)
 
-**ATI\_AddPosition(\<iATIIndex\>, \<tPosition\>)**  
+**ATI_AddPosition(\<iATIIndex\>, \<tPosition\>)**  
   
 **Description**  
 

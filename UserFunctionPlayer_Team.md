@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_Team](UserFunctionPlayer_Team)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_Team](UserFunctionPlayer_Team)
 
 Returns the team number of a player (may be a different number than what is in the game-setup screen).  
   

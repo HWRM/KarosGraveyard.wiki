@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_Fade](FunctionHW2_Fade)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Fade](FunctionHW2_Fade)
 
-**HW2\_Fade(\<bState\>)**  
+**HW2_Fade(\<bState\>)**  
   
 **Description:**  
 
-This function must be called from an event table. It fades/unfades the screen. Use [Universe\_Fade](FunctionUniverse_Fade) to do the same from a normal chunk.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+This function must be called from an event table. It fades/unfades the screen. Use [Universe_Fade](FunctionUniverse_Fade) to do the same from a normal chunk.  
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example:**  

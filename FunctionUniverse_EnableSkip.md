@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_EnableSkip](FunctionUniverse_EnableSkip)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_EnableSkip](FunctionUniverse_EnableSkip)
 
-**Universe\_EnableSkip(\<bEnable\>)**  
+**Universe_EnableSkip(\<bEnable\>)**  
   
 **Description**  
 

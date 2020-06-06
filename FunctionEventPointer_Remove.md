@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer\_Remove](FunctionEventPointer_Remove)
+**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer_Remove](FunctionEventPointer_Remove)
 
-**EventPointer\_Remove(\<iPointerId\>)**  
+**EventPointer_Remove(\<iPointerId\>)**  
   
 **Description**  
 

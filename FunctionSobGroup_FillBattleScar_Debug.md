@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FillBattleScar\_Debug](FunctionSobGroup_FillBattleScar_Debug)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillBattleScar_Debug](FunctionSobGroup_FillBattleScar_Debug)
 
-**SobGroup\_FillBattleScar\_Debug(\<sSobGroupName\>, \<sScarTypeName\>, \<iMaxNumScars\>)**  
+**SobGroup_FillBattleScar_Debug(\<sSobGroupName\>, \<sScarTypeName\>, \<iMaxNumScars\>)**  
   
 **Description**  
 

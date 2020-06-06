@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Resource](FunctionSobGroup_Resource)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Resource](FunctionSobGroup_Resource)
 
-**SobGroup\_Resource(, )**  
+**SobGroup_Resource(, )**  
   
 **Description**  
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_ResearchTotal](FunctionStats_ResearchTotal)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_ResearchTotal](FunctionStats_ResearchTotal)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SpawnNewShipInSobGroup](FunctionSobGroup_SpawnNewShipInSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SpawnNewShipInSobGroup](FunctionSobGroup_SpawnNewShipInSobGroup)
 
-**SobGroup\_SpawnNewShipInSobGroup(\<iPlayerIndex\>, \<sShipType\>, \<sSquadronName\>, \<sSobGroupToAddToName\>, \<sVolumeName\>)**  
+**SobGroup_SpawnNewShipInSobGroup(\<iPlayerIndex\>, \<sShipType\>, \<sSquadronName\>, \<sSobGroupToAddToName\>, \<sVolumeName\>)**  
   
 **Description**  
 
 Creates a \<sShipType\> named \<sSquadronName\>, places it in the middle of \<sVolumeName\>, adds it to \<sSobGroupToAddToName\>, and gives it to \<iPlayerIndex\>.  
-Note: any type of ship may be spawned, unlike [SobGroup\_CreateShip](FunctionSobGroup_CreateShip).
+Note: any type of ship may be spawned, unlike [SobGroup_CreateShip](FunctionSobGroup_CreateShip).
 
   
 **Example** (from the HW Classic Mod)  
@@ -30,7 +30,7 @@ Note: any type of ship may be spawned, unlike [SobGroup\_CreateShip](FunctionSob
 
 [Scope: Gametype](ScopeGameType)
 
-[Function: SobGroup\_CreateShip](FunctionSobGroup_CreateShip)
+[Function: SobGroup_CreateShip](FunctionSobGroup_CreateShip)
 
 # Comments
 

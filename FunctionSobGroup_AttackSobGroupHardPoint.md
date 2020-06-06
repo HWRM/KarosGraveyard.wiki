@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AttackSobGroupHardPoint](FunctionSobGroup_AttackSobGroupHardPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AttackSobGroupHardPoint](FunctionSobGroup_AttackSobGroupHardPoint)
 
-**SobGroup\_AttackSobGroupHardPoint(\<sSobGroupName\>, \<sSobGroupTargetName\>, \<sTargetHardPoint\>)**  
+**SobGroup_AttackSobGroupHardPoint(\<sSobGroupName\>, \<sSobGroupTargetName\>, \<sTargetHardPoint\>)**  
   
 **Description**  
 

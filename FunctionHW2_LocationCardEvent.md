@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_LocationCardEvent](FunctionHW2_LocationCardEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_LocationCardEvent](FunctionHW2_LocationCardEvent)
 
-**HW2\_LocationCardEvent(\<sText\>, \<fTime\>)**  
+**HW2_LocationCardEvent(\<sText\>, \<fTime\>)**  
   
 **Description:**  
 
 This function must be called from within an event table. It displays a text at the bottom of the screen with \<sText\> for \<fTime\>. Use [LocationCard](FunctionLocationCard) for an equivalent function called from a normal chunk (outside an event table).  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example:**  

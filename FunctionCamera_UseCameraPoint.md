@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_UseCameraPoint](FunctionCamera_UseCameraPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_UseCameraPoint](FunctionCamera_UseCameraPoint)
 
-**Camera\_UseCameraPoint(\<sCameraName\>)**  
+**Camera_UseCameraPoint(\<sCameraName\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Kamikaze](FunctionSobGroup_Kamikaze)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Kamikaze](FunctionSobGroup_Kamikaze)
 
-**SobGroup\_Kamikaze(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
+**SobGroup_Kamikaze(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
 

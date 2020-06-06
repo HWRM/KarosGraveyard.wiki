@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_LoadGameScreen](FunctionFE_LoadGameScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_LoadGameScreen](FunctionFE_LoadGameScreen)
 
-**FE\_LoadGameScreen()**  
+**FE_LoadGameScreen()**  
   
 **Description**  
 

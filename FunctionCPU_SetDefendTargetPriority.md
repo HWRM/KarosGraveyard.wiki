@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_SetDefendTargetPriority](FunctionCPU_SetDefendTargetPriority)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDefendTargetPriority](FunctionCPU_SetDefendTargetPriority)
 
-**CPU\_SetDefendTargetPriority(?)**  
+**CPU_SetDefendTargetPriority(?)**  
   
 **Description**  
 

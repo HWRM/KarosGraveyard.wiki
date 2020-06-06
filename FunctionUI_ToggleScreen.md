@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ToggleScreen](FunctionUI_ToggleScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ToggleScreen](FunctionUI_ToggleScreen)
 
-UI\_ToggleScreen(\<sScreenName\>, \<bToggle\>)  
+UI_ToggleScreen(\<sScreenName\>, \<bToggle\>)  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer\_Display](FunctionTimer_Display)
+**Homeworld Remastered Karos Graveyard** : [FunctionTimer_Display](FunctionTimer_Display)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

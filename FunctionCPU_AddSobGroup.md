@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_AddSobGroup](FunctionCPU_AddSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_AddSobGroup](FunctionCPU_AddSobGroup)
 
-**CPU\_AddSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
+**CPU_AddSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
 **Description**  
 
-Sets or restores AI control over a sobgroup (e.g., after AI control was removed from the sobgroup using the [CPU\_RemoveSobGroup](FunctionCPU_RemoveSobGroup) function).
+Sets or restores AI control over a sobgroup (e.g., after AI control was removed from the sobgroup using the [CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup) function).
 
   
 **Example**  
@@ -22,7 +22,7 @@ Sets or restores AI control over a sobgroup (e.g., after AI control was removed 
 
 [Function Reference](FunctionReference)
 
-[CPU\_RemoveSobGroup](FunctionCPU_RemoveSobGroup)
+[CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup)
 
 # Comments
 

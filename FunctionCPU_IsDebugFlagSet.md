@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_IsDebugFlagSet](FunctionCPU_IsDebugFlagSet)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_IsDebugFlagSet](FunctionCPU_IsDebugFlagSet)
 
-**CPU\_IsDebugFlagSet(?)**  
+**CPU_IsDebugFlagSet(?)**  
   
 **Description**  
 

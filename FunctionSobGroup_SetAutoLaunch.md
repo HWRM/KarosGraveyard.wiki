@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetAutoLaunch](FunctionSobGroup_SetAutoLaunch)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetAutoLaunch](FunctionSobGroup_SetAutoLaunch)
 
-**SobGroup\_SetAutoLaunch(\<sSobGroupName\>, \<iLaunchSetting\>)**  
+**SobGroup_SetAutoLaunch(\<sSobGroupName\>, \<iLaunchSetting\>)**  
   
 **Description**  
 

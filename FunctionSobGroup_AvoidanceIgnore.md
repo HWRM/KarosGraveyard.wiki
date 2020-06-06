@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
 
-**SobGroup\_AvoidanceIgnore(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
+**SobGroup_AvoidanceIgnore(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
 

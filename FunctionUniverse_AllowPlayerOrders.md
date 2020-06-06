@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_AllowPlayerOrders](FunctionUniverse_AllowPlayerOrders)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowPlayerOrders](FunctionUniverse_AllowPlayerOrders)
 
-**Universe\_AllowPlayerOrders(\<bEnable\>)**  
+**Universe_AllowPlayerOrders(\<bEnable\>)**  
   
 **Description**  
 

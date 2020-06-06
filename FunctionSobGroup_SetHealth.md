@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetHealth](FunctionSobGroup_SetHealth)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetHealth](FunctionSobGroup_SetHealth)
 
-**SobGroup\_SetHealth(\<sSobGroupName\>, \<fHealth\>)**  
+**SobGroup_SetHealth(\<sSobGroupName\>, \<fHealth\>)**  
   
 **Description**  
 
 Sets the health of all ships in \<sSobGroupName\> to \<fHealth\> times the maximum value.  
-Note: this function is a mirror function of [SobGroup\_TakeDamage](FunctionSobGroup_TakeDamage).  
+Note: this function is a mirror function of [SobGroup_TakeDamage](FunctionSobGroup_TakeDamage).  
 Note: I think that setting a ships health to zero while it is in hyperspace causes the ship's debris to remain in hyperspace, as well. -Mikail
 
   

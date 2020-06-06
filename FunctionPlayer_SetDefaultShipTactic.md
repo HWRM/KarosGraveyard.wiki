@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetDefaultShipTactic](FunctionPlayer_SetDefaultShipTactic)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetDefaultShipTactic](FunctionPlayer_SetDefaultShipTactic)
 
-**Player\_SetDefaultShipTactic(\<iPlayerIndex\>, \<iTactic\>)**  
+**Player_SetDefaultShipTactic(\<iPlayerIndex\>, \<iTactic\>)**  
   
 **Description**  
 

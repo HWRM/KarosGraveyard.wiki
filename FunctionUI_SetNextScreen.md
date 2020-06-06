@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetNextScreen](FunctionUI_SetNextScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetNextScreen](FunctionUI_SetNextScreen)
 
-**UI\_SetNextScreen(\<sNextScreenName\>, \<sCurrentScreenName\>)**  
+**UI_SetNextScreen(\<sNextScreenName\>, \<sCurrentScreenName\>)**  
   
 **Description**  
 
-Sets (preloads?) the next screen before loading it using [UI\_NextScreen()](FunctionUI_NextScreen).
+Sets (preloads?) the next screen before loading it using [UI_NextScreen()](FunctionUI_NextScreen).
 
   
 **Example**  
@@ -20,7 +20,7 @@ Sets (preloads?) the next screen before loading it using [UI\_NextScreen()](Func
   
 **Related Pages:**  
 
-[UI\_NextScreen()](FunctionUI_NextScreen)
+[UI_NextScreen()](FunctionUI_NextScreen)
 
 [Function Reference](FunctionReference)
 

@@ -32,9 +32,9 @@ Place ambient track .fda's into the directory "data/sound/music/\<your music col
 
 **ambientIDX**: the starting index for the ambient tracks.  
 **battleIDX**: the starting index for the battle tracks.  
-**score\_flag**: if this is a multitrack playlist.  
-**track\_count**: the number of tracks in the playlist.  
-**music\_path**: the path to the music files in the HW2 directory.  
+**score_flag**: if this is a multitrack playlist.  
+**track_count**: the number of tracks in the playlist.  
+**music_path**: the path to the music files in the HW2 directory.  
 **musicTable**:  
 
 **path**: the filename of the .fda file.  

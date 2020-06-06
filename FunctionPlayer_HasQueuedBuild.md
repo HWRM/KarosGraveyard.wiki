@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_HasQueuedBuild](FunctionPlayer_HasQueuedBuild)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasQueuedBuild](FunctionPlayer_HasQueuedBuild)
 
-**Player\_HasQueuedBuild(\<iPlayerIndex\>, \<sShipType\>)**  
+**Player_HasQueuedBuild(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
 

@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_StopFlashButton](FunctionUI_StopFlashButton)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_StopFlashButton](FunctionUI_StopFlashButton)
 
-**UI\_StopFlashButton(\<sScreenName\>, \<sButtonName\>)**  
+**UI_StopFlashButton(\<sScreenName\>, \<sButtonName\>)**  
   
 **Description**  
 
-Makes button \<sButtonName\> on screen \<sScreenName\> stop flashing if started using [UI\_FlashButton()](FunctionUI_FlashButton).
+Makes button \<sButtonName\> on screen \<sScreenName\> stop flashing if started using [UI_FlashButton()](FunctionUI_FlashButton).
 
   
 **Example**  
@@ -20,7 +20,7 @@ Makes button \<sButtonName\> on screen \<sScreenName\> stop flashing if started 
   
 **Related Pages:**  
 
-[UI\_FlashButton()](FunctionUI_FlashButton)
+[UI_FlashButton()](FunctionUI_FlashButton)
 
 [Function Reference](FunctionReference)
 

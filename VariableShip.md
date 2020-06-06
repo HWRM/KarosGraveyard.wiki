@@ -53,7 +53,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
   
 **Formations**  
 
-- **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr\_mothership\_parade")
+- **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr_mothership_parade")
 - **SquadronSize = \<iSize\>**: Number of ships in the squadron when the unit is first built.
 - **formationSpacing = \<fDistance\>**: Distance between ships when in formation.
 - **passiveFormation = \<sFormationName\>**: Formation used when in passive attack mode.
@@ -99,7 +99,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **maxBankingAmount = \<fAngle\>**
 - **descendPitch = \<fAngle\>**: If set to 360, along with maxBankingAmount, ships can achieve rolls/dives/etc, however, depending on the ship, this can be really **undesirable.**
 - **goalReachEpsilon = \<fDistance\>**: The minimal distance in meters between a ship and it's destination, before it is said to have reached that destination.
-- **slideMoveRange = \<iRange\>**: vgr\_shipyard=600 and hgn\_scout=0 ; seemingly INT, as no hw2 ships use FL
+- **slideMoveRange = \<iRange\>**: vgr_shipyard=600 and hgn_scout=0 ; seemingly INT, as no hw2 ships use FL
 - **controllerType = \<sControllerType\>**: (e.g. "Ship")
 
   

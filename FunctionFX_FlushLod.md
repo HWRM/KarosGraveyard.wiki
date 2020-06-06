@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_FlushLod](FunctionFX_FlushLod)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_FlushLod](FunctionFX_FlushLod)
 
-**FX\_FlushLod()**  
+**FX_FlushLod()**  
   
 **Description**  
 

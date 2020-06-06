@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_GetCurrentScreenID](FunctionUI_GetCurrentScreenID)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_GetCurrentScreenID](FunctionUI_GetCurrentScreenID)
 
-**UI\_GetCurrentScreenID()**  
+**UI_GetCurrentScreenID()**  
   
 **Description**  
 

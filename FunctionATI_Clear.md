@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_Clear](FunctionATI_Clear)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_Clear](FunctionATI_Clear)
 
-**ATI\_Clear()**  
+**ATI_Clear()**  
   
 **Description**  
 

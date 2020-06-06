@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEvent\_Start](FunctionEvent_Start)
+**Homeworld Remastered Karos Graveyard** : [FunctionEvent_Start](FunctionEvent_Start)
 
-**Event\_Start(sEventName)**  
+**Event_Start(sEventName)**  
   
 **Description**  
 
@@ -10,7 +10,7 @@ Extensively used in SP scripts to display text/speech briefings and information 
   
 **Example**  
 
-Event\_Start("intelevent\_intro")
+Event_Start("intelevent_intro")
 
   
 **Arguments**  

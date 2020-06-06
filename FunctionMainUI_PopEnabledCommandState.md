@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionMainUI\_PopEnabledCommandState](FunctionMainUI_PopEnabledCommandState)
+**Homeworld Remastered Karos Graveyard** : [FunctionMainUI_PopEnabledCommandState](FunctionMainUI_PopEnabledCommandState)
 
 To be filled in later. -nickersonm
 

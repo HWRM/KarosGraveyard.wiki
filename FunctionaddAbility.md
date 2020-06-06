@@ -119,7 +119,7 @@ No additional arguments.
 **Arguments**  
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.  
-**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
+**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn_carrier/Vgr_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
 **\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
 **\<sEffectName\>**: the name of the effect to use for the rally point.  
 **\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
@@ -430,7 +430,7 @@ No additional arguments.
 
   
 
-`  ` Note: Function used in single player mission to salvage offline Mover. See file kpr\_mover\_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram
+`  ` Note: Function used in single player mission to salvage offline Mover. See file kpr_mover_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram
 
   
 

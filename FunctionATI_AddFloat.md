@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddFloat](FunctionATI_AddFloat)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddFloat](FunctionATI_AddFloat)
 
-**ATI\_AddFloat(\<iATIIndex\>, \<fParameter\>)**  
+**ATI_AddFloat(\<iATIIndex\>, \<fParameter\>)**  
   
 **Description**  
 

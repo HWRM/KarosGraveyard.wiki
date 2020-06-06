@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume\_Delete](FunctionVolume_Delete)
+**Homeworld Remastered Karos Graveyard** : [FunctionVolume_Delete](FunctionVolume_Delete)
 
-**[Volume\_Delete](FunctionVolume_Delete)(\<sVolumeName\>)**  
+**[Volume_Delete](FunctionVolume_Delete)(\<sVolumeName\>)**  
   
 **Description**  
 

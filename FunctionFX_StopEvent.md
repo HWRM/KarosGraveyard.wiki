@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_StopEvent](FunctionFX_StopEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEvent](FunctionFX_StopEvent)
 
-**FX\_StopEvent(\<sSobGroupName\>, \<sEventName\>)**  
+**FX_StopEvent(\<sSobGroupName\>, \<sEventName\>)**  
   
 **Description**  
 
-Stop playing an effect event started with [FX\_StartEvent](FunctionFX_StartEvent).
+Stop playing an effect event started with [FX_StartEvent](FunctionFX_StartEvent).
 
   
 **Example**  

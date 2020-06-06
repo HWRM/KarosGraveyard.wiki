@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer\_Pause](FunctionTimer_Pause)
+**Homeworld Remastered Karos Graveyard** : [FunctionTimer_Pause](FunctionTimer_Pause)
 
-**Timer\_Pause(\<Index\>)**  
+**Timer_Pause(\<Index\>)**  
   
 **Description**  
 
-Pauses a countdown timer. Relic function included in the SCAR\_Util.lua file.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+Pauses a countdown timer. Relic function included in the SCAR_Util.lua file.  
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example**  

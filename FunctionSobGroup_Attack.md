@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Attack](FunctionSobGroup_Attack)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Attack](FunctionSobGroup_Attack)
 
-**SobGroup\_Attack(\<iPlayerIndex\>, \<sSobGroupName\>, \<sTargetSobGroupName\>)**  
+**SobGroup_Attack(\<iPlayerIndex\>, \<sSobGroupName\>, \<sTargetSobGroupName\>)**  
   
 **Description**  
 

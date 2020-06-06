@@ -118,11 +118,11 @@ Note: I'm not sure how this is done in HW1, but the perl script adds them.
 
 **Asteroids:**  
 
-Asteroid\_1 (0RUs, non-harvestable, 0 latch points)  
-Asteroid\_2 (0RUs, non-harvestable, 0 latch points)  
-Asteroid\_3 (9000RUs, 1 latch points)  
-Asteroid\_4 (18000RUs, 2 latch points)  
-Asteroid\_5 (40000RUs, 3 latch points)
+Asteroid_1 (0RUs, non-harvestable, 0 latch points)  
+Asteroid_2 (0RUs, non-harvestable, 0 latch points)  
+Asteroid_3 (9000RUs, 1 latch points)  
+Asteroid_4 (18000RUs, 2 latch points)  
+Asteroid_5 (40000RUs, 3 latch points)
 
   
 
@@ -131,21 +131,21 @@ Asteroid\_5 (40000RUs, 3 latch points)
 container (3000RUs)  
 staticcontainer (700RUs)  
 staticcontainerlow (200RUs)  
-hgn\_hscore (3000RUs)  
-slv\_chunk\_lrg01 (700RUs)  
-slv\_chunk\_lrg02 (700RUs)  
-slv\_chunk\_lrg03 (700RUs)  
-slv\_chunk\_lrg04 (700RUs)  
-slv\_chunk\_lrg05 (700RUs)  
-slv\_chunk\_lrg06 (700RUs)  
-slv\_chunk\_sml01 (700RUs)  
-slv\_chunk\_sml02 (700RUs)  
-slv\_chunk\_sml03 (700RUs)  
-slv\_chunk\_sml04 (700RUs)  
-slv\_chunk\_sml05 (700RUs)  
-slv\_chunk\_sml06 (700RUs)  
-slv\_chunk\_sml07 (700RUs)  
-slv\_chunk\_sml08 (700RUs)
+hgn_hscore (3000RUs)  
+slv_chunk_lrg01 (700RUs)  
+slv_chunk_lrg02 (700RUs)  
+slv_chunk_lrg03 (700RUs)  
+slv_chunk_lrg04 (700RUs)  
+slv_chunk_lrg05 (700RUs)  
+slv_chunk_lrg06 (700RUs)  
+slv_chunk_sml01 (700RUs)  
+slv_chunk_sml02 (700RUs)  
+slv_chunk_sml03 (700RUs)  
+slv_chunk_sml04 (700RUs)  
+slv_chunk_sml05 (700RUs)  
+slv_chunk_sml06 (700RUs)  
+slv_chunk_sml07 (700RUs)  
+slv_chunk_sml08 (700RUs)
 
   
 **3. Missing Resource Objects**  
@@ -262,7 +262,7 @@ Harvest Distance From Resource 300 meters
 **10. Resource Amounts**  
 
 HW1 maps simply have fewer resources than HW2 maps.  
-In HW2, a "typical" map has 2.5 resource patches per player. Each resource patch, in turn, is composed of one "Asteroid\_3", one "Asteroid\_4" and one "Asteroid\_5". This means that there are "typically" `2.5 * (9000 + 18000 + 40000)` RUs per player (and `2.5 * (1 + 2 + 3)` latch-points per player). In HW1, however, a four-player map, such as Iron Curtain, has 125000 RUs *in total* (though, there are many, many more latch-points).  
+In HW2, a "typical" map has 2.5 resource patches per player. Each resource patch, in turn, is composed of one "Asteroid_3", one "Asteroid_4" and one "Asteroid_5". This means that there are "typically" `2.5 * (9000 + 18000 + 40000)` RUs per player (and `2.5 * (1 + 2 + 3)` latch-points per player). In HW1, however, a four-player map, such as Iron Curtain, has 125000 RUs *in total* (though, there are many, many more latch-points).  
 Additionally, in HW1, it's possible for resources to regenerate over time. This is not possible in HW2, AFAIK.
 
   

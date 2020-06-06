@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_CanDoAbility](FunctionSobGroup_CanDoAbility)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility)
 
-**SobGroup\_CanDoAbility(\<sSobGroupName\>, \<iAbility\>)**  
+**SobGroup_CanDoAbility(\<sSobGroupName\>, \<iAbility\>)**  
   
 **Description**  
 
 Returns true if any ship in \<sSobGroupName\> can perform the specified ability.  
-Note: to activate an ability us [SobGroup\_AbilityActivate](FunctionSobGroup_AbilityActivate).
+Note: to activate an ability us [SobGroup_AbilityActivate](FunctionSobGroup_AbilityActivate).
 
   
 **Example**  
@@ -18,14 +18,14 @@ Note: to activate an ability us [SobGroup\_AbilityActivate](FunctionSobGroup_Abi
 **\<sSobGroupName\>**: the name of the sobgroup.  
 **\<iAbility\>**: Valid abilities are:  
 
-AB\_None AB\_Move AB\_Attack AB\_Guard AB\_Repair AB\_Cloak AB\_Harvest AB\_Mine AB\_Capture AB\_Dock AB\_AcceptDocking AB\_Builder AB\_Stop AB\_Hyperspace AB\_Parade AB\_FormHyperspaceGate AB\_HyperspaceViaGate AB\_SensorPing AB\_SpecialAttack AB\_Retire AB\_DefenseField AB\_DefenseFieldShield AB\_HyperspaceInhibitor AB\_Salvage AB\_Steering AB\_Targeting AB\_Sensors AB\_Lights AB\_Scuttle AB\_UseSpecialWeaponsInNormalAttack
+AB_None AB_Move AB_Attack AB_Guard AB_Repair AB_Cloak AB_Harvest AB_Mine AB_Capture AB_Dock AB_AcceptDocking AB_Builder AB_Stop AB_Hyperspace AB_Parade AB_FormHyperspaceGate AB_HyperspaceViaGate AB_SensorPing AB_SpecialAttack AB_Retire AB_DefenseField AB_DefenseFieldShield AB_HyperspaceInhibitor AB_Salvage AB_Steering AB_Targeting AB_Sensors AB_Lights AB_Scuttle AB_UseSpecialWeaponsInNormalAttack
 
   
 **Related Pages:**  
 
 [Function Reference](FunctionReference)
 
-[SobGroup\_AbilityActivate](FunctionSobGroup_AbilityActivate)
+[SobGroup_AbilityActivate](FunctionSobGroup_AbilityActivate)
 
 # Comments
 

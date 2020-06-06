@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)
 
-**SobGroup\_ExitHyperSpace(\<sSobGroupName\>, \<sVolumeName\>)**  
+**SobGroup_ExitHyperSpace(\<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [Functiongamemisc\_dumprules](Functiongamemisc_dumprules)
+**Homeworld Remastered Karos Graveyard** : [Functiongamemisc_dumprules](Functiongamemisc_dumprules)
 
-**gamemisc\_dumprules()**  
+**gamemisc_dumprules()**  
   
 **Description:**  
 

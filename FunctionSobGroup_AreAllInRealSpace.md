@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AreAllInRealSpace](FunctionSobGroup_AreAllInRealSpace)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAllInRealSpace](FunctionSobGroup_AreAllInRealSpace)
 
-**SobGroup\_AreAllInRealSpace(\<sSobGroupName\>)**  
+**SobGroup_AreAllInRealSpace(\<sSobGroupName\>)**  
   
 **Description**  
 

@@ -4,7 +4,7 @@
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
-"Reads file **\_INPUT**, or \<[FileHandle](FileHandle)\> if this argument is given, according to the given formats, which specify what to read. For each format, the function returns a string (or a number) with the characters read, or **nil** if it cannot read data with the specified format. When called without formats, it uses a default format that reads the next line (see below).  
+"Reads file **_INPUT**, or \<[FileHandle](FileHandle)\> if this argument is given, according to the given formats, which specify what to read. For each format, the function returns a string (or a number) with the characters read, or **nil** if it cannot read data with the specified format. When called without formats, it uses a default format that reads the next line (see below).  
 The available formats are
 
   

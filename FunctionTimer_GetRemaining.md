@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer\_GetRemaining](FunctionTimer_GetRemaining)
+**Homeworld Remastered Karos Graveyard** : [FunctionTimer_GetRemaining](FunctionTimer_GetRemaining)
 
-**Timer\_GetRemaining(\<Index\>)**  
+**Timer_GetRemaining(\<Index\>)**  
   
 **Description**  
 
 Returns the remaining time (in seconds) of a countdown timer. Returns 0 if the timer has ended.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example**  

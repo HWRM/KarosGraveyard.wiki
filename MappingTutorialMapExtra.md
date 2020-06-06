@@ -29,14 +29,14 @@ Tracks in the Battle directory include:
 
 `battle_01, battle_04, battle_04_alt, battle_06, battle_keeper, battle_movers, battle_planetkillers, battle_sajuuk, bentus_arrival`  
 
-Planet\_Killers is pretty dramatic. Battle\_Keeper, Battle\_Movers, Bentus\_Arrival and Battle\_Sajuuk are pretty cool Arabic-sounding tracks. Battle\_01, Battle\_04 and Battle\_06 are your typical menacing orchestral tracks.
+Planet_Killers is pretty dramatic. Battle_Keeper, Battle_Movers, Bentus_Arrival and Battle_Sajuuk are pretty cool Arabic-sounding tracks. Battle_01, Battle_04 and Battle_06 are your typical menacing orchestral tracks.
 
 **Min** and **Max** are the minimum and maximum zooming distances.  
 Note: despite whatever values you set here, the HW2 graphics engine has a threshold beyond which nothing will be displayed. If you make a map that is larger than this threshold, everything will still function properly. You can move from place to place, and the enemy fleets will continue to build and harvest. You can even zoom far beyond this threshold. However, anything beyond that distance (from the camera) will simply not appear, and will be painted black. -[Mikail](MiKail)
 
   
   
-**11. Adding Fog** - blood\_angel, [Sp3ctre](Sp3ctre), [Mikail](MiKail)  
+**11. Adding Fog** - blood_angel, [Sp3ctre](Sp3ctre), [Mikail](MiKail)  
   
 
 **`fogSetActive (C) fogSetStart (S) fogSetEnd (E) fogSetDensity (D) fogSetColour (R, G, B, A) fogSetType (T) fogAddInterpolator (buff, length, target)`**  
@@ -57,18 +57,18 @@ The value for **C** is boolian. `1` enables fog for the level. `0` disables it.
 The value for **T** is a string and must be contained within quotes. It can either be "linear", "exp", or "exp2". If "exp", then the fog will increase exponentially.
 
 **fogAddInterpolator** adds an interpolator for fog. **buff** can be one of these string values: "fogStart", "fogEnd", "fogDensity", "fogR", "fogG", or "fogB". **length** is the duration of the event. **target** is the final value of the modified parameter.  
-Note: *"Fog settings will act as a shadow effect on objects in a map. It does not produce any fog effect. This should be used when using a nebula on the whole map. The color setting should be the opposite color of the nebula surrounding the map. This would be true physics effects of colors and visual effects. An example is our sky color is light blue and the sun appears yellow orange. If the sky color were redish the sun would appear cyan in color. To show this in the color numbers using RGB, use {100,0,0} on the nebula and (0,100,100) on the fogSetColour command when [FogSetActive](FogSetActive)(1)."* -iron\_man123
+Note: *"Fog settings will act as a shadow effect on objects in a map. It does not produce any fog effect. This should be used when using a nebula on the whole map. The color setting should be the opposite color of the nebula surrounding the map. This would be true physics effects of colors and visual effects. An example is our sky color is light blue and the sun appears yellow orange. If the sky color were redish the sun would appear cyan in color. To show this in the color numbers using RGB, use {100,0,0} on the nebula and (0,100,100) on the fogSetColour command when [FogSetActive](FogSetActive)(1)."* -iron_man123
 
   
   
 **12. Level Thumbnails**  
   
 
-To add a level screenshot (thumbnail): add an uncompressed 24 (or 32)-bit "**.tga**" image with the same name as your map, plus "\_thumb" at the end, into the same directory that your map is in (e.g., if your map's name is "4p\_spacious\_place.level", then name your image "4p\_spacious\_place\_thumb.tga"). The final image must be at least 128 by 128 pixels, or some multiple thereof (e.g., 256 by 256, 512 by 512, etc.) 128 by 128 will look blurry; 256 by 256 looks much better.
+To add a level screenshot (thumbnail): add an uncompressed 24 (or 32)-bit "**.tga**" image with the same name as your map, plus "_thumb" at the end, into the same directory that your map is in (e.g., if your map's name is "4p_spacious_place.level", then name your image "4p_spacious_place_thumb.tga"). The final image must be at least 128 by 128 pixels, or some multiple thereof (e.g., 256 by 256, 512 by 512, etc.) 128 by 128 will look blurry; 256 by 256 looks much better.
 
   
 
-The game will only display the top-left portion of the image, so crop accordingly. If your final image is 512 by 512 pixels, only the top-left 360 by 270 pixels of the image will be displayed. The rest can just be blank space. Also, the game will not display the image if your map file has an extra period in it. For example, "**Big\_Map\_2.0\_thumb.tga**" will not display, whereas "**Big\_Map\_v2\_thumb.tga**" will. Name your "**.level**" file and "**.tga**" accordingly.
+The game will only display the top-left portion of the image, so crop accordingly. If your final image is 512 by 512 pixels, only the top-left 360 by 270 pixels of the image will be displayed. The rest can just be blank space. Also, the game will not display the image if your map file has an extra period in it. For example, "**Big_Map_2.0_thumb.tga**" will not display, whereas "**Big_Map_v2_thumb.tga**" will. Name your "**.level**" file and "**.tga**" accordingly.
 
   
 

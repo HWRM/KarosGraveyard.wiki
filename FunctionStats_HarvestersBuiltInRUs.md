@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_HarvestersBuiltInRUs](FunctionStats_HarvestersBuiltInRUs)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_HarvestersBuiltInRUs](FunctionStats_HarvestersBuiltInRUs)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

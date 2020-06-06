@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_Lights](FunctionFX_Lights)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_Lights](FunctionFX_Lights)
 
-**FX\_Lights(\<iMaxPriority\>)**  
+**FX_Lights(\<iMaxPriority\>)**  
   
 **Description**  
 

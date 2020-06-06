@@ -4,13 +4,13 @@
   
 **Used by**  
 
-- hgn\_burstcannonburst.wepn
-- hgn\_minesweeperburst.wepn
-- hgn\_smallempburst.wepn
-- vgr\_burstcannonburst.wepn
-- vgr\_minesweeperburst.wepn
-- vgr\_smallempburst.wepn
-- vgr\_smallmissileburst.wepn
+- hgn_burstcannonburst.wepn
+- hgn_minesweeperburst.wepn
+- hgn_smallempburst.wepn
+- vgr_burstcannonburst.wepn
+- vgr_minesweeperburst.wepn
+- vgr_smallempburst.wepn
+- vgr_smallmissileburst.wepn
 
   
 **Related Pages:**  

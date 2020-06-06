@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionProfile\_SetMissionsComplete](FunctionProfile_SetMissionsComplete)
+**Homeworld Remastered Karos Graveyard** : [FunctionProfile_SetMissionsComplete](FunctionProfile_SetMissionsComplete)
 
-**Profile\_SetMissionsComplete(\<sCampaignName\>, \<iMissionIndex\>)**  
+**Profile_SetMissionsComplete(\<sCampaignName\>, \<iMissionIndex\>)**  
   
 **Description**  
 

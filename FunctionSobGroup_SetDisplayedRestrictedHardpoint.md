@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetDisplayedRestrictedHardpoint](FunctionSobGroup_SetDisplayedRestrictedHardpoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetDisplayedRestrictedHardpoint](FunctionSobGroup_SetDisplayedRestrictedHardpoint)
 
-**SobGroup\_SetDisplayedRestrictedHardpoint(\<sSobGroupName\>, \<iSlot\>)**  
+**SobGroup_SetDisplayedRestrictedHardpoint(\<sSobGroupName\>, \<iSlot\>)**  
   
 **Description**  
 

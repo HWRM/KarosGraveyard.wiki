@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AreAnyFromTheseAttackFamilies](FunctionSobGroup_AreAnyFromTheseAttackFamilies)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnyFromTheseAttackFamilies](FunctionSobGroup_AreAnyFromTheseAttackFamilies)
 
-**SobGroup\_AreAnyFromTheseAttackFamilies(\<sSobGroupName\>, \<sFamilies\>)**  
+**SobGroup_AreAnyFromTheseAttackFamilies(\<sSobGroupName\>, \<sFamilies\>)**  
   
 **Description**  
 

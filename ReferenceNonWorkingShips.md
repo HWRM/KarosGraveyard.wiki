@@ -11,24 +11,24 @@ The following ship file cause errors when used:
   
 **Hiigaran**  
 
-- hgn\_battlecruiserionbeamturret
-- hgn\_cloakingfrigate
-- hgn\_cloudexplode
-- hgn\_gunplatform
-- hgn\_pulsarplatform
-- hgn\_supportfrigate
-- hgn\_drone\_frigate
-- hgn\_drone\_frigate\_2
-- hgn\_drone\_frigate\_3
+- hgn_battlecruiserionbeamturret
+- hgn_cloakingfrigate
+- hgn_cloudexplode
+- hgn_gunplatform
+- hgn_pulsarplatform
+- hgn_supportfrigate
+- hgn_drone_frigate
+- hgn_drone_frigate_2
+- hgn_drone_frigate_3
 
   
 **Vaygr**  
 
-vgr\_artillerycruiser
+vgr_artillerycruiser
 
-vgr\_listeningpost
+vgr_listeningpost
 
-vgr\_transportfrigate
+vgr_transportfrigate
 
 # Comments
 

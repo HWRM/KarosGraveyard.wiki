@@ -28,8 +28,8 @@ After the [LoadModel()](FunctionLoadModel) function call, add this line:
 
   
 
-**Weapon\_FrontGun** needs to be a valid hardpoint on the HOD file. For the interceptor I simply used the hardpoint for the gun. Ideally you'll want to add a "[FuelTank](FuelTank)" hardpoint.  
-**Kushan\_int\_Engine** needs to be the name of your fuel tank subsystem. I used the "hgn\_C\_engine" as a base.
+**Weapon_FrontGun** needs to be a valid hardpoint on the HOD file. For the interceptor I simply used the hardpoint for the gun. Ideally you'll want to add a "[FuelTank](FuelTank)" hardpoint.  
+**Kushan_int_Engine** needs to be the name of your fuel tank subsystem. I used the "hgn_C_engine" as a base.
 
   
   
@@ -64,9 +64,9 @@ So, if you have 3 Squadrons of Hiigaran Attack Bombers you will need three sobgr
 
   
 
-"hgn\_attackbomberSobGroup1"  
-"hgn\_attackbomberSobGroup2"  
-"hgn\_attackbomberSobGroup3"
+"hgn_attackbomberSobGroup1"  
+"hgn_attackbomberSobGroup2"  
+"hgn_attackbomberSobGroup3"
 
   
 
@@ -94,7 +94,7 @@ For the initialization function add one line for every ship class you have that 
 
   
 
-**\<sShipType\>**: the name of the class of ship, e.g. "kushan\_interceptor" or "hgn\_attackbomber".  
+**\<sShipType\>**: the name of the class of ship, e.g. "kushan_interceptor" or "hgn_attackbomber".  
 **\<iNumberOfShips\>**: the number of Ships of that class you have in the ".level" file.  
 **\<iFuelsize\>**: the duration (in 0.1 second intervals) that the fuel lasts. 5 minutes of fuel is 3000.  
 **\<sHardPointName\>** the name of the fuel tank. It is the second parameter in the [StartShipHardPointConfig()](FunctionStartShipHardPointConfig) function.
@@ -125,7 +125,7 @@ or:
 
   
 
-All parameters are the same as for **FuelBurn\_Initialize()**.
+All parameters are the same as for **FuelBurn_Initialize()**.
 
   
   

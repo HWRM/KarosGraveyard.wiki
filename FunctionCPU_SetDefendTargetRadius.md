@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)
 
-**CPU\_SetDefendTargetRadius(\<iPlayerIndex\>, \<iTargetIndex\>, \<fDistance\>)**  
+**CPU_SetDefendTargetRadius(\<iPlayerIndex\>, \<iTargetIndex\>, \<fDistance\>)**  
   
 **Description**  
 
@@ -15,13 +15,13 @@ Sets the distance within which to defend the target. In other words, the CPU wil
 **Arguments**  
 
 **\<iPlayerIndex\>**: the index number of the CPU player.  
-**\<iTargetIndex\>**: the index number of the target. This value is returned by [CPU\_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup) and other functions.  
+**\<iTargetIndex\>**: the index number of the target. This value is returned by [CPU_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup) and other functions.  
 **\<fDistance\>**: float, a distance radius.
 
   
 **Related Pages:**  
 
-[CPU\_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup)
+[CPU_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup)
 
 [Function Reference](FunctionReference)
 

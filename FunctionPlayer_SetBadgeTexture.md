@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetBadgeTexture](FunctionPlayer_SetBadgeTexture)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetBadgeTexture](FunctionPlayer_SetBadgeTexture)
 
-**Player\_SetBadgeTexture(\<iPlayerIndex\>, \<sBadgeTexture\>)**  
+**Player_SetBadgeTexture(\<iPlayerIndex\>, \<sBadgeTexture\>)**  
   
 **Description**  
 

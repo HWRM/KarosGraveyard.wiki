@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_Switch](FunctionSensors_Switch)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_Switch](FunctionSensors_Switch)
 
-**Sensors\_Switch(\<bTurnOn\>)**  
+**Sensors_Switch(\<bTurnOn\>)**  
   
 **Description**  
 

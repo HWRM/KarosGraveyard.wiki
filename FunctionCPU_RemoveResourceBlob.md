@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)
 
-**CPU\_RemoveResourceBlob(\<iPlayerIndex\>, \<sVolumeName\>)**  
+**CPU_RemoveResourceBlob(\<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
 

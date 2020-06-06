@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetCaptureState](FunctionSobGroup_SetCaptureState)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetCaptureState](FunctionSobGroup_SetCaptureState)
 
-**SobGroup\_SetCaptureState(\<sSobGroupName\>, \<iState\>)**  
+**SobGroup_SetCaptureState(\<sSobGroupName\>, \<iState\>)**  
   
 **Description**  
 

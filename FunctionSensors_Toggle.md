@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_Toggle](FunctionSensors_Toggle)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_Toggle](FunctionSensors_Toggle)
 
-**Sensors\_Toggle(\<bTurnOn\>)**  
+**Sensors_Toggle(\<bTurnOn\>)**  
   
 **Description**  
 
-Turns on/off sensors manager. Same as [Sensors\_Switch](FunctionSensors_Switch) except that the player is not entitled to change the mode unless he has been authorised by [Sensors\_EnableToggle](FunctionSensors_EnableToggle)
+Turns on/off sensors manager. Same as [Sensors_Switch](FunctionSensors_Switch) except that the player is not entitled to change the mode unless he has been authorised by [Sensors_EnableToggle](FunctionSensors_EnableToggle)
 
   
 **Example**  

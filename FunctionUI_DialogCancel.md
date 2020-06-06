@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_DialogCancel](FunctionUI_DialogCancel)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_DialogCancel](FunctionUI_DialogCancel)
 
-**UI\_DialogCancel()**  
+**UI_DialogCancel()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_AddDefendSobGroup](FunctionCPU_AddDefendSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_AddDefendSobGroup](FunctionCPU_AddDefendSobGroup)
 
-**CPU\_AddDefendSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>, \<iUnknown\>)**  
+**CPU_AddDefendSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>, \<iUnknown\>)**  
   
 **Description**  
 

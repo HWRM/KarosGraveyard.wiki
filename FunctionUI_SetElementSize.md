@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetElementSize](FunctionUI_SetElementSize)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementSize](FunctionUI_SetElementSize)
 
-**UI\_SetElementSize(?)**  
+**UI_SetElementSize(?)**  
   
 **Description**  
 

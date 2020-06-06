@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_IsGateDeployed](FunctionSobGroup_IsGateDeployed)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsGateDeployed](FunctionSobGroup_IsGateDeployed)
 
-**SobGroup\_IsGateDeployed(\<sGate1Name\>, \<sGate2Name\>)**  
+**SobGroup_IsGateDeployed(\<sGate1Name\>, \<sGate2Name\>)**  
   
 **Description**  
 
 Returns true if the gates \<sGate1Name\> and \<sGate2Name\> are deployed and linked.  
-Note: use [SobGroup\_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to deploy the gates.
+Note: use [SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to deploy the gates.
 
   
 **Example**  
@@ -22,7 +22,7 @@ Note: use [SobGroup\_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to
 
 [Function Reference](FunctionReference)
 
-[SobGroup\_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
+[SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
 
 # Comments
 

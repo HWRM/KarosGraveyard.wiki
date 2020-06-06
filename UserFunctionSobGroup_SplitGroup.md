@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup\_SplitGroup](UserFunctionSobGroup_SplitGroup)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup)
 
-**SobGroup\_SplitGroup(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<iNumberToSplit\>)**  
+**SobGroup_SplitGroup(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<iNumberToSplit\>)**  
   
 **Description**  
 
-Splits \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup\_Count(\<sSobGroupToSplit\>)) individual sobgroups.  
+Splits \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup_Count(\<sSobGroupToSplit\>)) individual sobgroups.  
 Returns the number of sobgroups created, which can then be accessed via "sSobGroupOut"..0, "sSobGroupOut"..1, ... "sSobGroupOut"..[ReturnedValue](ReturnedValue)
 
   
@@ -33,7 +33,7 @@ Will return multiple ships in a single sobgroup if:
 2.  they happen to be the same distance (within 1 meter) from the sobgroup's average position.
 3.  there are only two ships in sSobGroupToSplit
 
-Try rerunning **SobGroup\_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
+Try rerunning **SobGroup_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
 
   
 **Declaration**  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_GetDistanceToSobGroup](FunctionCamera_GetDistanceToSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_GetDistanceToSobGroup](FunctionCamera_GetDistanceToSobGroup)
 
-**Camera\_GetDistanceToSobGroup(\<sSobGroupName\>)**  
+**Camera_GetDistanceToSobGroup(\<sSobGroupName\>)**  
   
 **Description**  
 

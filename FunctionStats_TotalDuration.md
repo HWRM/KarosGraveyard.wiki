@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_TotalDuration](FunctionStats_TotalDuration)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalDuration](FunctionStats_TotalDuration)
 
-**Stats\_TotalDuration()**  
+**Stats_TotalDuration()**  
   
 **Description**  
 

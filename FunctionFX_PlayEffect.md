@@ -1,16 +1,16 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_PlayEffect](FunctionFX_PlayEffect)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffect](FunctionFX_PlayEffect)
 
-**FX\_PlayEffect(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
+**FX_PlayEffect(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
   
 **Description**  
 
 This command is used to display an effect at a particular location.  
-Returns the ID of the effect which can be stopped with [FX\_StopEffect](FunctionFX_StopEffect).
+Returns the ID of the effect which can be stopped with [FX_StopEffect](FunctionFX_StopEffect).
 
   
 **Example**  
 
-If you want to trigger a large capital ship explosion ("dmg\_capital\_explosion\_large.lua") at a point defined in a ".level" file as "ExplodePoint" with a scale of 5 times normal size the command would be:  
+If you want to trigger a large capital ship explosion ("dmg_capital_explosion_large.lua") at a point defined in a ".level" file as "ExplodePoint" with a scale of 5 times normal size the command would be:  
 `FX_PlayEffect( "dmg_capital_explosion_large", "ExplodePoint", 5 )`
 
   

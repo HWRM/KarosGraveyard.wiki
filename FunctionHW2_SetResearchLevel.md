@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_SetResearchLevel](FunctionHW2_SetResearchLevel)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_SetResearchLevel](FunctionHW2_SetResearchLevel)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

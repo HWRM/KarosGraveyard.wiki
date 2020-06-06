@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_MakeUntargeted](FunctionSobGroup_MakeUntargeted)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_MakeUntargeted](FunctionSobGroup_MakeUntargeted)
 
-**SobGroup\_MakeUntargeted(\<sSobGroupName\>)**  
+**SobGroup_MakeUntargeted(\<sSobGroupName\>)**  
   
 **Description**  
 

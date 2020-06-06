@@ -47,7 +47,7 @@ Add your modification below, please do not remove others, thank you :) !!
 
   
 
-**Amur\_Tiger:**  
+**Amur_Tiger:**  
 
 - Homeworld Armada
     [Homepage](http://web.archive.org/*/s88216870.onlinehome.us/Homeworld.htm)  
@@ -62,7 +62,7 @@ Add your modification below, please do not remove others, thank you :) !!
 
   
 
-**Homer\_Jr.:**  
+**Homer_Jr.:**  
 
 - Pirate Race Mini-Mod [v0.0.6] This mini-mod adds a third playable (and balanced) 'pirate' race, as well as implement minor gameplay changes and add additional ships to the existing hiigaran and vaygr navies.
     [Homepage](http://web.archive.org/*/web.tiscali.it/fearing/pirates/index.htm)  

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_DoDamageProximitySobGroup](FunctionSobGroup_DoDamageProximitySobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DoDamageProximitySobGroup](FunctionSobGroup_DoDamageProximitySobGroup)
 
-**SobGroup\_DoDamageProximitySobGroup(\<sSobGroupName\>, \<iPlayerIndex\>, \<fDamage\>, \<fProximity\>)**  
+**SobGroup_DoDamageProximitySobGroup(\<sSobGroupName\>, \<iPlayerIndex\>, \<fDamage\>, \<fProximity\>)**  
   
 **Description**  
 

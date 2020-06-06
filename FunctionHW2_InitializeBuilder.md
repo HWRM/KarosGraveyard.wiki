@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_InitializeBuilder](FunctionHW2_InitializeBuilder)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_InitializeBuilder](FunctionHW2_InitializeBuilder)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

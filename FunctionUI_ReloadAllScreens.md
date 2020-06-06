@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_ReloadAllScreens](FunctionUI_ReloadAllScreens)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_ReloadAllScreens](FunctionUI_ReloadAllScreens)
 
-**UI\_ReloadAllScreens(?)**  
+**UI_ReloadAllScreens(?)**  
   
 **Description**  
 

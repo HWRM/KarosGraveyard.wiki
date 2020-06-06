@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ForceStayDockedIfDocking](FunctionSobGroup_ForceStayDockedIfDocking)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ForceStayDockedIfDocking](FunctionSobGroup_ForceStayDockedIfDocking)
 
-**SobGroup\_ForceStayDockedIfDocking(\<sSobGroupName\>)**  
+**SobGroup_ForceStayDockedIfDocking(\<sSobGroupName\>)**  
   
 **Description**  
 

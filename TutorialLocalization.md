@@ -16,7 +16,7 @@ etc.
   
 Within each of these subdirectories, create a new text language file and save it with the extension ".dat". Within these new files you will reference your string text to the actual text in it's native language.  
   
-A snipped example taken from "\\moddata\\locale\\english\\mp\_strikers.dat" (note that 8000-8999 is reserved space for game type mods):  
+A snipped example taken from "\\moddata\\locale\\english\\mp_strikers.dat" (note that 8000-8999 is reserved space for game type mods):  
   
 
 ```lua
@@ -60,7 +60,7 @@ An example of a "compile.list" with multiple TOCs for Locale use:
 
 ` Archive name="mp_strikers"   `
 
-TOCStart name="mp\_strikers" alias="Data" relativeroot=""
+TOCStart name="mp_strikers" alias="Data" relativeroot=""
 
   
 
@@ -97,11 +97,11 @@ SkipFile wildcard="C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\Data\\Sound\\
 FileSettingsEnd  
 C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData  
 C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData\\Multiplayer  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData\\Multiplayer\\mp\_strikers.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\LevelData\\Multiplayer\\mp_strikers.lua  
 C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_large.lua  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_medium.lua  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers\_small.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers_large.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers_medium.lua  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\scripts\\unitcaps\\strikers_small.lua  
 TOCEnd
 
   
@@ -123,7 +123,7 @@ Override wildcard="\*.dat" minsize="-1" maxsize="-1" ct="2"
 SkipFile wildcard="\*.big" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.sfap0" minsize="-1" maxsize="-1"  
 FileSettingsEnd  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\english\\mp\_strikers.dat  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\english\\mp_strikers.dat  
 TOCEnd
 
   
@@ -145,7 +145,7 @@ Override wildcard="\*.dat" minsize="-1" maxsize="-1" ct="2"
 SkipFile wildcard="\*.big" minsize="-1" maxsize="-1"  
 SkipFile wildcard="\*.sfap0" minsize="-1" maxsize="-1"  
 FileSettingsEnd  
-C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\french\\mp\_strikers.dat  
+C:\\Progra\~1\\games\\[Homeworld2](Homeworld2)\\moddata\\locale\\french\\mp_strikers.dat  
 TOCEnd
 
   

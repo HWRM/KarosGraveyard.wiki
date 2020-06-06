@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_HarvestersBuilt](FunctionStats_HarvestersBuilt)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_HarvestersBuilt](FunctionStats_HarvestersBuilt)
 
-**Stats\_HarvestersBuilt(\<iPlayerIndex\>)**  
+**Stats_HarvestersBuilt(\<iPlayerIndex\>)**  
   
 **Description**  
 

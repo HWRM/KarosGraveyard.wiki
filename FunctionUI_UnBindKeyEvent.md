@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)
 
-**UI\_UnBindKeyEvent(\<iKey\>)**  
+**UI_UnBindKeyEvent(\<iKey\>)**  
   
 **Description**  
 
 Unbinds all functions from the given key on the keyboard.  
-Bind the function using [UI\_BindKeyEvent()](FunctionUI_BindKeyEvent).
+Bind the function using [UI_BindKeyEvent()](FunctionUI_BindKeyEvent).
 
   
 **Example**  
@@ -20,7 +20,7 @@ Bind the function using [UI\_BindKeyEvent()](FunctionUI_BindKeyEvent).
   
 **Related Pages:**  
 
-[UI\_BindKeyEvent()](FunctionUI_BindKeyEvent)
+[UI_BindKeyEvent()](FunctionUI_BindKeyEvent)
 
 [Function Reference](FunctionReference)
 

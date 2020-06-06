@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_ZoomClose](FunctionCamera_ZoomClose)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_ZoomClose](FunctionCamera_ZoomClose)
 
-**Camera\_ZoomClose(\<bClose\>)**  
+**Camera_ZoomClose(\<bClose\>)**  
   
 **Description**  
 

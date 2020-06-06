@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_EnableToggle](FunctionSensors_EnableToggle)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_EnableToggle](FunctionSensors_EnableToggle)
 
-**Sensors\_EnableToggle(\<bTurnOn\>)**  
+**Sensors_EnableToggle(\<bTurnOn\>)**  
   
 **Description**  
 

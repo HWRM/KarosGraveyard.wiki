@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_DeployMines](FunctionSobGroup_DeployMines)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DeployMines](FunctionSobGroup_DeployMines)
 
-**SobGroup\_DeployMines(\<sSobGroupName\>, \<sVolumeName\>, \<fDensity\>)**  
+**SobGroup_DeployMines(\<sSobGroupName\>, \<sVolumeName\>, \<fDensity\>)**  
   
 **Description**  
 

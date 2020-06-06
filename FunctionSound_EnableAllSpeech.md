@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_EnableAllSpeech](FunctionSound_EnableAllSpeech)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_EnableAllSpeech](FunctionSound_EnableAllSpeech)
 
-**Sound\_EnableAllSpeech(\<bEnable\>)**  
+**Sound_EnableAllSpeech(\<bEnable\>)**  
   
 **Description**  
 

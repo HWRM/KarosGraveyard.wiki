@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddScale](FunctionATI_AddScale)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddScale](FunctionATI_AddScale)
 
-**ATI\_AddScale(\<iATIIndex\>, \<tParameter\>)**  
+**ATI_AddScale(\<iATIIndex\>, \<tParameter\>)**  
   
 **Description**  
 

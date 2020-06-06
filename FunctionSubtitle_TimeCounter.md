@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle\_TimeCounter](FunctionSubtitle_TimeCounter)
+**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_TimeCounter](FunctionSubtitle_TimeCounter)
 
-**Subtitle\_TimeCounter(\<Index\>, \<LocalizedString\>)  
+**Subtitle_TimeCounter(\<Index\>, \<LocalizedString\>)  
   
 Description**:  
 

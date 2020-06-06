@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_HasFiredAtSobGroup](FunctionSobGroup_HasFiredAtSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_HasFiredAtSobGroup](FunctionSobGroup_HasFiredAtSobGroup)
 
-**SobGroup\_HasFiredAtSobGroup(\<sSobGroupFiringName\>, \<sSobGroupBeingShotName\>, \<sWeaponBeingFiredName\>)**  
+**SobGroup_HasFiredAtSobGroup(\<sSobGroupFiringName\>, \<sSobGroupBeingShotName\>, \<sWeaponBeingFiredName\>)**  
   
 **Description**  
 

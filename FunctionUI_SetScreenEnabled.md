@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetScreenEnabled](FunctionUI_SetScreenEnabled)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetScreenEnabled](FunctionUI_SetScreenEnabled)
 
-**UI\_SetScreenEnabled(\<sScreenName\>, \<bEnable\>)**  
+**UI_SetScreenEnabled(\<sScreenName\>, \<bEnable\>)**  
   
 **Description**  
 

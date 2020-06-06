@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_SquadronsActive](FunctionStats_SquadronsActive)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_SquadronsActive](FunctionStats_SquadronsActive)
 
-**Stats\_SquadronsActive(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
+**Stats_SquadronsActive(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
 

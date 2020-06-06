@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_DeSelectAll](FunctionSobGroup_DeSelectAll)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DeSelectAll](FunctionSobGroup_DeSelectAll)
 
-**SobGroup\_DeSelectAll()**  
+**SobGroup_DeSelectAll()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud)
 
-**SobGroup\_AreAnySquadronsInsideDustCloud(\<sSobGroupName\>, \<sDustCloudName\>)**  
+**SobGroup_AreAnySquadronsInsideDustCloud(\<sSobGroupName\>, \<sDustCloudName\>)**  
   
 **Description**  
 

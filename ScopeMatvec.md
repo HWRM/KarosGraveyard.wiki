@@ -1,8 +1,8 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeMatvec](ScopeMatvec)
 
 A  
-[\_ALERT](Function_ALERT)  
-[\_ERRORMESSAGE](Function_ERRORMESSAGE)  
+[_ALERT](Function_ALERT)  
+[_ERRORMESSAGE](Function_ERRORMESSAGE)  
 [abs](Functionabs)  
 [acos](Functionacos)  
 [asin](Functionasin)  
@@ -52,13 +52,13 @@ L
 [log10](Functionlog10)  
   
 M  
-[math\_and](Functionmath_and)  
-[math\_or](Functionmath_or)  
-[math\_shl](Functionmath_shl)  
-[math\_shr](Functionmath_shr)  
+[math_and](Functionmath_and)  
+[math_or](Functionmath_or)  
+[math_shl](Functionmath_shl)  
+[math_shr](Functionmath_shr)  
 [max](Functionmax)  
 [mc](Functionmc) defined in "scripts\\utilityfunctions.lua"  
-[mc\_init](Functionmc_init) defined in "scripts\\utilityfunctions.lua"  
+[mc_init](Functionmc_init) defined in "scripts\\utilityfunctions.lua"  
 [min](Functionmin)  
 [mod](Functionmod)  
   
@@ -68,8 +68,8 @@ N
 [nextvar](Functionnextvar)  
   
 P  
-[p\_import](Functionp_import) defined in "scripts\\utilityfunctions.lua"  
-[p\_setpath](Functionp_setpath) defined in "scripts\\utilityfunctions.lua"  
+[p_import](Functionp_import) defined in "scripts\\utilityfunctions.lua"  
+[p_setpath](Functionp_setpath) defined in "scripts\\utilityfunctions.lua"  
 [print](Functionprint)  
 [printShipsFile](FunctionprintShipsFile) defined in "scripts\\utilityfunctions.lua"  
   

@@ -43,7 +43,7 @@
       - [HW2 Map Exporter for 3dsMax](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24652) by KaMe.
       - [MissionBoySE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27472) by Delphy.
       - [Flashworld II](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27819) by Tann San.
-      - [HW2 Map Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=51805) by \_skunk\_
+      - [HW2 Map Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=51805) by _skunk_
       - [HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533) by Mikail.
       - [Camera Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84506) by Le Sun Tzu. This is a gamerule that lets you save camera coordinates.
       - [Internal Level Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90262) by EhraniNavy. A gamerule that lets you position ships and save the coordinates. Based on Le Sun Tzu's camera script, above.

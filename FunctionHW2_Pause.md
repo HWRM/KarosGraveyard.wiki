@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_Pause](FunctionHW2_Pause)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Pause](FunctionHW2_Pause)
 
-**HW2\_Pause(\<bOn/Off\>)**  
+**HW2_Pause(\<bOn/Off\>)**  
   
 **Description**  
 
 This function must be called from within an event table. It pauses/unpauses the universe.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".  
-Use [Universe\_Pause](FunctionUniverse_Pause) to call a similar function from a normal chunk.
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".  
+Use [Universe_Pause](FunctionUniverse_Pause) to call a similar function from a normal chunk.
 
   
 **Example**  

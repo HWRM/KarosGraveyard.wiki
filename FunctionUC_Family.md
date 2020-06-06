@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUC\_Family](FunctionUC_Family)
+**Homeworld Remastered Karos Graveyard** : [FunctionUC_Family](FunctionUC_Family)
 
 data\\scripts\\unitcaps\\\*.lua
 

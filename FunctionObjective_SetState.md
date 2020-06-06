@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective\_SetState](FunctionObjective_SetState)
+**Homeworld Remastered Karos Graveyard** : [FunctionObjective_SetState](FunctionObjective_SetState)
 
-**Objective\_SetState(\<iObjectiveIndex\>, \<iState\>)**  
+**Objective_SetState(\<iObjectiveIndex\>, \<iState\>)**  
   
 **Description**  
 
@@ -14,8 +14,8 @@ Sets the state of an objective.
   
 **Arguments**  
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective\_Add](FunctionObjective_Add)).  
-**\<iState\>**: the index number of the state. The index numbers correspond to the OS\_Off, OS\_Incomplete, OS\_Complete and OS\_Failed variables.
+**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).  
+**\<iState\>**: the index number of the state. The index numbers correspond to the OS_Off, OS_Incomplete, OS_Complete and OS_Failed variables.
 
   
 **Scope**  

@@ -6,10 +6,10 @@ Found in "data\\soundscripts\\speechlogic\\commands.lua".
 -----
 
   
-DEF\_on = 0  
-DEF\_off = 1  
-DEF\_out = 2  
-DEF\_low = 3  
+DEF_on = 0  
+DEF_off = 1  
+DEF_out = 2  
+DEF_low = 3  
   
 Resource = 2  
 Fighter = 3  
@@ -29,35 +29,35 @@ NumFighterPilots = 3
 NumInfiltratorPilots = 2  
 NumMarinePilots = 2  
 NumSupportPilots = 3  
-NameAllPilot = "All\_"  
-NameCapPilot = "Cap\_"  
-NameFighterPilot = "Fighter\_"  
-NameInfiltratorPilot = "Infiltrator\_"  
-NameMarinePilot = "Marine\_"  
-NameSupportPilot = "Support\_"  
+NameAllPilot = "All_"  
+NameCapPilot = "Cap_"  
+NameFighterPilot = "Fighter_"  
+NameInfiltratorPilot = "Infiltrator_"  
+NameMarinePilot = "Marine_"  
+NameSupportPilot = "Support_"  
 NameFleetCommand = "Fleet"  
 NameMakaan = "Makaan"  
   
-Frequency\_Command = 0.5  
-Frequency\_Status = 2  
-Frequency\_Chatter = 5  
+Frequency_Command = 0.5  
+Frequency_Status = 2  
+Frequency_Chatter = 5  
   
 Hiigaran = 1  
 Vaygr = 2  
   
-MP\_AllianceRequested = 0  
-MP\_AllianceFormed = 1  
-MP\_AllianceBroken = 2  
-MP\_RUsTransferred = 3  
-MP\_ShipsTransferred = 4  
+MP_AllianceRequested = 0  
+MP_AllianceFormed = 1  
+MP_AllianceBroken = 2  
+MP_RUsTransferred = 3  
+MP_ShipsTransferred = 4  
   
-HYP\_Entering = 0  
-HYP\_EnteringGate = 1  
-HYP\_Exiting = 2  
-HYP\_Interrupted = 3  
-HYP\_GateFormed = 4  
-HYP\_EnteredInhibitorVolume = 5  
-HYP\_NotEnoughCash = 6  
+HYP_Entering = 0  
+HYP_EnteringGate = 1  
+HYP_Exiting = 2  
+HYP_Interrupted = 3  
+HYP_GateFormed = 4  
+HYP_EnteredInhibitorVolume = 5  
+HYP_NotEnoughCash = 6  
   
 AggressiveTactics = 0  
 DefensiveTactics = 1  
@@ -67,23 +67,23 @@ CloseRange = 0
 MediumRange = 1  
 LongRange = 2  
   
-ACT\_Selected = 1  
-ACT\_Created = 2  
-ACT\_Reinforced = 3  
+ACT_Selected = 1  
+ACT_Created = 2  
+ACT_Reinforced = 3  
   
-BUILD\_Std = 1  
-BUILD\_Subsystem = 2  
+BUILD_Std = 1  
+BUILD_Subsystem = 2  
   
 sscMap table  
 
 \<SquadronName\> table  
 
-\<UpgradeID\> string: "STATUS\_ConstructedFrom\_1"
+\<UpgradeID\> string: "STATUS_ConstructedFrom_1"
 
   
 stdCMap table  
 
-\<SquadronName\> string: "STATUS\_Constructed\_1"
+\<SquadronName\> string: "STATUS_Constructed_1"
 
 # Comments
 

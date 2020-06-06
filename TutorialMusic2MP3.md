@@ -24,13 +24,13 @@ Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can ju
 
 - Open Winamp (3 or 5 preferrably, I'm not even sure the plugin works with 2.)
 - Right click on the main window, click on "Options-\>Preferences..."
-- Navigate to the "Plugins\_Output" submenu, and select the "Nullsoft Disk Writer Plugin"
+- Navigate to the "Plugins_Output" submenu, and select the "Nullsoft Disk Writer Plugin"
 - Click on "Configure" (at the bottom of the window.)
 - Select an output directory, do not enable the "Convert to format:" checkbox -- this can cause problems if you have improperly installed codecs, and you may lose some sound quality if you don't know what you're doing.
 - Do not enable "Single file mode"
 - For "Output File Mode" select "Force WAV file" -- this isn't always a good idea, but it works fine with the \*.aifr files and it's the format you want anyways.
 - Click "OK" and close the preferences window.
-- Add all of the HW2 \*.aifr song files to your playlist, disable repeating, and then double click the first file in the list to begin dumping the data into \*.wav files. When the playing has finished (it reaches the end of the last song) you should have all of the HW2 song files converted into the \*.wav format in whatever directory you specified when we configured the Disk Writer Plugin. Be sure to go back into "Preferences--\>Plugins\_Output" and reselect "[DirectSound](DirectSound) Output" so Winamp will play song files normally again.
+- Add all of the HW2 \*.aifr song files to your playlist, disable repeating, and then double click the first file in the list to begin dumping the data into \*.wav files. When the playing has finished (it reaches the end of the last song) you should have all of the HW2 song files converted into the \*.wav format in whatever directory you specified when we configured the Disk Writer Plugin. Be sure to go back into "Preferences--\>Plugins_Output" and reselect "[DirectSound](DirectSound) Output" so Winamp will play song files normally again.
 - After all of that, you may choose to leave the files in \*.wav format or convert them to \*.mp3 files. If you choose to convert to MP3, I recommend using dbPowerAmp -- it's a free, fast music conversion program. I think you can find it at www.download.com
 
   
@@ -132,7 +132,7 @@ The link is fixed. -Mikail
 
 \-- milton.monroe.lib.in.us (2005-03-03 17:28:02)
 
-how do u simply name the fda files to aifr? Gareth\_willia64@hotmail.com
+how do u simply name the fda files to aifr? Gareth_willia64@hotmail.com
 
 \-- CPE-144-131-172-200.vic.bigpond.net.au (2005-03-12 02:52:50)
 

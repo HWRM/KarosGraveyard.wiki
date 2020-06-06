@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ManualEngineGlow](FunctionSobGroup_ManualEngineGlow)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ManualEngineGlow](FunctionSobGroup_ManualEngineGlow)
 
-**SobGroup\_ManualEngineGlow(\<sSobGroupName\>, \<fThrust\>)**  
+**SobGroup_ManualEngineGlow(\<sSobGroupName\>, \<fThrust\>)**  
   
 **Description**  
 

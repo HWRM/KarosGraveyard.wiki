@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_Enable](FunctionCPU_Enable)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_Enable](FunctionCPU_Enable)
 
-**CPU\_Enable(\<iPlayerIndex\>, \<bEnable\>)**  
+**CPU_Enable(\<iPlayerIndex\>, \<bEnable\>)**  
   
 **Description**  
 

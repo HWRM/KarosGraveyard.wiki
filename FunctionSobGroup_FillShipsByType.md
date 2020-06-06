@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_FillShipsByType](FunctionSobGroup_FillShipsByType)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillShipsByType](FunctionSobGroup_FillShipsByType)
 
-**SobGroup\_FillShipsByType(\<sSobGroupToFillName\>, \<sSobGroupName\>, \<sShipTypeName\>)**  
+**SobGroup_FillShipsByType(\<sSobGroupToFillName\>, \<sSobGroupName\>, \<sShipTypeName\>)**  
   
 **Description**  
 
 Fills \<sSobGroupToFillName\> with all ships of type \<sShipTypeName\> from \<sSobGroupName\>. Inactive ships (e.g., ships that are docked or in hyperspace) are taken into account by the function.  
-Note: inactive ships are not considered if "Player\_Ships" is used, because it contains only active ships. -SunTzu
+Note: inactive ships are not considered if "Player_Ships" is used, because it contains only active ships. -SunTzu
 
   
 **Example**  
@@ -28,7 +28,7 @@ Note: inactive ships are not considered if "Player\_Ships" is used, because it c
 
 # Comments
 
-Previous error re inactive/active ships now corrected. Player\_Ships won't fool me again \>:)
+Previous error re inactive/active ships now corrected. Player_Ships won't fool me again \>:)
 
 \-- [SunTzu](SunTzu) (2006-01-30 18:04:47)
 

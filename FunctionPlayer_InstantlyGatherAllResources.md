@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_InstantlyGatherAllResources](FunctionPlayer_InstantlyGatherAllResources)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_InstantlyGatherAllResources](FunctionPlayer_InstantlyGatherAllResources)
 
-**Player\_InstantlyGatherAllResources(\<iPlayerIndex\>)**  
+**Player_InstantlyGatherAllResources(\<iPlayerIndex\>)**  
   
 **Description**  
 

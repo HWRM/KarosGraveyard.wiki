@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_RepairSobGroup](FunctionSobGroup_RepairSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_RepairSobGroup](FunctionSobGroup_RepairSobGroup)
 
-**SobGroup\_RepairSobGroup(\<sSobGroupRepairingName\>, \<sSobGroupTargetName\>)**  
+**SobGroup_RepairSobGroup(\<sSobGroupRepairingName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
 

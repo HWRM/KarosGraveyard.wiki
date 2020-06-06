@@ -1,10 +1,10 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusSobGroup](FunctionCamera_FocusSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusSobGroup](FunctionCamera_FocusSobGroup)
 
-**Camera\_FocusSobGroup(\<sSobGroupName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
+**Camera_FocusSobGroup(\<sSobGroupName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
 
-Obsolete, use [Camera\_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer).  
+Obsolete, use [Camera_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer).  
 Focus on first squadron in the sobgroup.
 
   

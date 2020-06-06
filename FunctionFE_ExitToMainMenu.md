@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_ExitToMainMenu](FunctionFE_ExitToMainMenu)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_ExitToMainMenu](FunctionFE_ExitToMainMenu)
 
-**FE\_ExitToMainMenu()**  
+**FE_ExitToMainMenu()**  
   
 **Description**  
 

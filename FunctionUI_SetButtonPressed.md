@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_SetButtonPressed](FunctionUI_SetButtonPressed)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetButtonPressed](FunctionUI_SetButtonPressed)
 
-**UI\_SetButtonPressed(\<sScreenName\>, \<sButtonName\>, \<bPressedState\>)**  
+**UI_SetButtonPressed(\<sScreenName\>, \<sButtonName\>, \<bPressedState\>)**  
   
 **Description**  
 

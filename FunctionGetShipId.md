@@ -5,7 +5,7 @@
 **Description**  
 
 Returns the identifying number of \<sShipType\>.  
-Note: Returns the number, `3437363409`, if the given ship type does not exist. -Grey\_Ghost
+Note: Returns the number, `3437363409`, if the given ship type does not exist. -Grey_Ghost
 
   
 **Example**  
@@ -15,7 +15,7 @@ Note: Returns the number, `3437363409`, if the given ship type does not exist. -
 `...code...`  
 
 `end`  
-Note: this is it being used in Mission 1 to determine if you've built at least 1 Squadron interceptors. -Grey\_Ghost
+Note: this is it being used in Mission 1 to determine if you've built at least 1 Squadron interceptors. -Grey_Ghost
 
   
 **Arguments**  

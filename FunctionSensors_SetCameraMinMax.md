@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_SetCameraMinMax](FunctionSensors_SetCameraMinMax)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_SetCameraMinMax](FunctionSensors_SetCameraMinMax)
 
-**Sensors\_SetCameraMinMax(\<fMin\>, \<fMax\>)**  
+**Sensors_SetCameraMinMax(\<fMin\>, \<fMax\>)**  
   
 **Description**  
 

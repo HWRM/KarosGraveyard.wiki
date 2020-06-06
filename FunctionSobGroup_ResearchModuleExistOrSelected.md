@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_ResearchModuleExistOrSelected](FunctionSobGroup_ResearchModuleExistOrSelected)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ResearchModuleExistOrSelected](FunctionSobGroup_ResearchModuleExistOrSelected)
 
-**SobGroup\_ResearchModuleExistOrSelected(\<sSobGroupName\>)**  
+**SobGroup_ResearchModuleExistOrSelected(\<sSobGroupName\>)**  
   
 **Description**  
 

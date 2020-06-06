@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)
 
-**FE\_GetCurrentPlayerIndex()**  
+**FE_GetCurrentPlayerIndex()**  
   
 **Description**  
 
 Returns the index number of the local player.  
-Note: this function is equivalent to [Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer).
+Note: this function is equivalent to [Universe_CurrentPlayer](FunctionUniverse_CurrentPlayer).
 
   
 **Example**  
@@ -22,7 +22,7 @@ None.
 
 [Function Reference](FunctionReference)
 
-[Universe\_CurrentPlayer](FunctionUniverse_CurrentPlayer)
+[Universe_CurrentPlayer](FunctionUniverse_CurrentPlayer)
 
 # Comments
 

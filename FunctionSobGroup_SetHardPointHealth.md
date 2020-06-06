@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetHardPointHealth](FunctionSobGroup_SetHardPointHealth)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetHardPointHealth](FunctionSobGroup_SetHardPointHealth)
 
-**SobGroup\_SetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>, \<fNewHealth\>)**  
+**SobGroup_SetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>, \<fNewHealth\>)**  
   
 **Description**  
 

@@ -4,7 +4,7 @@
   
 **Description**  
 
-Displays a text at the bottom centre of the screen for a given time. [HW2\_LocationCardEvent](FunctionHW2_LocationCardEvent) is a similar function that can be called from within an event table.
+Displays a text at the bottom centre of the screen for a given time. [HW2_LocationCardEvent](FunctionHW2_LocationCardEvent) is a similar function that can be called from within an event table.
 
   
 **Example**  

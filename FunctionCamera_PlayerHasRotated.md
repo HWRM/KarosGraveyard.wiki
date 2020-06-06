@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_PlayerHasRotated](FunctionCamera_PlayerHasRotated)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_PlayerHasRotated](FunctionCamera_PlayerHasRotated)
 
-**Camera\_PlayerHasRotated(\<fDegree\>)**  
+**Camera_PlayerHasRotated(\<fDegree\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_StartGameWithSelectedLevel](FunctionUI_StartGameWithSelectedLevel)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_StartGameWithSelectedLevel](FunctionUI_StartGameWithSelectedLevel)
 
-**UI\_StartGameWithSelectedLevel()**  
+**UI_StartGameWithSelectedLevel()**  
   
 **Description**  
 

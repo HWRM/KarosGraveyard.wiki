@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule\_Add](FunctionRule_Add)
+**Homeworld Remastered Karos Graveyard** : [FunctionRule_Add](FunctionRule_Add)
 
-**Rule\_Add(\<sRuleName\>)**  
+**Rule_Add(\<sRuleName\>)**  
   
 **Description**  
 
@@ -17,7 +17,7 @@ end
 
   
 
-Rule\_Add("foo")
+Rule_Add("foo")
 
   
 **Arguments**  

@@ -22,8 +22,8 @@
 - cameraTrackingPositionThreshold how close to target we are to track (Magic Cubic Evaluation)
 - cameraTrackingPositionBase the logarithmic base in which camera tracking is done (Magic Cubic Evaluation)
 - cameraTrackingTimeSteps how many camera tracking steps are done per second
-- CAM\_CUBIC\_EVAL\_TWEAK tweakable - linear/exponential tracking
-- CAM\_CUBIC\_EVAL\_ANGLE\_TWEAK tweakable - angle tracking
+- CAM_CUBIC_EVAL_TWEAK tweakable - linear/exponential tracking
+- CAM_CUBIC_EVAL_ANGLE_TWEAK tweakable - angle tracking
 - cameraFloatEnableTime the number of seconds it takes float to transition on or off
 - cameraFloatShape affects the pattern of the motion
 - cameraFloatFrequency the frequency multiplier for camera float
@@ -44,15 +44,15 @@
   
 **From [CameraCommand](CameraCommand).cpp**  
 
-RENDER\_VIEWABLE\_DISTANCE\_SM\_SQR render list distance (the one and only, for now)
+RENDER_VIEWABLE_DISTANCE_SM_SQR render list distance (the one and only, for now)
 
-RENDER\_VIEWABLE\_DISTANCE\_SQR render list distance (the one and only, for now)
+RENDER_VIEWABLE_DISTANCE_SQR render list distance (the one and only, for now)
 
-RENDER\_VIEWABLE\_DISTANCE\_MIN\_SQR render list min distance used in the in game options screen
+RENDER_VIEWABLE_DISTANCE_MIN_SQR render list min distance used in the in game options screen
 
-RENDER\_VIEWABLE\_DISTANCE\_MAX\_SQR render list max distance used in the in game options screen
+RENDER_VIEWABLE_DISTANCE_MAX_SQR render list max distance used in the in game options screen
 
-MAX\_CAMERA\_STACKS the maximum number of C/V camera focal points
+MAX_CAMERA_STACKS the maximum number of C/V camera focal points
 
 cameraTwkPanSpeedFactor the factor (multiplied by camera distance) that defines the pan speed
 
@@ -60,17 +60,17 @@ cameraTwkMinPanSpeed the minimum camera pan speed
 
 cameraTwkMaxPanSpeed the maximum camera pan speed
 
-cameraTwkPanUnderFactor the factor that determines when to flip the camera under panning direction. Only applies to PAN\_VerticalGoesForwardLocked
+cameraTwkPanUnderFactor the factor that determines when to flip the camera under panning direction. Only applies to PAN_VerticalGoesForwardLocked
 
 panVerticalZone the distance from the edge of the screen before panning starts vertically ( in percentage of the screen )
 
 panHorizontalZone the distance from the edge of the screen before panning starts horizontally (in percentage of the screen)
 
-panModel camera panning model to use. Choices: PAN\_VerticalGoesForward, PAN\_VerticalGoesForwardLocked, PAN\_VerticalGoesUp
+panModel camera panning model to use. Choices: PAN_VerticalGoesForward, PAN_VerticalGoesForwardLocked, PAN_VerticalGoesUp
 
 panModifierKey ALT is 18. If you want another key, you'll have to ask a programmer. Temporary until proper key bindings is in.
 
-panModifierAction when the panModifierKey is pressed, this will happen. Choices: PMA\_Unused, PMA\_Required, PMA\_UpWorld, PMA\_UpCamera
+panModifierAction when the panModifierKey is pressed, this will happen. Choices: PMA_Unused, PMA_Required, PMA_UpWorld, PMA_UpCamera
 
 cameraTwkPanAccelTime how long it takes the camera pan to accelerate to max speed
 

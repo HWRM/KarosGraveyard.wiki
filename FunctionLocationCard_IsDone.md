@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLocationCard\_IsDone](FunctionLocationCard_IsDone)
+**Homeworld Remastered Karos Graveyard** : [FunctionLocationCard_IsDone](FunctionLocationCard_IsDone)
 
-**LocationCard\_IsDone()**  
+**LocationCard_IsDone()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI\_HideScreen](FunctionUI_HideScreen)
+**Homeworld Remastered Karos Graveyard** : [FunctionUI_HideScreen](FunctionUI_HideScreen)
 
-**UI\_HideScreen(\<sScreenName\>)**  
+**UI_HideScreen(\<sScreenName\>)**  
   
 **Description**  
 

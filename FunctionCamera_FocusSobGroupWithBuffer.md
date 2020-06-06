@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)
 
-**Camera\_FocusSobGroupWithBuffer(\<sSobGroupName\>, \<fBufferDistance\>, \<fDistance\>, \<fTime\>)**  
+**Camera_FocusSobGroupWithBuffer(\<sSobGroupName\>, \<fBufferDistance\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
 

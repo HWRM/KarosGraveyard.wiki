@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors\_FlashWorldPlane](FunctionSensors_FlashWorldPlane)
+**Homeworld Remastered Karos Graveyard** : [FunctionSensors_FlashWorldPlane](FunctionSensors_FlashWorldPlane)
 
-**Sensors\_FlashWorldPlane(\<bFlash\>)**  
+**Sensors_FlashWorldPlane(\<bFlash\>)**  
   
 **Description**  
 

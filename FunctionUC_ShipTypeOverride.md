@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUC\_ShipTypeOverride](FunctionUC_ShipTypeOverride)
+**Homeworld Remastered Karos Graveyard** : [FunctionUC_ShipTypeOverride](FunctionUC_ShipTypeOverride)
 
 data\\scripts\\unitcaps\\\*.lua
 

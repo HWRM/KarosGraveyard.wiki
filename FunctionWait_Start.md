@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionWait\_Start](FunctionWait_Start)
+**Homeworld Remastered Karos Graveyard** : [FunctionWait_Start](FunctionWait_Start)
 
-**Wait\_Start(\<fTime\>)**  
+**Wait_Start(\<fTime\>)**  
   
 **Description**  
 
@@ -19,7 +19,7 @@ Waits for a time, then returns the index number of the wait instance.
   
 **Related Pages:**  
 
-[Wait\_End](FunctionWait_End)
+[Wait_End](FunctionWait_End)
 
 [Function Reference](FunctionReference)
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)
 
-**SobGroup\_DockSobGroupInstant(\<sSobGroupDockingName\>, \<sSobGroupDockWithName\>)**  
+**SobGroup_DockSobGroupInstant(\<sSobGroupDockingName\>, \<sSobGroupDockWithName\>)**  
   
 **Description**  
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats\_GatheredRUNebula](FunctionStats_GatheredRUNebula)
+**Homeworld Remastered Karos Graveyard** : [FunctionStats_GatheredRUNebula](FunctionStats_GatheredRUNebula)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

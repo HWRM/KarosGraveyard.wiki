@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_CurrentPlayer](FunctionUniverse_CurrentPlayer)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_CurrentPlayer](FunctionUniverse_CurrentPlayer)
 
-**Universe\_CurrentPlayer()**  
+**Universe_CurrentPlayer()**  
   
 **Description**  
 
 Returns the local player's index number on the computer.  
 Note: this should never be called in MP games, especially when modifying deterministic data.  
-Note: not sure what the difference is between this function and FE\_GetCurrentPlayerIndex. -Mikail
+Note: not sure what the difference is between this function and FE_GetCurrentPlayerIndex. -Mikail
 
   
 **Example**  

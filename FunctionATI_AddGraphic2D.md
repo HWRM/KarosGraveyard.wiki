@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI\_AddGraphic2D](FunctionATI_AddGraphic2D)
+**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddGraphic2D](FunctionATI_AddGraphic2D)
 
-**ATI\_AddGraphic2D(\<iATIIndex\>, \<sParameter\>)**  
+**ATI_AddGraphic2D(\<iATIIndex\>, \<sParameter\>)**  
   
 **Description**  
 
@@ -15,7 +15,7 @@ Add a 2D graphic parameter.
 **Arguments**  
 
 **\<iATIIndex\>**: the index number of the parameter.  
-**\<sParameter\>**: the name of the graphic loaded using [ATI\_LoadTemplates](FunctionATI_LoadTemplates).
+**\<sParameter\>**: the name of the graphic loaded using [ATI_LoadTemplates](FunctionATI_LoadTemplates).
 
   
 **Scope**  
@@ -25,7 +25,7 @@ Add a 2D graphic parameter.
   
 **Related Pages:**  
 
-[ATI\_LoadTemplates](FunctionATI_LoadTemplates)
+[ATI_LoadTemplates](FunctionATI_LoadTemplates)
 
 [Function Reference](FunctionReference)
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing\_AddPoint](FunctionPing_AddPoint)
+**Homeworld Remastered Karos Graveyard** : [FunctionPing_AddPoint](FunctionPing_AddPoint)
 
-**Ping\_AddPoint(\<sPingName\>, \<sTemplateName\>, \<sVolumeName\>)**  
+**Ping_AddPoint(\<sPingName\>, \<sTemplateName\>, \<sVolumeName\>)**  
   
 **Description**  
 

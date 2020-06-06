@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX\_PlayEffectOnBackgroundVolume](FunctionFX_PlayEffectOnBackgroundVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffectOnBackgroundVolume](FunctionFX_PlayEffectOnBackgroundVolume)
 
-**FX\_PlayEffectOnBackgroundVolume(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
+**FX_PlayEffectOnBackgroundVolume(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
   
 **Description**  
 

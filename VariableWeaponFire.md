@@ -8,13 +8,13 @@ Weaponfire files can be found in the "data\\scripts\\weaponfire\\" directory.
   
 hitfx string  
 blowthroughfx string  
-hit\_clamp table  
+hit_clamp table  
 bulletfx string  
 nopenetratefx string  
 scartype string  
 deathtype string  
-hit\_sfx string path  
-nopentrate\_sfx string path
+hit_sfx string path  
+nopentrate_sfx string path
 
 # Comments
 

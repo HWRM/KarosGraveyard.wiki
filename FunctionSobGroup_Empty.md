@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Empty](FunctionSobGroup_Empty)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Empty](FunctionSobGroup_Empty)
 
-**SobGroup\_Empty(\<sSobGroupName\>)**  
+**SobGroup_Empty(\<sSobGroupName\>)**  
   
 **Description**  
 
 Returns true if \<sSobGroupName\> is empty.  
-Use this instead of [SobGroup\_Count](FunctionSobGroup_Count) to check if the group contains any ships.
+Use this instead of [SobGroup_Count](FunctionSobGroup_Count) to check if the group contains any ships.
 
   
 **Example**  
@@ -28,7 +28,7 @@ Use this instead of [SobGroup\_Count](FunctionSobGroup_Count) to check if the gr
 
 [Scope: Gametype](ScopeGameType)
 
-[SobGroup\_Count](FunctionSobGroup_Count)
+[SobGroup_Count](FunctionSobGroup_Count)
 
 # Comments
 

@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionMainUI\_DisableAllCommands](FunctionMainUI_DisableAllCommands)
+**Homeworld Remastered Karos Graveyard** : [FunctionMainUI_DisableAllCommands](FunctionMainUI_DisableAllCommands)
 
 To be filled in later. -nickersonm
 

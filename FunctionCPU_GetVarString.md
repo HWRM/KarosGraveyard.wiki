@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_GetVarString](FunctionCPU_GetVarString)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_GetVarString](FunctionCPU_GetVarString)
 
-**CPU\_GetVarString(?)**  
+**CPU_GetVarString(?)**  
   
 **Description**  
 

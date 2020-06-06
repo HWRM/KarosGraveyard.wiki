@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer\_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch)
+**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch)
 
 ```lua
 -------------------------------------------------------------------------------

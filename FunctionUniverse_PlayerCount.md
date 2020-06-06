@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_PlayerCount](FunctionUniverse_PlayerCount)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_PlayerCount](FunctionUniverse_PlayerCount)
 
-**Universe\_PlayerCount()**  
+**Universe_PlayerCount()**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2\_VaygrOrder](FunctionHW2_VaygrOrder)
+**Homeworld Remastered Karos Graveyard** : [FunctionHW2_VaygrOrder](FunctionHW2_VaygrOrder)
 
-Defined in data\\scripts\\scar\\scar\_util.lua
+Defined in data\\scripts\\scar\\scar_util.lua
 
 # Comments
 

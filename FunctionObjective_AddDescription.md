@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective\_AddDescription](FunctionObjective_AddDescription)
+**Homeworld Remastered Karos Graveyard** : [FunctionObjective_AddDescription](FunctionObjective_AddDescription)
 
-**Objective\_AddDescription(\<iObjectiveIndex\>, \<sDescription\>)**  
+**Objective_AddDescription(\<iObjectiveIndex\>, \<sDescription\>)**  
   
 **Description**  
 
@@ -14,7 +14,7 @@ Adds a description to an objective.
   
 **Arguments**  
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective\_Add](FunctionObjective_Add)).  
+**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).  
 **\<sDescription\>**: the text description of the objective. Can be a raw string or localization ID.
 
   

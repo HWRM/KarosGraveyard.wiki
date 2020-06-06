@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer\_Start](FunctionTimer_Start)
+**Homeworld Remastered Karos Graveyard** : [FunctionTimer_Start](FunctionTimer_Start)
 
-**Timer\_Start(\<Index\>, \<iPeriod\>)**  
+**Timer_Start(\<Index\>, \<iPeriod\>)**  
   
 **Description**  
 
-Sets up a countdown timer. Relic function included in the SCAR\_Util.lua file.  
-Note: this function is defined in "data\\scripts\\scar\\scar\_util.lua".
+Sets up a countdown timer. Relic function included in the SCAR_Util.lua file.  
+Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
 
   
 **Example**  

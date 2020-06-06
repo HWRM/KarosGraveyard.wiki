@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SobGroupAdd](FunctionSobGroup_SobGroupAdd)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SobGroupAdd](FunctionSobGroup_SobGroupAdd)
 
-**SobGroup\_SobGroupAdd(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
+**SobGroup_SobGroupAdd(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
 

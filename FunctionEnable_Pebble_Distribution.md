@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEnable\_Pebble\_Distribution](FunctionEnable_Pebble_Distribution)
+**Homeworld Remastered Karos Graveyard** : [FunctionEnable_Pebble_Distribution](FunctionEnable_Pebble_Distribution)
 
 To be filled in later. -nickersonm
 

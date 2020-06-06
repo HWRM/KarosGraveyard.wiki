@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetAttackers](FunctionSobGroup_GetAttackers)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetAttackers](FunctionSobGroup_GetAttackers)
 
-**SobGroup\_GetAttackers(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
+**SobGroup_GetAttackers(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
 **Description**  
 

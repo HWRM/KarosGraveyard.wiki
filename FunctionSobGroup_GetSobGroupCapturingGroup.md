@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetSobGroupCapturingGroup](FunctionSobGroup_GetSobGroupCapturingGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSobGroupCapturingGroup](FunctionSobGroup_GetSobGroupCapturingGroup)
 
-**SobGroup\_GetSobGroupCapturingGroup(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
+**SobGroup_GetSobGroupCapturingGroup(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
 **Description**  
 

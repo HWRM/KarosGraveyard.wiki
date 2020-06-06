@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_SetRU](FunctionPlayer_SetRU)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetRU](FunctionPlayer_SetRU)
 
-**Player\_SetRU(\<iPlayerIndex\>, \<iRU\>)**  
+**Player_SetRU(\<iPlayerIndex\>, \<iRU\>)**  
   
 **Description**  
 

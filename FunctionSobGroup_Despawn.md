@@ -1,12 +1,12 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Despawn](FunctionSobGroup_Despawn)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Despawn](FunctionSobGroup_Despawn)
 
-**SobGroup\_Despawn(\<sSobGroupName\>)**  
+**SobGroup_Despawn(\<sSobGroupName\>)**  
   
 **Description**  
 
 Makes \<sSobGroupName\> despawn (hyperspace without any visual effect).  
 This does not destroy \<sSobGroupName\>.  
-Bring it back with [SobGroup\_Spawn](FunctionSobGroup_Spawn), [SobGroup\_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace) or [SobGroup\_ExitHyperSpaceSobGroup](FunctionSobGroup_ExitHyperSpaceSobGroup).
+Bring it back with [SobGroup_Spawn](FunctionSobGroup_Spawn), [SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace) or [SobGroup_ExitHyperSpaceSobGroup](FunctionSobGroup_ExitHyperSpaceSobGroup).
 
   
 **Example**  

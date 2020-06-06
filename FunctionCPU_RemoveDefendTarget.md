@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_RemoveDefendTarget](FunctionCPU_RemoveDefendTarget)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveDefendTarget](FunctionCPU_RemoveDefendTarget)
 
-**CPU\_RemoveDefendTarget(\<iPlayerIndex\>, \<iTargetIndex\>)**  
+**CPU_RemoveDefendTarget(\<iPlayerIndex\>, \<iTargetIndex\>)**  
   
 **Description**  
 
@@ -15,14 +15,14 @@ Unknown. Presumably tells a CPU player to cease defending a target.
 **Arguments**  
 
 **\<iPlayerIndex\>**: the index number of a CPU player.  
-**\<iTargetIndex\>**: the index number of a target. This value is returned by [CPU\_AddDefendTarget()](FunctionCPU_AddDefendTarget), [CPU\_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup) and possibly other functions.
+**\<iTargetIndex\>**: the index number of a target. This value is returned by [CPU_AddDefendTarget()](FunctionCPU_AddDefendTarget), [CPU_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup) and possibly other functions.
 
   
 **Related Pages:**  
 
-[CPU\_AddDefendTarget()](FunctionCPU_AddDefendTarget)
+[CPU_AddDefendTarget()](FunctionCPU_AddDefendTarget)
 
-[CPU\_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup)
+[CPU_AddDefendSobGroup()](FunctionCPU_AddDefendSobGroup)
 
 [Function Reference](FunctionReference)
 

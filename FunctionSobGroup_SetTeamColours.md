@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetTeamColours](FunctionSobGroup_SetTeamColours)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetTeamColours](FunctionSobGroup_SetTeamColours)
 
-**SobGroup\_SetTeamColours(\<sSobGroupName\>, \<v3BaseColour\>, \<v3StripeColour\>, \<sBadgeName\>)**  
+**SobGroup_SetTeamColours(\<sSobGroupName\>, \<v3BaseColour\>, \<v3StripeColour\>, \<sBadgeName\>)**  
   
 **Description:**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE\_TaskbarIgnoreProfilePhase](FunctionFE_TaskbarIgnoreProfilePhase)
+**Homeworld Remastered Karos Graveyard** : [FunctionFE_TaskbarIgnoreProfilePhase](FunctionFE_TaskbarIgnoreProfilePhase)
 
-**FE\_TaskbarIgnoreProfilePhase()**  
+**FE_TaskbarIgnoreProfilePhase()**  
   
 **Description**  
 

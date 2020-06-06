@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound\_StingerPlay](FunctionSound_StingerPlay)
+**Homeworld Remastered Karos Graveyard** : [FunctionSound_StingerPlay](FunctionSound_StingerPlay)
 
-**Sound\_StingerPlay(\<sFileName\>)**  
+**Sound_StingerPlay(\<sFileName\>)**  
   
 **Description**  
 

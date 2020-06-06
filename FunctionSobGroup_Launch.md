@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_Launch](FunctionSobGroup_Launch)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Launch](FunctionSobGroup_Launch)
 
-**SobGroup\_Launch(\<sSobGroupToLaunchName\>, \<sSobGroupToLaunchFromName\>)**  
+**SobGroup_Launch(\<sSobGroupToLaunchName\>, \<sSobGroupToLaunchFromName\>)**  
   
 **Description**  
 

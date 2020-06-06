@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_SetFiredAtSobGroup](FunctionSobGroup_SetFiredAtSobGroup)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetFiredAtSobGroup](FunctionSobGroup_SetFiredAtSobGroup)
 
 To be filled in later. -[Thought](ThoughtProcess)
 

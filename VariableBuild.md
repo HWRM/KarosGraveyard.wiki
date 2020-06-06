@@ -26,7 +26,7 @@ Description = "$7065",
 
 **Type = \<sType\>**: The type of the unit. Possible values are: `Ship` and `SubSystem`.
 
-**ThingToBuild = \<sUnitName\>**: The unit to be built. The value is the base name of the ".ship" file. For example, the Hiigaran Ion Turret has a .ship file name of hgn\_ionturret.ship, and thus **ThingToBuild** would have a value of `Hgn_IonTurret`.
+**ThingToBuild = \<sUnitName\>**: The unit to be built. The value is the base name of the ".ship" file. For example, the Hiigaran Ion Turret has a .ship file name of hgn_ionturret.ship, and thus **ThingToBuild** would have a value of `Hgn_IonTurret`.
 
 **RequiredResearch = \<sResearch\>**: The names of any research required before this item can be built. `<sResearch>` can be a list of multiple items, with "or" and "and" statements, represented by `|` and `&`, respectively. You can also use `!` to negate a term and `(` and `)` to control operator precedence. See **RequiredSubSystems** for an example.
 

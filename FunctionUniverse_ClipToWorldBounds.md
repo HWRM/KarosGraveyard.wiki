@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)
 
-**Universe\_ClipToWorldBounds(?)**  
+**Universe_ClipToWorldBounds(?)**  
   
 **Description**  
 

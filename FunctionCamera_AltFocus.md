@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera\_AltFocus](FunctionCamera_AltFocus)
+**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AltFocus](FunctionCamera_AltFocus)
 
-**Camera\_AltFocus(\<sSobGroupName\>, \<bCloseZoom\>)**  
+**Camera_AltFocus(\<sSobGroupName\>, \<bCloseZoom\>)**  
   
 **Description**  
 

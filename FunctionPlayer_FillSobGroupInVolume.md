@@ -1,11 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer\_FillSobGroupInVolume](FunctionPlayer_FillSobGroupInVolume)
+**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_FillSobGroupInVolume](FunctionPlayer_FillSobGroupInVolume)
 
-**Player\_FillSobGroupInVolume(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sVolumeName\>)**  
+**Player_FillSobGroupInVolume(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
 
-Puts all ships belonging to \<iPlayerIndex\> into \<sSobGroupNameOut\> if they are within \<sVolumeName\>. Note: unlike [SobGroup\_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume), the function does not seem to return a boolean indicating whether \<sSobGroupNameOut\> is empty or not -[SunTzu](SunTzu)  
-Note: Sleeping ships, such as those docked within a ship in the Volume, are **not** added to *\<sSobGroupNameOut\>* -Grey\_Ghost
+Puts all ships belonging to \<iPlayerIndex\> into \<sSobGroupNameOut\> if they are within \<sVolumeName\>. Note: unlike [SobGroup_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume), the function does not seem to return a boolean indicating whether \<sSobGroupNameOut\> is empty or not -[SunTzu](SunTzu)  
+Note: Sleeping ships, such as those docked within a ship in the Volume, are **not** added to *\<sSobGroupNameOut\>* -Grey_Ghost
 
   
 **Example**  

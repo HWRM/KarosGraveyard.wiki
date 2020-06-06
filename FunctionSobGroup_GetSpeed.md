@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetSpeed](FunctionSobGroup_GetSpeed)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSpeed](FunctionSobGroup_GetSpeed)
 
-**SobGroup\_GetSpeed(\<sSobGroupName\>)**  
+**SobGroup_GetSpeed(\<sSobGroupName\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup\_GetSquadronsInsideDustCloud](FunctionSobGroup_GetSquadronsInsideDustCloud)
+**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSquadronsInsideDustCloud](FunctionSobGroup_GetSquadronsInsideDustCloud)
 
-**SobGroup\_GetSquadronsInsideDustCloud(\<sSobGroupOutName\>, \<sDustCloudName\>, \<iPlayerIndex\>)**  
+**SobGroup_GetSquadronsInsideDustCloud(\<sSobGroupOutName\>, \<sDustCloudName\>, \<iPlayerIndex\>)**  
   
 **Description**  
 

@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU\_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)
+**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)
 
-**CPU\_SetDefendTargetCapturePriority(\<iPlayerIndex\>, \<iTargetIndex\>)**  
+**CPU_SetDefendTargetCapturePriority(\<iPlayerIndex\>, \<iTargetIndex\>)**  
   
 **Description**  
 
@@ -15,12 +15,12 @@ Presumably sets the defense assignment indexed as \<iTargetIndex\> as a priority
 **Arguments**  
 
 **\<iPlayerIndex\>**: integer index of the CPU  
-**\<iTargetIndex\>**: index of the defense assignment set up with [CPU\_AddDefendTarget](FunctionCPU_AddDefendTarget)
+**\<iTargetIndex\>**: index of the defense assignment set up with [CPU_AddDefendTarget](FunctionCPU_AddDefendTarget)
 
   
 **Related Pages:**  
 
-[CPU\_AddDefendTarget](FunctionCPU_AddDefendTarget)
+[CPU_AddDefendTarget](FunctionCPU_AddDefendTarget)
 
 [Function Reference](FunctionReference)
 

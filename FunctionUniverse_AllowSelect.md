@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse\_AllowSelect](FunctionUniverse_AllowSelect)
+**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowSelect](FunctionUniverse_AllowSelect)
 
-**Universe\_AllowSelect(\<bEnable\>)**  
+**Universe_AllowSelect(\<bEnable\>)**  
   
 **Description**  
 

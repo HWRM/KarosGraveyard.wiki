@@ -1,6 +1,6 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEvent\_IsDone](FunctionEvent_IsDone)
+**Homeworld Remastered Karos Graveyard** : [FunctionEvent_IsDone](FunctionEvent_IsDone)
 
-**Event\_IsDone(\<sEventName\>)**  
+**Event_IsDone(\<sEventName\>)**  
   
 **Description**  
 
