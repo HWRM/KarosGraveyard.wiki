@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionmath_shl](Functionmath_shl)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

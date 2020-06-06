@@ -53,11 +53,11 @@
 
 The link to 'Homeworld IRC Chat' no longer seems to work.
 
-\-- [MiKail](MiKail) (2006-04-24 00:20:46)
+--MiKail (2006-04-24 00:20:46)
 
 Fixed.
 
-\-- [ThoughtProcess](ThoughtProcess) (2006-04-24 03:33:25)
+--Thought (2006-04-24 03:33:25)
 
 # Page Status
 Updated Formatting? Initial  

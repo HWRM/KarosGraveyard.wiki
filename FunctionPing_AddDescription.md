@@ -37,7 +37,7 @@ Adds a description to a ping.
 iLineNum does mean "the line number of the description to add" :D  
 line 0 is the upper line, line 1 the second one, and so on - the target drones in M01 are an example of multiple line ping description
 
-\-- [SunTzu](SunTzu) (2005-11-22 16:44:27)
+--SunTzu (2005-11-22 16:44:27)
 
 # Page Status
 Updated Formatting? Initial  

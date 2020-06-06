@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionascii](Functionascii)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

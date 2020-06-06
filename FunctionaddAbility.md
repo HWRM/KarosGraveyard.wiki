@@ -703,19 +703,19 @@ Improved or added descriptions to almost all arguments for [CanAttack](CanAttack
 Fixed double-double quote typo with ability names.  
 Fixed [CloakAbility](CloakAbility) example.
 
-\-- [RangerHW](RangerHW) (2003-10-08 11:18:59)
+--RangerHW (2003-10-08 11:18:59)
 
 Fixed 3rd argument for [CanAttack](CanAttack). Even though it's obsolete, it's still in there. Info from original post by Mecha.
 
-\-- [TmPhoenix](TmPhoenix) (2003-10-12 15:33:48)
+--TmPhoenix (2003-10-12 15:33:48)
 
 Is the [CanAttack](CanAttack) ability limited to eight exceptions?
 
-\-- [MiKail](MiKail) (2004-01-24 18:23:13)
+--MiKail (2004-01-24 18:23:13)
 
 Where can I find a full list of abilities?
 
-\-- [MiKail](MiKail) (2004-01-24 18:50:06)
+--MiKail (2004-01-24 18:50:06)
 
 Can't change the [DefenseFieldAbility](DefenseFieldAbility). There are errors in it. Here are the correct arguments:  
 1\. Ability Enabled By Default (Boolean)  
@@ -728,23 +728,23 @@ Can't change the [DefenseFieldAbility](DefenseFieldAbility). There are errors in
 8\. Unknown  
 9\. Effect File Name (Determines the appearance of the field based.)
 
-\-- [PaulTWang](PaulTWang) (2004-10-24 21:24:21)
+--PaulTWang (2004-10-24 21:24:21)
 
 I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility) comment page for my updated list.
 
-\-- [PaulTWang](PaulTWang) (2004-10-24 22:22:04)
+--PaulTWang (2004-10-24 22:22:04)
 
 [DefenseFieldAbility](DefenseFieldAbility) now corrected
 
-\-- AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
+--AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
 
 Removed the hesitation about kamikaze attacks. They do work.
 
-\-- [SunTzu](SunTzu) (2006-01-18 15:23:46)
+--SunTzu (2006-01-18 15:23:46)
 
 While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on [CloakAbility](CloakAbility) is wrong. It should be \<fMaxEnergy\> or something similar.
 
-\-- [PaulDiederich](PaulDiederich) (2006-05-12 21:00:23)
+--[PaulDiederich](PaulDiederich) (2006-05-12 21:00:23)
 
 # Page Status
 Updated Formatting? Initial  

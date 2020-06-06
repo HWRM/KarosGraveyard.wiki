@@ -9,7 +9,7 @@ Note: the maximum cumulative factors are given in "tuning.lua".
 
 - MaxHealth This is a bit buggy; look at Relic Forums. (-komninosm)
 - Speed
-- MaxSpeed MaxSpeed seems to apply to thruster movement as well (unconfirmed, own observations -[TheBlind](TheBlind))
+- MaxSpeed MaxSpeed seems to apply to thruster movement as well (unconfirmed, own observations -TheBlind)
 - BuildSpeed
 - ShipHoldRepairSpeed
 - HealthRegenerationRate

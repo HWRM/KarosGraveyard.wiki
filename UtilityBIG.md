@@ -19,8 +19,8 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
       - [RDN Tools](RDNTools)
       - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
 - unfBig Big Extractor & Lua Decompiler by unfunf.
+      - [Download](http://web.archive.org/*/hwaccess.net/downloads.php?cat_id=8&rowstart=15>  
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57985)
-    \- <http://www.hwaccess.net/downloads.php?cat_id=8&rowstart=15>  
 - Bigar A .big tool for the Mac.
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94340)
 
@@ -53,19 +53,19 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
 
 Or then you can get a .zipped archive with all those files extracted by someone else. At the time of writing this comment, no such archives are yet available for HW2 v1.1.
 
-\-- [VarisWiki](VarisWiki) (2004-01-18 13:33:19)
+--VarisWiki (2004-01-18 13:33:19)
 
 evillejedi made one, but the download link is down ATM.
 
-\-- [MiKail](MiKail) (2005-06-17 16:46:13)
+--MiKail (2005-06-17 16:46:13)
 
 Would it be worth adding a download shortcut for unfBig to hw-access were the file is?
 
-\-- Mostly_harmless (2007-02-13 12:05:15)
+--Mostly_harmless (2007-02-13 12:05:15)
 
 Sure, go ahead.
 
-\-- [MiKail](MiKail) (2007-03-23 13:27:33)
+--MiKail (2007-03-23 13:27:33)
 
 # Page Status
 Updated Formatting? Initial  

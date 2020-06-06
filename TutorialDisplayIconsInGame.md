@@ -63,7 +63,7 @@ The texture refers to the mres file that was created at step 3.
   
 textureUV_TL indicates the top left coordinates of the box where the icon picture will be copied. textureUV_WH determines the size of the box. The mapping is normalised in the 800x resolution. That way, mapping is done once and for all for every resolutions.  
   
-[SunTzu](SunTzu)  
+SunTzu  
 9 June 2006
 
 # Comments

@@ -44,7 +44,7 @@ Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is f
   
 **Author**  
 
-- [TamerLane](TamerLane)
+- TamerLane
 
   
 **Related Pages:**  

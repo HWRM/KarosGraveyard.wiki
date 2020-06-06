@@ -27,11 +27,11 @@ Returns a random, integer number between 0 and \<fMax\> (inclusive).
 
 On paper, it is exactly the same as the stock lua random(Integer); in practice, it does not seem to work 'randomly'.
 
-\-- [SunTzu](SunTzu) (2005-12-16 02:54:35)
+--SunTzu (2005-12-16 02:54:35)
 
 You can also try my random number functions in the User Function section.
 
-\-- [MiKail](MiKail) (2005-12-19 17:56:57)
+--MiKail (2005-12-19 17:56:57)
 
 # Page Status
 Updated Formatting? Initial  

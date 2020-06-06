@@ -28,15 +28,15 @@ Note: use [SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to 
 
 Modified as the arguments were somewhat incorrectly stated
 
-\-- [SunTzu](SunTzu) (2005-12-26 05:14:10)
+--SunTzu (2005-12-26 05:14:10)
 
 Does it make a difference if the gates are linked to each other?
 
-\-- 0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:34:36)
+--0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:34:36)
 
 I realise 'gate' and 'deployed' were misleading. It should be clear now. I hope :D
 
-\-- [SunTzu](SunTzu) (2006-01-10 14:33:21)
+--SunTzu (2006-01-10 14:33:21)
 
 # Page Status
 Updated Formatting? Initial  

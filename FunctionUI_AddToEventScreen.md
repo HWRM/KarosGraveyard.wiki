@@ -29,7 +29,7 @@ Note: the example above is the only instance of this function found being used i
 
 Added the reference to the eventtext file.
 
-\-- [SunTzu](SunTzu) (2006-01-10 16:16:08)
+--SunTzu (2006-01-10 16:16:08)
 
 # Page Status
 Updated Formatting? Initial  

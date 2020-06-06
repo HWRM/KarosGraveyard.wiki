@@ -11,7 +11,7 @@
   
 **Arguments**  
 
-Note: there are (sometimes rather severe) radomizations applied to all arguments - which is a good thing, but makes understanding and mapping them that much harder -[TheBlind](TheBlind)
+Note: there are (sometimes rather severe) radomizations applied to all arguments - which is a good thing, but makes understanding and mapping them that much harder -TheBlind
 
   
 

@@ -37,11 +37,11 @@ Note: \<sSobGroupOutName\> must already have been created before this function m
 
 Edited (it returns true even if only one ships is in volume) and completed (re the filling part).
 
-\-- [SunTzu](SunTzu) (2005-12-26 15:11:39)
+--SunTzu (2005-12-26 15:11:39)
 
 Slight grammar and formatting fixes.
 
-\-- 0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:17:56)
+--0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:17:56)
 
 # Page Status
 Updated Formatting? Initial  

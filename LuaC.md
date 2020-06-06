@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [LuaC](LuaC)
 
-Lua, 3.01 features an undumping utility in their tool, [LuaC](LuaC), for whatever, reason, this is not present in 4.0, doing a little hacking, I ([Thought](ThoughtProcess)), re-implemented it.  
+Lua, 3.01 features an undumping utility in their tool, [LuaC](LuaC), for whatever, reason, this is not present in 4.0, doing a little hacking, I (Thought), re-implemented it.  
   
 **Command Line:**  
 

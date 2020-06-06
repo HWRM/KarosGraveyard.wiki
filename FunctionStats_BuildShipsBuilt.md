@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionStats_BuildShipsBuilt](FunctionStats_BuildShipsBuilt)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

@@ -30,7 +30,7 @@ Add a colour parameter.
 
 I can't get this function to work. No errors either.
 
-\-- [MiKail](MiKail) (2006-01-26 01:03:19)
+--MiKail (2006-01-26 01:03:19)
 
 # Page Status
 Updated Formatting? Initial  

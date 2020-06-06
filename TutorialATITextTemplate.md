@@ -183,30 +183,30 @@ end
   
   
 Updated 25 June 2006  
-[SunTzu](SunTzu)
+SunTzu
 
 # Comments
 
 Have you managed to change the color of the text using the gamerule? All my attempts have failed.
 
-\-- [MiKail](MiKail) (2006-06-17 01:52:17)
+--MiKail (2006-06-17 01:52:17)
 
 I never tried. I will now :D
 
-\-- [SunTzu](SunTzu) (2006-06-19 04:22:18)
+--SunTzu (2006-06-19 04:22:18)
 
 Colour customisation added
 
-\-- [SunTzu](SunTzu) (2006-06-21 17:16:32)
+--SunTzu (2006-06-21 17:16:32)
 
 does the ATI_Clear() only clear the current ATI template (in this case message?) \<br /\>  
 If I added a message and then a timer, the timer updating every second and the message updating programatically, will it clear the message everytime the timer is updated? I'd like to see an example of a regularly updated ATI as well as a periodic update (interval rule and a single rule)
 
-\-- [EvilleJedi](EvilleJedi) (2006-06-25 15:34:14)
+--EvilleJedi (2006-06-25 15:34:14)
 
 Timer example added
 
-\-- [SunTzu](SunTzu) (2006-06-26 06:13:18)
+--SunTzu (2006-06-26 06:13:18)
 
 # Page Status
 Updated Formatting? Initial  

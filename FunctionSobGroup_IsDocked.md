@@ -25,7 +25,7 @@ Returns true if any squadron within \<sSobGroupName\> is docked with any ship.
 
 Is the word "any" accurate? I've found that its roughly half.
 
-\-- Mostly_harmless (2007-04-26 21:40:55)
+--Mostly_harmless (2007-04-26 21:40:55)
 
 # Page Status
 Updated Formatting? Initial  

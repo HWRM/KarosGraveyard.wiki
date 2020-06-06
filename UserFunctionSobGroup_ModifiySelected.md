@@ -135,7 +135,7 @@ end
   
 **Authors**  
 
-- [EvilleJedi](EvilleJedi)
+- EvilleJedi
 
   
 **Related Pages:**  
@@ -146,7 +146,7 @@ end
 
 According to evillejedi, this function will cause MP games to de-sync.
 
-\-- [MiKail](MiKail) (2006-04-28 03:26:48)
+--MiKail (2006-04-28 03:26:48)
 
 # Page Status
 Updated Formatting? Initial  

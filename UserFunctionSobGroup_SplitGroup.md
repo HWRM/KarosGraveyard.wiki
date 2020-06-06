@@ -111,7 +111,7 @@ end
   
 **Authors**  
 
-- [Apollyon470](Apollyon470)
+- Apollyon470
 
   
 **Related Pages:**  
@@ -122,11 +122,11 @@ end
 
 I don't understand the description.
 
-\-- [MiKail](MiKail) (2004-02-22 16:45:32)
+--MiKail (2004-02-22 16:45:32)
 
 Why not return the names of the created groups too? Lua supports multiple return values from a function.
 
-\-- [ThoughtProcess](ThoughtProcess) (2004-02-25 16:54:35)
+--Thought (2004-02-25 16:54:35)
 
 "Why not return the names of the created groups too?"\<br /\>  
 I assume because he used it in "while loops" to control individual ships.\<br /\>  
@@ -134,11 +134,11 @@ I assume because he used it in "while loops" to control individual ships.\<br /\
 "I don't understand the description."\<br /\>  
 It splits a [SobGroup](SobGroup) into individual [SobGroups](SobGroups). So 5 ships in [SobGroupA](SobGroupA) become [SobGroupB0](SobGroupB0) to [SobGroupB4](SobGroupB4). Thus allowing you to do ..whatever.. to the ships individually, instead of as a group. The function also returns the number of the split [SobGroups](SobGroups) it created to whatever process called it.
 
-\-- [GreyGhost](GreyGhost) (2006-06-08 14:12:12)
+--GreyGhost (2006-06-08 14:12:12)
 
 Thanks for the info!
 
-\-- [MiKail](MiKail) (2006-07-03 01:26:17)
+--MiKail (2006-07-03 01:26:17)
 
 # Page Status
 Updated Formatting? Initial  

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionSound_SFXPlay3D](FunctionSound_SFXPlay3D)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

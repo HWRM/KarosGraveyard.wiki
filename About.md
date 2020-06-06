@@ -32,7 +32,7 @@ If you've contributed to this wiki on GitHub, please add your name below:
 
 ### Original Contributors
 Huge thanks to all the original Karos Graveyard contributors from 2003-2007!  
-**ThoughtProcess, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, IcePirate, InquisitiveIdiot, LiangDy, MiKali, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, SunTzu, TamerLane, TheBlind, ToxicFrog, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.**  
+**ThoughtProcess, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, FilippelliChris, GreyGhost, IcePirate, InquisitiveIdiot, LiangDy, MiKali, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, ScauturaCLC, SunTzu, TamerLane, TheBlind, thesamonthemoon, TmPhoenix, ToxicFrog, TryanZhu, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.**  
 
 
 

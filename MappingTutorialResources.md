@@ -107,15 +107,15 @@ Note: damage is done at about 200 HP per second. And, damage can't stack (i.e., 
 
 The last four parameters of the addAsteroid and addSalvage commands can be used to set the orientation and spin of the object. The first three are the X, Z, Y orientation of the object. Use them so all your objects don't line up the same way. The last parameter appears to be a toggle. Set it to 1 to turn on spin. Objects set this way don't always spin. Whether they spin and how fast appears to be randomly set.
 
-\-- c-67-163-111-210.client.comcast.net (2004-02-22 17:26:36)
+--c-67-163-111-210.client.comcast.net (2004-02-22 17:26:36)
 
 "Set it to 1 to turn on spin. Objects set this way don't always spin. Whether they spin and how fast appears to be randomly set" Does this Sync out multiplayer online? If not it adds some interesting possabilitys
 
-\-- [MccannColm](MccannColm) (2005-07-15 08:54:11)
+--[MccannColm](MccannColm) (2005-07-15 08:54:11)
 
 FYI, I was never able to get them to spin.
 
-\-- [MiKail](MiKail) (2006-07-03 01:35:48)
+--MiKail (2006-07-03 01:35:48)
 
 # Page Status
 Updated Formatting? Initial  

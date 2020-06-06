@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetFiredAtSobGroup](FunctionSobGroup_SetFiredAtSobGroup)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

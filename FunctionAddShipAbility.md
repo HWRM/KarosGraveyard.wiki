@@ -9,7 +9,7 @@ Quote from Mecha ([discussion thread](http://web.archive.org/*/forums.relicnews.
 
   
 
-Used by eg. the cloaking and defense field abilities. Is this function required/obsolete? -[VarisWiki](VarisWiki)  
+Used by eg. the cloaking and defense field abilities. Is this function required/obsolete? -VarisWiki  
 It works the same way as [AddSubSystemAbility](FunctionAddSubSystemAbility).
 
   
@@ -30,19 +30,19 @@ It works the same way as [AddSubSystemAbility](FunctionAddSubSystemAbility).
 
 It's not pointless. If I understand this correctly, this is kind of like the fire conrol module.
 
-\-- [MiKail](MiKail) (2006-04-12 09:41:58)
+--MiKail (2006-04-12 09:41:58)
 
 I can't find the function anywhere in [ShipRuning](ShipRuning).xls. Where is it?
 
-\-- [MiKail](MiKail) (2006-04-12 10:00:56)
+--MiKail (2006-04-12 10:00:56)
 
 ShipTuning.xls
 
-\-- [MiKail](MiKail) (2006-04-12 10:01:11)
+--MiKail (2006-04-12 10:01:11)
 
 Look in the multipliers section.
 
-\-- [SunTzu](SunTzu) (2006-04-13 09:42:35)
+--SunTzu (2006-04-13 09:42:35)
 
 # Page Status
 Updated Formatting? Initial  

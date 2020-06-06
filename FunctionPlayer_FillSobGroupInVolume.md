@@ -4,7 +4,7 @@
   
 **Description**  
 
-Puts all ships belonging to \<iPlayerIndex\> into \<sSobGroupNameOut\> if they are within \<sVolumeName\>. Note: unlike [SobGroup_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume), the function does not seem to return a boolean indicating whether \<sSobGroupNameOut\> is empty or not -[SunTzu](SunTzu)  
+Puts all ships belonging to \<iPlayerIndex\> into \<sSobGroupNameOut\> if they are within \<sVolumeName\>. Note: unlike [SobGroup_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume), the function does not seem to return a boolean indicating whether \<sSobGroupNameOut\> is empty or not -SunTzu  
 Note: Sleeping ships, such as those docked within a ship in the Volume, are **not** added to *\<sSobGroupNameOut\>* -Grey_Ghost
 
   

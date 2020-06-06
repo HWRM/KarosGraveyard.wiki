@@ -73,7 +73,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 
 **Maximum Speeds**  
 
-- **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by [TheBlind](TheBlind)]
+- **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by TheBlind]
 - **mainEngineMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second.
 - **rotationMaxSpeed = \<fSpeed\>**: Maximum turning speed in degrees/second.
 
@@ -344,27 +344,27 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 
 Renamed page to [VariableShip](VariableShip).
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-10-14 18:27:02)
+--Thought (2003-10-14 18:27:02)
 
 Thrusters and main engine speeds are used regardless of the accelerationAngle cone. See the tanis shipyard for more info in a thread called "thruster vs engine". Komninosm
 
-\-- ppp72-182.patras.access.acn.gr (2003-11-29 15:36:27)
+--ppp72-182.patras.access.acn.gr (2003-11-29 15:36:27)
 
 The munition-specific Ship variables (clusterDistance, proximityDetonationDist, numberSubMunitions, etc.) are missing. These should probably either be added here, or a new variable page created for them.
 
-\-- RN243-153.resnet.uoguelph.ca (2003-12-03 22:50:34)
+--RN243-153.resnet.uoguelph.ca (2003-12-03 22:50:34)
 
 You could add them here, but place \<Munition-Ship Only\>, or something, in the description.
 
-\-- [MiKail](MiKail) (2004-01-24 16:50:12)
+--MiKail (2004-01-24 16:50:12)
 
 Added spawnShipOnDeath, selectionSizeMax, selectionSizeMin and pixelColour.
 
-\-- [MiKail](MiKail) (2006-01-29 03:19:09)
+--MiKail (2006-01-29 03:19:09)
 
 This page should be renamed VariableObjectShip.
 
-\-- [MiKail](MiKail) (2006-01-29 03:21:02)
+--MiKail (2006-01-29 03:21:02)
 
 # Page Status
 Updated Formatting? Initial  

@@ -38,7 +38,7 @@ Here is a script to trigger a sobgroup to move a distance at a angle. Keeping th
 
   
   
-Note needs [Apollyon470s](Apollyon470s) [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
+Note needs Apollyon470 [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
 # Comments
 

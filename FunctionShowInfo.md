@@ -26,7 +26,7 @@ In autoexec.lua, add the following:
   
 **Notes**  
 
-\- can only be used in the autoexec.lua
+Can only be used in the autoexec.lua
 
 # Comments
 

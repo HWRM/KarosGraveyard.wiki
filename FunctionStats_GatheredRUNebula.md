@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionStats_GatheredRUNebula](FunctionStats_GatheredRUNebula)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

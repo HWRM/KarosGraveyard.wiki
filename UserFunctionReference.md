@@ -20,10 +20,10 @@ If you've created any functions that you feel are useful, and would like to shar
   
 **Gametype (Singleplayer & Multiplayer) Functions**  
 
-- [PickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule) by [EvilleJedi](EvilleJedi). Starting point for music player with playlist.
-- [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup) by [Apollyon470](Apollyon470). Splits sobgroups.
-- [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) by [Apollyon470](Apollyon470).
-- [SobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected) by [EvilleJedi](EvilleJedi).
+- [PickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule) by EvilleJedi. Starting point for music player with playlist.
+- [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup) by Apollyon470. Splits sobgroups.
+- [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) by Apollyon470.
+- [SobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected) by EvilleJedi.
 - [Player_Team](UserFunctionPlayer_Team) by Mikail. Returns the team number that a player belongs to.
 - [Player_NumberOfShips](UserFunctionPlayer_NumberOfShips) by Mikail. Counts the number of ships, regardless of type, in a player's fleet.
 - [Player_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch) by Mikail. Restricts all research for a given player.
@@ -32,7 +32,7 @@ If you've created any functions that you feel are useful, and would like to shar
 - [Universe_SortTeams](UserFunctionUniverse_SortTeams) by Mikail. Sorts players based on their alliances, and stores the results in a table.
 - [addObjective](UserFunctionaddObjective) Adds the named objective from the "objectives" table. [Modified version of the function found in the tutorial missions.]
 - [completeObjective](UserFunctioncompleteObjective) Sets the named objective in the "objectives" table to "complete". [Modified version of the function found in the tutorial missions.]
-- [SobGroup_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by [SunTzu](SunTzu).
+- [SobGroup_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by SunTzu.
 - [Player_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
 - [Universe_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.
 - [Player_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
@@ -83,17 +83,17 @@ If you've created any functions that you feel are useful, and would like to shar
   
 **System Facilities**  
 
-[HW2Path](UserFunctionHW2Path) by [TamerLane](TamerLane). Finds and returns the full HW2 path
+[HW2Path](UserFunctionHW2Path) by TamerLane. Finds and returns the full HW2 path
 
 # Comments
 
 Could use one of those auto-create-page thingies here.
 
-\-- [MiKail](MiKail) (2004-02-20 05:12:38)
+--MiKail (2004-02-20 05:12:38)
 
 I'll do it later.
 
-\-- [ThoughtProcess](ThoughtProcess) (2004-02-20 17:14:49)
+--Thought (2004-02-20 17:14:49)
 
 # Page Status
 Updated Formatting? Initial  

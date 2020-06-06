@@ -4,7 +4,7 @@
 
 Delete this page.
 
-\-- [MiKail](MiKail) (2006-05-06 08:48:15)
+--MiKail (2006-05-06 08:48:15)
 
 # Page Status
 Updated Formatting? Initial  

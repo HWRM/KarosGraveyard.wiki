@@ -44,7 +44,7 @@
 
 [New Bentusi Voices!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64002) by nemesis11f.
 
-[The EMP Minelayer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70931) by [ZatcH](ZaTcH).
+[The EMP Minelayer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70931) by ZaTcH.
 
 [Non-Linear Gameplay Example](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70138) by Mikail. A proof-of-concept of nonlinear gameplay.
 

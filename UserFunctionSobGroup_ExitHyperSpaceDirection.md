@@ -41,7 +41,7 @@ function SobGroup_ExitHyperSpaceDirection(Sobgroup, Angle)
 end
 ```  
   
-Note needs [Apollyon470s](Apollyon470s) [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
+Note needs Apollyon470 [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
 # Comments
 

@@ -46,7 +46,7 @@ end
 
 Nice and useful.
 
-\-- [SunTzu](SunTzu) (2006-05-19 04:22:59)
+--SunTzu (2006-05-19 04:22:59)
 
 # Page Status
 Updated Formatting? Initial  

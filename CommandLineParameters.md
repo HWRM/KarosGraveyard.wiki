@@ -112,10 +112,10 @@ Finally, click on the **Ok** button.
 - -noWinLose \<bool\> Unknown.
 - -outOfSync \<int\> Unknown.
 - -exec \<str\> Unknown.
-    Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. - Mikail  
+    Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. --MiKail  
 - -notForPublic Displays the not for public display ui in game, from mission 3 onwards in the campain.
-    There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? - Mikail  
-    Possibly, perhaps something related to Beta versions of [Homeworld2](Homeworld2)? - [Thought](ThoughtProcess)  
+    There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? --MiKail  
+    Possibly, perhaps something related to Beta versions of [Homeworld2](Homeworld2)? --Thought  
 - -silentErrors Disables popup debug windows.
 - -campaign \<campaign name\> Select a 'custom' campaign to be used (best used in combination with -startinglevel)
 - -startinglevel \<level name\> Select a 'custom' level to load at start up (best used in combination with -campaign)
@@ -276,27 +276,27 @@ Finally, click on the **Ok** button.
 
 Updated -nosound 10-05-03
 
-\-- [NickersonM](NickersonM) (2003-10-05 04:19:04)
+--NickersonM (2003-10-05 04:19:04)
 
 Updated -noS3TC and -noMipMap 09/10/03 (US: 10/09/03)
 
-\-- [ScauturaCLC](ScauturaCLC) (2003-10-09 09:06:09)
+--ScauturaCLC (2003-10-09 09:06:09)
 
 Added -dumpPlayBalanceStats and --useRandomSeed, moved -gameendexec to verified list.
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-10-17 20:41:22)
+--Thought (2003-10-17 20:41:22)
 
 Moved a lot more stuff from Unverified to Verified. =O
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-10-17 20:50:38)
+--Thought (2003-10-17 20:50:38)
 
 Added campaign and starting level
 
-\-- asn-npk-57d7.adsl.wanadoo.nl (2004-03-02 17:07:02)
+--asn-npk-57d7.adsl.wanadoo.nl (2004-03-02 17:07:02)
 
 Added definations for ATI_combine and nv command lines
 
-\-- belf-cache-3.server.ntli.net (2006-02-25 03:18:12)
+--belf-cache-3.server.ntli.net (2006-02-25 03:18:12)
 
 # Page Status
 Updated Formatting? Initial  

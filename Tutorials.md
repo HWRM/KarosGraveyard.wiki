@@ -52,10 +52,10 @@
 
 - [How to Create a New Missile Type](TutorialNewMissileType) by [Ranger](RangerHW). [Discussion](Discussion)
 - [How to Create a New Research Item](TutorialNewResearchItem) by [Ranger](RangerHW). [Discussion](Discussion)
-- [How to Create a New Weapon Subsystem (kinetic, ion, etc)](TutorialNewIonTurretSS) by [Multiplicity](MultiPlicity). [Discussion](Discussion)
+- [How to Create a New Weapon Subsystem (kinetic, ion, etc)](TutorialNewIonTurretSS) by MultiPlicity. [Discussion](Discussion)
 - [How to Create a New Ship](TutorialNewShip) by Hiigaran|SF (BlueTech on Relic Forums). [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18466)
 - [How to Change Unit Caps](TutorialUnitCaps) by rc mad. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19600)
-- [How to Give a Ship Fuel-Burn](TutorialFuelBurn) by IWAssassin, Tamerlane, and [Thought](ThoughtProcess). [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21258)
+- [How to Give a Ship Fuel-Burn](TutorialFuelBurn) by IWAssassin, Tamerlane, and Thought. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21258)
 - [How to Make a Ship Spawn Debris](TutorialFunWithDebris) by Bakuras. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19316)
 - [How to Add a Subsystem to a Ship](TutorialAddSubsystem)
 - [How to Make a Ramming Frigate/Attractor Beam](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19339)
@@ -87,8 +87,8 @@
 - [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
 - [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
 - [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
-- [How to Display Text on Screen Using ATI Templates](TutorialATITextTemplate) by [SunTzu](SunTzu)
-- [How to Display Custom Ship Icons in Game](TutorialDisplayIconsInGame) by [SunTzu](SunTzu)
+- [How to Display Text on Screen Using ATI Templates](TutorialATITextTemplate) by SunTzu
+- [How to Display Custom Ship Icons in Game](TutorialDisplayIconsInGame) by SunTzu
 - [How to Add New Icons for Build and Research](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22325)
 - [How to Play the Game In English If You Own a Version of HW2 That Is In Another Language](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22720)
 - [How to Add New Icons for Ships](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22771)
@@ -161,27 +161,27 @@
 
 I moved Ranger's tutorial to it's own page. :)
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-10-12 15:52:17)
+--Thought (2003-10-12 15:52:17)
 
 Added link to the Newbie Guide to HW2 Editing thread on the Relic Forums. Thought: If there's a better way to get that tutorial here, feel free to change it.
 
-\-- [RangerHW](RangerHW) (2003-10-20 12:04:25)
+--RangerHW (2003-10-20 12:04:25)
 
 Maybe the newbie stuff should be moved to its own section, e.g. Newbie Guide to the Universe or something. I stumbled across this purely by accident. Don't assume newbies will too!
 
-\-- [MiKail](MiKail) (2003-11-17 01:52:14)
+--MiKail (2003-11-17 01:52:14)
 
 Also, I think the campaign, mapping ship/subsystem/etc. headings should be given their own subsection under Homeworld 2 Lua Scripting. Each of these sections should then (maybe) have a seperate tutorial section, if deemed necessary. These are my suggestions...
 
-\-- [MiKail](MiKail) (2003-11-17 02:03:44)
+--MiKail (2003-11-17 02:03:44)
 
 Above, I meant "Don't assume other newbies will too!" ;)
 
-\-- [MiKail](MiKail) (2003-11-17 02:04:39)
+--MiKail (2003-11-17 02:04:39)
 
 I'll add the mapping tutorial in its entirety (not just a URL) if I can create a page.
 
-\-- [MiKail](MiKail) (2003-11-18 05:32:42)
+--MiKail (2003-11-18 05:32:42)
 
 # Page Status
 Updated Formatting? Initial  

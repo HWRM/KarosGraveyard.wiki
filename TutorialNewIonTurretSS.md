@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialNewIonTurretSS](TutorialNewIonTurretSS)
 
-**How to Create a New Weapon Subsystem (kinetic, ion, etc)** by [Multiplicity](MultiPlicity). Edited by Mikail.  
+**How to Create a New Weapon Subsystem (kinetic, ion, etc)** by MultiPlicity. Edited by Mikail.  
   
 dir = directory  
 folder = dir  

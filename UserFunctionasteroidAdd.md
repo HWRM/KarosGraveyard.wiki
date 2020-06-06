@@ -141,7 +141,7 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
 
 Updated the function.
 
-\-- [MiKail](MiKail) (2006-01-27 18:16:34)
+--MiKail (2006-01-27 18:16:34)
 
 # Page Status
 Updated Formatting? Initial  

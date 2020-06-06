@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionnextvar](Functionnextvar)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

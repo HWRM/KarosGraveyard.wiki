@@ -58,58 +58,58 @@ This function is called within a ".wepn" file, and defines the characteristics o
 
 Updated with mecha's descriptions (slightly modified) from [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17988).
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-09-30 17:36:37)
+--Thought (2003-09-30 17:36:37)
 
 Ranger: Added descriptions to iWeaponFireSpeed and iWeaponFireRange. Clarified the following argument descriptions: iWeaponFireRadius, iWeaponFireLifetime, iFireTime, iBurstFireTime, iBurstWaitTime, iMaxAzimuthSpeed, iMaxDeclinationSpeed, and iInstantHitThreshold. Fixed typo in sWeaponType description.
 
-\-- bay-bridge.veritas.com (2003-10-06 18:06:47)
+--bay-bridge.veritas.com (2003-10-06 18:06:47)
 
 Ranger: Added sWeaponShieldPenetration values and possible descriptions of each value.
 
-\-- bay-bridge.veritas.com (2003-10-06 18:21:55)
+--bay-bridge.veritas.com (2003-10-06 18:21:55)
 
 added <http://hw2.tproc.org/wiki/SphereBurst>
 
-\-- [MultiPlicity](MultiPlicity) (2003-10-10 02:51:46)
+--MultiPlicity (2003-10-10 02:51:46)
 
 Improved description, slightly.  
 Added example.
 
-\-- [RangerHW](RangerHW) (2003-10-13 11:56:39)
+--RangerHW (2003-10-13 11:56:39)
 
 Projectile velocity did affect missiles in Cataclysm. It was the velocity at which missiles were launced at, then accelerating to their max speed according to missile.shp stats (I think it was useful in Dreadnought so they wouldn't hit it). Maybe it is the same in HW2.
 
-\-- ppp72-150.patras.access.acn.gr (2003-11-08 18:47:17)
+--ppp72-150.patras.access.acn.gr (2003-11-08 18:47:17)
 
 The previous was posted by me komninosm but I didn't know how to put my name in lol
 
-\-- ppp72-150.patras.access.acn.gr (2003-11-08 18:48:23)
+--ppp72-150.patras.access.acn.gr (2003-11-08 18:48:23)
 
 I tested my theory and it proved correct as far as I could see...
 
-\-- ppp72-157.patras.access.acn.gr (2003-11-09 21:58:16)
+--ppp72-157.patras.access.acn.gr (2003-11-09 21:58:16)
 
 To whoever lsanca1-ar41-4-61-147-003.lsanca1.dsl-verizon.net is:  
   
 Please do not edit these pages if you are just going to screw up the values. You replaced part of the example with a bunch of garbage. That doesn't help the modding community. If you accidentally start editing page, \*DO NOT\* store the changes!!!! Just hit CANCEL!!!!! Or, just hit the "Back" button on your browser. Thank you.
 
-\-- [RangerHW](RangerHW) (2003-11-30 17:04:08)
+--RangerHW (2003-11-30 17:04:08)
 
 "Dropped" does have a use other than mines - see Vgr_InfiltrationPodLauncher.wepn. The infiltrator pods are treated as dropped, but seem to be treated as missiles. (Unverified - see Vgr_InfiltratorFrigate.ship: [StartShipWeaponConfig](StartShipWeaponConfig)([NewShipType](NewShipType),"Vgr_InfiltrationPodLauncher","Weapon_PodLauncher","Fire_Missile") )  
   
 -- **Lurkily**
 
-\-- ip68-100-169-240.dc.dc.cox.net (2004-05-08 17:45:22)
+--ip68-100-169-240.dc.dc.cox.net (2004-05-08 17:45:22)
 
 Somebody forgot to include "\<fMaxDeclinationSpeed\>" in the syntax line at the top of the page (I took the liberty of adding it in.)  
   
-\-- [ZaTcH](ZaTcH)
+--ZaTcH
 
-\-- dt065n88.san.rr.com (2005-01-04 17:35:45)
+--dt065n88.san.rr.com (2005-01-04 17:35:45)
 
 Question: where is the variable `NewWeaponType` defined? Is it really a string? Does the engine automatically insert the name of the weapon or something? This question applies to all the other **StartConfig** functions, as well.
 
-\-- [MiKail](MiKail) (2006-01-20 13:48:45)
+--MiKail (2006-01-20 13:48:45)
 
 # Page Status
 Updated Formatting? Initial  

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [MappingBasicShapes](MappingBasicShapes)
 
-**How to Make Resource Patches in Simple Shapes** by [Mikail](MiKail)  
+**How to Make Resource Patches in Simple Shapes** by MiKail  
   
 I've created some functions that allow you to create simply shaped RU patches. I've made the variables to be similar to those used by HW1. So, if you have experience making maps for HW1, this will be a lot easier for you.  
   

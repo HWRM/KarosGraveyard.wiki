@@ -20,7 +20,7 @@ nopentrate_sfx string path
 
 only bulletfx seems to change anything wile the hitfx and nopentratefx seem to do nothing
 
-\-- [DoGgets](DoGgets) (2007-05-29 00:36:41)
+--DoGgets (2007-05-29 00:36:41)
 
 # Page Status
 Updated Formatting? Initial  

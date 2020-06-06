@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TranslatedScripts](TranslatedScripts)
 
-**Translated Scripts by [Thought](ThoughtProcess):**  
+**Translated Scripts by Thought:**  
 
 I do not claim these are perfect, use at your own risk. :)  
 See [data/](http://web.archive.org/*/archives.hw2.info/data/) for a more complete listing.

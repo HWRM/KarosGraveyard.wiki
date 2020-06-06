@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionrawgetglobal](Functionrawgetglobal)
 
-To be filled in later. -[Thought](ThoughtProcess)
+To be filled in later. --Thought
 
 # Comments
 

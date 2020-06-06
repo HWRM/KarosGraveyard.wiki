@@ -2338,7 +2338,7 @@ end
 
 The file is truncated when it is displayed (too many lines?). If you want to pick it up, do it from the edit page.
 
-\-- [SunTzu](SunTzu) (2006-09-08 12:07:58)
+--SunTzu (2006-09-08 12:07:58)
 
 # Page Status
 Updated Formatting? Initial  

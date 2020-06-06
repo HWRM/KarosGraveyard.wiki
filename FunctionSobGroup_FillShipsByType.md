@@ -30,7 +30,7 @@ Note: inactive ships are not considered if "Player_Ships" is used, because it co
 
 Previous error re inactive/active ships now corrected. Player_Ships won't fool me again \>:)
 
-\-- [SunTzu](SunTzu) (2006-01-30 18:04:47)
+--SunTzu (2006-01-30 18:04:47)
 
 # Page Status
 Updated Formatting? Initial  

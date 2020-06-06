@@ -471,19 +471,19 @@ A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). B
 
 Um, this is bad....
 
-\-- [TamerLane](TamerLane) (2004-03-10 12:10:24)
+--TamerLane (2004-03-10 12:10:24)
 
 Unreadable modification
 
-\-- [FilippelliChris](FilippelliChris) (2004-03-10 12:30:48)
+--FilippelliChris (2004-03-10 12:30:48)
 
 It looks like outright sabotage to me. Perhaps we should restrict editing to registered users only? Is there a global command to achieve this, or do we have to change the ACL's on each page? Thought?
 
-\-- [TamerLane](TamerLane) (2004-03-11 12:37:12)
+--TamerLane (2004-03-11 12:37:12)
 
 Hey! Where's the FAQ?
 
-\-- proxymv.mov.vic.gov.au (2005-03-20 00:10:54)
+--proxymv.mov.vic.gov.au (2005-03-20 00:10:54)
 
 # Page Status
 Updated Formatting? Initial  

@@ -45,11 +45,11 @@ Note: this tutorial deals primarily with making maps for multiplayer and CPU mat
 
 The blue note above regarding [DetermChunk](DetermChunk)() and end could be elaborated upon. Maybe given its own subsection.
 
-\-- [MiKail](MiKail) (2003-11-18 15:23:51)
+--MiKail (2003-11-18 15:23:51)
 
 Placed clouds and pebbles into their own, new section.
 
-\-- [MiKail](MiKail) (2006-02-03 12:46:46)
+--MiKail (2006-02-03 12:46:46)
 
 # Page Status
 Updated Formatting? Initial  

@@ -21,8 +21,8 @@ Adds a camera location to a ".level" file.
   
 **Notes**  
 
-I think these are called "C/V camera focal points". - Mikail  
-I think you can only have a maximum of 20 (set in "camera.lua"). - Mikail
+I think these are called "C/V camera focal points". --MiKail  
+I think you can only have a maximum of 20 (set in "camera.lua"). --MiKail
 
   
 **Scope**  

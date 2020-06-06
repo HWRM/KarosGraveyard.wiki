@@ -30,7 +30,7 @@ This means that there is a [DisplayFamily](DisplayFamily) Corvette defined, the 
   
 Note that [DisplayFamily](DisplayFamily) is not tightly connected to [BuildFamily](BuildFamily), so you can do interesting things like mix different families and make new submenus for research and build. You can easily add your own [DisplayFamily](DisplayFamily) into familylist.lua.  
   
-\--[VarisWiki](VarisWiki)
+--VarisWiki
 
 # Comments
 

@@ -32,7 +32,7 @@ Removes a ping.
 
 Very important to notice that the \<iPingIndex\> is not in Quotation or "\<\*\>".
 
-\-- Mostly_harmless (2006-12-31 08:58:37)
+--Mostly_harmless (2006-12-31 08:58:37)
 
 # Page Status
 Updated Formatting? Initial  

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialFuelBurn](TutorialFuelBurn)
 
-**How to Give a Ship Fuel-Burn** by IWAssassin, Tamerlane, and [Thought](ThoughtProcess)  
+**How to Give a Ship Fuel-Burn** by IWAssassin, Tamerlane, and Thought  
   
 **Introduction**  
 
@@ -147,7 +147,7 @@ All parameters are the same as for **FuelBurn_Initialize()**.
 
 The [FuelConsumptionDemo](FuelConsumptionDemo).zip download on this page and the discussion is reporting the server cannot be found.
 
-\-- [YaFn](YaFn) (2007-04-03 18:02:07)
+--[YaFn](YaFn) (2007-04-03 18:02:07)
 
 # Page Status
 Updated Formatting? Initial  

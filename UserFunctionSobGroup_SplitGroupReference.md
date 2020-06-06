@@ -102,7 +102,7 @@ end
   
 **Authors**  
 
-- [Apollyon470](Apollyon470)
+- Apollyon470
 
   
 **Related Functions**  

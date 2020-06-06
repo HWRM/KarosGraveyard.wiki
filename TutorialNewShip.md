@@ -15,7 +15,7 @@ First download LeftHandBlack's [Data.zip](ArchiveDataZip) and extract it to a fo
   
 
 Navigate back to data and open up scripts\\building and research\\hiigaran. Open build.lua. scroll down to the bottom and add the following before the last `}`.  
-Note: if you don't add the ship to the build manager, the production modules will not work if it is a production ship. - Mikail
+Note: if you don't add the ship to the build manager, the production modules will not work if it is a production ship. --MiKail
 
   
 

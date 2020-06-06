@@ -43,23 +43,23 @@ Clarified and corrected descriptions.
 Fixed (many) typos.  
 Added [AddSubSystemMultiplier](AddSubSystemMultiplier) function.
 
-\-- [RangerHW](RangerHW) (2003-10-10 16:15:52)
+--RangerHW (2003-10-10 16:15:52)
 
 Made it even more pretty. :)
 
-\-- [ThoughtProcess](ThoughtProcess) (2003-10-10 19:04:55)
+--Thought (2003-10-10 19:04:55)
 
 Cleaned up page slightly to make more standardized with other pages.
 
-\-- [RangerHW](RangerHW) (2003-10-13 11:43:15)
+--RangerHW (2003-10-13 11:43:15)
 
 Modified the order of arguments between min and max values; max comes first.
 
-\-- [SunTzu](SunTzu) (2006-03-11 15:13:29)
+--SunTzu (2006-03-11 15:13:29)
 
 forget about that, I got confused :(
 
-\-- [SunTzu](SunTzu) (2006-03-12 06:18:26)
+--SunTzu (2006-03-12 06:18:26)
 
 # Page Status
 Updated Formatting? Initial  
