@@ -1,10 +1,9 @@
-**Homeworld Remastered Karos Graveyard** : [Home](Home)
+### Homeworld Remastered Karos Graveyard
 
-Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date.  
-This site was reconstructed in May 2020 and is currently under heavy construction. So hold off on making edits until an announcement is made that the site is ready.
+Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date. This site was reconstructed in May 2020 and is currently under heavy construction. So hold off on making edits until an announcement is made that the site is ready.  
 
 ### News
-- 2020-05-30: Fully reconstructed the original Homeworld 2 Karos Graveyard wiki on GitHub. Huge thanks to all the original contributors! -- **Cloaked**
+- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](About)). Huge thanks to all the original contributors! -- **Cloaked**
 - See [Old News](OldNews) for older news.  
 
 ### Resources

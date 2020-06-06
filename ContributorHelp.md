@@ -3,22 +3,23 @@
 
 ## Editing Pages
 ### On the Website
-Simply click Edit on any page.  
+First Sign up for a GitHub account. Then you can click Edit in the top right of any page.
 
 ### In GitHub Desktop
 First download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
-URL: https://github.com/hwrm/KarosGraveyard.wiki.git  
+URL: https://github.com/HWRM/KarosGraveyard.wiki.git  
 All the pages will be downloaded to your hard drive. You can open them up in any text editor such as VS Code or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. First click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
 
 ### In Another Git Tool
 The wiki itself is a git repository. So you can clone it with any git application, edit the text files locally/offline, and push it back to the website.  
-Git Command: $ git clone https://github.com/hwrm/KarosGraveyard.wiki.git
+Git Command: $ git clone https://github.com/HWRM/KarosGraveyard.wiki.git
 
 
 ## GitHub Formatting
 This wiki uses GitHub's Markdown syntax, which is very simple and easy to use.
 - [Markdown Basics](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 - [Markdown Details](https://guides.github.com/features/mastering-markdown/)
+- [Markdown Examples](MarkdownExamples)
 - [Testing Sandbox](Sandbox)
 
 ### Markdown Guidelines
@@ -26,10 +27,10 @@ To ensure a consistent format accross the wiki, please follow these practices:
 - Leave 2 blank lines before each H1/H2 heading. This makes the source easier to view in a text editor.  
 - For emphasis use asterics rather than underlines.
 - For bullets use dashes rather than asterics.
-- Use lua code highlighting like so:
-\`\`\`lua
-addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
-\`\`\`
+- Use lua code highlighting like so:  
+\`\`\`lua  
+addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)  
+\`\`\`  
 ```lua
 addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
 ```
@@ -65,10 +66,10 @@ World
 
 ### Table of Contents
 To automatically generate a table of contents at the top of a long page, use one of these text editor solutions:
-VS Code: https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
-Vim: https://github.com/mzlogin/vim-markdown-toc
-Sublime Text: https://packagecontrol.io/packages/MarkdownTOC
-Atom: https://atom.io/packages/markdown-toc
+- VS Code: https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
+- Vim: https://github.com/mzlogin/vim-markdown-toc
+- Sublime Text: https://packagecontrol.io/packages/MarkdownTOC
+- Atom: https://atom.io/packages/markdown-toc
 
 ## Image Uploading
 1. Go to [this](https://github.com/HW-PlayersPatch/Balance_Screen/issues) page. Or visit any GitHub repository's issues page.
@@ -81,7 +82,7 @@ Atom: https://atom.io/packages/markdown-toc
 
 ## Page Content
 ### Pages Names
-- New pages should be named like similar existing pages. They should not contain any spaces and should avoid special characters, unless an underline is used in the functions name.
+- New pages should be named like similar existing pages. Underlines should be used rather than spaces, and they should avoid other special characters.  
 - Renaming a page will break all links to that page.  
 
 ### Function Pages
@@ -92,21 +93,21 @@ Atom: https://atom.io/packages/markdown-toc
 
 ### Variable Pages
 The [Variable Reference](VariableReference) pages use two main styles of formatting:  
-The first style is similar the [Function Reference](FunctionReference) pages, and is composed of sections describing things like syntax, usage, and a bulletted list of variables.  
-The second style is similar to the source files, themselves. Variable keys are listed by themsleves, followed by a description. Unindexed sub-table are denoted using the "[" and "]" characters. Unindexed table entries are denoted using "[n]", where **n** is the position of the entry within the table.
+- The first style is similar the [Function Reference](FunctionReference) pages, and is composed of sections describing things like syntax, usage, and a bulletted list of variables.  
+- The second style is similar to the source files, themselves. Variable keys are listed by themsleves, followed by a description. Unindexed sub-tables are denoted using the "[" and "]" characters. Unindexed table entries are denoted using "[n]", where **n** is the position of the entry within the table.
 
 ### Placeholders
 Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders begin with a lower-case letter indicating the type of variable. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:  
-**ThingToBuild = \<sUnitName\>**  
-**ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn\_IonTurret" or "Hgn\_Intercepter".  
+- **ThingToBuild = \<sUnitName\>**  
+- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn\_IonTurret" or "Hgn\_Intercepter".  
 
 Variable types examples:  
-\<sString\>  
-\<iInteger\>  
-\<fFloat\>  
-\<bBoolean\>  
-\<tTable\>  
-\<oFunction\>
+- \<sString\>  
+- \<iInteger\>  
+- \<fFloat\>  
+- \<bBoolean\>  
+- \<tTable\>  
+- \<oFunction\>
 
 ### General Guidelines
 - Notes and tips should be preceded by "Note:" or "Tip:".

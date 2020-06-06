@@ -3,7 +3,7 @@
 **User-Created Functions**  
   
 If you've created any functions that you feel are useful, and would like to share them, please list them here.  
-[Search for UserFunction](https://github.com/hwrm/KarosGraveyard/search?q=UserFunction&type=Wikis)  
+[Search for UserFunction](https://github.com/HWRM/KarosGraveyard/search?q=UserFunction&type=Wikis)  
 
 -----
 
