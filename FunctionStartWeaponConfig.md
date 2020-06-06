@@ -97,13 +97,13 @@ Please do not edit these pages if you are just going to screw up the values. You
 
 "Dropped" does have a use other than mines - see Vgr_InfiltrationPodLauncher.wepn. The infiltrator pods are treated as dropped, but seem to be treated as missiles. (Unverified - see Vgr_InfiltratorFrigate.ship: [StartShipWeaponConfig](StartShipWeaponConfig)([NewShipType](NewShipType),"Vgr_InfiltrationPodLauncher","Weapon_PodLauncher","Fire_Missile") )  
   
-\--Lurkily
+-- **Lurkily**
 
 \-- ip68-100-169-240.dc.dc.cox.net (2004-05-08 17:45:22)
 
 Somebody forgot to include "\<fMaxDeclinationSpeed\>" in the syntax line at the top of the page (I took the liberty of adding it in.)  
   
-\--[ZaTcH](ZaTcH)
+\-- [ZaTcH](ZaTcH)
 
 \-- dt065n88.san.rr.com (2005-01-04 17:35:45)
 

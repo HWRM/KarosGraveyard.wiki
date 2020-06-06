@@ -5,7 +5,7 @@
 **Description**  
   
   
-**Example** *(from "hgn_pulsar.wepn")*  
+**Example** *(from "hgn\_pulsar.wepn")*  
 
 `setAccuracy(NewWeaponType, 1, {Fighter = 0.25,}, {Corvette = 0.4,}, {munition = 0.2,}, {Frigate = 0.6, damage = 1,}, {SmallCapitalShip = 0.6, damage = 1,}, {BigCapitalShip = 0.6, damage = 1,}, {ResourceLarge = 0.6, damage = 1,})`
 

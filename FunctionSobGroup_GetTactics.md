@@ -7,7 +7,7 @@
 Returns the tactics setting for \<sSobGroupName\>.
 
   
-\--Grey_Ghost--  
+--Grey_Ghost--  
 
 0=Aggressive  
 1=Defensive  
