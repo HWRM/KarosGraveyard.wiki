@@ -1,22 +1,22 @@
 **FE_FocusOnLastEvent()**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `FE_FocusOnLastEvent()`  
 Note: this function can be found in "keybindings.lua", which hasn't been properly decompiled yet.
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

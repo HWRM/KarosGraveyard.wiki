@@ -1,22 +1,22 @@
 **SobGroup_CaptureSobGroup(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> capture \<sSobGroupTargetName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_CaptureSobGroup("V_Inf_01_Spawn", "Shipyard")`
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

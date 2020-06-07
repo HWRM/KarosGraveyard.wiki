@@ -21,14 +21,13 @@ a. Click on "NewEntryX", and then on "Data" to open up a list of attributes. Cli
 b. Click on any of the values once, then click again so that the text is editable (this works just like renaming a file or desktop icon). Do not double-click, as this will just expand the branch and open the view to its children. Type in whatever you need to type. Click elsewhere to get out of that text area.
 
   
-
-**Note**  
+#### Notes
 
 When inputting a number, always place a space before the number. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=88720) for more information.
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

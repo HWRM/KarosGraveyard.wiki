@@ -29,7 +29,7 @@ Note: this tutorial deals primarily with making maps for multiplayer and CPU mat
 13\. [Compiling Maps](MappingTutorialMapExtra)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

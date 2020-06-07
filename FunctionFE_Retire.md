@@ -1,18 +1,18 @@
 **FE_Retire(\<sStringToEvaluate\>)**  
   
-**Description**  
+#### Description
 
 Evaluates a string as a chunk before retiring the player's fleet and exiting the game.
 
   
-**Example**  
+#### Example
 
 \#FE_Retire("UI_HideScreen('DiplomacyScreen')")`   Arguments `
 
 **\<sStringToEvaluate\>**: the string to evaluate.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

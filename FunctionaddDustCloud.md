@@ -1,16 +1,16 @@
 **addDustCloud(\<sObjName\>, \<sDustCloudType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>);**  
   
-**Description**  
+#### Description
 
 Adds a Dust Cloud to a ".level" file. These obscure sensors and can be charged with ion beams.
 
   
-**Example**  
+#### Example
 
 `addDustCloud("polySurface1", "DustCloud_NoRes", {0.0, 0.0, 0.0}, {1, 1, 1, 1}, 0.0, 0.0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sObjName\>**: the name of the dust cloud object. Note: the name is for future use with [SobGroup_AreAnySquadronsInsideDustCloud](FunctionSobGroup_AreAnySquadronsInsideDustCloud). If you add several dustclouds with the same name they are treated as a single dustcloud by this function.  
 **\<sDustCloudType\>**: the type of Dust Cloud. May be any of the following:  
@@ -31,17 +31,17 @@ Adds a Dust Cloud to a ".level" file. These obscure sensors and can be charged w
 **\<fSize\>**: the size of the cloud.
 
   
-**Notes**  
+#### Notes
 
 Dust Clouds must be added to the DetermChunk() portion of the ".level" file.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

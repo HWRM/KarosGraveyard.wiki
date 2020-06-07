@@ -1,25 +1,25 @@
 **SobGroup_RestrictBuildOption(\<sSobGroupName\>, \<sBuildTypeName\>)**  
   
-**Description**  
+#### Description
 
 Restricts all build capable ships in \<sSobGroupName\> from building \<sBuildTypeName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_RestrictBuildOption("Player_Ships0", "hgn_battlecruiser")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobgroup  
 **\<sBuildTypeName\>**: type of the ship
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

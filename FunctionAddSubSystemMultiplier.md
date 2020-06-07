@@ -1,6 +1,6 @@
 See [AddShipMultiplier](FunctionAddShipMultiplier).  
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

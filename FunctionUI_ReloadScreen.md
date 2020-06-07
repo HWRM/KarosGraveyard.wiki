@@ -1,21 +1,21 @@
 **UI_ReloadScreen(\<sScreenName\>)**  
   
-**Description**  
+#### Description
 
 Reloads \<sScreenName\> from the script (thereby cancelling any modifications made after loading).
 
   
-**Example**  
+#### Example
 
 `UI_ReloadScreen('myScreen')` Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen (as in data:ui/mainui/uisettings.lua)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

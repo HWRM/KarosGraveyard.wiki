@@ -1,21 +1,21 @@
 **SobGroup_InStrikeGroup(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<sSobGroupName\> is in a strikegroup.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,11 +1,11 @@
 **SetAlliance(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
-**Description**  
+#### Description
 
 Makes \<iPlayerIndex1\> allied to \<iPlayerIndex2\> .
 
   
-**Example**  
+#### Example
 
 `SetAlliance(0,1)`  
 `SetAlliance(1,0)`  
@@ -13,13 +13,13 @@ Need to do it both ways to be properly allied.
 
 eg.  
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex1\>**: the index number of a player.  
 **\<iPlayerIndex2\>**: the index number of a player.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

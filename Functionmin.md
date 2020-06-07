@@ -1,21 +1,21 @@
 **min(\<fNumber1\>, \<fNumber2\>, ...)**  
   
-**Description**  
+#### Description
 
 Returns the minimum value of its numeric arguments.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber1\>** to **\<fNumberN\>**: a series of numbers.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

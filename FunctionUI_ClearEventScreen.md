@@ -1,21 +1,21 @@
 **UI_ClearEventScreen()**  
   
-**Description**  
+#### Description
 
 Clears all items from the Events screen.
 
   
-**Example**  
+#### Example
 
 `UI_ClearEventScreen()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

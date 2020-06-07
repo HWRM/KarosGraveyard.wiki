@@ -1,23 +1,23 @@
 **SobGroup_Launch(\<sSobGroupToLaunchName\>, \<sSobGroupToLaunchFromName\>)**  
   
-**Description**  
+#### Description
 
 Launches \<sSobGroupToLaunchName\> from \<sSobGroupToLaunchFromName\>.  
 Only works if \<sSobGroupToLaunchName\> is currently docked with the first ship in \<sSobGroupToLaunchFromName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

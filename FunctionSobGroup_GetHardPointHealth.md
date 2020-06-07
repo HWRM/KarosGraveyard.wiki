@@ -1,22 +1,22 @@
 **SobGroup_GetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>)**  
   
-**Description**  
+#### Description
 
 Returns the health of the subsystem on the first \<sHardPointName\> in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

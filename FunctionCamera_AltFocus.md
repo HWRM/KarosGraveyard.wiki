@@ -1,24 +1,24 @@
 **Camera_AltFocus(\<sSobGroupName\>, \<bCloseZoom\>)**  
   
-**Description**  
+#### Description
 
 Performs a simple Alt-focus on a sobgroup as a whole.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

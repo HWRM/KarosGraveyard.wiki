@@ -1,26 +1,26 @@
 **Universe_Pause(\<bPause\>, \<fNumSeconds\>)**  
   
-**Description**  
+#### Description
 
 Pauses the universe for \<fNumSeconds\>, and then unpauses it.  
 Note: not sure why the first argument is necessary, unless the function works in the reverse manner, as well. -Mikali
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bPause\>:** 0 = disable, 1 = enable.  
 **\<fNumSeconds\>:** the duration in seconds of the pause.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

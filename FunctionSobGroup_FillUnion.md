@@ -1,22 +1,22 @@
 **SobGroup_FillUnion(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupOutName\> with all squadrons in \<sSobGroupName1\> and all squadrons in \<sSobGroupName2\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

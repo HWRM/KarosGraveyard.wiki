@@ -1,27 +1,27 @@
 **Sound_EnterIntelEvent()**  
   
-**Description**  
+#### Description
 
 Call this before starting an Intel event.  
 It will dock all ships speech and music.
 
   
-**Example**  
+#### Example
 
 `Sound_EnterIntelEvent()`
 
   
-**Arguments**  
+#### Arguments
 
 none
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

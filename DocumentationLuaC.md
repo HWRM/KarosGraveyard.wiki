@@ -58,7 +58,7 @@ Note: AFAIK you must be using the Thought's modified version to do this, though 
 Use Age2uN's [Lua Decompiler (LuaDC)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [LuaC](LuaC)
 

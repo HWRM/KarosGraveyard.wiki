@@ -1,26 +1,26 @@
 **Stats_HarvestersBuilt(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of resource collectors built/created by player \<iPlayerIndex\>.
 
   
-**Example**  
+#### Example
 
 `Stats_HarvestersBuilt(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

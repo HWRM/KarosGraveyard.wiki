@@ -1,24 +1,24 @@
 **SobGroup_SetAutoLaunch(\<sSobGroupName\>, \<iLaunchSetting\>)**  
   
-**Description**  
+#### Description
 
 Sets the auto-launch setting for \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetAutoLaunch("Mothership", ShipHoldStayDockedAlways)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iLaunchSetting\>**: valid settings are: ShipHoldLaunch, ShipHoldStayDockedUpToLimit and ShipHoldStayDockedAlways.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

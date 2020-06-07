@@ -1,22 +1,22 @@
 **SobGroup_GetPosition(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Gets the position of \<sSobGroupName\>.  
 Returns a table consisting of the sobgroup's X, Y, and Z coordinates (in that order).
 
   
-**Example**  
+#### Example
 
 `sob_position = SobGroup_GetPosition("sg_mygroup")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

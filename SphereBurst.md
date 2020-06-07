@@ -11,7 +11,7 @@
 - vgr_smallmissileburst.wepn
 
   
-**Related Pages:**  
+#### Related Pages
 
 [StartWeaponConfig](FunctionStartWeaponConfig)
 

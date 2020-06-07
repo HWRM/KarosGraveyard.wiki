@@ -1,22 +1,22 @@
 **SobGroup_AttackPlayer(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> attack Player \<iPlayerIndex\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_AttackPlayer("Mover_1", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the sobgroup to issue the order to.  
 **\<iPlayerIndex\>**: the player that \<sSobGroupName\> should attack.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

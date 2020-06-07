@@ -1,24 +1,24 @@
 **Player_HasShipWithBuildQueue(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the player has a build-capable ship. Note: this is used to assess victory conditions within the stock 'deathmatch' game rule
 
   
-**Example**  
+#### Example
 
 `if  Player_HasShipWithBuildQueue(playerIndex)==0 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

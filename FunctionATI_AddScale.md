@@ -1,27 +1,27 @@
 **ATI_AddScale(\<iATIIndex\>, \<tParameter\>)**  
   
-**Description**  
+#### Description
 
 Add a 3D scale parameter.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<tParameter\>**: a table containing three floats: ScaleX, ScaleZ, ScaleY.
 
   
-**Scope**  
+#### Scope
 
 - [UI](ScopeUI)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

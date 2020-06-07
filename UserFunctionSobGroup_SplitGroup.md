@@ -1,6 +1,6 @@
 **SobGroup_SplitGroup(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<iNumberToSplit\>)**  
   
-**Description**  
+#### Description
 
 Splits \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup_Count(\<sSobGroupToSplit\>)) individual sobgroups.  
 Returns the number of sobgroups created, which can then be accessed via "sSobGroupOut"..0, "sSobGroupOut"..1, ... "sSobGroupOut"..[ReturnedValue](ReturnedValue)
@@ -10,19 +10,19 @@ Returns the number of sobgroups created, which can then be accessed via "sSobGro
 Sobgroups are numbered in order of increasing distance from the center of the group, i.e. Sobgroup 0 is the closest to the center, etc.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SplitGroup("AttackerSob", "allEnemySob", SobGroup_Count("allEnemySob"))`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupOut\>**:  
 **\<sSobGroupToSplit\>**:  
 **\<iNumberToSplit\>**:
 
   
-**Notes**  
+#### Notes
 
 Individual sobgroups are accessed by **"SobGroupOut"..\<iIndex\>**, where \<iIndex\> is the index number of the sobgroup, starting with 0.  
 Will return multiple ships in a single sobgroup if:  
@@ -34,7 +34,7 @@ Will return multiple ships in a single sobgroup if:
 Try rerunning **SobGroup_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
 
   
-**Declaration**  
+#### Declaration
   
 
 ```lua
@@ -107,12 +107,12 @@ end
 ```
 
   
-**Authors**  
+#### Authors
 
 - Apollyon470
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UserFunctionReference](UserFunctionReference)
 

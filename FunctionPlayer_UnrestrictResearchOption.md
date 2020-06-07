@@ -1,26 +1,26 @@
 **Player_UnrestrictResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
-**Description**  
+#### Description
 
 Unrestricts the named research item for the player.  
 Note: will fail if the research item does not exist and is not already restricted.
 
   
-**Example**  
+#### Example
 
 `Player_UnrestrictResearchOption( 0, "IonCannonFrigateHealthUpgrade1" )`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sResearch\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

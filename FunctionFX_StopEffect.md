@@ -1,26 +1,26 @@
 **FX_StopEffect(\<iIndex\>)**  
   
-**Description**  
+#### Description
 
 Stops the effect previously created by [FX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
 
   
-**Example**  
+#### Example
 
 `FX_StopEffect(Chunk1Beam)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iIndex\>**: the index number of the event returned by [FX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints).
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

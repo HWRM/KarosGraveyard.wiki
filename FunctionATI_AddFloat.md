@@ -1,22 +1,22 @@
 **ATI_AddFloat(\<iATIIndex\>, \<fParameter\>)**  
   
-**Description**  
+#### Description
 
 Adds a float parameter to an ATI display item.
 
   
-**Example**  
+#### Example
 
 `ATI_AddFloat(RRPI_PlayerProgress, progress)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<fParameter\>**: the float parameter.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

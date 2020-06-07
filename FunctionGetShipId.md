@@ -1,12 +1,12 @@
 **GetShipId(\<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Returns the identifying number of \<sShipType\>.  
 Note: Returns the number, `3437363409`, if the given ship type does not exist. -Grey_Ghost
 
   
-**Example**  
+#### Example
 
 `if (Stats_ShipsCreated(g_playerID, GetShipId("Hgn_Interceptor")) >= 5) then`  
 
@@ -16,12 +16,12 @@ Note: Returns the number, `3437363409`, if the given ship type does not exist. -
 Note: this is it being used in Mission 1 to determine if you've built at least 1 Squadron interceptors. -Grey_Ghost
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipType\>**: the type of ship.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

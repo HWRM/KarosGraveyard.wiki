@@ -1,21 +1,21 @@
 **SobGroup_SetSpeed(\<sSobGroupName\>, \<fSpeed\>)**  
   
-**Description**  
+#### Description
 
 Sets the speed of all ships in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetSpeed("Convoy_2", 3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fSpeed\>**: a multiplier that can exceed 1.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

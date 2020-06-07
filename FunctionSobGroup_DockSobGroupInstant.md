@@ -1,26 +1,26 @@
 **SobGroup_DockSobGroupInstant(\<sSobGroupDockingName\>, \<sSobGroupDockWithName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupDockingName\> instantly dock with the first available ship with a shiphold in \<sSobGroupDockWithName\>.  
 Note: To be clear, the ship is teleported into the shiphold.
 
   
-**Example**  
+#### Example
 
 `SobGroup_DockSobGroupInstant("Convoy3Bombers1", "EnemyCarrier")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupDockingName\>**: the name of the sobgroup doing the docking.  
 **\<sSobGroupDockWithName\>**: the name of the sobgroup to dock *into*.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

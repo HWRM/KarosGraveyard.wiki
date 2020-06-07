@@ -1,16 +1,16 @@
 **addNebula(\<sNebulaName\>, \<sNebulaType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>)**  
   
-**Description**  
+#### Description
 
 Adds a nebula to a ".level" file. These damage ships!
 
   
-**Example**  
+#### Example
 
 `addNebula("MyNebula", "M11_Bentusi_Radiation", {0.0, 0.0, 0.0,}, {1, 1, 1, 1,}, 0.0, 0.0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sNebulaName\>**: the name of the nebula.  
 **\<sNebulaType\>**: the type of nebula. Can be any of the following:  
@@ -36,17 +36,17 @@ Adds a nebula to a ".level" file. These damage ships!
 **\<fSize\>**: the size of the nebula.
 
   
-**Notes**  
+#### Notes
 
 This function must be called from within the DetermChunk() function.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [FunctionReference](FunctionReference)
 

@@ -1,23 +1,24 @@
 **copytagmethods(\<tagto\>, \<tagfrom\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
+#### Description
+*(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 *"Copies all tag methods from one tag to another; returns \<tagto\>."*
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<tagto\>**: a tag.  
 **\<tagfrom\>**: a tag.  
 Note: I'm not sure what types of elements these arguments are. -Mikali
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

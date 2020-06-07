@@ -1,22 +1,22 @@
 **UI_SetScreenEnabled(\<sScreenName\>, \<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_SetScreenEnabled("InGameOptions", 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>**: the name of the screen.  
 **\<bEnable\>**: boolian (0 = disable, 1 = enable).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

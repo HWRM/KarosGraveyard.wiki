@@ -1,22 +1,22 @@
 **SobGroup_IsDockedSobGroup(\<sSobGroupName\>, \<sSobGroupNameDockedWith\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<sSobGroupName\> is docked with \<sSobGroupNameDockedWith\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_IsDockedSobGroup("Dreadnaught", "Shipyard")==0 then` ... code ... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobgroup containing docking squadrons (quoted string)  
 **\<sSobGroupNameDockedWith\>**: name of the sobgroup where the other sobgroup can dock (quoted string)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

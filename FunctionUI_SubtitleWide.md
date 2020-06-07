@@ -1,21 +1,21 @@
 **UI_SubtitleWide()**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_SubtitleWide()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

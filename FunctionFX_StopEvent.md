@@ -1,27 +1,27 @@
 **FX_StopEvent(\<sSobGroupName\>, \<sEventName\>)**  
   
-**Description**  
+#### Description
 
 Stop playing an effect event started with [FX_StartEvent](FunctionFX_StartEvent).
 
   
-**Example**  
+#### Example
 
 `FX_StopEvent("Keeper", "Phase_loop")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup containing the ships playing the event.  
 **\<sEventName\>**: the name of the event you wish to stop.
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

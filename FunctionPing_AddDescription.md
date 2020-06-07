@@ -1,28 +1,28 @@
 **Ping_AddDescription(\<iPingIndex\>, \<iLineNum\>, \<sDescription\>)**  
   
-**Description**  
+#### Description
 
 Adds a description to a ping.
 
   
-**Example**  
+#### Example
 
 `Ping_AddDescription(ping_resource_operation_id, 0, "$40900")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPingIndex\>:** the index number of the ping.  
 **\<iLineNum\>:** the line number of the description. Note: the target drones in M01 are an example of a multiple-line ping description.  
 **\<sDescription\>**: the text description of the ping. Can be a raw string or a localization ID.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Gamerule](ScopeGameType)
 

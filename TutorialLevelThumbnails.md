@@ -57,7 +57,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
     Note: .ROT files will not transfer over Gamespy like .level files do. In order to view the thumbnails, players will have to download and install them separately.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

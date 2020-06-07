@@ -1,27 +1,27 @@
 **setGlareIntensity (\<fIntensity\>)**  
   
-**Description**  
+#### Description
 
 Changes the global value of the glare.  
 Note: setting glare above 0 doesn't work with all graphics chipsets/drivers. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94053).
 
   
-**Example**  
+#### Example
 
 `setGlareIntensity(0.10)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fIntensity\>**: a float value between 0 and 1.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

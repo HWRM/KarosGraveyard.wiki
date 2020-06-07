@@ -1,25 +1,25 @@
 **Universe_EnableCmd(\<bEnable\>, \<iCommand\>)**  
   
-**Description**  
+#### Description
 
 Enables/disables a command for the player.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.  
 **\<iCommand\>:** the index number of the command.  
 Note: should add a list of commands.
 
   
-**Scope**  
+#### Scope
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

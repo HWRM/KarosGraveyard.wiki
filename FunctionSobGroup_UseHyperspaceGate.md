@@ -1,23 +1,23 @@
 **SobGroup_UseHyperspaceGate(\<sSobGroupName\>, \<sGateName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> use the gate \<sGateName\>.  
 Note: \<sGateName\> must already be deployed. To check if a gate has been deployed, use the [SobGroup_IsGateDeployed](FunctionSobGroup_IsGateDeployed) function.
 
   
-**Example**  
+#### Example
 
 `SobGroup_UseHyperspaceGate("Vgr_Gate_Attack_Second_1", "Gate_1_A")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the hyperspacing sobGroup.  
 **\<sGateName\>**: the sobGroup containing the gate to use.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

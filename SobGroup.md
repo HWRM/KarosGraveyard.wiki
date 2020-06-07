@@ -1,6 +1,6 @@
 **[SobGroup](SobGroup)**  
   
-**Definition**  
+#### Definition
 
 The basic container class for ships in HW2 Lua scripts. Generally referred to using a string name, and accessed using the **SobGroup_ \<XXX\>** functions.
 

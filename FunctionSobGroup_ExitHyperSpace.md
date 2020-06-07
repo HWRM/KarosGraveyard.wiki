@@ -1,22 +1,22 @@
 **SobGroup_ExitHyperSpace(\<sSobGroupName\>, \<sVolumeName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> exit hyperspace at the center of \<sVolumeName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

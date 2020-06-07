@@ -1,17 +1,17 @@
 **Sound_MusicPlayType(\<sFileName\>, \<iType\>)**  
   
-**Description**  
+#### Description
 
 Play a looping music track.  
 Will turn off any music that is already playing.
 
   
-**Example**  
+#### Example
 
 `Sound_MusicPlayType("data:sound/music/ambient/AMB_01", MUS_Ambient)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFileName\>**: filename of the music to play (e.g., "data:sound/music/ambient/amb_14"). Note: no extension  
 **\<iType\>**: the index number of the music type.  
@@ -22,12 +22,12 @@ MUS_Ambient, MUS_Staging, MUS_Battle
 Note: serves what purpose, I don't know
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

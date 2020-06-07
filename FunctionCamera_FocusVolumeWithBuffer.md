@@ -1,26 +1,26 @@
 **Camera_FocusVolumeWithBuffer(\<sVolumeName\>, \<fDistance\>, \<fBufferDistance\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Focus on the center of the volume. Any volume can be used.  
 If [ZoomClose](FunctionCamera_ZoomClose) is set to 1, it will zoom in close to the bounding sphere of the volume.  
 If a time and distance is given, the [ZoomClose](FunctionCamera_ZoomClose) flag will be set to false.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

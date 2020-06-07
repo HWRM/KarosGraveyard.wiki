@@ -1,26 +1,26 @@
 **Player_SetTeamColours(\<iPlayerIndex\>, \<tBaseColour\>, \<tStripeColour\>)**  
   
-**Description**  
+#### Description
 
 Sets the base and stripe colour for the player.
 
   
-**Example**  
+#### Example
 
 `Player_SetTeamColours(1, {30/255, 30/255, 30/255}, {225/255, 225/255, 225/255})`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<tBaseColour\>:** the table containing the RGB value of the color.  
 **\<tStripeColour\>:** the table containing the RGB value of the color.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

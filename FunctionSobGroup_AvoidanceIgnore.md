@@ -1,24 +1,24 @@
 **SobGroup_AvoidanceIgnore(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName1\> ignore the collision boxes of \<sSobGroupName2\>, so that it can fly through it (without damage). Ironically enough, that does not seem to work with the Balcora Gate, perhaps due to its 'SuperPriority' avoidance family --SunTzu
 
   
-**Example**  
+#### Example
 
 `SobGroup_AvoidanceIgnore("group1", "group2")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName1\>, \<sSobGroupName2\>**: the names of the sobgroups
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

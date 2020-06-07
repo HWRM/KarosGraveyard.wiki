@@ -1,17 +1,18 @@
 **addRegion(\<iRegionNumber\>, \<sTextName\>, \<sIconName\>, \<sUnknown\>)**  
   
-**Description**  
+#### Description
 
 None.  
 Used in "data\ui\subtitle.lua".
 
   
-**Example** *(from "data\ui\subtitle.lua")*  
+#### Example
+*(from "data\ui\subtitle.lua")*  
 
 `addRegion(1, "Region1_Text", "Region1_Icon", "Region1_TextNarrow")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iRegionNumber\>**:  
 **\<sTextName\>**:  
@@ -19,7 +20,7 @@ Used in "data\ui\subtitle.lua".
 **\<sUnknown\>**: maybe the string name of a font style?
 
   
-**Related Pages**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

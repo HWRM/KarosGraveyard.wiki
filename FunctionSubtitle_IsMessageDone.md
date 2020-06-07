@@ -1,23 +1,23 @@
 **Subtitle_IsMessageDone()**  
   
-**Description**  
+#### Description
 
 Returns true if there is no message displayed on screen when the function is called (and true if there is).
 
   
-**Example**  
+#### Example
 
 `if Subtitle_IsMessageDone() == 1 then` ... code ... `end`
 
   
-**Arguments**  
+#### Arguments
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

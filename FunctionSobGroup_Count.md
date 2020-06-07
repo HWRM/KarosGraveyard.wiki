@@ -1,22 +1,22 @@
 **SobGroup_Count(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of ships in \<sSobGroupName\>.  
 Note: Ships inside Squadrons are counted (SobGroup_Count used on 1 Squad of Hgn_Interceptors = 5). -Grey_Ghost
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

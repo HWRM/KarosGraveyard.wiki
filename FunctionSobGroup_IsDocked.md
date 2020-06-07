@@ -1,21 +1,21 @@
 **SobGroup_IsDocked(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any squadron within \<sSobGroupName\> is docked with any ship.
 
   
-**Example**  
+#### Example
 
 `if SobGroup_IsDocked("Convoy_1")==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

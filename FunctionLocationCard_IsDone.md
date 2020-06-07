@@ -1,24 +1,24 @@
 **LocationCard_IsDone()**  
   
-**Description**  
+#### Description
 
 Returns true if there is no location card being displayed when the function is called (and false if there is).
 
   
-**Example**  
+#### Example
 
 `if LocationCard_IsDone() == 1 then` ... code ... `end`
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

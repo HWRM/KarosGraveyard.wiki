@@ -1,21 +1,21 @@
 **SobGroup_IsBuilding(\<sSobGroupName\>, \<sItemName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ship in \<sSobGroupName\> is building the specified item.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

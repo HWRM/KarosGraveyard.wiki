@@ -1,17 +1,17 @@
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
   
-**Description**  
+#### Description
 
 Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
 Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility) function).
 
   
-**Example**  
+#### Example
 
 Depends on the ability. See below...
 
   
-**Arguments**  
+#### Arguments
 
 **\<rShipTable\>:** this will generally be a reference **NewShipType**.  
 **\<sAbilityName\>:** the name of the ability.  
@@ -35,7 +35,7 @@ Depends on the ability. See below...
 
   
 
-**Example**
+#### Example
 
   
 
@@ -43,7 +43,7 @@ Depends on the ability. See below...
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
@@ -59,7 +59,7 @@ Depends on the ability. See below...
 
   
 
-**Example**
+#### Example
 
   
 
@@ -67,7 +67,7 @@ Depends on the ability. See below...
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
@@ -83,7 +83,7 @@ Depends on the ability. See below...
 
   
 
-**Example**
+#### Example
 
   
 
@@ -91,7 +91,7 @@ Depends on the ability. See below...
 
   
 
-**Arguments**  
+#### Arguments
 
 No additional arguments.
 
@@ -106,7 +106,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -114,7 +114,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.  
 **\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn_carrier/Vgr_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
@@ -135,7 +135,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -143,7 +143,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
@@ -158,7 +158,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -166,7 +166,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 No additional arguments.
 
@@ -181,7 +181,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -189,7 +189,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fLatchOffset\>**: offset from target's latch point.
@@ -205,7 +205,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -213,7 +213,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
@@ -228,7 +228,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -236,7 +236,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fCostFactor\>**: multiplier for the cost of hyperspace.  
@@ -254,13 +254,13 @@ No additional arguments.
 
 **addAbility("NewShipType", "CanAttack", \<bIsActive\>, \<iNumberOfShips\>, \<bKamikaze\>, \<bInterpolate\>, \<fSplitDelay\>, \<fDistanceMultiplier\>, \<sAttackFamilies\>, \<sAttackStyle\>, \<tStyleException1\>, ..., \<tStyleExceptionN\>)**  
   
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})`  
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
@@ -283,7 +283,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -291,7 +291,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fGuardRadius\>**: the radius from the guarded ship within which an enemy ship fall for the guarding ship to pursue it.  
@@ -308,13 +308,13 @@ No additional arguments.
 
   
 
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "Harvest", 1, 300, 4, 8)`
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fCapacity\>**: the ship can carry this many RUs before having to go unload.  
@@ -332,7 +332,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -340,7 +340,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<sBuildFamilies\>**: a comma-separated list of build families that the ship can build.  
@@ -355,12 +355,12 @@ No additional arguments.
 
 **addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fEnterRadius\>, \<fExitRadius\>, \<fCostToLink\>, \<fCostToJump\>)**  
   
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fEnterRadius\>**: the radius from the gate that ships will enter.  
@@ -377,12 +377,12 @@ No additional arguments.
 
 **addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fTransitTime\>, \<fCostMultiplier\>, \<fDamageMultiplier\>)**  
   
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fTransitTime\>**: hyperspace transit time.  
@@ -400,7 +400,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -408,7 +408,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<fCaptureTime\>**: the amount of time it takes for the ship to be captured.  
 **\<fSlowFactor\>**: the ship is slowed by this factor when being captured.
@@ -424,7 +424,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -432,7 +432,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 No additional arguments.
 
@@ -447,7 +447,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -455,7 +455,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.  
@@ -473,7 +473,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -481,7 +481,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 No additional arguments.
 
@@ -496,7 +496,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -504,7 +504,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.  
@@ -522,12 +522,12 @@ No additional arguments.
 
   
 
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikali In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
@@ -549,12 +549,12 @@ No additional arguments.
 
   
 
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "SpecialAttack", 0, "EMP")`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<sAttackName\>**: the name of the special attack.
@@ -570,7 +570,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -578,7 +578,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
@@ -594,7 +594,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -602,7 +602,7 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
@@ -619,12 +619,12 @@ No additional arguments.
 
   
 
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
@@ -647,12 +647,12 @@ No additional arguments.
 
   
 
-**Example**  
+#### Example
 
 `addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)`  
 
   
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.  
@@ -670,7 +670,7 @@ No additional arguments.
 
   
 
-**Example**
+#### Example
 
   
 
@@ -678,14 +678,14 @@ No additional arguments.
 
   
 
-**Arguments**  
+#### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [addShipAbility()](FunctionAddShipAbility)
 

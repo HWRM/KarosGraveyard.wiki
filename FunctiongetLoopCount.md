@@ -1,27 +1,27 @@
 **getLoopCount(\<sShipName\>, \<sAnimName\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of times the animation will loop. Current loop is included. Will be 0 for animations with no looping.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: the name of the mesh animation from the ".mad" file.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

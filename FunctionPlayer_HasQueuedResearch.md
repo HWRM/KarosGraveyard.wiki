@@ -1,25 +1,25 @@
 **Player_HasQueuedResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<iPlayerIndex\> is currently researching \<sResearch\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sResearch\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

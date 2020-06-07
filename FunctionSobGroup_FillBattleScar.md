@@ -1,22 +1,22 @@
 **SobGroup_FillBattleScar(\<sSobGroupName\>, \<sScarTypeName\>)**  
   
-**Description**  
+#### Description
 
 Fills ships in \<sSobGroupName\> with \<sScarTypeName\>, up to min(health-cap, triangle-cap).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

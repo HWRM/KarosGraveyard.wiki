@@ -1,25 +1,25 @@
 **Player_SetBadgeTexture(\<iPlayerIndex\>, \<sBadgeTexture\>)**  
   
-**Description**  
+#### Description
 
 Sets the badge texture for a player.
 
   
-**Example**  
+#### Example
 
 `Player_SetBadgeTexture(1, "DATA:badges/VAYGR.TGA")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sBadgeTexture\>:** the path and filename of the badge texture.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

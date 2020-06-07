@@ -1,22 +1,22 @@
 **SobGroup_OwnedBy(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the index number of the player who owns \<sSobGroupName\>.  
 Returns the owner of the first owned ship in \<sSobGroupName\>, in the case of mixed ownership.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 - [Function Reference](FunctionReference)
 - [Scope: Gametype](ScopeGameType)

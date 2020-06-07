@@ -1,24 +1,24 @@
 **SobGroup_ManualEngineGlow(\<sSobGroupName\>, \<fThrust\>)**  
   
-**Description**  
+#### Description
 
 Manually sets the engine glow for all ships in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fThrust\>**: must be between 0 and 1.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

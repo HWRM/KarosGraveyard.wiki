@@ -1,4 +1,4 @@
-**Description**  
+#### Description
 Transfers all of Player 1's RUs to Player 2.  
   
 

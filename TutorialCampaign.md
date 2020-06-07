@@ -447,7 +447,7 @@ I hope this is of help to people thinking about starting a single player campaig
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21997)
 

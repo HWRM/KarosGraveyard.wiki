@@ -1,21 +1,21 @@
 **updateTimer()**  
   
-**Description**  
+#### Description
 
 Adds a timer to the top-left portion of the screen showing the amount of time that has elapsed since the start of the game.
 
   
-**Example**  
+#### Example
 
 `Rule_AddInterval("updateTimer", 1)`
 
   
-**Arguments**  
+#### Arguments
 
 - None.
 
   
-**Definition**  
+#### Definition
 
 ```lua
 function updateTimer()

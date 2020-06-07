@@ -1,12 +1,12 @@
 **Rule_AddInterval(\<sRuleName\>, \<iFrameInterval\>)**  
   
-**Description**  
+#### Description
 
 Call the function \<sRuleName\> every \<iFrameInterval\> seconds.  
 Note: the docs say once every 10 \* \<iFrameInterval\> game frames (variable between \~.1 and .3 seconds) -- which is wrong.
 
   
-**Example**  
+#### Example
 ```lua
 function updateTimer()
 ...code...
@@ -16,7 +16,7 @@ Rule_AddInterval("updateTimer", 1)
 ```
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Rule_Add](FunctionRule_Add)
 

@@ -1,6 +1,6 @@
 **SobGroup_FillSobGroupInVolume(\<sSobGroupOutName\>, \<sSobGroupName\>, \<sVolumeName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ship in \<sSobGroupName\> is inside \<sVolumeName\>, and false if all ships in \<sSobGroupName\> are outside of \<sVolumeName\>.  
 Fills \<sSobGroupOutName\> with all squadrons in \<sSobGroupName\> that are inside \<sVolumeName\>.  
@@ -9,7 +9,7 @@ Note: docked ships are put into \<sSobGroupOutName\> if the carrier they're dock
 Note: \<sSobGroupOutName\> must already have been created before this function may be called.
 
   
-**Example**  
+#### Example
 
 `if (SobGroup_FillSobGroupInVolume("shipsInVolume", "WaveOne_Gate_1b", "vol_WaveOne_Gate_1_B") == 1) then`  
 
@@ -18,14 +18,14 @@ Note: \<sSobGroupOutName\> must already have been created before this function m
 `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the sobGroup containing the ships to test.  
 **\<sVolumeName\>**: the name of the volume.  
 **\<sSobGroupOutName\>**: the sobGroup in which ships passing the condition are placed.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

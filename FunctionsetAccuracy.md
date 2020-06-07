@@ -1,14 +1,15 @@
 **setAccuracy(\<vObjectType\>, \<bEnable\>, {\<vFamilyName1\> = \<fValue1\>,}, {\<vFamilyName2\> = \<fValue2\>,}, ... , {\<vFamilyNameN\> = \<fValueN\>,},)**  
   
-**Description**  
+#### Description
   
   
-**Example** *(from "hgn\_pulsar.wepn")*  
+#### Example
+*(from "hgn\_pulsar.wepn")*  
 
 `setAccuracy(NewWeaponType, 1, {Fighter = 0.25,}, {Corvette = 0.4,}, {munition = 0.2,}, {Frigate = 0.6, damage = 1,}, {SmallCapitalShip = 0.6, damage = 1,}, {BigCapitalShip = 0.6, damage = 1,}, {ResourceLarge = 0.6, damage = 1,})`
 
   
-**Arguments**  
+#### Arguments
 
 **\<vObjectType\>**: should always be `NewWeaponType`.  
 **\<bEnable\>**: enables/disables the ability. 0 means that the ability is added by something else, while 1 means that the ship has that ability from the beginning.  
@@ -16,12 +17,12 @@
 **\<fValue1\>** to **\<fValueN\>**: the accuracy multiplier versus the named family. Must be between 0 and 1.
 
   
-**Scope:**  
+#### Scope  
 
 - [Object Scope](ScopeObject)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

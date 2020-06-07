@@ -24,7 +24,7 @@
 -----
 
   
-**Related Pages:**  
+#### Related Pages
 
 - [List of Files That Don't Decompile Properly](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66843) [Closed thread. See **RDN Lua scripts - versions**, below, instead.]
 - [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181) Comparison of the script sources included in the RDN Toolkit with their translated counterparts. Includes a short list of files that weren't decompiled properly.

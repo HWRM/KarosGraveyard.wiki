@@ -1,22 +1,22 @@
 **UI_StopFlashButton(\<sScreenName\>, \<sButtonName\>)**  
   
-**Description**  
+#### Description
 
 Makes button \<sButtonName\> on screen \<sScreenName\> stop flashing if started using [UI_FlashButton()](FunctionUI_FlashButton).
 
   
-**Example**  
+#### Example
 
 `UI_StopFlashButton("NewTaskbar", "btnBuild")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>**: the name of the screen.  
 **\<sButtonName\>**: the name of the button.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UI_FlashButton()](FunctionUI_FlashButton)
 

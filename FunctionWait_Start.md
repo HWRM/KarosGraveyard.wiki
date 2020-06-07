@@ -1,21 +1,21 @@
 **Wait_Start(\<fTime\>)**  
   
-**Description**  
+#### Description
 
 Waits for a time, then returns the index number of the wait instance.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fTime\>:** the amount of time in seconds to wait.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Wait_End](FunctionWait_End)
 

@@ -1,22 +1,22 @@
 **atan2(\<fY\>, \<fX\>)**  
   
-**Description**  
+#### Description
 
 Returns the angle (in degrees) from the X axis to a point (\<fY\>, \<fX\>).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fY\>**: the y-coordinate of the point.  
 **\<fX\>**: the x-coordinate of the point.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

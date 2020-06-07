@@ -1,24 +1,24 @@
 **Camera_ZoomClose(\<bClose\>)**  
   
-**Description**  
+#### Description
 
 Toggles between setting the camera zoom to close or far.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

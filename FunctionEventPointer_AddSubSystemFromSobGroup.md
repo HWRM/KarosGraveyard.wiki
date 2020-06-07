@@ -1,16 +1,16 @@
 **EventPointer_AddSubSystemFromSobGroup(\<sSubSystemType\>, \<sSobGroupName\>, \<iColour\>, \<fRadius\>)**  
   
-**Description**  
+#### Description
 
 Displays an event pointer around the first subsystem of \<sSubSystemType\> in the lead ship of \<sSobGroupName\> and returns a pointer index.
 
   
-**Example**  
+#### Example
 
 `pointerID = EventPointer_AddSubSystemFromSobGroup( "FighterProduction", "Mothership", HW2_rgb( 230, 230, 230), 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSubSystemName\>**: the subsystem type to point to (as defined with NewSubSystemType.typeString within the subsystem files).  
 **\<sSobGroupName\>**: the sobgroup containing the subsystem.  
@@ -18,7 +18,7 @@ Displays an event pointer around the first subsystem of \<sSubSystemType\> in th
 **\<fRadius\>**: in meters. If set to 0, the bounding radius will be used, instead.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -7,18 +7,18 @@
 (Can also be written as \<MissileTable\>["\<Variable\>"] = \<Value\>)
 
   
-**Description:**  
+#### Description
 
 This is a list of all variables present in .miss files but **not** present in .ship files. Missiles share a lot of variables with ships; I haven't duplicated those here, but someone else may want to. There may also be a few variables here that show up in both types of files, but aren't listed on the [Ship Variables](VariableShip) page yet.
 
   
-**Example:**  
+#### Example
 
 `NewShipType = StartMissileConfig()`  
 `NewShipType.mainEngineMaxSpeed = 300`
 
   
-**Variables**  
+#### Variables
 
 See below...
 
@@ -29,7 +29,7 @@ See below...
   
 The following list needs a lot of work. If anyone has information about any of these values, or knows of any values that aren't on the list yet, please help fill in the details. Thanks!  
   
-**Variables**  
+#### Variables
 
 - **weaponName = \<sName\>**: The name of the weapon that spawns this missile, such as "Vgr_HeavyFusionMissileLauncher". Note that multi-stage missiles have the same **WeaponName** for each stage; for example, both "Hgn_ClusterTorpedoA" and "Hgn_ClusterTorpedoB" have "Hgn_TorpedoLauncher" as their weaponName.
 - **lifeTime = \<fTime\>**: How long, in seconds, this munition will exist before it vanishes.
@@ -46,7 +46,7 @@ The following list needs a lot of work. If anyone has information about any of t
 - **density = \<?\>**
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Ship Variables](VariableShip)
 

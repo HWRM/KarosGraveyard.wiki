@@ -1,21 +1,21 @@
 **SobGroup_IsGuardingSobGroup(\<sGuardingSobGroupName\>, \<sTargetSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ship in \<sGuardingSobGroupName\> is guarding any ship in \<sTargetSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

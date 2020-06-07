@@ -6,13 +6,13 @@ This function must be called from within an event table. It displays at the left
 Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
-**Examples**  
+#### Example
 
 `HW2_SubTitleEvent(Actor_FleetCommand, "I am fleet Command", 5)`  
 `HW2_SubTitleEvent(Actor_FleetIntel, "$40530", 5)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iActor\>**: the index number of the actor; it corresponds to the iThemeNumber used in [addTheme](FunctionaddTheme).  
 Note: you can use the following variables in place of the actor's index number:  
@@ -33,12 +33,12 @@ Actor_FleetIntel
 **\<fTime\>**: the length of time (in seconds) before the text disappears.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages**:  
+#### Related Pages
 
 [addTheme](FunctionaddTheme)
 

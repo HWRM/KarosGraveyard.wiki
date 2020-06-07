@@ -1,21 +1,21 @@
 **FE_LoadGameScreen_RecordedGame()**  
   
-**Description**  
+#### Description
 
 Loads the "Load Game" screen for recorded games.
 
   
-**Example**  
+#### Example
 
 `FE_LoadGameScreen_RecordedGame()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

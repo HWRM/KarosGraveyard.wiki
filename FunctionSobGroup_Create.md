@@ -1,22 +1,22 @@
 **SobGroup_Create(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Creates an empty \<sSobGroupName\> if it doesn't already exist.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

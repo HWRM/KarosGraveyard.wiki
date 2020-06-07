@@ -1,25 +1,25 @@
 **Sensors_EnableCameraZoom(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Enables/disables the camera zoom override.  
 The player will lose control over the camera in SM.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

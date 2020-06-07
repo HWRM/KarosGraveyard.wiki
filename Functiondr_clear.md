@@ -3,12 +3,12 @@
 Used in timer script. Clears text element sName from screen.
 
   
-**Example**  
+#### Example
 
 `dr_clear("timer")`
 
   
-**Related Pages:**  
+#### Related Pages
 
 [dr_setautoclear](Functiondr_setautoclear)
 

@@ -1,24 +1,24 @@
 **Player_Kill(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Kills the player and all their ships.
 
   
-**Example**  
+#### Example
 
 `Player_Kill(playerIndex)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

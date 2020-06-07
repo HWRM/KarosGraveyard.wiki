@@ -1,24 +1,24 @@
 **SobGroup_AutoEngineGlow(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Removes any manual overrides of the engine glow for all ships in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_AutoEngineGlow("Dreadnaught")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobGroup.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

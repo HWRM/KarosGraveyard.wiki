@@ -1,18 +1,18 @@
 **setNebulaAmbient(\<tAmbientColor\>)**  
   
-**Description**  
+#### Description
   
-**Example**  
+#### Example
 
 `setNebulaAmbient({0.6, 0.6, 0.6, 1,})`
 
   
-**Arguments**  
+#### Arguments
 
 - **\<tAmbientColor\>**: a table containing RGBA color components.
 
   
-**Related Pages**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,24 +1,24 @@
 **[Universe_GetWorldBounds](FunctionUniverse_GetWorldBounds)()**  
   
-**Description**  
+#### Description
 
 Returns the current map size in the form of a table (e.g., {x, z, y,}).
 
   
-**Example**  
+#### Example
   
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Notes**  
+#### Notes
 
 HW 1.1 and up only.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

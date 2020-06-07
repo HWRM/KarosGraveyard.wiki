@@ -1,26 +1,26 @@
 **Sound_EnableAllSpeech(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Enable/disable all speech.
 
   
-**Example**  
+#### Example
 
 `Sound_EnableAllSpeech(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>**: boolean, 0 to disable speech, 1 to enable it
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

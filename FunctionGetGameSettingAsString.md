@@ -1,18 +1,18 @@
 **[GetGameSettingAsString](FunctionGetGameSettingAsString)(\<sSettingName\>)**  
   
-**Description**  
+#### Description
 
 Returns the value of the given game setting in the form of a string. Note: this function does not work on the Mac OS X version of HW2
 
   
-**Example**  
+#### Example
   
-**Arguments**  
+#### Arguments
 
 **\<sSettingName\>:** the name of the setting.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [GetGameSettingAsNumber](FunctionGetGameSettingAsNumber)
 

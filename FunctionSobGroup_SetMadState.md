@@ -1,25 +1,25 @@
 **SobGroup_SetMadState(\<sSobGroupName\>, \<sStateName\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> play the named animation.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetMadState("Droid_1", "Docked")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobgroup  
 **\<sStateName\>**: name of the animation as defined in the ship .madstate file
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

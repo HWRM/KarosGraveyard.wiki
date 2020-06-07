@@ -1,21 +1,21 @@
 **UI_DialogAcceptID(\<iScreenIndex\>)**  
   
-**Description**  
+#### Description
 
 Triggers an "Accept" condition in a "Yes/No" dialog on the screen with the given index number.
 
   
-**Example**  
+#### Example
 
 `onAccept = "UI_DialogAcceptID(UI_GetScreenID('IPConnect'))"`
 
   
-**Arguments**  
+#### Arguments
 
 \<iScreenID\>: the index number of a screen.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

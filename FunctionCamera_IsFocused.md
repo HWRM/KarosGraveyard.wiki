@@ -1,24 +1,24 @@
 **Camera_IsFocused(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the camera is currently focused on \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

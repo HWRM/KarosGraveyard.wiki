@@ -1,21 +1,21 @@
 **SobGroup_Selected(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if all the ships in \<sSobGroupName\> are selected.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

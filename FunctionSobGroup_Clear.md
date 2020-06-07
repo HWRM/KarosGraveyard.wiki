@@ -1,22 +1,22 @@
 **SobGroup_Clear(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Clears \<sSobGroupName\> of all ships.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

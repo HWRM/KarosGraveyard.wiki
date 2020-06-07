@@ -1,21 +1,21 @@
 **FOW_RevealGroup(\<sSobGroupName\>, \<iVisibility\>)**  
   
-**Description**  
+#### Description
 
 Sets all of the ships in \<sSobGroupName\> to the specified visibilty setting.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

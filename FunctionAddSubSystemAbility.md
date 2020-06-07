@@ -1,16 +1,16 @@
 **AddSubSystemAbility(\<rSubSystem\>, \<sAbility\>, \<?\>, \<sTarget\>, \<fRadius\>)**  
   
-**Description**:  
+#### Description
 
 This function is called within a .subs file. It grants the ability specified with \<sAbility\> to the ships defined with \<sTarget\>.
 
   
-**Example**:  
+#### Example
 
 `AddSubSystemAbility(NewSubSystemType, "Cloak", 1, "ThisShipOnly", 0)`
 
   
-**Arguments**:  
+#### Arguments
 
 **\<rSubSystem\>**: Reference to the subsystem. This should be NewSubSystemType.  
 **\<sAbility\>**: Specifies the ability that is granted. "Cloak", "Hyperspace" and "HyperspaceInhibitor" are available. "DefenseField" might be available as well. Note that the names of the abilities are **not** the same as in [addAbility](FunctionaddAbility).  
@@ -19,12 +19,12 @@ This function is called within a .subs file. It grants the ability specified wit
 **\<fRadius\>**: The radius within which any ship allowed by the \<sTarget\> setting is granted the specified ability.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [addShipAbility](FunctionAddShipAbility)
 

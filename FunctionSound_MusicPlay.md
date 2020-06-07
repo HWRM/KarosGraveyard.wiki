@@ -1,27 +1,27 @@
 **Sound_MusicPlay(\<sFileName\>)**  
   
-**Description**  
+#### Description
 
 Play a looping music track.  
 Will turn off any music that is already playing.
 
   
-**Example**  
+#### Example
 
 `Sound_MusicPlay("Data:sound/music/ambient/amb_02")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFileName\>**: Full path and file name (without the fda extension) as a quoted string
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

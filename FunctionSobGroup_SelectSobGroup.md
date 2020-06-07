@@ -1,21 +1,21 @@
 **SobGroup_SelectSobGroup(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Selects all squadrons of \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SelectSobGroup("Player_Ships0")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>:** the name of the sobgroup to select.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

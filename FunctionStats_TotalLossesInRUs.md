@@ -1,26 +1,26 @@
 **Stats_TotalLossesInRUs(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the size in RUs of the ships lost by a player during a game (SP or skirmish). It can be called during the game.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,25 +1,25 @@
 **Camera_FocusSobGroup(\<sSobGroupName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Obsolete, use [Camera_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer).  
 Focus on first squadron in the sobgroup.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

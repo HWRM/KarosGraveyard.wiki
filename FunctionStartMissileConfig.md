@@ -1,23 +1,23 @@
 **[StartMissileConfig](FunctionStartMissileConfig)()**  
   
-**Description**  
+#### Description
 
 Instantiates and returns a [Ship](VariableShip) object to build a missile or mine around. This is always the first non-commented line in a .miss file.  
 Create a [Ship](VariableShip) for missile construction.  
 Returns a new [Ship](VariableShip) object.
 
   
-**Example**  
+#### Example
 
 `NewShipType = StartMissileConfig()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [StartShipConfig()](FunctionStartShipConfig)
 

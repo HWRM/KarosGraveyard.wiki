@@ -1,26 +1,26 @@
 **Player_InstantlyGatherAllResources(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Gathers all the resources on the map and adds them to the player's RU total.  
 Note: this function does not actually remove the resources from the map, it just adds their values to the player's total.  
 Don't call this multiple times!
 
   
-**Example**  
+#### Example
 
 `Player_InstantlyGatherAllResources( 0 )`
 
   
-**Arguments**  
+#### Arguments
 
 **iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

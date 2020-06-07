@@ -1,6 +1,6 @@
 See [StartShipWeaponConfig](FunctionStartShipWeaponConfig).  
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

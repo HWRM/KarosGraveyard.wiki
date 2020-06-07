@@ -1,11 +1,11 @@
 **ShowInfo(\<iFlag\>)**  
   
-**Description**  
+#### Description
 
 Turns a debug display on. Mostly obsure data to the untrained eye, but it does show FPS. :)
 
   
-**Example**  
+#### Example
 
 In autoexec.lua, add the following:  
   
@@ -17,12 +17,12 @@ In autoexec.lua, add the following:
     Rule_AddInterval("TurnInfoOn",5)
 
   
-**Arguments**  
+#### Arguments
 
 **\<iFlag\>**: 1 = Display on, 0 = Display off
 
   
-**Notes**  
+#### Notes
 
 Can only be used in the autoexec.lua
 

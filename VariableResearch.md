@@ -1,11 +1,11 @@
 **research.lua Variables**  
   
-**Description**  
+#### Description
 
 The variables defined in the research.lua file specify the different items that can be researched for a particular race. These variables can be set to improve most stats of a ship, add previously unavailable abilities, add or change weapons, and so on. With the proper settings, these could also decrease the stats of a ship, remove abilities, and so on.
 
   
-**Example**  
+#### Example
 
 ```lua
 {
@@ -28,7 +28,7 @@ ShortDisplayedName = "$7244",
 ```
 
   
-**Variables**  
+#### Variables
 
 - **Name = \<sUpgradeName\>**: The reference name of the research item, used internally by the game. You never see this name while playing the game.
 - **RequiredResearch = \<sResearch\>**: The names of any research required before this item can be researched. `<sResearch>` can be a list of multiple items, with "or" and "and" statements, represented by `|` and `&`, respectively. See **RequiredSubSystems** for an example.
@@ -47,7 +47,7 @@ ShortDisplayedName = "$7244",
 - **ShortDisplayedName = \<sName\>**: An abbreviated version of the **DisplayName**. See **DisplayedName** regarding the value.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [How to Create a New Research Item](TutorialNewResearchItem)
 

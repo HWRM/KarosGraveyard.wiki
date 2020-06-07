@@ -1,24 +1,24 @@
 **FX_StopEffectOnBackground(\<iIndex\>)**  
   
-**Description**  
+#### Description
 
 Stops an effect playing on the background.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

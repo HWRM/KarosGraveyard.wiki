@@ -1,23 +1,23 @@
 **SobGroup_Attack(\<iPlayerIndex\>, \<sSobGroupName\>, \<sTargetSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> belonging to player \<iPlayerIndex\> attack \<sTargetSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_Attack(1, "Vgr_Wave1", "Player_Ships0")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: a player index number.  
 **\<sSobGroupName\>**: the name of the attacking sobgroup.  
 **\<sTargetSobGroupName\>**: the name of the sobgroup to attack.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

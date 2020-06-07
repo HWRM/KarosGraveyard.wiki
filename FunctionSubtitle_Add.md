@@ -1,17 +1,17 @@
 **Subtitle_Add(\<iActor\>, \<sText\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Displays at the left top of the screen an actor's image along with the specified text or pre-defined string. See [HW2_SubTitleEvent](FunctionHW2_SubTitleEvent) for an equivalent function to be called from within an event table.
 
   
-**Example**  
+#### Example
 
 `Subtitle_Add(Actor_FleetIntel, "This is Fleet Intel", 5)`  
 `Subtitle_Add(Actor_FleetIntel, "$4520", 5)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iActor\>:** the index number of the actor; it corresponds to iThemeNumber in [addTheme](FunctionaddTheme).  
 Note: you can use the following variables in place of the actor's index number:  
@@ -32,12 +32,12 @@ Actor_FleetIntel
 **\<fTime\>:** the time in seconds that the subtitle should remain on the screen.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [addTheme](FunctionaddTheme)
 

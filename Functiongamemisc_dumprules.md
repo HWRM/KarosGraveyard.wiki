@@ -1,16 +1,16 @@
 **gamemisc_dumprules()**  
   
-**Description:**  
+#### Description
 
 Prints the names of the currently active rules.
 
   
-**Example:**  
+#### Example
 
 `gamemisc_dumprules()`
 
   
-**Arguments:**  
+#### Arguments
 
 None.
 

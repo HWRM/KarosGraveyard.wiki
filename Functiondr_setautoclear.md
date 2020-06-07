@@ -3,12 +3,12 @@
 Used in timer script. Automatically clears text element sName after the next game frame if bClear is true, does not automatically clear text element if bClear is false.
 
   
-**Example**  
+#### Example
 
 `dr_setautoclear("timer", 0)`
 
   
-**Related Pages:**  
+#### Related Pages
 
 [dr_clear](Functiondr_clear)
 

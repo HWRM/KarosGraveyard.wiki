@@ -149,7 +149,7 @@ TOCEnd
   
 Happy modding ! Make your mods international so more people can play them.  
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

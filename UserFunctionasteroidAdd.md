@@ -1,18 +1,18 @@
 **asteroidAdd(\<tPosition\>, \<sLayout\>, \<rDistribution\>, \<iNumResources\>, \<fA\>, \<fB\>, \<fC\>, \<fRotY\>, \<fRotZ\>)**  
   
-**Description**  
+#### Description
 
 Adds Homeworld 1 style asteroid/pebble fields to your map. Uses nearly the same syntax as Homeworld 1.  
 Note: you must call the function from within the **DetermChunk()** function.  
 Warning: there's a statistical likelihood that some asteroids might overlap, resulting in resource collectors becoming stuck and not being able to move.
 
   
-**Example**  
+#### Example
 
 `asteroidAdd({0, 0, 0,}, "Box", thisOne, 500, 1000, 1000, 1000, 0, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<tPosition\>**: a table consisting of the resource patch's X, Y, and Z coordinates.  
 **\<sLayout\>**: can either be "Cylinder", "Sphere", or "Box".  
@@ -22,7 +22,7 @@ Warning: there's a statistical likelihood that some asteroids might overlap, res
 **\<fRotY\>**, **\<fRotZ\>**: the rotation angles around the Y and Z axes, respectively.
 
   
-**Comments**  
+#### Notes
 
 Just like in Homeworld 1, this function uses resource distributions. In the following block of code you must set the relative amounts of each type of asteroid or pebble within a distribution table. For, example, for every three "Pebble_0"s you have one "Asteroid_3". Or, for every two "Asteroid_2"s you have five "Pebble_1"s. You can store any number of distribution tables in your ".level" file by copying it once, and then pasting and renaming it each time.  
 Note: distribution tables must also be declared within the **DetermChunk()** function, and must be declared before any functions that refer to them.
@@ -72,7 +72,8 @@ Asteroid_5 = 3,
 The first distribution table is different than the second one. Specify the one you want by passing the name of the table as the **\<rDistribution\>** argument.
 
   
-**Definition** updated 2006-01-27  
+#### Definition
+updated 2006-01-27  
 
 This portion must exist outside both the **DetermChunk()** and **NonDetermChunk()** functions, and must be left unchanged.
 
@@ -127,7 +128,7 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
     end
 
   
-**Related Pages:**  
+#### Related Pages
 
 [User-Created Functions](UserFunctionReference)
 

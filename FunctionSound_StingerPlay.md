@@ -1,25 +1,25 @@
 **Sound_StingerPlay(\<sFileName\>)**  
   
-**Description**  
+#### Description
 
 Play a non-looping stinger track.  
 Will turn off any music that is already playing and restart it after stinger is finished.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

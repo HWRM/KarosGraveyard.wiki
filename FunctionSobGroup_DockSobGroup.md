@@ -1,24 +1,24 @@
 **SobGroup_DockSobGroup(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> dock with \<sSobGroupDockToName\>. Note: if several ships within \<sSobGroupDockToName\> have shipholds, the closest will be selected even if it is already busy (unlike the 'dock' command from UI).
 
   
-**Example**  
+#### Example
 
 `SobGroup_DockSobGroup( "Player_Ships0", "Mothership")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>, \<sSobGroupDockToName\>**: the names of the sobgroups.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

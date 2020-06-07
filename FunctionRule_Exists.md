@@ -1,21 +1,21 @@
 **Rule_Exists(\<sRuleName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the named rule is currently active.
 
   
-**Example**  
+#### Example
 
 `Rule_Exists("attack_now_timer")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sRuleName\>**: the name of a rule (e.g., the name of a function).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

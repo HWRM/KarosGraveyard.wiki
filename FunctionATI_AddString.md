@@ -1,22 +1,22 @@
 **ATI_AddString(\<iATIIndex\>, \<sParameter\>)**  
   
-**Description**  
+#### Description
 
 Adds a string parameter to an ATI display item.
 
   
-**Example**  
+#### Example
 
 `ATI_AddString(0, "$8010")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<sParameter\>**: a localization ID or a raw string.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

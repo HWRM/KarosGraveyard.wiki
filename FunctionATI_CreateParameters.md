@@ -1,21 +1,21 @@
 **ATI_CreateParameters(\<iLength\>)**  
   
-**Description**  
+#### Description
 
 Create a parameter list to be filled out and passed to [ATI_Display2D](FunctionATI_Display2D) and [ATI_Display3D](FunctionATI_Display3D).
 
   
-**Example**  
+#### Example
 
 `ATI_CreateParameters(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iLength\>**: the length of the parameter list. In other words, the number of parameters passed to the ATI_Display function.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [ATI_Display2D](FunctionATI_Display2D)
 

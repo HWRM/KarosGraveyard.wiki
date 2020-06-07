@@ -1,21 +1,21 @@
 **Profile_UnlockMovies(?)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably unlocks all movies for viewing in the current campaign in the player's profile.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function being used within the game files can be found.
 
   
-**Arguments**  
+#### Arguments
 
 Unknown. Probably none.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

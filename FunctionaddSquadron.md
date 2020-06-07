@@ -1,16 +1,16 @@
 **addSquadron(\<sSquadronName\>, \<sSquadronType\>, \<tPosition\>, \<iPlayerIndex\>, \<tRotation\>, \<iNumberShips\>, \<bHyperspace\>)**  
   
-**Description**  
+#### Description
 
 Adds a ship or squadron to a player's fleet. Only used in ".level" files.
 
   
-**Example**  
+#### Example
 
 `addSquadron("Mommy", "Hgn_Mothership", {1614, 141, 5229,}, 0, {0, 0, 0,}, 0, 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSquadronName\>**: the name of the squadron being added. Note: Can be anything you want. It is for future use with [addToSOBGroup](FunctionaddToSOBGroup).  
 **\<sSquadronType\>**: the type of the squadron being added.  
@@ -21,12 +21,12 @@ Adds a ship or squadron to a player's fleet. Only used in ".level" files.
 **\<bHyperspace\>**: determines if the squadron exists in hyperspace. 1 = in hyperspace, 0 = in real space.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

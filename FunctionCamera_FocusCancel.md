@@ -1,24 +1,24 @@
 **Camera_FocusCancel()**  
   
-**Description**  
+#### Description
 
 Cancels the focus on the current point and reverts back to the previous point.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,11 +1,11 @@
 **Universe_RandomPlayerList()**  
   
-**Description**  
+#### Description
 
 Returns a randomized list of player indices as the contents of a table.
 
   
-**Example**  
+#### Example
 
 ```lua
 local playerList = Universe_RandomPlayerList()
@@ -14,12 +14,12 @@ for i, playerIndex in playerList do
 end
 ```
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Definition**  
+#### Definition
 
 ```lua
 function Universe_RandomPlayerList()
@@ -45,7 +45,7 @@ end
 ```
 
   
-**Related Pages:**  
+#### Related Pages
 
 [User-Function Reference](UserFunctionReference)
 

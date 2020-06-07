@@ -1,21 +1,21 @@
 **SobGroup_GetSpeed(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the speed, as a multiplier between 0 and 1, of the lead ship of the first squadron in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

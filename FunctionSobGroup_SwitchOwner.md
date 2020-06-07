@@ -1,26 +1,26 @@
 **SobGroup_SwitchOwner(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Switches ownership of \<sSobGroupName\> to \<iPlayerIndex\>.  
 Note: The ships in \<sSobGroupName\> are removed from \<sSobGroupName\> unless this effect is disabled with [SobGroup_SetSwitchOwnerFlag](FunctionSobGroup_SetSwitchOwnerFlag).
 
   
-**Example**  
+#### Example
 
 `SobGroup_SwitchOwner( "Dreadnaught", 3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.  
 **\<iPlayerIndex\>**: a player index number.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

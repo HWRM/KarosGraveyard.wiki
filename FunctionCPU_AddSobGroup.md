@@ -1,22 +1,22 @@
 **CPU_AddSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Sets or restores AI control over a sobgroup (e.g., after AI control was removed from the sobgroup using the [CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup) function).
 
   
-**Example**  
+#### Example
 
 `CPU_AddSobGroup(1, "Vgr_AI_Carrier_Load_2")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: the index number of the CPU player.  
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

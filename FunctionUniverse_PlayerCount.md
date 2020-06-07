@@ -1,24 +1,24 @@
 **Universe_PlayerCount()**  
   
-**Description**  
+#### Description
 
 Returns the total number of players (dead or alive) in the game.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

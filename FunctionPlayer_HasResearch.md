@@ -1,25 +1,25 @@
 **Player_HasResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the player has already completed the named research.
 
   
-**Example**  
+#### Example
 
 `if  Player_HasResearch(g_playerID, "PlasmaBombs")==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sResearch\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

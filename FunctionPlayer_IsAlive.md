@@ -1,24 +1,24 @@
 **Player_IsAlive(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the player is alive.
 
   
-**Example**  
+#### Example
 
 `if Player_IsAlive(playerIndex)==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,25 +1,25 @@
 **Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping(\<iPlayerIndex\>, \<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Returns the total number of squadrons belonging to \<iPlayerIndex\> that contain ships of type \<sShipType\>. Counts both awake and sleeping squadrons.
 
   
-**Example**  
+#### Example
 
 `Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping(0, "Hgn_AttackBomber")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sShipType\>:** the type of ship.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

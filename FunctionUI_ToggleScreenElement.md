@@ -1,16 +1,16 @@
 **UI_ToggleScreenElement(\<sScreenName\>, \<sScreenName\>, \<sElementName\>, \<sScreenName\>, \<sElementName\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_ToggleScreenElement("InGameMenu", "NewTaskbar", "specialButtons", "NewTaskbar", "commandButtons")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sScreenName\>:** the name of the screen.  
@@ -19,7 +19,7 @@ Unknown.
 **\<sElementName\>:** the name of the screen element.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

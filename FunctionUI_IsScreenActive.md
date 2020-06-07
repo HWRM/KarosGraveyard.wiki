@@ -1,21 +1,21 @@
 **UI_IsScreenActive(\<sScreenName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the named screen is active (visible).
 
   
-**Example**  
+#### Example
 
 `UI_IsScreenActive("ObjectivesList")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -40,7 +40,7 @@ Lastly, there's no point in changing the following items, as you cannot build th
 `UC_Family("Mothership",1) UC_Family("DreadNaught",1) UC_Family("CommStation",1)`
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

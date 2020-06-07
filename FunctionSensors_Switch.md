@@ -1,26 +1,26 @@
 **Sensors_Switch(\<bTurnOn\>)**  
   
-**Description**  
+#### Description
 
 Turns on/off sensors manager.
 
   
-**Example**  
+#### Example
 
 `Sensors_Switch(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bTurnOn\>**: boolean (1 turns on the sensors manager; 0 turns it off)
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

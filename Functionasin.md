@@ -1,21 +1,21 @@
 **asin(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the arcsine (in degrees) of a number.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

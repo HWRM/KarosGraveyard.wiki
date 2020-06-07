@@ -1,27 +1,27 @@
 **setDefaultMusic(\<sScriptName\>)**  
   
-**Description**  
+#### Description
 
 Sets the music to the named track for the level.
 
   
-**Example**  
+#### Example
 
 `setDefaultMusic("Data:sound/music/AMBIENT/AMB_13")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScriptName\>:** the pathname of the audio track as a quoted string.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

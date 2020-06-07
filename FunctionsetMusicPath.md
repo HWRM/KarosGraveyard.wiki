@@ -1,26 +1,26 @@
 **setMusicPath(\<sPath\>)**  
   
-**Description**  
+#### Description
 
 Sets the path that Music patches will try to use when playing music.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPath\>:** the pathname that Music patches will try to use when playing music.
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

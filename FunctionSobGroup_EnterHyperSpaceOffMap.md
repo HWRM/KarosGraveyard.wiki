@@ -1,22 +1,22 @@
 **SobGroup_EnterHyperSpaceOffMap(\<sGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> enter hyperspace and stay off the map.  
 Note: to make a sobgroup exit hyperspace and return to the map, use [SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace).
 
   
-**Example**  
+#### Example
 
 `SobGroup_EnterHyperSpaceOffMap("Keeper")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobGroup to send into hyperspace.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

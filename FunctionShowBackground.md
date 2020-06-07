@@ -1,11 +1,11 @@
 **ShowBackground(\<iFlag\>)**  
   
-**Description**  
+#### Description
 
 Turns the background on and off.
 
   
-**Example**  
+#### Example
 
 In autoexec.lua, add the following:  
   
@@ -17,12 +17,12 @@ In autoexec.lua, add the following:
     Rule_AddInterval("TurnBackgroundOff",5)
 
   
-**Arguments**  
+#### Arguments
 
 **\<iFlag\>**: 0 = background off, 1 = background on
 
   
-**Notes**  
+#### Notes
 
 only works in autoexec.lua
 

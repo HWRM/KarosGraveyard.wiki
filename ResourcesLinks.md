@@ -1,6 +1,6 @@
 **Links**  
 
-**General**
+#### General
 
 - [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
 - [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums
@@ -25,7 +25,7 @@
 - [Relic Universe](http://web.archive.org/*/relicuniverse.com/) [Dead link. -Mikali]
 - [Vesta Fleetyards](http://web.archive.org/*/homeworld.star-fleet.org/)
 
-**Development**
+#### Development
 
 [Modifications Index](Modifications) An index of mods that have been completed by the community.
 
@@ -37,7 +37,7 @@
 
 [HW2 Modding IRC Channel](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=97789)
 
-**[Lua](http://web.archive.org/*/www.lua.org/)** The scripting language!
+#### [Lua](http://web.archive.org/*/www.lua.org/) The scripting language!
 
 [Users' Group](http://web.archive.org/*/lua-users.org/)
 

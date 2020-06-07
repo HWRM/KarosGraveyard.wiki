@@ -1,24 +1,24 @@
 **Sensors_ManagerIsUp()**  
   
-**Description**  
+#### Description
 
 Returns true if the SM is turned on via a user command.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -35,7 +35,7 @@ Note: the maximum cumulative factors are given in "tuning.lua".
 - DefenseFieldTime
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

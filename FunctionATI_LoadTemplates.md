@@ -1,6 +1,6 @@
 **ATI_LoadTemplates(\<sFileName\>)**  
   
-**Description**  
+#### Description
 
 Load one or more ATI templates from a particular script.  
 Contents of table **SCAR_ATITemplates** will be loaded as ATI templates.  
@@ -9,17 +9,17 @@ Contents of table **SCAR_UIGraphic3D** will be loaded as **UIGraphic3Ds**.
 Also loads **UIGraphics** if specified.
 
   
-**Example**  
+#### Example
 
 `ATI_LoadTemplates("data:LevelData\Multiplayer\ResourceRace\ATI.lua")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFileName\>**: the name and path of the file to load templates from.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

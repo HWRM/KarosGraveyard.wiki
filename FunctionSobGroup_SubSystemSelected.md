@@ -1,21 +1,21 @@
 **SobGroup_SubSystemSelected(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if a subsystem on any ship in \<sSobGroupName\> is selected.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

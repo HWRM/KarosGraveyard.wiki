@@ -12,7 +12,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
 
 **\<Namespace\>** *\<Library File\>* (\<Usage Context\>)  
 
-**Functions**  
+#### Functions
 \<Function\>  
 
 "\<Error Message\>"  
@@ -20,7 +20,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
 \<Function\>  
 \<Function\>  
 ...  
-**Variables**  
+#### Variables
 \<Variable\>  
 \<Variable\>  
 \<Variable\>  
@@ -37,7 +37,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
   
 **???** *"EngineBurn.cpp"*  
 
-**Functions**  
+#### Functions
 [setEngineBurn](FunctionsetEngineBurn)  
 
 "Invalid type for first arguement"
@@ -46,7 +46,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
   
 **???** *"EngineGlow.cpp"*  
 
-**Functions**  
+#### Functions
 [setEngineGlow](FunctionsetEngineGlow)  
 
 "Invalid type for first arguement"  
@@ -63,7 +63,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
   
 **???** *"EngineTrailSystem.cpp"*  
 
-**Functions**  
+#### Functions
 [setEngineTrail](FunctionsetEngineTrail)  
 
 "Invalid type for second arguement - diameterFactor"  
@@ -79,7 +79,7 @@ Note: three question marks ("???") mean I don't know, or am unsure about the acc
   
 **???** *"gameSettings.cpp"*  
 
-**Functions**  
+#### Functions
 [SetGameOption](FunctionSetGameOption)  
 [SetGameType](FunctionSetGameType)  
 [SetPlayerReady](FunctionSetPlayerReady)  
@@ -110,7 +110,7 @@ Possibly the same functions as luagamemainui.
   
 **luaappmisc** *???* (Autoexec, UI)  
 
-**Functions**  
+#### Functions
 [GetVersionInfo](FunctionGetVersionInfo)  
 [movieOutputDirectory](FunctionmovieOutputDirectory)  
 [movieOverExpose](FunctionmovieOverExpose)  
@@ -122,13 +122,13 @@ Possibly the same functions as luagamemainui.
 
 **luagamesettings** *???* (Autoexec, Gamerule)  
 
-**Functions**  
+#### Functions
 [EnableBuildInBadges](FunctionEnableBuildInBadges)  
 [GetGameSettingAsNumber](FunctionGetGameSettingAsNumber)  
 [GetGameSettingAsString](FunctionGetGameSettingAsString)  
 [GetGameRubric](functionGetGameRubric)  
 ???[dumpPlayBalanceStats](FunctiondumpPlayBalanceStats)  
-**Variables**  
+#### Variables
 GR_MULTIPLAYER GR_MULTIPLAYER  
 GR_SKIRMISH GR_SKIRMISH  
 GR_CAMPAIGN GR_CAMPAIGN
@@ -137,7 +137,7 @@ GR_CAMPAIGN GR_CAMPAIGN
   
 **luagamemainui** *???* (Autoexec)  
 
-**Functions**  
+#### Functions
 [bindup](Functionbindup)  
 [bind3](Functionbind3)  
 [bind2](Functionbind2)  
@@ -154,12 +154,12 @@ GR_CAMPAIGN GR_CAMPAIGN
   
 **???** *???*  
 
-**Functions**  
+#### Functions
 [AddSubtitleEvent](FunctionAddSubtitleEvent)  
 [AddSpeechEvent](FunctionAddSpeechEvent)  
 [AddLocalizedText](FunctionAddLocalizedText)  
 [SetSpeechFolder](FunctionSetSpeechFolder)  
-**Variables**  
+#### Variables
 Actor_LocationCard  
 Actor_Talorn  
 Actor_AllShips3  
@@ -175,7 +175,7 @@ Actor_FleetIntel
   
 **statlogging** *???* (Autoexec, UI, Gamerule, AI)  
 
-**Functions**  
+#### Functions
 [Stats_ShipsCapturedInRUs](FunctionStats_ShipsCapturedInRUs)  
 [Stats_ShipsLostInRUs](FunctionStats_ShipsLostInRUs)  
 [Stats_ShipsCreatedInRUs](FunctionStats_ShipsCreatedInRUs)  
@@ -224,7 +224,7 @@ Actor_FleetIntel
   
 **???** *???*  
 
-**Functions**  
+#### Functions
 [GetUnitCapMaxForFamily](FunctionGetUnitCapMaxForFamily)  
 [GetUnitCapForFamily](FunctionGetUnitCapForFamily)  
 [GetUnitCapFamilyId](FunctionGetUnitCapFamilyId)  
@@ -269,7 +269,7 @@ Actor_FleetIntel
   
 **???** *???*  
 
-**Functions**  
+#### Functions
 [UnderAttackThreat](FunctionUnderAttackThreat)  
 [UnderAttackValue](FunctionUnderAttackValue)  
 [UnderAttack](FunctionUnderAttack)  
@@ -277,7 +277,7 @@ Actor_FleetIntel
 [HaveBeenAttacked](FunctionHaveBeenAttacked)  
 [GetChosenEnemy](FunctionGetChosenEnemy)  
 [AttackNow](FunctionAttackNow)  
-**Variables**  
+#### Variables
 ACAPSHIPPRODUCTION  
 FRIGATEPRODUCTION  
 BCIONBEAMTURRET  
@@ -286,7 +286,7 @@ HEAVYFUSIONMISSILELAUNCHERBC
   
 **???** *???* (AI)  
 
-**Variables**  
+#### Variables
 player_total  
 player_max  
 player_min  
@@ -343,7 +343,7 @@ These look like functions.
   
 **???** *???* (AI)  
 
-**Functions**  
+#### Functions
 [RemoveLeastNeededItem](FunctionRemoveLeastNeededItem)  
 [Rand](FunctionRand)  
 [RandomRange](FunctionRandomRange)  
@@ -351,7 +351,7 @@ These look like functions.
 [setLevelOfDifficulty](FunctionsetLevelOfDifficulty)  
 [getLevelOfDifficulty](FunctiongetLevelOfDifficulty)  
 [getRace](FunctiongetRace)  
-**Variables**  
+#### Variables
 LT_STRING  
 LT_NUMBER  
 LT_TABLE  
@@ -360,7 +360,7 @@ CPUPLAYER
   
 **luacpu** *???* (Gamerule)  
 
-**Functions**  
+#### Functions
 [CPU_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)  
 [CPU_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)  
 [CPU_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)  
@@ -393,7 +393,7 @@ CPUPLAYER
 [CPU_SetDebugPlayer](FunctionCPU_SetDebugPlayer)  
 [CPU_SetDebug](FunctionCPU_SetDebug)  
 [CPU_Exist](FunctionCPU_Exist)  
-**Variables**  
+#### Variables
 TT_Refinery  
 TT_Builder  
 TT_MotherShip
@@ -401,7 +401,7 @@ TT_MotherShip
   
 **luanis** *???* (Gamerule)  
 
-**Functions**  
+#### Functions
 [NISSetSkippable](FunctionNISSetSkippable)  
 [NISDisableInterface](FunctionNISDisableInterface)  
 [NISGetPlayingHandle](FunctionNISGetPlayingHandle)  
@@ -420,7 +420,7 @@ TT_MotherShip
   
 **luanisdebug** *???*  
 
-**Functions**  
+#### Functions
 [NISDebug_ShowInfo](FunctionNISDebug_ShowInfo)  
 [NISDebug_PauseToggle](FunctionNISDebug_PauseToggle)  
 [NISDebug_CameraRelease](FunctionNISDebug_CameraRelease)  
@@ -503,7 +503,7 @@ listEvents
   
 **LuaMenuSupport** *"MenuSupport.cpp"* (Autoexec, UI, Gamerule)  
 
-**Functions**  
+#### Functions
 [UI_SubtitleWide](FunctionUI_SubtitleWide)  
 [UI_SubtitleNarrow](FunctionUI_SubtitleNarrow)  
 [FE_FocusOnLastEvent](FunctionFE_FocusOnLastEvent)  
@@ -529,7 +529,7 @@ listEvents
   
 **luagameio** *??? "MenuSupport.cpp"* (UI, Autoexec)  
 
-**Functions**  
+#### Functions
 [SaveRecordedGame](FunctionSaveRecordedGame)  
 [LoadRecordedGame](FunctionLoadRecordedGame)  
 [RecordGame](FunctionRecordGame)  
@@ -540,7 +540,7 @@ listEvents
   
 **luagamemisc** *???* (UI, Autoexec)  
 
-**Functions**  
+#### Functions
 ???[All](FunctionAll)  
 [ClearAllControlGroups](FunctionClearAllControlGroups)  
 [ClearSelectedFromControlGroups](FunctionClearSelectedFromControlGroups)  
@@ -592,7 +592,7 @@ listEvents
 [showNISDebug](FunctionshowNISDebug)  
 [Scar_ReloadFile](FunctionScar_ReloadFile)  
 [Scar_Reload](FunctionScar_Reload) Scar_Reload Scar_Reload]]]]  
-**Variables**  
+#### Variables
 PS_ModDown  
 PS_ModUp  
 PS_Right  
@@ -604,7 +604,7 @@ TO_RallyPointsAll
   
 **lualoadlevel** *"LuaLoadLevel.cpp"* (Level)  
 
-**Functions**  
+#### Functions
 [addPath](FunctionaddPath)  
 
 "Incorrect type for parameter"  
@@ -644,7 +644,7 @@ TO_RallyPointsAll
   
 **luarender** *???* (Autoexec)  
 
-**Functions**  
+#### Functions
 [ReloadBattleScarTextures](FunctionReloadBattleScarTextures)  
 [EnableATIDisplay](FunctionEnableATIDisplay)  
 [PixelHeight](FunctionPixelHeight)  
@@ -687,7 +687,7 @@ These look like functions.
   
 **??? MadState** *"MADState.cpp"*  
 
-**Functions**  
+#### Functions
 [setJointVisible](FunctionsetJointVisible)  
 [isAnimRunning](FunctionisAnimRunning)  
 [getAnimLength](FunctiongetAnimLength)  
@@ -738,7 +738,7 @@ Move
   
 **??? Mission level** *???*  
 
-**Functions**  
+#### Functions
 [postLevelComplete](FunctionpostLevelComplete)  
 [loadNIS](FunctionloadNIS)  
 [playNIS](FunctionplayNIS)  
@@ -756,7 +756,7 @@ Move
   
 **luauserinterface** *???* (Autoexec, UI, Gamerule)  
 
-**Functions**  
+#### Functions
 [UI_AddToEventScreen](FunctionUI_AddToEventScreen)  
 [UI_ClearEventScreen](FunctionUI_ClearEventScreen)  
 [UI_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)  
@@ -803,7 +803,7 @@ Move
   
 **??? LuaRuleSystem** *???* (Autoexec, UI, Gamerule)  
 
-**Functions**  
+#### Functions
 [Rule_Exists](FunctionRule_Exists)  
 [Rule_AddInterval](FunctionRule_AddInterval)  
 [Rule_Remove](FunctionRule_Remove)  
@@ -812,7 +812,7 @@ Move
   
 **??? ScarEventSystem** *???* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Event_Stop](FunctionEvent_Stop)  
 [Event_IsDone](FunctionEvent_IsDone)  
 [Event_Start](FunctionEvent_Start)
@@ -820,7 +820,7 @@ Move
   
 **luacamera** *"LuaCamera.cpp"* (Autoexec, Gamerule)  
 
-**Functions**  
+#### Functions
 [Camera_AllowControl](FunctionCamera_AllowControl)  
 [Camera_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)  
 
@@ -880,7 +880,7 @@ Move
   
 **luauniverse** *"LuaUniverse.cpp"* (Gamerule, Autoexec)  
 
-**Functions**  
+#### Functions
 [Universe_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)  
 [Universe_GetWorldBounds](FunctionUniverse_GetWorldBounds)  
 [Volume_Delete](FunctionVolume_Delete)  
@@ -999,7 +999,7 @@ Move
   
 **luaplayer** *"LuaPlayer.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)  
 
 "could not get player %d"  
@@ -1155,7 +1155,7 @@ Move
 "could not find research item (%s)"  
 "unable to find player %d"  
 
-**Variables**  
+#### Variables
 [AggressiveTactics](AggressiveTactics)  
 [PassiveTactics](PassiveTactics)  
 [DefensiveTactics](DefensiveTactics)
@@ -1163,7 +1163,7 @@ Move
   
 **??? Scar** *"Scar.cpp"*  
 
-**Functions**  
+#### Functions
 [OnInit](FunctionOnInit)  
 [OnStartOrLoad](FunctionOnStartOrLoad)  
 [UI_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)  
@@ -1172,7 +1172,7 @@ Move
   
 **luafx** *"LuaFX.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [FX_Lights](FunctionFX_Lights)  
 [FX_StopEvent](FunctionFX_StopEvent)  
 
@@ -1206,13 +1206,13 @@ Move
   
 **luashadow** *"LuaShadow.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [setLevelShadowColour](FunctionsetLevelShadowColour)
 
   
 **luasound** *"LuaSound.cpp"* (Gamerule, Level)  
 
-**Functions**  
+#### Functions
 [Sound_SFXPlay3D](FunctionSound_SFXPlay3D)  
 
 "could not find volume (%s)"  
@@ -1229,7 +1229,7 @@ Move
 [Sound_SpeechPlay](FunctionSound_SpeechPlay)  
 [setDefaultMusic](FunctionsetDefaultMusic)  
 [setMusicPath](FunctionsetMusicPath)  
-**Variables**  
+#### Variables
 MUS_Stinger  
 MUS_Battle  
 MUS_Staging  
@@ -1238,7 +1238,7 @@ MUS_Ambient
   
 **luafog** *"LuaFog.cpp"* (Level)  
 
-**Functions**  
+#### Functions
 [fogAddInterpolator](FunctionfogAddInterpolator)  
 [fogSetType](FunctionfogSetType)  
 [fogSetColour](FunctionfogSetColour)  
@@ -1250,7 +1250,7 @@ MUS_Ambient
   
 **lualight** *"LuaLight.cpp"* (Gamerule, Level)  
 
-**Functions**  
+#### Functions
 [setUseLighting](FunctionsetUseLighting)  
 [setGlareIntensity](FunctionsetGlareIntensity)  
 [setLightSpecular](FunctionsetLightSpecular)  
@@ -1261,7 +1261,7 @@ MUS_Ambient
   
 **???** *???* (Autoexec, UI)  
 
-**Functions**  
+#### Functions
 [dr_clear](Functiondr_clear)  
 [dr_setautoclear](Functiondr_setautoclear)  
 [dr_text2d](Functiondr_text2d)  
@@ -1270,7 +1270,7 @@ MUS_Ambient
   
 **luaATI** *"LuaATI.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [ATI_Clear](FunctionATI_Clear)  
 [ATI_Display3D](FunctionATI_Display3D)  
 [ATI_Display2D](FunctionATI_Display2D)  
@@ -1288,7 +1288,7 @@ MUS_Ambient
   
 **luahyperspace** *"LuaHyperspace.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Hyperspace_SetStateForVolume](FunctionHyperspace_SetStateForVolume)  
 
 "could not find volume (%s)"  
@@ -1298,7 +1298,7 @@ MUS_Ambient
   
 **luaping** *"LuaPing.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Ping_AddDescription](FunctionPing_AddDescription)  
 
 "invalid [PingID](PingID)"  
@@ -1323,7 +1323,7 @@ MUS_Ambient
   
 **luasensor** *"LuaSensor.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Sensors_EnableToggle](FunctionSensors_EnableToggle)  
 [Sensors_FlashWorldPlane](FunctionSensors_FlashWorldPlane)  
 [Sensors_EnableCameraZoom](FunctionSensors_EnableCameraZoom)  
@@ -1336,7 +1336,7 @@ MUS_Ambient
   
 **luateamactions** *"LuaSobGroupActions.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [ShipHoldLaunch](FunctionShipHoldLaunch) this is not a function but a setting for the SobGroup_SetAutoLaunch function  
 [ShipHoldStayDockedAlways](FunctionShipHoldStayDockedAlways) same remark  
 [ShipHoldStayDockedUpToLimit](FunctionShipHoldStayDockedUpToLimit) same remark  
@@ -1645,7 +1645,7 @@ MUS_Ambient
   
 **luateamquery** *"LuaSobGroupQuery.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [FOW_RevealGroup](FunctionFOW_RevealGroup)  
 [SobGroup_AreAllInHyperspace](FunctionSobGroup_AreAllInHyperspace)  
 
@@ -1846,7 +1846,7 @@ MUS_Ambient
   
 **luaobjectives** *"LuaObjectives.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Objective_Select](FunctionObjective_Select)  
 [Objective_AddDescription](FunctionObjective_AddDescription)  
 [Objective_SetState](FunctionObjective_SetState)  
@@ -1857,7 +1857,7 @@ MUS_Ambient
   
 **luasubtitle** *"LuaSubtitle.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Subtitle_IsMessageDone](FunctionSubtitle_IsMessageDone)  
 [Subtitle_Message](FunctionSubtitle_Message)  
 [Subtitle_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)  
@@ -1871,7 +1871,7 @@ MUS_Ambient
   
 **luacampaign** *"LuaCampaign.cpp"* (Gamerule)  
 
-**Functions**  
+#### Functions
 [Campaign_QuickSaveNb](FunctionCampaign_QuickSaveNb)  
 [Campaign_QuickSave](FunctionCampaign_QuickSave)  
 

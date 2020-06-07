@@ -1,21 +1,21 @@
 **[StartShipConfig](FunctionStartShipConfig)()**  
   
-**Description**  
+#### Description
 
 Instantiates and returns a [Ship](VariableShip) object to build a ship around. This is always the first non-commented line in a .ship file.
 
   
-**Example**  
+#### Example
 
 `NewShipType = StartShipConfig()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [StartMissileConfig()](FunctionStartMissileConfig)
 

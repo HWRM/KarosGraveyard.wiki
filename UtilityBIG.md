@@ -39,7 +39,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94340)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [.big file format described in detail](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=87631)
 

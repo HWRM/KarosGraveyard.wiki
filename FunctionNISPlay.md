@@ -1,21 +1,21 @@
 **NISPlay(\<sNISPath\>)**  
   
-**Description**  
+#### Description
 
 Plays the given NIS and returns a unique index number.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function being used within the game files can be found.
 
   
-**Arguments**  
+#### Arguments
 
 **\<sNISPath\>**: the path of the NIS file, relative to the "Data: directory, and minus the file extension.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

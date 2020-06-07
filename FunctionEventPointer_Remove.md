@@ -1,24 +1,24 @@
 **EventPointer_Remove(\<iPointerId\>)**  
   
-**Description**  
+#### Description
 
 Removes the event pointer.
 
   
-**Example**  
+#### Example
 
 `EventPointer_Remove(pingid)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPointerId\>**: the index number returned by the function creating the pointer.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

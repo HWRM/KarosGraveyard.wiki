@@ -1,24 +1,24 @@
 **Player_GrantAllResearch(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Grants all non-restricted research to \<iPlayerIndex\>.
 
   
-**Example**  
+#### Example
 
 `Player_GrantAllResearch(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

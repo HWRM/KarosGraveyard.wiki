@@ -1,22 +1,23 @@
 **strrep(\<sString\>, \<iNumber\>)**  
   
-**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
+#### Description
+*(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
 
 *"Returns a string that is the concatenation of \<iNumber\> copies of the string \<sString\>."*
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sString\>**: the string to copy.  
 **\<iNumber\>**: the number times to repeat the string.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

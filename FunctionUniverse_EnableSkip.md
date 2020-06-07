@@ -1,23 +1,23 @@
 **Universe_EnableSkip(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Disables/enables the cut-scene skipping key (e.g., "Escape").
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

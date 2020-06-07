@@ -1,26 +1,26 @@
 **Player_SetDefaultShipTactic(\<iPlayerIndex\>, \<iTactic\>)**  
   
-**Description**  
+#### Description
 
 Sets the default tactics for all ships in the player's fleet.
 
   
-**Example**  
+#### Example
 
 `Player_SetDefaultShipTactic(1, AggressiveTactics)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<iTactic\>:** the index number of the tactic. Valid tactics are: AggressiveTactics, DefensiveTactics and PassiveTactics.  
 Note: the above tactics are the same as entering an index number.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

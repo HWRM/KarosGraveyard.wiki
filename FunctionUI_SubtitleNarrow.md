@@ -1,21 +1,21 @@
 **UI_SubtitleNarrow()**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_SubtitleNarrow()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

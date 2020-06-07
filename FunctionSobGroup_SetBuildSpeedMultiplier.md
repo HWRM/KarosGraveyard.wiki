@@ -1,25 +1,25 @@
 **SobGroup_SetBuildSpeedMultiplier(\<sSobGroupName\>, \<fNewMultiplier\>)**  
   
-**Description**  
+#### Description
 
 Sets the build speed multiplier for all build-capable ships in \<sSobGroupName\>.  
 Returns the old multiplier.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNewMultiplier\>**: default is 1.0.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

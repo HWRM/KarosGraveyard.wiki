@@ -1,22 +1,22 @@
 **SobGroup_RemoveType(\<sSobGroupName\>, \<sShipTypeName\>)**  
   
-**Description**  
+#### Description
 
 Removes all ships of type \<sShipTypeName\> from \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_RemoveType("Player_Ships3", "Meg_Asteroid")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobGroup to remove ships from.  
 **\<sShipTypeName\>**: the type of ship to remove.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

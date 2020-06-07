@@ -1,21 +1,21 @@
 **SobGroup_AssignedToGroup(\<sSobGroupName\>, \<iGroup\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<sSobGroupName\> is assigned to the specified group.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

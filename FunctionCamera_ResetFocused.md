@@ -1,24 +1,24 @@
 **Camera_ResetFocused()**  
   
-**Description**  
+#### Description
 
 Resets the camera focus point history.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

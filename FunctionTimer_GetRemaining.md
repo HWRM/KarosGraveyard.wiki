@@ -1,22 +1,22 @@
 **Timer_GetRemaining(\<Index\>)**  
   
-**Description**  
+#### Description
 
 Returns the remaining time (in seconds) of a countdown timer. Returns 0 if the timer has ended.  
 Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<Index\>**: the index (integer or string) of the timer.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

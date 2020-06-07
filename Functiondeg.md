@@ -1,21 +1,21 @@
 **deg(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns a number converted from radians to degrees.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

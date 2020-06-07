@@ -1,21 +1,21 @@
 **UI_DialogAccept()**  
   
-**Description**  
+#### Description
 
 Signals that a "Yes/No" dialog has been accepted.
 
   
-**Example**  
+#### Example
 
 `onMouseClicked = "UI_DialogAccept()"`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,27 +1,27 @@
 **HW2_Fade(\<bState\>)**  
   
-**Description:**  
+#### Description
 
 This function must be called from an event table. It fades/unfades the screen. Use [Universe_Fade](FunctionUniverse_Fade) to do the same from a normal chunk.  
 Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
-**Example:**  
+#### Example
 
 `HW2_Fade(1)`
 
   
-**Arguments:**  
+#### Arguments
 
 **\<bState\>**: 1 = black screen; 0 = normal screen
 
   
-**Scope:**  
+#### Scope  
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

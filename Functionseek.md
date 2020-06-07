@@ -1,6 +1,7 @@
 **seek(\<[FileHandle](FileHandle)\> [, \<sWhence\>] [, \<iOffset\>])**  
   
-**Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
+#### Description
+*(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
 
 "Sets and gets the file position, measured in bytes from the beginning of the file, to the position given by \<iOffset\> plus a base specified by the string \<sWhence\>, as follows:
 
@@ -19,19 +20,19 @@ In case of success, function **seek** returns the final file position, measured 
 The default value for \<sWhence\> is "cur", and for \<iOffset\> is 0. Therefore, the call `seek(file)` returns the current file position, without changing it; the call `seek(file, "set")` sets the position to the beginning of the file (and returns 0); and the call `seek(file, "end")` sets the position to the end of the file, and returns its size."
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<[FileHandle](FileHandle)\>**: the handle of the file. Note: I'm not sure what type of variable this is. -Mikali  
 **\<sWhence\>**: Note: not really sure... -Mikali  
 **\<iOffset\>**: Note: not really sure... -Mikali
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

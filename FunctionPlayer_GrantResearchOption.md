@@ -1,25 +1,25 @@
 **Player_GrantResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
-**Description**  
+#### Description
 
 Grants the named research item to \<iPlayerIndex\>.
 
   
-**Example**  
+#### Example
 
 `Player_GrantResearchOption(1, "SuperCapHealthUpgradeSPGAME")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sResearch\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

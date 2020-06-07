@@ -1,21 +1,21 @@
 **Universe_ClipToWorldBounds(?)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably enables/disables universe clipping set in the .level file using [setWorldBoundsInner()](FunctionsetWorldBoundsInner) and [setWorldBoundsOuter()](FunctionsetWorldBoundsOuter).
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 Presumably one boolian argument.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [setWorldBoundsInner()](FunctionsetWorldBoundsInner)
 

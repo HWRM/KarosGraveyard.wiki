@@ -1,24 +1,24 @@
 **Camera_PlayerHasFocused(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the lead ship in \<sSobGroupName\> is in the camera's current selection history.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

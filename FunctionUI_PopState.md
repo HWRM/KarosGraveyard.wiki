@@ -1,21 +1,21 @@
 **UI_PopState(?)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 Unknown.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

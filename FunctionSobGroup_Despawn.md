@@ -1,24 +1,24 @@
 **SobGroup_Despawn(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> despawn (hyperspace without any visual effect).  
 This does not destroy \<sSobGroupName\>.  
 Bring it back with [SobGroup_Spawn](FunctionSobGroup_Spawn), [SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace) or [SobGroup_ExitHyperSpaceSobGroup](FunctionSobGroup_ExitHyperSpaceSobGroup).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

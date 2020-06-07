@@ -1,22 +1,22 @@
 **Timer_End(\<Index\>)**  
   
-**Description**  
+#### Description
 
 Ends a countdown timer. Relic function included in the SCAR_Util.lua file.  
 Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<Index\>**: the index (integer or string) of the timer.
 
   
-**Related Pages**:  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,24 +1,24 @@
 **Sensors_SetCameraMinMax(\<fMin\>, \<fMax\>)**  
   
-**Description**  
+#### Description
 
 Sets the minimum and maximum zoom distance for the camera while the sensors manager is turned on.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

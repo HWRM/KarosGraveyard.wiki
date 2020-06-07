@@ -1,24 +1,24 @@
 **Player_GetRU(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the total RUs belonging to \<iPlayerIndex\>. Note: the number returned is not accurate -SunTzu
 
   
-**Example**  
+#### Example
 
 `PlayerStartingRUs = Player_GetRU(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

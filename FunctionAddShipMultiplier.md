@@ -1,7 +1,7 @@
 **[AddShipMultiplier](FunctionAddShipMultiplier)(\<rShip\>, \<sMultiplierType\>, \<sTarget\>, \<sScaleType\>, \<fMinMultiplier\>, \<fMaxMultiplier\>, \<fRadius\>)**  
 **[AddSubSystemMultiplier](FunctionAddSubSystemMultiplier)(\<rSubSystem\>, \<sMultiplierType\>, \<sTarget\>, \<sScaleType\>, \<fMinMultiplier\>, \<fMaxMultiplier\>, \<fRadius\>)**  
   
-**Description**  
+#### Description
 
 These functions give a ship or subsystem the ability to increase or decrease the specified statistic of itself, or of all friendly ships including itself, other friendly ships excluding itself, or all enemies within the specified radius. The amount of increase or decrease depends on the specified multiplier, and the multiplier can vary depending on the current health of the ship or subsystem providing the multiplier.
 
@@ -10,13 +10,13 @@ These functions give a ship or subsystem the ability to increase or decrease the
 [AddShipMultiplier](FunctionAddShipMultiplier) is called within a .ship file, while [AddSubSystemMultiplier](FunctionAddSubSystemMultiplier) is called within a .subs file.
 
   
-**Example**  
+#### Example
 
 `AddShipMultiplier(NewShipType, "WeaponAccuracy", "OwnShipsWithinRadiusExcludingThisShip", "Linear", 1.15, 1.15, 4500)`  
 `AddSubSystemMultiplier(NewSubSystemType, "BuildSpeed", "ThisShipOnly", "Linear", 1.3, 1, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rShip\>** and **\<rSubSystem\>**: Reference to the ship or subsystem. Generally, this will be `NewShipType` or `NewSubSystemType`, respectively.  
 **\<sMultiplierType\>**: Specifies the statistic to be affected by the multiplier. See [Modifiable Values](ModifiableValues).  
@@ -27,7 +27,7 @@ These functions give a ship or subsystem the ability to increase or decrease the
 **\<fRadius\>**: The radius within which any ship allowed by the sTarget setting is affected by the specified multiplier type.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

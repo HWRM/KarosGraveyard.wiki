@@ -1,25 +1,25 @@
 **SobGroup_DockSobGroupAndStayDocked(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> dock with \<sSobGroupDockToName\>.  
 Once docked, the ships cannot launch until ordered to do so.
 
   
-**Example**  
+#### Example
 
 `SobGroup_DockSobGroupAndStayDocked(convoyGroups[i], "PlayerMothership")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>,\<sSobGroupDockToName\>**: the names of the sobgroups.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

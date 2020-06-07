@@ -1,25 +1,25 @@
 **Universe_NebulaDelete(\<sNebulaName\>, \<fFadeTime\>)**  
   
-**Description**  
+#### Description
 
 Removes \<sNebulaName\> from the map.
 
   
-**Example**  
+#### Example
 
 `Universe_NebulaDelete("Nebula_1", 5)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sNebulaName\>**: the name of the nebula to remove.  
 **\<fFadeTime\>**: the time it takes for the nebula to disappear.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

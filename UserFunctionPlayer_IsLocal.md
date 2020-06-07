@@ -1,11 +1,11 @@
 **Player_IsLocal()**  
   
-**Description**  
+#### Description
 
 Returns true if the player is the local player.
 
   
-**Example**  
+#### Example
 
 ```lua
 if (Player_IsLocal(iPlayer) == 1) then
@@ -14,12 +14,12 @@ end
 ```
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayer\>**: the index number of the player.
 
   
-**Definition**  
+#### Definition
 
 ```lua
 -------------------------------------------------------------------------------
@@ -35,7 +35,7 @@ end
 ```
 
   
-**Related Pages**  
+#### Related Pages
 
 [User-Function Reference](UserFunctionReference)
 

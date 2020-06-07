@@ -1,24 +1,24 @@
 **FX_DestroyEffectOnBackground(\<iIndex\>)**  
   
-**Description**  
+#### Description
 
 Destroy an effect playing on the background.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

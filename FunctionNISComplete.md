@@ -1,21 +1,21 @@
 **NISComplete(\<iNISIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the given NIS is complete.
 
   
-**Example**  
+#### Example
 
 `NISComplete(g_currentNISPlaying_id)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iNISIndex\>**: the index number of the NIS.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

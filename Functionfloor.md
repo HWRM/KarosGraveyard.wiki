@@ -1,21 +1,21 @@
 **floor(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns a number rounded down to the nearest integer.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

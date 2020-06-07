@@ -1,24 +1,24 @@
 **FX_Flush()**  
   
-**Description**  
+#### Description
 
 Flushes all loaded FX. They will be reloaded when played next.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

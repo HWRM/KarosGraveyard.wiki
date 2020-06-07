@@ -109,7 +109,7 @@
       - [.HOD Plugin for Milkshape](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20960) by pipakin.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials) See the section, labeled "Tool Related".
 

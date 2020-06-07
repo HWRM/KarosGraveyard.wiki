@@ -1,24 +1,24 @@
 **HW2_rgb(, , )**  
   
-**Description**  
+#### Description
 
 Converts standard RGB color components to an integer value required by the [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup) function.  
 Note: this function is defined in "\Homeworld2\Data\Scripts\SCAR\SCAR_Util.lua".
 
   
-**Example**  
+#### Example
 
 `HW2_rgb(230, 230, 230)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iRed\>**: the red component of the color. (0 to 255)  
 **\<iGreen\>**: the green component of the color. (0 to 255)  
 **\<iBlue\>**: the blue component of the color. (0 to 255)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

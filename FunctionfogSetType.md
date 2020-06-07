@@ -1,26 +1,26 @@
 **fogSetType(\<sFogType\>)**  
   
-**Description**  
+#### Description
 
 Sets the fog mode.
 
   
-**Example**  
+#### Example
 
 `fogSetType("linear")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFogType\>**: The type of fog. Can be "linear", "exp", or "exp2".
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

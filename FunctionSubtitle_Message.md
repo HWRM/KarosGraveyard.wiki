@@ -1,27 +1,27 @@
 **Subtitle_Message(\<sText\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Displays a text at the centre top of the screen during a given time.
 
   
-**Example**  
+#### Example
 
 `Subtitle_Message("$3651", 3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sText\>**: the text to display; it can be either a quoted string or the index of a localised string.  
 **\<fTime\>**: in seconds.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

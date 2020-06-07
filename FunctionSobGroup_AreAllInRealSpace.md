@@ -1,21 +1,21 @@
 **SobGroup_AreAllInRealSpace(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if every ship in \<sSobGroupName\> is in real space (may be docked or not).
 
   
-**Example**  
+#### Example
 
 `if  SobGroup_AreAllInRealSpace("Keeper")==1 then` ... code ... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

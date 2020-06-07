@@ -1,22 +1,22 @@
 **SobGroup_Stop(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> stop.
 
   
-**Example**  
+#### Example
 
 `SobGroup_Stop(2, "tempSobGroup")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: a player index number.  
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

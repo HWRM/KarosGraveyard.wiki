@@ -1,4 +1,4 @@
-**Description**  
+#### Description
 Transfers all of [Player1](Player1)'s completed research to [Player2](Player2).  
   
 

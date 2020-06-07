@@ -17,7 +17,8 @@ setting string. See the "Settings" section, below.
 -----
 
   
-**Settings** *(from "TacticalOverlaySettings.lua" in the RDN Tools)*  
+#### Settings
+*(from "TacticalOverlaySettings.lua" in the RDN Tools)*  
 
 sphereModifiers: show all sphere modifiers, all the time
 

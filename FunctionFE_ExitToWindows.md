@@ -1,21 +1,21 @@
 **FE_ExitToWindows()**  
   
-**Description**  
+#### Description
 
 Exits the game to Windows.
 
   
-**Example**  
+#### Example
 
 `FE_ExitToWindows()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

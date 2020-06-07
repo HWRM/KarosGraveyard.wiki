@@ -1,11 +1,11 @@
 **build.lua Variables**  
   
-**Description**  
+#### Description
 
 The variables defined in the entries in the build.lua file specify the different units that can be built for a particular race, as well as any requirements to build those units.
 
   
-**Example**  
+#### Example
 
 ```lua
 {
@@ -20,7 +20,7 @@ Description = "$7065",
 ```
 
   
-**Variables**  
+#### Variables
 
 **Type = \<sType\>**: The type of the unit. Possible values are: `Ship` and `SubSystem`.
 

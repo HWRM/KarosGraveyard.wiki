@@ -1,27 +1,27 @@
 **Stats_SquadronsActive(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of squadrons of type \<iShipTypeNumber\> currently owned by player \<iPlayerIndex\>.
 
   
-**Example**  
+#### Example
 
 `Stats_SquadronsActive(0, GetShipId("hgn_interceptor"))`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<iShipTypeNumber\>:** the index number of the ship type. It can be returned with [GetShipId](FunctionGetShipId)
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

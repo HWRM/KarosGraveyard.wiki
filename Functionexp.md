@@ -1,21 +1,21 @@
 **exp(\<fPower\>)**  
   
-**Description**  
+#### Description
 
 Returns **e** (the base of natural logarithms) raised to a power specified using \<fPower\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fPower\>**: the power to raise **e** to.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

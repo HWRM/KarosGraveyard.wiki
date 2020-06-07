@@ -1,16 +1,16 @@
 **UI_SetButtonTextHotkey(\<sScreenName\>, \<sButtonName\>, \<sButtonText\>, \<iButtonNumber?\>)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably passes the index number \<iButtonNumber?\> of a key on the keyboard to the string \<sTextLabel\> as a wildcard, and then sets the label of the button \<sButtonName\> on screen \<sScreenName\> to this string.
 
   
-**Example**  
+#### Example
 
 `UI_SetButtonTextHotkey("StrikeGroupsMenu", "btnForm1", "$2735", 28)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sButtonName\>:** the name of the form field element or button.  
@@ -18,7 +18,7 @@ Unknown. Presumably passes the index number \<iButtonNumber?\> of a key on the k
 **\<iButtonNumber?\>:** presumably the index number of the key. Variables like `IKEY` and `JKEY` can presumably be used in their place.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

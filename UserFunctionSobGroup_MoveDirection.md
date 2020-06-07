@@ -1,16 +1,16 @@
 **SobGroup_MoveDirection(\<sSobGroupName\>, \<fRotation\>, \<Distance\>, \<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Here is a script to trigger a sobgroup to move a distance at a angle. Keeping the current spacing between ships.
 
   
-**Example**  
+#### Example
 
 `SobGroup_MoveDirection("sg_Fighter", 90, 3000, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.  
 **\<fRotation\>**: direction to travel in degrees.  

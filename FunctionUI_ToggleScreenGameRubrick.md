@@ -1,16 +1,16 @@
 **UI_ToggleScreenGameRubrick(\<sScreenName\>, \<sScreenOrElementName\>, \<bToggle\>, \<iType\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_ToggleScreenGameRubrick("InGameMenu","UnitCapInfoPopup", 0, gr_all)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sScreenOrElementName\>:** the name of a screen or the name of a screen element.  
@@ -18,7 +18,7 @@ Unknown.
 **\<iType\>:** unknown. Can be `gr_campaign` or `gr_all`.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

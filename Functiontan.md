@@ -1,21 +1,21 @@
 **tan(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the tangent (in degrees) of a number.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

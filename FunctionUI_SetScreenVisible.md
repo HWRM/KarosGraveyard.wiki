@@ -1,22 +1,22 @@
 **UI_SetScreenVisible(\<sScreenName\>, \<bVisible\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_SetScreenVisible("GameFilterScreen", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<bVisible\>:** boolian (0 = invisible, 1 = visible).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

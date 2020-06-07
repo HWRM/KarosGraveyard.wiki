@@ -1,21 +1,21 @@
 **UI_NextScreen(\<rTransitionType\>)**  
   
-**Description**  
+#### Description
 
 Loads the screen previously set using [UI_SetNextScreen()](FunctionUI_SetNextScreen).
 
   
-**Example**  
+#### Example
 
 `UI_NextScreen(eTransition)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rTransitionType\>:** can be either `eTransition` or `ePopup`.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UI_SetNextScreen()](FunctionUI_SetNextScreen)
 

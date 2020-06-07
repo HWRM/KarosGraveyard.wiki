@@ -1,6 +1,7 @@
 **call(\<fFunction\>, \<tArguments\> [, \<sMode\> [, \<fErrorHandler\>]])**  
   
-**Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
+#### Description
+*(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
 
 "Calls function \<fFunction\> with the arguments given by the table \<tArguments\>. The call is equivalent to
 
@@ -16,12 +17,12 @@ If \<fErrorHandler\> is provided, the error function [_ERRORMESSAGE](Function_ER
 
   
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fFunction\>**: the function to call. Note: do not use trailing parentheses when entering the function name.  
 **\<tArguments\>**: a table containing the arguments to pass to \<fFunction\>.  
@@ -29,7 +30,7 @@ If \<fErrorHandler\> is provided, the error function [_ERRORMESSAGE](Function_ER
 **\<fErrorHandler\>**: the function to call instead of [_ERRORMESSAGE](Function_ERRORMESSAGE) in case of an error. (optional)
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

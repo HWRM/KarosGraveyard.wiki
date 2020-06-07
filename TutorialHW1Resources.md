@@ -275,7 +275,7 @@ My map converter doubles all RU values to compensate for the cost of building su
 Though not directly related to the conversion of maps, another difference that affects how maps play is the speed of building and research. In HW1 the speed of building and researching is much greater than it is in HW2. This is due to the fact that one could build and research several items simultaneously in HW1, whereas in HW2 one can only build and research items consecutively. In addition to the decreased resource collection rate in HW2, this may affect resource patch camping, as well as how players move across the map and occupy territory during the course of the game, in general. Maps designed for HW1 may not translate well to the changed movement patterns.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611)
 

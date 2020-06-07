@@ -1,6 +1,6 @@
 **SobGroup_GetSquadronsInsideDustCloud(\<sSobGroupOutName\>, \<sDustCloudName\>, \<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupName\> with the ships of \<iPlayerIndex\> that are inside \<sDustCloudName\>.  
 Returns true if any squadrons from \<sSobGroupName\> are inside \<sDustCloudName\>.  
@@ -8,19 +8,19 @@ Note: \<sSobGroupName\> is not cleared automatically each time the function is c
 Note: SunTzu wasn't able to get the function to return a boolean value.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.  
 **\<sDustCloudName\>**: the name of the dust cloud.  
 **\<iPlayerIndex\>**: the index number of the player.
 
   
-**Related Pages:**  
+#### Related Pages
 
 - [Function Reference](FunctionReference)
 

@@ -1,25 +1,25 @@
 **Camera_UsePanning(\<bPanning\>)**  
   
-**Description**  
+#### Description
 
 Turns camera panning on/off.  
 Returns the current flag the user had.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

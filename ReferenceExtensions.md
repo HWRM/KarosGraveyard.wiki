@@ -103,7 +103,7 @@ TF_LUMINANCEALPHA"
 - [NIS File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=142370)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tools & Utilities](ResourcesTools)
 

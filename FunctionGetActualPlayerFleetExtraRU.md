@@ -1,22 +1,22 @@
 **GetActualPlayerFleetExtraRU()**  
   
-**Description**  
+#### Description
 
 Not sure what value this returns.  
 Note: this function only takes Player 0 into account.
 
   
-**Example**  
+#### Example
 
 `local ExtraRU = GetActualPlayerFleetExtraRU()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

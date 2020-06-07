@@ -1,6 +1,6 @@
 **SobGroup_FillProximitySobGroup(\<sSobGroupOut\>, \<sSobGroupName\>, \<sSobGroupProximityOf\>, \<fRadius\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupOut\> with all ships in \<sSobGroupName\> that are within a distance of \<fRadius\> from \<sSobGroupProximityOf\>.  
 Returns true if any ships fall within this radius.  
@@ -10,12 +10,12 @@ Note: docked ships are put in \<sSobGroupOut\> if their carrier is within radius
 Note: \<sSobGroupOut\> must already have been created before this function may be called.
 
   
-**Example**  
+#### Example
 
 `SobGroup_FillProximitySobGroup("TempSob", "Universe_TeamShips1", "AttackerSob2", 3000)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupOut\>**: the sobgroup that ships will be added to.  
 **\<sSobGroupName\>**: the sobgroup that ships will be taken from.  
@@ -23,7 +23,7 @@ Note: \<sSobGroupOut\> must already have been created before this function may b
 **\<fRadius\>**: the distance that ships must be from \<sSobGroupProximityOf\>.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [FunctionReference](FunctionReference)
 

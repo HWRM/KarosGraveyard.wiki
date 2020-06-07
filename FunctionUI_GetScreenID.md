@@ -1,21 +1,21 @@
 **UI_GetScreenID(\<sScreenName\>)**  
   
-**Description**  
+#### Description
 
 Returns the index number of the named screen.
 
   
-**Example**  
+#### Example
 
 `UI_GetScreenID("IPConnect")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

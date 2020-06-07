@@ -1,21 +1,21 @@
 **PickRandomMusicTrackRule()**  
   
-**Description**  
+#### Description
 
 Randomly selects a track from a playlist (in progress).
 
   
-**Example**  
+#### Example
 
 `Rule_Add("PickRandomMusicTrackRule")`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Instructions**  
+#### Instructions
 
 Must be placed in a gamerules file.  
 To change to custom music, update the playlist table file names and update the **lengthTable** with the track lengths in seconds. Also, you can optionally have a plain text track name [to do...].
@@ -26,7 +26,7 @@ Place battle track .fda's into the directory "data/sound/music/\<your music coll
 Place ambient track .fda's into the directory "data/sound/music/\<your music collection name\>/ambient/".
 
   
-**Settings**  
+#### Settings
 
 **ambientIDX**: the starting index for the ambient tracks.  
 **battleIDX**: the starting index for the battle tracks.  
@@ -120,13 +120,13 @@ function PickRandomMusicTrackRule()
 end
 ```
   
-**Authors**  
+#### Authors
 
 --EvilleJedi
 --Mikali
 
   
-**Related Pages:**  
+#### Related Pages
 
 [User-Created Functions](UserFunctionReference)
 

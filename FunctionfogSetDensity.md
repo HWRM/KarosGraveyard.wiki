@@ -1,21 +1,21 @@
 **fogSetDensity(\<fDensity\>)**  
   
-**Description**  
+#### Description
 
 Sets the fog density.
 
   
-**Example**  
+#### Example
 
 `fogSetDensity(0.3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fDensity\>:** a float value between 0 and 1.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,21 +1,21 @@
 **SobGroup_MakeUntargeted(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes it so that the named sobgroup is no longer targetted by any squadrons.
 
   
-**Example**  
+#### Example
 
 `SobGroup_MakeUntargeted(missilesAccelerated[i])`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

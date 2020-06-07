@@ -1,26 +1,26 @@
 **Stats_TotalDuration()**  
   
-**Description**  
+#### Description
 
 Returns the duration of the game in seconds.
 
   
-**Example**  
+#### Example
 
 `Stats_TotalDuration()`
 
   
-**Arguments**  
+#### Arguments
 
 none
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

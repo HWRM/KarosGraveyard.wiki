@@ -59,7 +59,7 @@ Same as above.
 - [Discuss](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20726&highlight=instructions)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

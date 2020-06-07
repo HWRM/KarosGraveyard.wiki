@@ -1,21 +1,21 @@
 **CPU_Exist(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the player is a CPU player, and false if it is a human player or if the player-slot is empty.
 
   
-**Example**  
+#### Example
 
 `CPU_Exist(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

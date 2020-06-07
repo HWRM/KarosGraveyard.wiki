@@ -1,21 +1,21 @@
 **SobGroup_HasFiredAtSobGroup(\<sSobGroupFiringName\>, \<sSobGroupBeingShotName\>, \<sWeaponBeingFiredName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ship in \<sSobGroupFiringName\> has fired at any ship in \<sSobGroupBeingShotName\> with \<sWeaponBeingFiredName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

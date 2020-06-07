@@ -1,25 +1,25 @@
 **Universe_CurrentPlayer()**  
   
-**Description**  
+#### Description
 
 Returns the local player's index number on the computer.  
 Note: this should never be called in MP games, especially when modifying deterministic data.  
 Note: not sure what the difference is between this function and FE_GetCurrentPlayerIndex. -Mikali
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 none.
 
   
-**Scope**  
+#### Scope
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

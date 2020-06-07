@@ -1,22 +1,22 @@
 **UI_ShowScreen(\<sScreenName\>, \<iTransitionType\>)**  
   
-**Description**  
+#### Description
 
 Show the named screen using the given transition.
 
   
-**Example**  
+#### Example
 
 `UI_ShowScreen("NewMainMenu", ePopup)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<iTransitionType\>:** an integer or variable referencing the desired transition type. Can be `ePopup` or `eTransition`.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

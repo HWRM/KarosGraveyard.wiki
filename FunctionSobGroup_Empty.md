@@ -1,12 +1,12 @@
 **SobGroup_Empty(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<sSobGroupName\> is empty.  
 Use this instead of [SobGroup_Count](FunctionSobGroup_Count) to check if the group contains any ships.
 
   
-**Example**  
+#### Example
 
 `if (SobGroup_Empty("MySOBGroup") == 1) then`  
 
@@ -15,12 +15,12 @@ Use this instead of [SobGroup_Count](FunctionSobGroup_Count) to check if the gro
 `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup to check.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

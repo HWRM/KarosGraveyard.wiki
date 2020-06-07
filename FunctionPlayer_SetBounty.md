@@ -1,23 +1,23 @@
 **Player_SetBounty(\<iPlayerIndex\>, \<iMultiplier\>)**  
   
-**Description**  
+#### Description
 
 Sets the bounty multiplier for \<iPlayerIndex\>.  
 Note: this function only applies within the Homeworld Classic mod by B1FF.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<iMultiplier\>:** the bounty multiplier. An \<iMultiplier\> value of 1 will award a bounty equal to the build cost of any ships killed.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

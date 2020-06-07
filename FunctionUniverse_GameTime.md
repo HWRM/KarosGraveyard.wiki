@@ -1,24 +1,24 @@
 **Universe_GameTime()**  
   
-**Description**  
+#### Description
 
 Returns the game time in seconds.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

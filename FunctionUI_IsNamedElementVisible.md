@@ -1,22 +1,22 @@
 **UI_IsNamedElementVisible(\<sScreenName\>, \<sElementName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the named screen element on the named screen is visible.
 
   
-**Example**  
+#### Example
 
 `UI_IsNamedElementVisible("NewTaskbar", "btnHide1")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sElementName\>:** the name of the screen element.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

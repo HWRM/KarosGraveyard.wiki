@@ -1,21 +1,21 @@
 **UI_StartGameWithSelectedLevel()**  
   
-**Description**  
+#### Description
 
 Starts a skirmish game using the level selected using the "listLevels" drop-down list in "newmainmenu.lua".
 
   
-**Example**  
+#### Example
 
 `UI_StartGameWithSelectedLevel()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,21 +1,21 @@
 **UI_DialogCancel()**  
   
-**Description**  
+#### Description
 
 Signals that a "Yes/No" dialog has been canceled.
 
   
-**Example**  
+#### Example
 
 `onMouseClicked = "UI_DialogCancel()"`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

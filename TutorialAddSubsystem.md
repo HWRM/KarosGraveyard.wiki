@@ -18,7 +18,7 @@ You also want to look for something like this:
   
 and change "\<modulename\>" to the name of the subsystem you want to be there when the ship is built (e.g. "Hgn_C_Module_Hyperspace").  
   
-**Related Pages**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

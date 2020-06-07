@@ -1,24 +1,24 @@
 **Camera_ResetRotated()**  
   
-**Description**  
+#### Description
 
 Resets the camera rotation flag.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

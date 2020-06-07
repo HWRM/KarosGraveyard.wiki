@@ -1,29 +1,29 @@
 **SobGroup_AbilityActivate(\<sSobGroupName\>, \<iAbilityIndex\>, \<bActivate\>)**  
   
-**Description**  
+#### Description
 
 Enables/disables \<iAbility\> for all the ships in \<sSobGroupName\>.  
 Note: only works if the ship has the ability.
 
   
-**Example**  
+#### Example
 
 `SobGroup_AbilityActivate("Mothership", AB_Dock, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>:** the name of the [SobGroup](SobGroup).  
 **\<iAbilityIndex\>:** the index number of the ability. See [SobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility) for a list of abilities  
 **\<bActivate\>:** 0 is disable, 1 is enable.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

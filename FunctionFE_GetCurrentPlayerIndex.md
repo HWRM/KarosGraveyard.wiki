@@ -1,22 +1,22 @@
 **FE_GetCurrentPlayerIndex()**  
   
-**Description**  
+#### Description
 
 Returns the index number of the local player.  
 Note: this function is equivalent to [Universe_CurrentPlayer](FunctionUniverse_CurrentPlayer).
 
   
-**Example**  
+#### Example
 
 `FE_GetCurrentPlayerIndex()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

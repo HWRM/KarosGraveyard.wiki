@@ -1,27 +1,27 @@
 **Ping_LabelVisible(\<iPingIndex\>, \<bVisible\>)**  
   
-**Description**  
+#### Description
 
 Sets the visibility of the text label for the ping with the given ID.
 
   
-**Example**  
+#### Example
 
 `Ping_LabelVisible(pingid, 1)` Note: example taken from scar_util functions
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPingIndex\>**: index of a ping already created  
 **\<bVisible\>**: 0 = invisible, 1 = visible
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

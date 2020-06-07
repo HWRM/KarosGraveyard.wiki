@@ -1,4 +1,4 @@
-**Description**  
+#### Description
 *"Lua config file for the command feedback system, defines the appearance of the feedback lines and circles."*  
   
 

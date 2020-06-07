@@ -1,16 +1,16 @@
 **[StartWeaponConfig](FunctionStartWeaponConfig)(\<sWeaponName\>, \<sWeaponType\>, \<sWeaponFireType\>, \<sWeaponFireName\>, \<sActivation\>, \<fWeaponFireSpeed\>, \<fWeaponFireRange\>, \<fWeaponFireRadius\>, \<fWeaponFireLifetime\>, \<fWeaponFireMisc1\>, \<iWeaponFireAxis\>, \<iMaxEffectsSpawned\>, \<iUseVelocityPred\>, \<iCheckLineOfFire\>, \<fFireTime\>, \<fBurstFireTime\>, \<fBurstWaitTime\>, \<iShootAtSecondaries\>, \<iShootAtSurroundings\>, \<fMaxAzimuthSpeed\>, \<fMaxDeclinationSpeed\>, \<fSpeedMultiplierWhenPointingAtTarget\>, \<sWeaponShieldPenetration\>, \<iTrackTargetsOutsideRange\>, \<fWaitUntillCodeRedState\>, \<iInstantHitThreshold\>)**  
   
-**Description**  
+#### Description
 
 This function is called within a ".wepn" file, and defines the characteristics of a weapon, such as projectile graphics, muzzle velocity, maximum range, and rate of fire. Call [StartWeaponConfig](FunctionStartWeaponConfig) only once per ".wepn" file.
 
   
-**Example**  
+#### Example
 
 `StartWeaponConfig(NewWeaponType, "Gimble", "Bullet", "Improved_Plasma_Bomb", "Special Attack", 1200, 1800, 0, 0, 0, 0, 1, 1, 0, 2.1, 0, 0, 0, 0, 260, 40, 0.1, "Normal", 0, 0, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 1.  **\<sWeaponName\>:** Reference to the weapon. Generally, this will be `NewWeaponType`.
 2.  **\<sWeaponType\>:** How the weapon tracks targets. Possible values are "Gimble", "AnimatedTurret", or "Fixed". "Gimble" indicates the weapon is not in a turret but can aim at targets within a certain cone. "AnimatedTurret" indicates that the weapon is mounted in a visible, moving turret. "Fixed" indicates the weapon can only fire in a fixed (unchanging) direction, such as the ion cannon on the Ion Cannon Frigate.
@@ -40,7 +40,7 @@ This function is called within a ".wepn" file, and defines the characteristics o
 26. **\<iInstantHitThreshold\>:** If the target has less than this health, the beam will go through the target ship.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [AddWeaponResult](FunctionAddWeaponResult)
 

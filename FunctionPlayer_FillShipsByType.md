@@ -1,6 +1,6 @@
 **Player_FillShipsByType(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupNameOut\> with only those ships of type \<sShipType\> that are active and belong to \<iPlayerIndex\>.  
 Note: inactive ships (e.g., ships that are in hyperspace or docked) are ignored by this function. Use [Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping) to count the number of ships, regardless of whether they are active or inactive.  
@@ -8,19 +8,20 @@ Note: the sobgroup is cleared each time the function is called: i.e., the sobgro
 Note: \<sSobGroupNameOut\> must be created before the function is called.
 
   
-**Example** *(from the HW Classic Mod)*  
+#### Example
+*(from the HW Classic Mod)*  
 
 `Player_FillShipsByType("CrateMothership", 0, "Vgr_Mothership")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupNameOut\>**: the name of the sobgroup to place ships into.  
 **\<iPlayerIndex\>**: the index number of the player.  
 **\<sShipType\>**: the type of ship.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

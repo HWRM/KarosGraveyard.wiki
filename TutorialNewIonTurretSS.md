@@ -15,7 +15,7 @@ The weapon name is the **2nd** parameter (the **1st** parameter being `NewSubSys
   
 4) Now you should read [How to Create a New Missile Type](TutorialNewMissileType).  
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

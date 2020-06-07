@@ -1,16 +1,16 @@
 **setPenetration(, , , { = ,}, { = ,}, ..., { = ,})**  
   
-**Description**  
+#### Description
 
 This function is called within a ".wepn" file, and is used to determine a weapon's penetration against shields and armor families. You may specify an armor penetration exception for one or more armor families, if desired. Any family without an exception uses the default penetration.
 
   
-**Example**  
+#### Example
 
 `setPenetration(NewWeaponType, 5, 1, {ResArmour = 0.2,}, {PlanetKillerArmour = 0,}, {SubSystemArmour = 2.5,}, {TurretArmour = 0.55,})`
 
   
-**Arguments**  
+#### Arguments
 
 1.  **\<rWeapon\>:** Reference to the weapon. Generally, this will be `NewWeaponType`.
 2.  **\<iFieldPenetration\>:** Percent chance of the weapon to penetrate a defense field. Possible values range from 0 to 100.
@@ -19,7 +19,7 @@ This function is called within a ".wepn" file, and is used to determine a weapon
 5.  **\<fPenetration1\>** to **\<fPenetrationN\>**: Penetration value for each corresponding armor family exception. (See **\<fDefaultPenetration\>**.)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [AddWeaponResult](FunctionAddWeaponResult)
 

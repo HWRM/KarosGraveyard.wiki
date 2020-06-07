@@ -1,21 +1,21 @@
 **SobGroup_GetSquadronsInsideNebula(\<sSobGroupName\>, \<sNebulaName\>, \<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any squadron from \<sSobGroupName\> is inside \<sNebulaName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

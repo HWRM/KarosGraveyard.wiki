@@ -1,21 +1,21 @@
 **FE_TaskbarIgnoreProfilePhase()**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `FE_TaskbarIgnoreProfilePhase()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

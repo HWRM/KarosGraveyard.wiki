@@ -37,7 +37,7 @@ Save it.
 8.  Place each pair of ".fda" and ".lua" files into one of the following directories, depending on the type of sound you're adding: "\Data\Sound\", "\Data\Speech\" or "\Data\Sfx\".
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

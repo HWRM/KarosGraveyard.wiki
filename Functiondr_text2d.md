@@ -3,12 +3,12 @@
 Draws 2d text on the screen. Used in timer script.
 
   
-**Example**  
+#### Example
 
 `dr_text2d("timer", 0.0, 0.98, str, 255, 255, 255)`
 
   
-**Arguments**  
+#### Arguments
 
 1.  sName Name of the drawing surface (could be wrong).
 2.  fX X position (ratio of full width) from left.
@@ -19,7 +19,7 @@ Draws 2d text on the screen. Used in timer script.
 7.  iColourB RGB value for blue.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [dr_clear](Functiondr_clear)
 

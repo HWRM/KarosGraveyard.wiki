@@ -1,21 +1,21 @@
 **UI_PlaySound(?)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably plays a named sound.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 Presumably the string pathname of the sound file to play.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

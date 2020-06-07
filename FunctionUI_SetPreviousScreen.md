@@ -1,22 +1,22 @@
 **UI_SetPreviousScreen(\<sCurrentScreenName\>, \<sPreviousScreenName\>)**  
   
-**Description**  
+#### Description
 
 Sets (preloads?) the previous screen before loading it using [UI_PreviousScreen()](FunctionUI_PreviousScreen).
 
   
-**Example**  
+#### Example
 
 `UI_SetPreviousScreen("UserProfile", "NewMainMenu")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sCurrentScreenName\>:** the name of the current screen.  
 **\<sPreviousScreenName\>:** the name of the screen to load previously.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UI_PreviousScreen()](FunctionUI_PreviousScreen)
 

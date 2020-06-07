@@ -1,24 +1,24 @@
 **SobGroup_SobGroupAdd(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
-**Description**  
+#### Description
 
 Adds the contents of \<sSobGroupName2\> to \<sSobGroupName1\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SobGroupAdd("g_Players_Ships_Docked", "g_Players_Ships_Hyperspace")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName2\>, \<sSobGroupName1\>**: the names of the sobgroups.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

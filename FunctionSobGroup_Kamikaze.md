@@ -1,25 +1,25 @@
 **SobGroup_Kamikaze(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> fly straight into \<sSobGroupTargetName\> in a suicide attack.
 
   
-**Example**  
+#### Example
 
 `SobGroup_Kamikaze("KamikazeAttackers", "KamikazeTargets")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the sobGroup containing the suicide bombers; they must have the ability to act as such (see 'CanAttack' in [addAbility](FunctionaddAbility))  
 **\<sSobGroupTargetName\>**: the sobGroup containing the target ships
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

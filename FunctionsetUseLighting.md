@@ -1,26 +1,26 @@
 **setUseLighting(\<bLighting\>)**  
   
-**Description**  
+#### Description
 
 Obsolete.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bLighting\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

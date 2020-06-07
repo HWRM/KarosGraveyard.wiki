@@ -1,21 +1,21 @@
 **SobGroup_AreAnySquadronsOutsideNebula(\<sSobGroupName\>, \<sNebulaName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any squadron from \<sSobGroupName\> is outside \<sNebulaName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

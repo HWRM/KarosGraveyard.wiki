@@ -1,21 +1,21 @@
 **SobGroup_GetActualSpeed(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the actual speed of the lead ship of the first squadron in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -7,18 +7,18 @@
 (Can also be written as \<ShipTable\>["\<Variable\>"] = \<Value\>)
 
   
-**Description**  
+#### Description
 
 Within every ".ship" file, there are over a hundred variables defining such things as the ship's health (armor), maximum speed and manuverability, as well as many unseen statistics. They are all initialized using the [StartShipConfig](FunctionStartShipConfig) function, and are stored within a table-type variable, called **NewShipType**. (See the [Table Constructor](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#tableconstructor) section in the [Lua 4 Manual](http://web.archive.org/*/www.lua.org/manual/4.0/manual) for more information on table type variables.)
 
   
-**Example**  
+#### Example
 
 `NewShipType = StartShipConfig()`  
 `NewShipType.mainEngineMaxSpeed = 215`
 
   
-**Variables**  
+#### Variables
 
 See below...
 
@@ -31,7 +31,7 @@ The following list needs a lot of work. If anyone with information about any of 
 Much of this information can also be found in "ShipTuning.xls", or Mikali's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
 A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309) (in the "ShipStatic" table).  
   
-**Variables**  
+#### Variables
 
 **Basic Ship Stats**  
 
@@ -332,7 +332,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [StartShipConfig](FunctionStartShipConfig)
 

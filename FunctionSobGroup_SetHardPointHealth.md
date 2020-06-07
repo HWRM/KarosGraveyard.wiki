@@ -1,24 +1,24 @@
 **SobGroup_SetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>, \<fNewHealth\>)**  
   
-**Description**  
+#### Description
 
 Sets the health of the subsystem on the first \<sHardPointName\> in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetHardPointHealth("inhibitor_1", "Generic 1", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNewHealth\>**: must be between 0 and 1.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

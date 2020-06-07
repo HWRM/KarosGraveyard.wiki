@@ -1,22 +1,22 @@
 **SobGroup_SalvagedByPlayer(\<sSobGroupName\>, \<iPlayerID\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<sSobGroupName\> is owned by the player and is sleeping.
 
   
-**Example**  
+#### Example
 
 `if SobGroup_SalvagedByPlayer("Derelict_Mover", 0)==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the salvaged sobgroup  
 **\<iPlayerID\>**: player index number
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

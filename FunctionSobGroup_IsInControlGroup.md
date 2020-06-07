@@ -1,21 +1,21 @@
 **SobGroup_IsInControlGroup(size_t ctrlGroup, \<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if every ship in \<sSobGroupName\> belongs to the specified control group (0 = no group).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

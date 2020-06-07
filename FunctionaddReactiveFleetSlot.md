@@ -1,17 +1,17 @@
 **addReactiveFleetSlot(\<sSobGroupName\>, \<iPlayerIndex\>, ?, \<tPosition\>, ?, ?, ?, \<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Adds a reactive fleet slot in singleplayer.  
 See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763) by Mecha.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**:  
 **\<iPlayerIndex\>**:  
@@ -21,7 +21,7 @@ See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=2
 **\<sShipType\>**:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,22 +1,22 @@
 UI_ToggleScreen(\<sScreenName\>, \<bToggle\>)  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_ToggleScreen("DiplomacyScreen", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<bToggle\>:** 0 = off, 1 = on.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

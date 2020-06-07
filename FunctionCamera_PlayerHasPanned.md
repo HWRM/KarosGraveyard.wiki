@@ -1,24 +1,24 @@
 **Camera_PlayerHasPanned(\<fDistance\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the user has panned the camera.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

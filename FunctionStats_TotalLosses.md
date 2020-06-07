@@ -1,26 +1,26 @@
 **Stats_TotalLosses(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of ships lost by a player during a game (SP or skirmish). It can be called during the game.
 
   
-**Example**  
+#### Example
 
 `Stats_TotalLosses(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

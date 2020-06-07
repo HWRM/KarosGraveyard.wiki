@@ -1,21 +1,21 @@
 **Universe_AllowClicks(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Disables/enables left and right mouse button click events.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

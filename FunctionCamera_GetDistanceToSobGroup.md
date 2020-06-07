@@ -1,24 +1,24 @@
 **Camera_GetDistanceToSobGroup(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the distance between the camera and \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

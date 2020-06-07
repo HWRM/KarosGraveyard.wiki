@@ -1,6 +1,6 @@
 **SobGroup_SplitGroupReference(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<sReferenceSobGroup\>, \<iNumberToSplit\>)**  
   
-**Description**  
+#### Description
 
 Splits the sobgroup \<sSobGroupToSplit\> into max(\<iNumberToSplit\>, SobGroup_Count(\<sSobGroupToSplit\>)) individual \* sobgroups, beginning at the center of \<sReferenceSobGroup\>. Used in conjunction with **SobGroup_SplitGroup()** this virtually guarantees sobgroups consisting of individual ships/squadrons.  
 Returns the number of sobgroups created.  
@@ -13,12 +13,12 @@ Will return multiple ships in a single sobgroup if:
 Try running **SobGroup_SplitGroup()** on the returned sobgroup if higher accuracy is desired.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupOut\>**:  
 **\<sSobGroupToSplit\>**:  
@@ -27,7 +27,7 @@ Try running **SobGroup_SplitGroup()** on the returned sobgroup if higher accurac
 
   
   
-**Declaration**  
+#### Declaration
   
 ```lua
 function SobGroup_SplitGroupReference(SobGroupOut, SobGroupToSplit, ReferenceSobGroup, NumberToSplit)
@@ -98,17 +98,17 @@ function SobGroup_SplitGroupReference(SobGroupOut, SobGroupToSplit, ReferenceSob
 end
 ```
   
-**Authors**  
+#### Authors
 
 - Apollyon470
 
   
-**Related Functions**  
+#### Related Functions
 
 - [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UserFunctionReference](UserFunctionReference)
 

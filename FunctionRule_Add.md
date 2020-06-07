@@ -1,11 +1,11 @@
 **Rule_Add(\<sRuleName\>)**  
   
-**Description**  
+#### Description
 
 Execute function \<sRuleName\> every game frame.
 
   
-**Example**  
+#### Example
 
 `function foo()`
 
@@ -18,12 +18,12 @@ end
 Rule_Add("foo")
 
   
-**Arguments**  
+#### Arguments
 
 **\<sRuleName\>:** the name of the function as a string.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

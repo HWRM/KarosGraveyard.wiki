@@ -1,24 +1,24 @@
 **UI_FlashButton(\<sScreenName\>, \<sButtonName\>, \<iNumberOfTimes\>)**  
   
-**Description**  
+#### Description
 
 Cause the button \<sButtonName\> on screen \<sScreenName\> to flash \<iNumberOfTimes\> times.  
 Stop the button from flashing using [UI_StopFlashButton()](FunctionUI_StopFlashButton).
 
   
-**Example**  
+#### Example
 
 `UI_FlashButton("NewTaskbar", "btnBuild", 10)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sButtonName\>:** the name of the button.  
 **\<iNumberOfTimes\>:** the number of times to flash the button. Using -1 causes the button to flash repeatedly until clicked.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UI_StopFlashButton()](FunctionUI_StopFlashButton)
 

@@ -1,26 +1,26 @@
 **fogSetStart(\<fStart\>)**  
   
-**Description**  
+#### Description
 
 Sets the start plane for fog.
 
   
-**Example**  
+#### Example
 
 `fogSetStart(10)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fStart\>:** a float value.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

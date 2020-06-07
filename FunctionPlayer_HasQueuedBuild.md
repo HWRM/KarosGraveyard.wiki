@@ -1,25 +1,25 @@
 **Player_HasQueuedBuild(\<iPlayerIndex\>, \<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<iPlayerIndex\> is currently building \<sShipType\>.
 
   
-**Example**  
+#### Example
 
 `if  Player_HasQueuedBuild(0, "Hgn_Interceptor")==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sShipType\>:** the type of the ship being built.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

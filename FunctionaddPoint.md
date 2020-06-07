@@ -1,28 +1,28 @@
 **addPoint(\<sPointName\>, \<tPosition\>, \<tRotation\>)**  
   
-**Description**  
+#### Description
 
 Adds a point to a ".level" file.
 
   
-**Example**  
+#### Example
 
 `addPoint("StartPos0", {-2, 9071, -18017,}, {0, 0, 0,})`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPointName\>**: the name of the point.  
 **\<tPosition\>**: a table containing the X, Z, and Y coordinates.  
 **\<tRotation\>**: a table containing the X, Z, and Y rotation angles (in degrees).
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

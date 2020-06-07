@@ -1,16 +1,16 @@
 **addPebble(\<sPebbleType\>, \<tPosition\>, ?, ?, ?)**  
   
-**Description**  
+#### Description
 
 Adds a pebble (the little brown specks which show up in sensors manager but do nothing) to the map.
 
   
-**Example**  
+#### Example
 
 `addPebble("Pebble_0", {0.0, 0.0, 0.0}, 0.0, 0.0, 0.0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPebbleType\>**: the type of pebble being added. Can be any of the following:  
 
@@ -25,12 +25,12 @@ Adds a pebble (the little brown specks which show up in sensors manager but do n
 **?**: dunno.
 
   
-**Scope:**  
+#### Scope  
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [FunctionReference](FunctionReference)
 

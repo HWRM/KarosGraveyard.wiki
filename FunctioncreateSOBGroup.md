@@ -1,27 +1,27 @@
 **createSOBGroup(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Creates an empty sobgroup. This function can only be used in ".level" files.  
 Note: use [SobGroup_Create](FunctionSobGroup_Create) to create sobgroups in gamerule scripts.
 
   
-**Example**  
+#### Example
 
 `createSOBGroup("Mothership")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

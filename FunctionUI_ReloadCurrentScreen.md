@@ -1,21 +1,21 @@
 **UI_ReloadCurrentScreen(?)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably causes the current screen to update.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 Presumably none.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

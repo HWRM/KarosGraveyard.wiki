@@ -1,24 +1,24 @@
 **Camera_PlayerHasRotated(\<fDegree\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the user has rotated the camera.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

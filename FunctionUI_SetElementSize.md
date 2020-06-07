@@ -1,21 +1,21 @@
 **UI_SetElementSize(?)**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably sets the width and height parameters of a screen element.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 Presumably the string name of a screen, the string name of a screen element, and a table containing width and height parameters.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

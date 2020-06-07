@@ -1,6 +1,6 @@
 **SobGroup_GetTactics(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the tactics setting for \<sSobGroupName\>.
 
@@ -13,17 +13,17 @@ Returns the tactics setting for \<sSobGroupName\>.
 If ships in \<sSobGroupName\> have different Tactics set they get added together.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

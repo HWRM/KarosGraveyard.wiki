@@ -135,7 +135,7 @@ All parameters are the same as for **FuelBurn_Initialize()**.
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

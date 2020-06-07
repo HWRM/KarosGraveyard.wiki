@@ -1,28 +1,28 @@
 **Player_AllowDockFromUIOverride(\<iPlayerIndex\>, \<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Every \<sShipType\> in the player's fleet is granted the ability to dock by the UI, even if they are prohibited from doing so by ship tuning.  
 Will not grant the ability to ships which don't have it.
 
   
-**Example**  
+#### Example
 
 `Player_AllowDockFromUIOverride(0, "Hgn_MarineFrigate")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: the index number of a player  
 **\<sShipType\>**: the ship type as a quoted string
 
   
-**Scope**  
+#### Scope
 
 [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

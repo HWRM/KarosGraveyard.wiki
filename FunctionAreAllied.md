@@ -1,25 +1,25 @@
 **AreAllied(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
-**Description**  
+#### Description
 
 Returns true if \<iPlayerIndex1\> and \<iPlayerIndex2\> are allies.
 
   
-**Example**  
+#### Example
 
 `if AreAllied(0, 1) == 1 then` .. script .. `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex1\>:** the index number of Player 1.  
 **\<iPlayerIndex2\>:** the index number of Player 2.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

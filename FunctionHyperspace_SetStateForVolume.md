@@ -1,27 +1,27 @@
 **Hyperspace_SetStateForVolume(\<sVolumeName\>, \<bHyperspaceState\>)**  
   
-**Description**  
+#### Description
 
 Enable/disable hyperspacing within the specified volume.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sVolumeName\>:** the name of the volume.  
 **\<bHyperspaceState\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,27 +1,27 @@
 **addPath(\<sPathName\>, \<sPoint\>, \<sPoint\>, ...)**  
   
-**Description**  
+#### Description
 
 Creates a path out of any number of points.
 
   
-**Example**  
+#### Example
 
 `addPath("DustVeinPath2", "DustVeinPath2_0", "DustVeinPath2_1", "DustVeinPath2_2", "DustVeinPath2_3")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPathName\>**: the name of the path. Is referenced later by the [SobGroup_FollowPath](FunctionSobGroup_FollowPath) function.  
 **\<sPoint\>**: the name of the point. Is created using the [addPoint](FunctionaddPoint) function.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [addPoint](FunctionaddPoint)
 

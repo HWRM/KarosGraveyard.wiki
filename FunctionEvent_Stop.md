@@ -1,27 +1,27 @@
 **Event_Stop(sEventName)**  
   
-**Description**  
+#### Description
 
 Stops an 'event' started with Event_Start.  
 Mainly used in tutorial.
 
   
-**Example**  
+#### Example
 
 Event_Stop("intelevent_intro_taskbar_active")
 
   
-**Arguments**  
+#### Arguments
 
 \<sEventName\> string with the name of the event defined as Events.sEventName in the Events table
 
   
-**Scope**  
+#### Scope
 
 - [Gametype](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

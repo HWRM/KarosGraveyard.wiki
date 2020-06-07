@@ -1,24 +1,24 @@
 **Camera_ResetPanned()**  
   
-**Description**  
+#### Description
 
 Resets the camera panning flag.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

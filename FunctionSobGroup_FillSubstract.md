@@ -1,22 +1,22 @@
 **SobGroup_FillSubstract(\<sSobGroupReturnName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupReturnName\> with the remainder obtained after substracting \<sSobGroupName2\> from \<sSobGroupName1\> (e.g., if \<sSobGroupName1\> contains A, B, and C, and \<sSobGroupName2\> contains B, then \<sSobGroupReturnName\> will contain only A and C).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

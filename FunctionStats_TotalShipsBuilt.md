@@ -1,26 +1,26 @@
 **Stats_TotalShipsBuilt(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the total number of squadrons spawned or built by a player during a game (SP or skirmish). It can be called during the game.
 
   
-**Example**  
+#### Example
 
 `Stats_TotalShipsBuilt(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
 
 [GameType](GameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

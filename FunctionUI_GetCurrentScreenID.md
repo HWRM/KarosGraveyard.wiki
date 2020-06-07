@@ -1,21 +1,21 @@
 **UI_GetCurrentScreenID()**  
   
-**Description**  
+#### Description
 
 Unknown. Presumably returns the index number of the current screen.
 
   
-**Example**  
+#### Example
 
 Note: no examples of this function being used in the game can be found.
 
   
-**Arguments**  
+#### Arguments
 
 Probably none.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -7,18 +7,18 @@
 (Can also be written as \<SubSystemTable\>["\<Variable\>"] = \<Value\>)
 
   
-**Description:**  
+#### Description
 
 To do...
 
   
-**Example:**  
+#### Example
 
 `NewSubSystemType = StartSubSystemConfig()`  
 `NewSubSystemType.displayedName = "AdvancedArray"`
 
   
-**Variables**  
+#### Variables
 
 See below...
 
@@ -29,7 +29,7 @@ See below...
   
 The following list needs a lot of work. If anyone has information about any of these values, or knows of any values that aren't on the list yet, please help fill in the details. Thanks!  
   
-**Variables**  
+#### Variables
 
 To do...
 

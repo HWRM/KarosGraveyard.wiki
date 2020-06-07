@@ -1,26 +1,26 @@
 **ATI_Clear()**  
   
-**Description**  
+#### Description
 
 Clears ATI render frame.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Scope**  
+#### Scope
 
 - [UI](ScopeUI)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

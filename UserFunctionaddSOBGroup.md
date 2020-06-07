@@ -1,23 +1,23 @@
 **addSOBGroup(\<sSobName\>, \<sShipName1\>, \<sShipName2\>, ... , \<sShipNameN\>)**  
   
-**Description**  
+#### Description
 
 Creates the named sobgroup and adds the listed ships to it.  
 A shortcut for the [createSOBGroup](FunctioncreateSOBGroup) and [addToSOBGroup](FunctionaddToSOBGroup) functions. Uses the same syntax as the [addPath](FunctionaddPath) function.
 
   
-**Example**  
+#### Example
 
 `addSOBGroup("MyNewSOBGroup", "MyScout1", "MyScout2", "MyScout3", "MyScout4")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobName\>**: the name of the sobgroup to create and add ships to.  
 **\<sShipName1\>** to **\<sShipNameN\>**: the names of the ships to add to **\<sSobName\>**.
 
   
-**Definition**  
+#### Definition
 
 ```lua
 function addSOBGroup(sSobName, ...)
@@ -30,7 +30,7 @@ end
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [User-created Functions](UserFunctionReference)
 

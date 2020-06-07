@@ -1,22 +1,22 @@
 **SobGroup_MoveToSobGroup(\<sSobGroupBeingMovedName\>, \<sSobGroupMovingToName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupBeingMovedName\> move to and follow \<sSobGroupMovingToName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

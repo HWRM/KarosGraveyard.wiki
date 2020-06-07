@@ -1,25 +1,25 @@
 **SobGroup_DeployMines(\<sSobGroupName\>, \<sVolumeName\>, \<fDensity\>)**  
   
-**Description**  
+#### Description
 
 Makes all mine layers in \<sSobGroupName\> share a mine field in \<sVolumeName\>.  
 The mine field will be a cuboid, although all volume types are handled.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fDensity\>**: must be between 0 and 1.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

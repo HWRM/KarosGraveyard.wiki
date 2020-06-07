@@ -1,25 +1,25 @@
 **Camera_GetLastZoomAmount()**  
   
-**Description**  
+#### Description
 
 Gets the last zoom.  
 Returns a real32 value.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

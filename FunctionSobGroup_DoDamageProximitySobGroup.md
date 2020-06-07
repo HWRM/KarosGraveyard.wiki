@@ -1,22 +1,22 @@
 **SobGroup_DoDamageProximitySobGroup(\<sSobGroupName\>, \<iPlayerIndex\>, \<fDamage\>, \<fProximity\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships belonging to \<iPlayerIndex\> that are within \<fProximity\> of \<sSobGroupName\> take \<fDamage\> amount of damage.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -32,7 +32,7 @@ Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can ju
 - After all of that, you may choose to leave the files in \*.wav format or convert them to \*.mp3 files. If you choose to convert to MP3, I recommend using dbPowerAmp -- it's a free, fast music conversion program. I think you can find it at www.download.com
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

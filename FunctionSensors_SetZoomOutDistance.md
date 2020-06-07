@@ -1,26 +1,26 @@
 **Sensors_SetZoomOutDistance(\<fDistance\>)**  
   
-**Description**  
+#### Description
 
 Sets the sensors manager zoom out distance.  
 The distance will be fixed somewhere between the min and max values of the SM.  
 These can be modified using [Sensors_SetCameraMinMax](FunctionSensors_SetCameraMinMax).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

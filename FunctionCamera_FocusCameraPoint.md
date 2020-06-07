@@ -1,24 +1,24 @@
 **Camera_FocusCameraPoint(\<sCameraPoint\>, \<fDistance\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Allows us to use a Camera Point with a transition time to the camera point.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

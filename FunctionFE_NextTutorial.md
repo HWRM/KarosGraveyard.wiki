@@ -1,21 +1,21 @@
 **FE_NextTutorial()**  
   
-**Description**  
+#### Description
 
 Loads the next mission immediately. Works in any campaign, not just the "Tutorial" campaign.
 
   
-**Example**  
+#### Example
 
 `FE_NextTutorial()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

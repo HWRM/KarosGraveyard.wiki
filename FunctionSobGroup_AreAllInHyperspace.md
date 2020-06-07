@@ -1,21 +1,21 @@
 **SobGroup_AreAllInHyperspace(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if every ship in \<sSobGroupName\> is in hyperspace.
 
   
-**Example**  
+#### Example
 
 `if  SobGroup_AreAllInHyperspace("Keeper")==1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

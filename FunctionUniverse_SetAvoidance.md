@@ -1,24 +1,24 @@
 **Universe_SetAvoidance(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Turns collision avoidance on/off.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,16 +1,16 @@
 **SobGroup_ParadeSobGroup(\<sSobGroupName\>, \<sSobGroupParadeRoundName\>, \<iParadeMode\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> parade around either the first valid ship in \<sSobGroupParadeRoundName\> or the nearest ship (if \<sSobGroupParadeRoundName\> is invalid).
 
   
-**Example**  
+#### Example
 
 `SobGroup_ParadeSobGroup("Player0AdditionalShips", "Player0OriginalShips", 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup that will be doing the parading.  
 **\<sParadeRoundName\>**: the sobgroup to parade around.  
@@ -19,7 +19,7 @@ Note: for the instant modes, the squadrons will be ripped out of whatever they a
 Note: the instant modes cause damage to small ships.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,24 +1,24 @@
 **SobGroup_SetDisplayedRestrictedHardpoint(\<sSobGroupName\>, \<iSlot\>)**  
   
-**Description**  
+#### Description
 
 Makes the UI display the proper number of hardpoints.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetDisplayedRestrictedHardpoint("PlayerMothership", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iSlot\>**: 0 will cause all hardpoints to be displayed.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

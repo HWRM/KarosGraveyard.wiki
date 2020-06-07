@@ -1,17 +1,18 @@
 **addTheme(\<iThemeNumber\>, \<tColour\>, \<fFadeIn\>, \<fFadeOut\> [, \<iPlayerColour\>, \<sBitmapBaseName\>, \<iNumBitmaps\>])**  
   
-**Description**  
+#### Description
 
 None.  
 Note: this function is called in "data\ui\subtitle.lua".
 
   
-**Example** *(from "data\ui\subtitle.lua")*  
+#### Example
+*(from "data\ui\subtitle.lua")*  
 
 `addTheme(0, {255, 255, 255,}, 0.1, 0.1, 1, "fleetintel#.tga", 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iThemeNumber\>**: the index number of the theme.  
 **\<tColour\>**: a table containing RGB color components.  
@@ -22,7 +23,7 @@ Note: this function is called in "data\ui\subtitle.lua".
 **\<iNumBitmaps\>**: (optional)
 
   
-**Related Pages**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

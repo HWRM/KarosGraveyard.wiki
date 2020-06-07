@@ -1,16 +1,16 @@
 **Subtitle_IsDone(\<iActor\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the actor has finished reading a subtitle.
 
   
-**Example**  
+#### Example
 
 `Subtitle_IsDone(Actor_Talorn)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iActor\>:** the index number of the actor.  
 Note: you can use the following variables in place of the actor's index number:  
@@ -28,12 +28,12 @@ Actor_FleetCommand
 Actor_FleetIntel
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

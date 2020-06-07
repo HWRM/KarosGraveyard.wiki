@@ -1,21 +1,21 @@
 **FE_RestartGame(\<bConfirm\>)**  
   
-**Description**  
+#### Description
 
 Restarts the current mission/skirmish from the beginning.
 
   
-**Example**  
+#### Example
 
 `FE_RestartGame(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bConfirm\>:** 0 = restart without asking for confirmation, 1 = ask for confirmation before restarting.
 
   
-**Related Pages**  
+#### Related Pages
 
 [UI Scope](ScopeUI)
 

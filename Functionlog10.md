@@ -1,21 +1,21 @@
 **log10(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the base-10 logarithm of a number.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

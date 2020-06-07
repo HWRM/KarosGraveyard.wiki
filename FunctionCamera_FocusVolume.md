@@ -1,24 +1,24 @@
 **Camera_FocusVolume(\<sVolumeName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Obsolete, use [Camera_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

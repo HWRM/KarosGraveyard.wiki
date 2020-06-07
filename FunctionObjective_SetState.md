@@ -1,27 +1,27 @@
 **Objective_SetState(\<iObjectiveIndex\>, \<iState\>)**  
   
-**Description**  
+#### Description
 
 Sets the state of an objective.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).  
 **\<iState\>**: the index number of the state. The index numbers correspond to the OS_Off, OS_Incomplete, OS_Complete and OS_Failed variables.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

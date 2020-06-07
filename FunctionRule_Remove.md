@@ -1,21 +1,21 @@
 **Rule_Remove(\<sRuleName\>)**  
   
-**Description**  
+#### Description
 
 Deactivates a rule.
 
   
-**Example**  
+#### Example
 
 `Rule_Remove("Animate_MothershipDoorOpen")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sRuleName\>**: the name of a rule (e.g., a name of a function).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

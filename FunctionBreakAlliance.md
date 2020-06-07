@@ -1,22 +1,22 @@
 **BreakAlliance(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
-**Description**  
+#### Description
 
 Makes \<iPlayerIndex1\> and \<iPlayerIndex2\> enemies.
 
   
-**Example**  
+#### Example
 
 `BreakAlliance(2, 3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex1\>:** the index number of the first player.  
 **\<iPlayerIndex2\>:** the index number of the second player.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

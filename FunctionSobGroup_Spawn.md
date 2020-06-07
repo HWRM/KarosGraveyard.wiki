@@ -1,26 +1,26 @@
 **SobGroup_Spawn(\<sSobGroupName\>, \<sVolumeName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> spawn (hyperspace without any visual effect and without any inactive time) in \<sVolumeName\>.  
 \<sSobGroupName\> must already be in in hyperspace (or despawned).
 
   
-**Example**  
+#### Example
 
 `"SobGroup_Spawn( "Lighthouse", "vol_LighthouseMoveToAfterMission" )`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobgroup.  
 **\<sVolumeName\>**: name of the volume.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

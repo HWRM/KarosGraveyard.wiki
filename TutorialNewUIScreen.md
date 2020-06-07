@@ -29,7 +29,7 @@ Change the value of the duplicated **filename** variable, from:
 - [Tutorial: Creating a New UI Screen and Menu Item](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=24345)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

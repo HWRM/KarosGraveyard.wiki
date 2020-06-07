@@ -1,27 +1,27 @@
 **ATI_AddPosition(\<iATIIndex\>, \<tPosition\>)**  
   
-**Description**  
+#### Description
 
 Add a 3D position parameter.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<tPosition\>**: a table containing XYZ coordinates.
 
   
-**Scope**  
+#### Scope
 
 - [UI](ScopeUI)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

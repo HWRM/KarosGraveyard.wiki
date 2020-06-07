@@ -1,26 +1,26 @@
 **Player_RestrictResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
-**Description**  
+#### Description
 
 Restrict the named research item for the player.  
 Note: will fail if the research does not exist, is not available, or is already done.
 
   
-**Example**  
+#### Example
 
 `Player_RestrictResearchOption(0, "SensorsBackToNormal1")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sResearch\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

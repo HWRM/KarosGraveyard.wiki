@@ -1,21 +1,21 @@
 **FE_ExitToMainMenu()**  
   
-**Description**  
+#### Description
 
 Exits the game to the main menu.
 
   
-**Example**  
+#### Example
 
 `FE_ExitToMainMenu()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

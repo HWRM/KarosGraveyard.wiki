@@ -130,7 +130,7 @@ Thanks goes to FinalCat for actually figuring this out...but I helped him....kin
 - [.bat file for .big creation](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20409&highlight=batch+files)
 
   
-**Related Pages:**  
+#### Related Pages
 
 - [Tutorials](Tutorials)
 - [RDN Tools](RDNTools)

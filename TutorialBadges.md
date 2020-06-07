@@ -139,7 +139,7 @@ The next time you fire up HW2 and use the profile maker, you should see a new ba
 For additional assistance, view this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](RelicNews).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

@@ -1,23 +1,23 @@
 **SobGroup_TakeDamage(\<sSobGroupName\>, \<fDamage\>)**  
   
-**Description**  
+#### Description
 
 Causes \<fDamage\> amount of damage to all ships in \<sSobGroupName\>.  
 Note: this is a mirror function of [SobGroup_SetHealth](FunctionSobGroup_SetHealth).
 
   
-**Example**  
+#### Example
 
 `SobGroup_TakeDamage("Keeper", 0.0055)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>:** the name of the sobgroup.  
 **\<fDamage\>:** a multiplier between 0 and 1.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

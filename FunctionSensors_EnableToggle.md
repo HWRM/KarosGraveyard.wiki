@@ -1,26 +1,26 @@
 **Sensors_EnableToggle(\<bTurnOn\>)**  
   
-**Description**  
+#### Description
 
 Enables/Disables the player to toggle on and off the sensors manager.
 
   
-**Example**  
+#### Example
 
 `Sensors_EnableToggle(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bTurnOn\>**: boolean (1 enables toggle, 0 disables it)
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

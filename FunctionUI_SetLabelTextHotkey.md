@@ -1,16 +1,16 @@
 **UI_SetLabelTextHotkey(\<sScreenName\>, \<sElementName\>, \<sTextLabel\>, \<iKeyNumber?\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `UI_SetLabelTextHotkey("GenericScreen", "lblText", txtMap[s].dat, txtMap[s].hkey)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sElementName\>:** the name of the screen element.  
@@ -18,7 +18,7 @@ Unknown.
 **\<iKeyNumber?\>:** presumably the index number of a keyboard key. A variable like `IKEY` or `JKEY` can presumably be used in its place.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

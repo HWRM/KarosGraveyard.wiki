@@ -1,27 +1,27 @@
 **getPauseTime(\<sShipName\>, \<sAnimName\>)**  
   
-**Description**  
+#### Description
 
 Returns the time when the specified animation will pause. A very large number means it will not pause.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: the name of the mesh animation from the ".mad" file.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

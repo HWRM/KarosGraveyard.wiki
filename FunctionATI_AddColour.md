@@ -1,22 +1,22 @@
 **ATI_AddColour(\<iATIIndex\>, \<tParameter\>)**  
   
-**Description**  
+#### Description
 
 Add a colour parameter.
 
   
-**Example**  
+#### Example
 
 `ATI_AddColour(HCPI_PlayerColour, {1,1,1,1,})`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<tParameter\>**: a table containing RGBA color components.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

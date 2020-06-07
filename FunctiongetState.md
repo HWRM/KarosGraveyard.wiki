@@ -1,28 +1,28 @@
 **getState(\<sShipName\>, \<sStateName\>)**  
   
-**Description**  
+#### Description
 
 Queries the specified state within the ship's MADState class.  
 Returns bool (0/1) Is state on or off
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sStateName\>**: string Name of state. See state name table above.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

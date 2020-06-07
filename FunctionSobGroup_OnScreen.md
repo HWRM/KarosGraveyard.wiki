@@ -1,21 +1,21 @@
 **SobGroup_OnScreen(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ships in \<sSobGroupName\> are currently on the screen.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,26 +1,26 @@
 **Ping_Remove(\<iPingIndex\>)**  
   
-**Description**  
+#### Description
 
 Removes a ping.
 
   
-**Example**  
+#### Example
 
 `Ping_Remove(ping_gehenna_id)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPingIndex\>:** the index number of the ping.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

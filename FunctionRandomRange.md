@@ -1,24 +1,24 @@
 **[RandomRange](RandomRange)(\<fMin\>, \<fMax\>)**  
   
-**Description**  
+#### Description
 
 Returns a random, floating-point number between \<fMin\> and \<fMax\> (inclusive).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Global SCAR](ScopeGlobalSCAR)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

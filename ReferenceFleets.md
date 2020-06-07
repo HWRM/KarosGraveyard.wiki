@@ -77,7 +77,7 @@ From Mecha on the Relic Forums ([discussion thread](http://web.archive.org/*/for
   
 *"Inside the Reinforcements block you list the ship types that can be used to reinforce the player. The weighting variable is a way of assigning priority to a ship type. The chance of a ship type being chosen is it's weighting divided by the total weighting for all the ship types in the file. So in this example both the interceptors and the bombers have a 50% chance of being chosen."*  
   
-**Related Pages:**  
+#### Related Pages
 
 function: [addReactiveFleetSlot](FunctionaddReactiveFleetSlot)
 

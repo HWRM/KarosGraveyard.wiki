@@ -1,6 +1,6 @@
 **[StartShipHardPointConfig](StartShipHardPointConfig)(\<rObject\>, \<sHardpointName\>, \<sJointName\>, \<sHardpointType\>, \<sHardpointFamilyName\>, \<sHealthType\>, \<sDefaultSubsystem\>, \<sFittingSubsystem1\>, \<sFittingSubsystem2\>, \<sFittingSubsystem3\>, \<sFittingSubsystem4\>, \<sFittingSubsystem5\>, \<sFittingSubsystem6\>, \<sFittingSubsystem7\>, \<sFittingSubsystem8\>)**  
   
-**Description**  
+#### Description
 
 Defines a hardpoint that can contain a subsystem such as a production facility, a subsystems module (eg. platform control, research module), a sensor system or a buildable weapon.  
 Note: it is recommended that the hardpoint is one that exists on the HOD file.  
@@ -8,13 +8,13 @@ Note: See this [discussion](http://web.archive.org/*/forums.relicnews.com/showth
 Note: See this [discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57202) on innate and indestructible hardpoints.
 
   
-**Example**  
+#### Example
 
 `StartShipHardPointConfig(NewShipType, "Production 1", "HardPoint_Production1", "System", "Production", "Destroyable", "", "Vgr_C_Production_Fighter", "Vgr_C_Production_Corvette", "Vgr_C_Production_Frigate", "", "", "", "", "")`  
 Note: the above example defines a hardpoint on a Vaygr carrier, able to build one of the three production facilities.
 
   
-**Arguments**  
+#### Arguments
 
 **\<rObject\>:** A reference to the type of object. Should generally be [NewShipType](NewShipType).  
 **\<sHardPointName\>:** the name of the hardpoint.  
@@ -26,7 +26,7 @@ Note: the above example defines a hardpoint on a Vaygr carrier, able to build on
 **\<sFittingSubsystem1\>** to **\<sFittingSubsystem8\>**: the names of the subsystems that can be built on this hardpoint.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23059)
 

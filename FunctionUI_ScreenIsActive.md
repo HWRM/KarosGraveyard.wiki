@@ -1,21 +1,21 @@
 **UI_ScreenIsActive(\<sScreenName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if a named screen is active (visible and, apparently, on the foreground).
 
   
-**Example**  
+#### Example
 
 `if UI_ScreenIsActive("myScreen")==1 then` ... `end` Note: no instances of this function could be found within the game files.
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>**: the name of a screen (as in data:ui/newui/uisettings.lua)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

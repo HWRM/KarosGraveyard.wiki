@@ -1,26 +1,26 @@
 **playBgLightAnim(\<sRefFxName\>)**  
   
-**Description**  
+#### Description
 
 Plays a background light animation.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sRefFxName\>:** the name of the effect to play.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

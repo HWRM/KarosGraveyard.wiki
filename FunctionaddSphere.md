@@ -22,5 +22,5 @@ addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

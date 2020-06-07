@@ -1,24 +1,24 @@
 **SobGroup_RepairSobGroup(\<sSobGroupRepairingName\>, \<sSobGroupTargetName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupRepairingName\> repair \<sSobGroupTargetName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_RepairSobGroup("Comm_Station_Repair_Group", "Communications_Station")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupRepairingName\>, \<sSobGroupTargetName\>**: names of the sobgroups
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,16 +1,16 @@
 **AddWeaponResult(\<rWeapon\>, \<sCondition\>, \<sEffect\>, \<sTarget\>, \<fMinimumEffect\>, \<fMaximumEffect\>, \<sSpawnedWeaponEffect\>)**  
   
-**Description**  
+#### Description
 
 This function is called in a ".wepn" file, and is used to define the effect that will occur when a weapon hits or misses its target. The most common usage is to cause damage to the target, although this function can also be used to disable the target as per the scout's EMP burst, or to push or pull the target closer to or away from the attacker. You may call [AddWeaponResult](FunctionAddWeaponResult) multiple times in one weapon, with each calling being used to add a different effect.
 
   
-**Example**  
+#### Example
 
 `AddWeaponResult(NewWeaponType, "Hit", "SpawnWeaponFire", "Target", 0, 0, "Hgn_BurstCannonBurst")`
 
   
-**Arguments**  
+#### Arguments
 
 1.  **\<rWeapon\>**: Reference to the weapon variable. Generally, this will be `NewWeaponType`.
 2.  **\<sCondition\>**: Condition upon which the specified effect will occur. Possible values are "Hit" and "Miss". If set to "Hit", the effect occurs if the weapon hits the target. If set to "Miss", the effect occurs if the weapon misses the target.
@@ -21,7 +21,7 @@ This function is called in a ".wepn" file, and is used to define the effect that
 7.  **\<sSpawnedWeaponEffect\>**: This is a weapon effect that is spawned if **\<sEffect\>** equals "SpawnWeaponFire" and the Condition is met. Generally, the name of another weapon is input here, most notably those that create areas of effect (e.g., "hgn_smallempburst" and "hgn_burstcannonburst").
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

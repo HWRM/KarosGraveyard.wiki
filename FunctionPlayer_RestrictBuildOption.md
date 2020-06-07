@@ -1,26 +1,26 @@
 **Player_RestrictBuildOption(\<iPlayerIndex\>, \<sBuildOption\>)**  
   
-**Description**  
+#### Description
 
 Restricts the named build option for the player.  
 Note: will fail if the build option does not exist, is not available, or is already done.
 
   
-**Example**  
+#### Example
 
 `Player_RestrictBuildOption(0, "CorvetteProduction")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<sBuildOption\>:** the name of the build option.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,22 +1,22 @@
 **FOW_ForceUpdate()**  
   
-**Description**  
+#### Description
 
 Forces an update to the fog-of-war (FOW) *only* if the universe is paused. Otherwise, the FOW is updated the regular way.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

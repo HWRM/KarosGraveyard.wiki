@@ -1,11 +1,11 @@
 **HW2Path()**  
   
-**Description**  
+#### Description
 
 Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is found.
 
   
-**Example**  
+#### Example
 
     local path = HW2Path()
     local filename = path..[[data\readthis.lua]]
@@ -14,12 +14,12 @@ Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is f
     closefile(handle)
 
   
-**Notes**  
+#### Notes
 
 - Seems a little hard on HW2. It does a DOS command which causes a shell window to open for a second.
 - It also might not work on all systems. This was tested on windows98 (dos). I don't know if the format of DOS directory outputs varies across platforms. note: tried the "path" DOS command but it doesn't return the current path for some reason  
 
-**Declaration**  
+#### Declaration
   
 
     function HW2Path()
@@ -40,12 +40,12 @@ Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is f
     end
 
   
-**Author**  
+#### Authors
 
 - TamerLane
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UserFunctionReference](UserFunctionReference)
 

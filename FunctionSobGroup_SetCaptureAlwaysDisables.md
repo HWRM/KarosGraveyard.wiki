@@ -1,22 +1,22 @@
 **SobGroup_SetCaptureAlwaysDisables(\<sSobGroupName\>, \<bAlwaysDisable\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> only be disabled instead of being captured.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,22 +1,22 @@
 **UI_SetNextScreen(\<sNextScreenName\>, \<sCurrentScreenName\>)**  
   
-**Description**  
+#### Description
 
 Sets (preloads?) the next screen before loading it using [UI_NextScreen()](FunctionUI_NextScreen).
 
   
-**Example**  
+#### Example
 
 `UI_SetNextScreen("UserProfile", "NewMainMenu")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sNextScreenName\>:** the name of the screen to load next.  
 **\<sCurrentScreenName\>:** the name of the current screen.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UI_NextScreen()](FunctionUI_NextScreen)
 

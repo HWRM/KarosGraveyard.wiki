@@ -1,26 +1,26 @@
 **SobGroup_CreateSubSystem(\<sSobGroupName\>, \<sSubSystemNameOrType\>)**  
   
-**Description:**  
+#### Description
 
 Creates \<sSubSystemName\> on all the ships in \<sSobGroupName\>.
 
   
-**Examples:**  
+#### Example
 
 `SobGroup_CreateSubSystem("Mothership", "Hgn_MS_Module_Research")`  
 `SobGroup_CreateSubSystem("EnemyCarrier", "FighterProduction")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup in which subsystems are built  
 **\<sSubSystemNameOrType\>**: this can be either the full name of a subsystem (see first example) or the generic type of the subsystem (as defined with NewSubSystemType.typeString within .subs files). The following types are available: "FighterProduction", "CorvetteProduction", "FrigateProduction", "CapShipProduction", "AdvancedArray", "CloakGenerator", "Hyperspace", "HyperspaceInhibitor", "PlatformProduction", "Research", "AdvancedResearch", "CloakSensor", "HyperspaceSensor".
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

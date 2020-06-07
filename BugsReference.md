@@ -119,7 +119,7 @@
 - The function "SobGroup_FillSubstract" is mispelled.
 
   
-**Related Pages**  
+#### Related Pages
 
 [Elite modding taskforce: what needs to be figured out?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29009)
 

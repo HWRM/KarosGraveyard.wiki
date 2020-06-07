@@ -4,7 +4,7 @@
   
 The Split-S is in effect simply an Immelmann in reverse.  
   
-**Related Pages:**  
+#### Related Pages
 
 - [Ship](VariableShip)
 

@@ -1,24 +1,24 @@
 **SobGroup_SetTactics(\<sSobGroupName\>, \<iTactics\>)**  
   
-**Description**  
+#### Description
 
 Sets the tactics for all the squadrons in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetTactics("Convoy3Bombers1", PassiveTactics)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iTactics\>**: valid tactics are: AggressiveTactics, DefensiveTactics and PassiveTactics.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,26 +1,26 @@
 **SobGroup_AttackSobGroupHardPoint(\<sSobGroupName\>, \<sSobGroupTargetName\>, \<sTargetHardPoint\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> attack all the subsystems on \<sTargetHardPoint\> that belong to \<sSobGroupTargetName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_AttackSobGroupHardPoint("chunkAttackersLarge1", "Balcora_Gate", "generator1")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobGroup containing the attacker(s).  
 **\<sSobGroupTargetName\>**: name of the sobGroup containing the target(s).  
 **\<sTargetHardPoint\>**: name of the targeted hardpoint.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

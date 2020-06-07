@@ -1,6 +1,6 @@
 **setEngineBurn(\<rNewObjectType\>, \<iSparksPerPath\>, \<fSpeedLow\>, \<fSpeedHigh\>, \<fSparkSize\>, \<fSpeedSparkSize\>, \<fFlareMin\>, \<fFlarePos\>, \<fFlareSize\>)**  
   
-**Description**  
+#### Description
 
 Controls the flare for small craft and missiles.  
 This graphic seems to be accomplished entirely out of one round effect repeated in the below fashon.
@@ -29,12 +29,12 @@ Note that Speedlow and Speedhigh control the opacity of the primary flare as wel
 Somebody update and show what [FlareMin](FlareMin) is!
 
   
-**Example**  
+#### Example
 
 `setEngineBurn(NewShipType, 15, 0.5,1, 15, 0, 0.7, 0.1, 25)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rNewObjectType\>**: [NewShipType](NewShipType) or [NewMissileType](NewMissileType).  
 **\<iSparksPerPath\>**: Number of flares to make the jet out of.  
@@ -47,7 +47,7 @@ Somebody update and show what [FlareMin](FlareMin) is!
 **\<fFlareSize\>**: Diameter of Static flare. This serves as the 'corona' of the jet.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

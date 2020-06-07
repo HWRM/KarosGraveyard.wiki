@@ -1,26 +1,26 @@
 **Camera_AllowControl(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Turns camera rotation on/off.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

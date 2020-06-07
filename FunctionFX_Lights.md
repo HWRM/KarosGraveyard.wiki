@@ -1,24 +1,24 @@
 **FX_Lights(\<iMaxPriority\>)**  
   
-**Description**  
+#### Description
 
 Sets the maximum visible light priority (-1 is no lights).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

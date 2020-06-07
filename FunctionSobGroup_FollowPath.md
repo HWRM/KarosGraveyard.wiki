@@ -1,17 +1,17 @@
 **SobGroup_FollowPath(\<sSobGroupName\>, \<sPathName\>, \<bForward\>, \<bLoop\>, \<bAttackMove\>)**  
   
-**Description**  
+#### Description
 
 Makes all squadrons in \<sSobGroupName\> follow \<sPathName\>.  
 Each squadron will try and find the closest waypoint that lies along the path.
 
   
-**Example**  
+#### Example
 
 `SobGroup_FollowPath("Vgr_Carrier_Patrolling", "path_CarrierPatrol", 1, 1, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPathName\>**: created using [addPath](FunctionaddPath).  
 **\<bForward\>**: the direction in which each squadron will follow the path. 1 = forward, 0 = reverse.  
@@ -19,10 +19,10 @@ Each squadron will try and find the closest waypoint that lies along the path.
 **\<bAttackMove\>**: if 1, then the squadrons will break off in order to attack anything that they encounter (as if they were on aggressive tactics).
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

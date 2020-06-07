@@ -1,22 +1,22 @@
 **CPU_EnableAll(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Enables/disables the AI for all CPU players.  
 Note: this function doesn't affect sobgroups removed using [CPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup).
 
   
-**Example**  
+#### Example
 
 `CPU_EnableAll(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** enable/disable AI (0 = disable, 1 = enable).
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

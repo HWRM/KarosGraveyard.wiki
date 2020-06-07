@@ -1,18 +1,18 @@
 **EnableBuildInBadges()**  
   
-**Description**  
+#### Description
 
 Enables built-in badges when one of the following profiles is used:  
 
 `TheSoupNazi SoupNazi TunaCommander TheDutch Mecha DanTheMan PouttePoutte Poutte KirkPunch BizouBizou Motte`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Notes**  
+#### Notes
 
 The badge file- and path-names, and the profiles that they correspond to, are as follows:  
 

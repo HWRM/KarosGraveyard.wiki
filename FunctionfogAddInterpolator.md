@@ -1,28 +1,28 @@
 **fogAddInterpolator(\<sBuf\>, \<fDuration\>, \<fTarget\>)**  
   
-**Description**  
+#### Description
 
 Adds an interpolator for fog.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sBuf\>**: can: "fogStart", "fogEnd", "fogDensity", "fogR", "fogG", or "fogB".  
 **\<fDuration\>**: duration of the event.  
 **\<fTarget\>**: final value of the modified parameter.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

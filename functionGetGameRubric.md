@@ -1,6 +1,6 @@
 **[GetGameRubric](GetGameRubric)()**  
   
-**Description**  
+#### Description
 
 Returns the type of game currently being played. Returned values correspond to one of the following variables:  
 
@@ -9,12 +9,12 @@ GR_SKIRMISH = 2
 GR_CAMPAIGN = 1
 
   
-**Example**  
+#### Example
 
 `GetGameRubric()`
 
   
-**Arguments:**  
+#### Arguments
 
 None.
 

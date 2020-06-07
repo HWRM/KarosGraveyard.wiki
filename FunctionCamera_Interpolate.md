@@ -1,29 +1,29 @@
 **Camera_Interpolate(\<sFromCameraPoint\>, \<sToCameraPoint\>, \<fTransitTime\>)**  
   
-**Description**  
+#### Description
 
 Interpolates between a pair of camera points created a level file with [addCamera](FunctionaddCamera).  
 Use "here" for \<sFromCameraPoint\> in order to interpolate from the current camera position.
 
   
-**Example**  
+#### Example
 
 `Camera_Interpolate( "here", "Camera_Dreadnaught", 2)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFromCameraPoint\>**: name of the first camera point (or "here" to start from the current position)  
 **\<sToCameraPoint\>**: name of the second camera point  
 **\<fTransitTime\>**: number of seconds for the camera movement
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

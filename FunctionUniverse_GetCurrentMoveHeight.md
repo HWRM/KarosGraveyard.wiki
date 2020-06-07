@@ -1,24 +1,24 @@
 **Universe_GetCurrentMoveHeight()**  
   
-**Description**  
+#### Description
 
 Returns the current vertical Y-axis offset for an active pieplate.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

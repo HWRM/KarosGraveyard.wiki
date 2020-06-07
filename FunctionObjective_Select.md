@@ -1,26 +1,26 @@
 **Objective_Select(\<iObjectiveIndex\>)**  
   
-**Description**  
+#### Description
 
 Makes an objective selectable in the Objective List.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,26 +1,26 @@
 **Sensors_Toggle(\<bTurnOn\>)**  
   
-**Description**  
+#### Description
 
 Turns on/off sensors manager. Same as [Sensors_Switch](FunctionSensors_Switch) except that the player is not entitled to change the mode unless he has been authorised by [Sensors_EnableToggle](FunctionSensors_EnableToggle)
 
   
-**Example**  
+#### Example
 
 `Sensors_Toggle(0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bTurnOn\>**: boolean (0 turns off the sensors manager, 1 turns it on)
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

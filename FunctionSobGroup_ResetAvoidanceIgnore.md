@@ -1,24 +1,24 @@
 **SobGroup_ResetAvoidanceIgnore(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName1\> respect all collision boxes that have been ignored with [SobGroup_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
 
   
-**Example**  
+#### Example
 
 `SobGroup_ResetAvoidanceIgnore("group1")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName1\>**: the name of the sobgroup
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

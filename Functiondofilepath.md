@@ -1,19 +1,19 @@
 **dofilepath(\<sPath\> .. ":" .. \<sFilePath\>)**  
   
-**Description**  
+#### Description
   
-**Example**  
+#### Example
 
 `dofilepath("data" .. ":" .. "ModCheckList.lua") dofilepath("data:ModCheckList.lua")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPath\>**: valid paths include: "data", "bin", "profiles", "player", "locale", "builtin", "gamerules".  
 **\<sFilePath\>**: the path and filename, relative to \<sPath\>.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

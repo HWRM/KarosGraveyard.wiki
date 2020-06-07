@@ -1,16 +1,16 @@
 **addShield(\<rShipTable\>,\<sShieldType\>,\<iMaxShield\>,\<iShieldRechargeTime\>)**  
   
-**Description:**  
+#### Description
 
 Adds a shield of \<sShieldType\> to a ship.
 
   
-**Example:**  
+#### Example
 
 `addShield(NewShipType,"EMP",220,20)`
 
   
-**Arguments:**  
+#### Arguments
 
 **\<rShipTable\>:** Reference to the ship; this should be `NewShipType`.  
 **\<sShieldType\>:** The type of shield; only `"EMP"` seems available.  
@@ -18,7 +18,7 @@ Adds a shield of \<sShieldType\> to a ship.
 **\<iShieldRechargeTime\>:** Time in seconds for the shield to go from 0 to max value.
 
   
-**Scope:**  
+#### Scope  
 
 [Object](ScopeObject)
 

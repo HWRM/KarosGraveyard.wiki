@@ -1,26 +1,26 @@
 **fogSetEnd(\<fEnd\>)**  
   
-**Description**  
+#### Description
 
 Sets the end plane for fog.
 
   
-**Example**  
+#### Example
 
 `fogSetEnd(9000)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fEnd\>:** a float value.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

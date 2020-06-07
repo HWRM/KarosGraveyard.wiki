@@ -1,12 +1,12 @@
 **Event_IsDone(\<sEventName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the event \<sEventName\> has finished playing.  
 Used in SP scripts to prevent two events from running simultaneously or to wait for the end of an event before adding a new rule.
 
   
-**Example**  
+#### Example
 
 `if  Event_IsDone("intelevent_beginharvesting")==1 then`  
 
@@ -15,15 +15,15 @@ Used in SP scripts to prevent two events from running simultaneously or to wait 
 `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sEventName\>:** the name of the event defined in the Events table.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

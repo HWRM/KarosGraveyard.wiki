@@ -1,22 +1,22 @@
 **setGameOver()**  
   
-**Description**  
+#### Description
 
 Ends the game.  
 Note: this function is only used in multiplayer/skirmish. Use **setMissionComplete()** in singleplayer.
 
   
-**Example**  
+#### Example
 
 `setGameOver()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

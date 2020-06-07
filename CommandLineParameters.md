@@ -1,6 +1,7 @@
 **Homeworld2.exe Command-Line Parameters**  
   
-**Instructions** (from the [HW2 Modding FAQ](FAQModding))  
+#### Instructions
+(from the [HW2 Modding FAQ](FAQModding))  
 
 Go to the directory where you installed Homeworld 2 and go to the "\bin\release\" folder and find the file called "homeworld2.exe"
 

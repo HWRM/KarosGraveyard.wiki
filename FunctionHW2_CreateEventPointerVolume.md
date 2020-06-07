@@ -1,22 +1,22 @@
 **HW2_CreateEventPointerVolume(\<sVolumeName\>)**  
   
-**Description:**  
+#### Description
 
 Creates an event pointer to the specified volume.  
 Note: this function is defined in "data\scripts\scar\scar_util.lua". It is the same function as [EventPointer_AddVolume](FunctionEventPointer_AddVolume) with a predefined white colour.
 
   
-**Example:**  
+#### Example
 
 `g_pointer_default = HW2_CreateEventPointerVolume( "vol_TargetDronesLocation" )`
 
   
-**Arguments:**  
+#### Arguments
 
 **\<sVolumeName\>**: the name of the volume to point to.
 
   
-**Related Pages**:  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,26 +1,26 @@
 **Camera_UseCameraPoint(\<sCameraName\>)**  
   
-**Description**  
+#### Description
 
 Uses a camera point created in a .level file with [addCamera](FunctionaddCamera).
 
   
-**Example**  
+#### Example
 
 `Camera_UseCameraPoint( "Cam_Start" )`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sCameraName\>**: name of the camera point
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

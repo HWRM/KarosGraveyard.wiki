@@ -1,23 +1,24 @@
 **EventPointer_AddSobGroup(\<sSobGroupName\>, \<iColour\>, \<fRadius\>)**  
   
-**Description**  
+#### Description
 
 Displays an event pointer around the lead ship of \<sSobGroupName\> and returns a pointer index.
 
   
-**Example** *(from SCAR_Util.lua)*  
+#### Example
+*(from SCAR_Util.lua)*  
 
 `pointerID = EventPointer_AddSobGroup(group, HW2_rgb(230, 230, 230), 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the sobgroup to add the event pointer around.  
 **\<iColour\>**: an integer representation of an RGB color code. Note: use the [HW2_rgb](FunctionHW2_rgb) function to convert standard RGB color values (ranging from 0 to 255) to the required integer.  
 **\<fRadius\>**: in meters. If set to 0, the bounding radius will be used, instead.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

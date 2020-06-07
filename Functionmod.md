@@ -1,22 +1,22 @@
 **mod(\<fNumber1\>, \<fNumber2\>)**  
   
-**Description**  
+#### Description
 
 Divides two numbers and returns only the remainder.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber1\>**: the number to divide.  
 **\<fNumber1\>**: the number to divide by.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

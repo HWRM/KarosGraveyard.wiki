@@ -1,24 +1,24 @@
 **Player_NumberOfAwakeShips(\<iPlayerIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the number of awake (e.g. not in hyperspace or docked) ships in the player's fleet.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

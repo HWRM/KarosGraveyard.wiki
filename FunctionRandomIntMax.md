@@ -1,21 +1,21 @@
 **[RandomIntMax](RandomIntMax)(\<fMax\>)**  
   
-**Description**  
+#### Description
 
 Returns a random, integer number between 0 and \<fMax\> (inclusive).
 
   
-**Example**  
+#### Example
 
 `RandomIntMax(512)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fMax\>**: a number. Note: not sure if this needs to be an integer, or can be a float. -Mikali
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

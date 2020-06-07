@@ -58,7 +58,7 @@ You could then compare the returned values against, for instance, the makeup of 
 - [Tutorial: Retrieving Values from within Different Files](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=24344)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

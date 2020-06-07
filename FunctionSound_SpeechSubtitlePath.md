@@ -1,26 +1,26 @@
 **Sound_SpeechSubtitlePath(\<sSpeechFolderPath\>)**  
   
-**Description**  
+#### Description
 
 Sets the directory to the speech files subtitled on screen (localized data).
 
   
-**Example**  
+#### Example
 
 `Sound_SpeechSubtitlePath("speech:missions/m_01/")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSpeechFolderPath\>**: path of the speech directory as a quoted string
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

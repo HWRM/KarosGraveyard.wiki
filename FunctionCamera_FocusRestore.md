@@ -1,24 +1,24 @@
 **Camera_FocusRestore()**  
   
-**Description**  
+#### Description
 
 Restores the camera to the point saved with [FocusSave](FunctionCamera_FocusSave).
 
   
-**Example**  
+#### Example
 
 `Camera_FocusRestore()`
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

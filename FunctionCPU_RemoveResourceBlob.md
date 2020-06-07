@@ -1,22 +1,22 @@
 **CPU_RemoveResourceBlob(\<iPlayerIndex\>, \<sVolumeName\>)**  
   
-**Description**  
+#### Description
 
 Tells a CPU player to not harvest within the named volume.
 
   
-**Example**  
+#### Example
 
 `CPU_RemoveResourceBlob(2, "vol_PlayerRU_1")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: the index number of a CPU player.  
 **\<sVolumeName\>**: the name of a volume.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

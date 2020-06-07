@@ -215,7 +215,7 @@ This code can technically go anywhere in the file after the `NewShipType = Start
 26\. Start the game and test your work.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Research Variables](VariableResearch)
 

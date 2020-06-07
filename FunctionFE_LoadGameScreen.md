@@ -1,21 +1,21 @@
 **FE_LoadGameScreen()**  
   
-**Description**  
+#### Description
 
 Loads the "Load Game" screen for multiplayer skirmishes.
 
   
-**Example**  
+#### Example
 
 `FE_LoadGameScreen()`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

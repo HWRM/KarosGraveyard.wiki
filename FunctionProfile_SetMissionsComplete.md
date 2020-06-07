@@ -1,22 +1,22 @@
 **Profile_SetMissionsComplete(\<sCampaignName\>, \<iMissionIndex\>)**  
   
-**Description**  
+#### Description
 
 Sets all missions up to mission \<iMissionIndex\> in campaign \<sCampaignName\> to "complete" in the player's profile.
 
   
-**Example**  
+#### Example
 
 `Profile_SetMissionsComplete("Ascension", 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sCampaignName\>**: the name of the campaign.  
 **\<iMissionIndex\>**: the index number of the mission.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

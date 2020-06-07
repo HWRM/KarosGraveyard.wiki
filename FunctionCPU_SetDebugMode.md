@@ -1,21 +1,21 @@
 **CPU_SetDebugMode(?)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function being used within the game files can be found.
 
   
-**Arguments**  
+#### Arguments
 
 Unknown.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

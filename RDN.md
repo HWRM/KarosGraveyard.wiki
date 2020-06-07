@@ -9,7 +9,7 @@ Owned by Relic Entertainment Inc., developers of Homeworld and Homeworld 2.
 They have subsequently released the [RDN Tools](RDNTools) package to the modding community.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [RDN Tools](RDNTools)
 

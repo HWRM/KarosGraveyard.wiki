@@ -1,22 +1,22 @@
 **SobGroup_PlayerIsInSensorRange(\<sSobGroupName\>, \<iPlayerID\>)**  
   
-**Description**  
+#### Description
 
 Returns true if at least one ship in \<sSobGroupName\> is within sensor range of \<iPlayerID\>.
 
   
-**Example**  
+#### Example
 
 `if SobGroup_PlayerIsInSensorRange("V_Probes", 0)~=1 then` ...code... `end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the group to check  
 **\<iPlayerID\>**: player index number (integer)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

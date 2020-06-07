@@ -1,6 +1,6 @@
 **HUD Variables** This stuff is taken directly from "hud.lua"  
   
-**Variables**  
+#### Variables
 
 - SelectionListWindow_fontName (not the filename) font name used to display string in the selection list window
 - SelectionListWindow_dropShadowID drop shadow ID (ie: none = 0)

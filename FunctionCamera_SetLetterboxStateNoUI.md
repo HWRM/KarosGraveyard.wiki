@@ -1,27 +1,27 @@
 **Camera_SetLetterboxStateNoUI(\<bState\>, \<fNumSeconds\>)**  
   
-**Description**  
+#### Description
 
 Sets the letter box state and disables the UI.
 
   
-**Example**  
+#### Example
 
 `Camera_SetLetterboxStateNoUI( 1, 3 )`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bState\>**: 0 = no letterbox; 1 = letterbox  
 **\<fNumSeconds\>**: number of seconds for the letterbox to appear/disappear
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

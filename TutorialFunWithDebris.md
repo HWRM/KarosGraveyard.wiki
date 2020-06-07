@@ -19,7 +19,7 @@ Note: check [TutorialHW1Resources](TutorialHW1Resources) to see what the RU valu
   
 More appropriate remains for larger ships. Once we get mod tools from Relic, I plan on creating debris that actually looks like the ship which spawned it in various wrecked states!  
   
-**Related Pages:**  
+#### Related Pages
 
 [Tutorials](Tutorials)
 

@@ -1,22 +1,22 @@
 **ldexp(\<fNumber\>, \<iExp\>)**  
   
-**Description**  
+#### Description
 
 Returns the result after multiplying a number \<fNumber\> by 2 raised to the power \<iExp\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: the number to multiply.  
 **\<iExp\>**: the exponent to raise 2 to.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

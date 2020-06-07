@@ -1,29 +1,29 @@
 **setPauseTime(\<sShipName\>, \<sAnimName\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Specifies when the indicated animation will pause.  
 Returns nothing
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: string Name of mesh animation from ".mad" file.  
 **\<fTime\>**: float Time (seconds) in animation when animation will pause. Pass a very large number to pause at the end.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

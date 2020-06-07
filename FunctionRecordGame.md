@@ -1,21 +1,21 @@
 **[RecordGame](RecordGame)(\<iNumber\>)**  
   
-**Description**  
+#### Description
 
 Unknown.
 
   
-**Example**  
+#### Example
 
 `RecordGame(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iNumber\>**: takes one argument that seems to be an integer or float.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

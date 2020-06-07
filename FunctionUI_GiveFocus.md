@@ -1,22 +1,22 @@
 **UI_GiveFocus(\<sFieldName\>, \<sScreenName\>)**  
   
-**Description**  
+#### Description
 
 Gives focus to the named form field on the named screen.
 
   
-**Example**  
+#### Example
 
 `onShow = "UI_GiveFocus('m_txtInput', 'IPConnect')"`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sFieldName\>:** the name of the form field.  
 **\<sScreenName\>:** the name of the screen.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

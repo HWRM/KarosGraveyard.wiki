@@ -1,6 +1,7 @@
 **gsub(\<sString\>, \<sPattern\>, \<Replacement\> [, \<iLimit\>])**  
   
-**Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
+#### Description
+*(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
 
 *"Returns a copy of \<sString\> in which all occurrences of the pattern \<sPattern\> have been replaced by a replacement string specified by \<Replacement\>. **gsub** also returns, as a second value, the total number of substitutions made.  
 If \<Replacement\> is a string, then its value is used for replacement. Any sequence in \<Replacement\> of the form `%n` with **n** between 1 and 9 stands for the value of the n-th captured substring.  
@@ -8,7 +9,8 @@ If \<Replacement\> is a function, then this function is called every time a matc
 The last, optional parameter \<iLimit\> limits the maximum number of substitutions to occur. For instance, when \<iLimit\> is 1 only the first occurrence of \<sPattern\> is replaced."*
 
   
-**Example** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
+#### Example
+*(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
 
 `x = gsub("hello world", "(%w+)", "%1 %1")`  
 `--> x="hello hello world world"`
@@ -46,7 +48,7 @@ The last, optional parameter \<iLimit\> limits the maximum number of substitutio
 `--> t={"first", "second", "word"; n=3}`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sString\>**: the string to search in.  
 **\<sPattern\>**: the pattern to search for.  
@@ -54,7 +56,7 @@ The last, optional parameter \<iLimit\> limits the maximum number of substitutio
 **\<iLimit\>**: a limit on the number of replacements that will be made.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

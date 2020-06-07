@@ -1,6 +1,7 @@
 **LoadSharedModel(\<rNewObjectType\>, \<sObjectToShareModelWith\>)**  
   
-**Description** (information adapted from "ShipTuning.xls")  
+#### Description
+(information adapted from "ShipTuning.xls")  
 
 Indicates the object-model this object will reuse.  
 For example, the "Hgn_AssaultCorvetteElite" may reuse the model from the "Hgn_AssaultCorvette". In this case, clear the blank argument in the *Model Loading* section and set the \<sObjectToShareModelWith\> argument to "Hgn_AssaultCorvette".  
@@ -9,12 +10,12 @@ Note: this doesn't seem to work with subsystems.
 Note: according to [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=2164843#post2164843), this function needs to appear near the end of the .ship file or else docking paths get screwed up.
 
   
-**Example**  
+#### Example
 
 `LoadSharedModel(NewShipType, "Hgn_AssaultCorvette")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rNewObjectType\>:** the type of object being modified (ship, resource, etc.).  
 **\<sObjectToShareModelWith\>:** the name of the object to borrow the model from.

@@ -1,22 +1,22 @@
 **SobGroup_FillCompare(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sSobGroupOutName\> with all squadrons that \<sSobGroupName1\> and \<sSobGroupName2\> share in common.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

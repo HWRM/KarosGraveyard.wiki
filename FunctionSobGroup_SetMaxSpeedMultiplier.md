@@ -1,21 +1,21 @@
 **SobGroup_SetMaxSpeedMultiplier(\<sSobGroupName\>, \<fSpeed\>)**  
   
-**Description**  
+#### Description
 
 Sets the max speed of all ships in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetMaxSpeedMultiplier(missilesAccelerated[j], 10)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fSpeed\>**: a multiplier that can exceed 1.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

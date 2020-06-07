@@ -1,23 +1,23 @@
 **SobGroup_GetAttackers(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Adds all the attackers of \<sSobGroupName\> to \<sOutputSobGroupName\>.  
 Creates the group, after emptying it, if it does not already exist.
 
   
-**Example**  
+#### Example
 
 `SobGroup_GetAttackers("Universe_TeamShips1", "allEnemySob")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the sobgroup being attacked.  
 **\<sOutputSobGroupName\>**: the sobgroup that the attackers will be added to.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [FunctionReference](FunctionReference)
 

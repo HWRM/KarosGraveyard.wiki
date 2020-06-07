@@ -1,22 +1,22 @@
 **SobGroup_ExitHyperSpaceSobGroup(\<sSobGroupToExitName\>, \<sSobGroupExitCloseToName\>, \<fProximity\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupToExitName\> exit hyperspace along the axis of, and within \<fProximity\> of, \<sSobGroupExitCloseToName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

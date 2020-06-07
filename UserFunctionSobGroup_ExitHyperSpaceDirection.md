@@ -1,23 +1,23 @@
 **SobGroup_ExitHyperSpaceDirection(\<sSobGroupName\>, \<fRotation\>)**  
   
-**Description**  
+#### Description
 
 Here is a script to trigger a sobgroup to exit from hyperspace at a specific rotation on the z plane ( hw2 y plane). So 90 will point east.  
 Same process as [SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace).
 
   
-**Example**  
+#### Example
 
 `SobGroup_ExitHyperSpaceDirection("sg_Fighter", 90)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.  
 **\<fRotation\>**: direction to point in degrees.
 
   
-**Definition**  
+#### Definition
 
 ```lua
 li_Gindex = 0

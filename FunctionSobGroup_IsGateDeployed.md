@@ -1,22 +1,22 @@
 **SobGroup_IsGateDeployed(\<sGate1Name\>, \<sGate2Name\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the gates \<sGate1Name\> and \<sGate2Name\> are deployed and linked.  
 Note: use [SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to deploy the gates.
 
   
-**Example**  
+#### Example
 
 `if (SobGroup_IsGateDeployed("WaveOne_Gate_a", "WaveOne_Gate_b") == 1) then ...code... end`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sGate1Name\>, \<sGate2Name\>**: the names of the sobGroups containing the gates to check.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

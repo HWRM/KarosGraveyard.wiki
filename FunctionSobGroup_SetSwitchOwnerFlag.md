@@ -1,26 +1,26 @@
 **SobGroup_SetSwitchOwnerFlag(\<sSobGroupName\>, \<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Makes all ships in \<sSobGroupName\> remain in the sobgroup even after ownership has changed.  
 Note: seems a necessary function to assess whether a sobGroup is captured later on. -SunTzu
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetSwitchOwnerFlag("Shipyard", 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobGroup.  
 **\<bEnable\>**: 0 to disable (e.g., the ship remains in the same group after its ownership has changed); 1 to enable
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

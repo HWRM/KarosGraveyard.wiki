@@ -1,28 +1,28 @@
 **startAnim(\<sShipName\>, \<sAnimName\>)**  
   
-**Description**  
+#### Description
 
 Starts a mesh animation. Will not re-start an animation if already running. An assert will be generated if animation not found.  
 Returns nothing
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: string Name of mesh animation from ".mad" file.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

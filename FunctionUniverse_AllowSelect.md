@@ -1,21 +1,21 @@
 **Universe_AllowSelect(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Disables/enables whether a player is allowed to issue a select/deselect command.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

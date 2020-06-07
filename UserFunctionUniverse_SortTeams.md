@@ -1,4 +1,4 @@
-**Description**  
+#### Description
   
 Sorts the list of players into teams, and stores the result in a table.  
 Note that two global variables must be declared before calling this function: a table named "aTeam", and an integer named "nTeam".  

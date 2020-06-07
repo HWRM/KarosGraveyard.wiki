@@ -1,21 +1,21 @@
 **UI_ExitApp()**  
   
-**Description**  
+#### Description
 
 Causes the game to exit to the Operating System.
 
   
-**Example**  
+#### Example
 
 `onMouseClicked = "UI_ExitApp()"`
 
   
-**Arguments**  
+#### Arguments
 
 None.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

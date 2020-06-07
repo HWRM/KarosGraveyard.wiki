@@ -1,25 +1,25 @@
 **Hyperspace_SetStateForPlayer(\<iPlayerIndex\>, \<bHyperspaceState\>)**  
   
-**Description**  
+#### Description
 
 Enable/disable hyperspacing for a player.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<bHyperspaceState\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,22 +1,22 @@
 **SobGroup_GuardSobGroup(\<sSobGroupName\>, \<sSobGroupToGuardName\>)**  
   
-**Description**  
+#### Description
 
 Makes \<sSobGroupName\> guard \<sSobGroupToGuardName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

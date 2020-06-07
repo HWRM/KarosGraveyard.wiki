@@ -1,21 +1,21 @@
 **SobGroup_IsSelectable(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if the named sobgroup can be selected using the mouse.
 
   
-**Example**  
+#### Example
 
 `SobGroup_IsSelectable(missilesAccelerated[i])`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

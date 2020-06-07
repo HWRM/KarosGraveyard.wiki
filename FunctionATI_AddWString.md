@@ -1,22 +1,22 @@
 **ATI_AddWString(\<iATIIndex\>, \<sParameter\>)**  
   
-**Description**  
+#### Description
 
 Adds a wide string parameter to an ATI display item.
 
   
-**Example**  
+#### Example
 
 `ATI_AddWString(RRPI_PlayerName, playerName)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<sParameter\>**: a raw string only. No localization will be done.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,21 +1,21 @@
 **SobGroup_HasUpgrade(\<sSobGroupName\>, \<sUpgradeName\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any ship in \<sSobGroupName\> has \<sUpgradeName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,27 +1,27 @@
 **ATI_AddGraphic2D(\<iATIIndex\>, \<sParameter\>)**  
   
-**Description**  
+#### Description
 
 Add a 2D graphic parameter.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iATIIndex\>**: the index number of the parameter.  
 **\<sParameter\>**: the name of the graphic loaded using [ATI_LoadTemplates](FunctionATI_LoadTemplates).
 
   
-**Scope**  
+#### Scope
 
 - [UI](ScopeUI)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [ATI_LoadTemplates](FunctionATI_LoadTemplates)
 

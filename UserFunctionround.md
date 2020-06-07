@@ -1,21 +1,21 @@
 **round(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Rounds a number to the nearest integer.
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Example**  
+#### Example
 
 `round(345.6788)`
 
   
-**Declaration**  
+#### Declaration
   
 
     function round(fNumber)
@@ -24,7 +24,7 @@ Rounds a number to the nearest integer.
 
   
   
-**Related Pages:**  
+#### Related Pages
 
 [User-Function Reference](UserFunctionReference)
 

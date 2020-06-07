@@ -1,22 +1,22 @@
 **SobGroup_GetSobGroupDockedWithGroup(\<sDockedWithName\>, \<sOutputName\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sOutputName\> with all the squadrons docked to any ship in \<sDockedWithName\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_GetSobGroupDockedWithGroup("Gehenna", "ShipsDockedWithGehenna")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sDockedWithName\>**: name of the queried sobGroup (variable or quoted string)  
 **\<sOutputName\>**: name of the sobGroup where the found squadrons are put(variable or quoted string)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

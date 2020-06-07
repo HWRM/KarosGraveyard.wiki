@@ -1,21 +1,21 @@
 **SobGroup_LoadPersistantData(\<sShipType\>)**  
   
-**Description**  
+#### Description
 
 Causes the persistant fleet to spawn at "[PlayerStartPoint](PlayerStartPoint)" in formation around *[...presumably the first occurance of...]* \<sShipType\>.
 
   
-**Example**  
+#### Example
 
 `SobGroup_LoadPersistantData("Hgn_Mothership")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipType\>**: the type of ship within the persistant fleet to serve as the center of the parade formation.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

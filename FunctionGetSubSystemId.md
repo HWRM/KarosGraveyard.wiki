@@ -1,23 +1,23 @@
 **[GetSubSystemId](GetSubSystemId)(\<sSubSystemName\>)**  
   
-**Description**  
+#### Description
 
 Returns the ID for \<sSubSystemName\>.  
 Always gives a number, even if there isn't a subsystem with the given name.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
   
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

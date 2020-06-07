@@ -1,26 +1,26 @@
 **Objective_GetState(\<iObjectiveIndex\>)**  
   
-**Description**  
+#### Description
 
 Returns the current state of an objective as an index number. The index numbers correspond to the OS_Off, OS_Incomplete, OS_Complete, and OS_Failed variables.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](FunctionObjective_Add)).
 
   
-**Scope**  
+#### Scope
 
 - [Gamerule](ScopeGameType)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

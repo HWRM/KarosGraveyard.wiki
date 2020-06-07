@@ -1,21 +1,21 @@
 **cos(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the cosine (in degrees) of a number.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**:
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

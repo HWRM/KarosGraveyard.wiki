@@ -1,25 +1,25 @@
 **Player_SetRU(\<iPlayerIndex\>, \<iRU\>)**  
   
-**Description**  
+#### Description
 
 Sets the RU total for the player.
 
   
-**Example**  
+#### Example
 
 `Player_SetRU(1, 1000)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>:** the index number of the player.  
 **\<iRU\>:** the amount of RUs.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

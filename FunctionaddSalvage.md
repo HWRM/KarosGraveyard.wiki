@@ -1,16 +1,16 @@
 **addSalvage(\<sChunkType\>, \<tPosition\>, \<fRU\>, ?, ?, ?, ?)**  
   
-**Description**  
+#### Description
 
 Adds a piece of salvageable debris to a ".level" file.
 
   
-**Example**  
+#### Example
 
 `addSalvage("Slv_Chunk_Lrg03", {0.0, 0.0, 0.0,}, 100, 0, 0, 0, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sChunkType\>**: the type of debris. Ranges from Slv_Chunk_Lrg01 to Slv_Chunk_Lrg05, with 1 being the smallest and 5 being the largest. You can also put in Slv_Chunk_Sml01 through to 08.  
 **\<tPosition\>**: a table containing the X, Z, and Y coordinates.  
@@ -21,12 +21,12 @@ Adds a piece of salvageable debris to a ".level" file.
 **?**: dunno.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

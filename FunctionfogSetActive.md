@@ -1,26 +1,26 @@
 **fogSetActive(\<bActive\>)**  
   
-**Description**  
+#### Description
 
 Enables fog for the level.
 
   
-**Example**  
+#### Example
 
 `fogSetActive(1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<bActive\>:** 0 = disable, 1 = enable.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

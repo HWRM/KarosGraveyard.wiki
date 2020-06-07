@@ -1,21 +1,21 @@
 **SobGroup_HealthPercentage(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Returns the health of all the ships in \<sSobGroupName\> as a number between 0 and 1.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

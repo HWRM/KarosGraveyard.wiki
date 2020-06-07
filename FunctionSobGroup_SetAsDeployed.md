@@ -1,24 +1,24 @@
 **SobGroup_SetAsDeployed(\<sSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Disables further movement for all ships in \<sSobGroupName\> that have one-shot movement.
 
   
-**Example**  
+#### Example
 
 `SobGroup_SetAsDeployed("All_Platforms")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSobGroupName\>**: name of the sobGroup in which ships will be deployed
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

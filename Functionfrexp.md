@@ -1,22 +1,22 @@
 **frexp(\<fNumber\>, \<vVariable\>)**  
   
-**Description**  
+#### Description
 
 Splits a number into a normalized fraction and an exponent which is stored in \<vVariable\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.  
 **\<vVariable\>**: the variable to store the exponent in.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

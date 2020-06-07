@@ -1,28 +1,28 @@
 **unpauseAnim(\<sShipName\>, \<sAnimName\>)**  
   
-**Description**  
+#### Description
 
 Unpauses a mesh animation. Animation need not be running or paused.  
 Returns nothing
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sShipName\>**: Sob\* Passed from game  
 **\<sAnimName\>**: string Name of mesh animation from ".mad" file.
 
   
-**Scope**  
+#### Scope
 
 - [Madstate](ScopeMadstate)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

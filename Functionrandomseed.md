@@ -1,22 +1,22 @@
 **randomseed(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Sets the seed value used by the [random](Functionrandom) function.  
 Note: as of the 1.1 patch, this function no longer works in gamerules.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

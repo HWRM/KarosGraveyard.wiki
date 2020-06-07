@@ -23,7 +23,7 @@ From this point on the template missile will be referred to as **\<template_miss
   
 Steps 10 and 11 are the only steps where you will need to edit the contents of any files (using a text editor, such as Notepad). All other steps merely require you to copy, paste, and rename directories and files.  
   
-**Related Pages:**  
+#### Related Pages
 
 [StartWeaponConfig](FunctionStartWeaponConfig)
 

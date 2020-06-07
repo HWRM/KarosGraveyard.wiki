@@ -1,26 +1,26 @@
 **loadBackground(\<sBackgroundName\>)**  
   
-**Description**  
+#### Description
 
 Loads the background graphics of the level.
 
   
-**Example**  
+#### Example
 
 `loadBackground("m01")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sBackgroundName\>**: the name of the background.
 
   
-**Scope**  
+#### Scope
 
 - [Level](ScopeLevel)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

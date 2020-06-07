@@ -1,25 +1,25 @@
 **Player_SetPlayerName(\<iPlayerIndex\>, \<sPlayerName\>)**  
   
-**Description**  
+#### Description
 
 Sets the name of the player to \<sPlayerName\>.
 
   
-**Example**  
+#### Example
 
 `Player_SetPlayerName(1, "Vaygr Armada")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sPlayerIndex\>**: the index number of the player.  
 **\<sPlayerName\>**: the name of the player. Can be a raw string or a localization ID.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

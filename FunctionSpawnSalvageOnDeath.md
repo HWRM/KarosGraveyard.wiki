@@ -1,13 +1,13 @@
 **SpawnSalvageOnDeath(..see Arguments..)**  
   
-**Description**  
+#### Description
   
-**Example**  
+#### Example
 
 `SpawnSalvageOnDeath(NewShipType, "Slv_Chunk_Sml01", 50, 0.05, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.1, 100, -600, 0, 0, 0)`
 
   
-**Arguments**  
+#### Arguments
 
 Note: there are (sometimes rather severe) radomizations applied to all arguments - which is a good thing, but makes understanding and mapping them that much harder -TheBlind
 
@@ -35,7 +35,7 @@ Note: there are (sometimes rather severe) radomizations applied to all arguments
 20. initital random tumble modifier
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

@@ -1,17 +1,18 @@
 **SobGroup_SpawnNewShipInSobGroup(\<iPlayerIndex\>, \<sShipType\>, \<sSquadronName\>, \<sSobGroupToAddToName\>, \<sVolumeName\>)**  
   
-**Description**  
+#### Description
 
 Creates a \<sShipType\> named \<sSquadronName\>, places it in the middle of \<sVolumeName\>, adds it to \<sSobGroupToAddToName\>, and gives it to \<iPlayerIndex\>.  
 Note: any type of ship may be spawned, unlike [SobGroup_CreateShip](FunctionSobGroup_CreateShip).
 
   
-**Example** (from the HW Classic Mod)  
+#### Example
+(from the HW Classic Mod)  
 
 `SobGroup_SpawnNewShipInSobGroup(0, "Hgn_Intercepter", "NewCrateShip", "Player_Ships0", "CrateDetectVolume0")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: the player who the ship will belong to.  
 **\<sShipType\>**: the type of ship being spawned.  
@@ -20,7 +21,7 @@ Note: any type of ship may be spawned, unlike [SobGroup_CreateShip](FunctionSobG
 **\<sVolumeName\>**: the name of the volume the ship will spawn into.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

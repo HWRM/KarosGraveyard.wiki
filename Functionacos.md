@@ -1,21 +1,21 @@
 **acos(\<fNumber\>)**  
   
-**Description**  
+#### Description
 
 Returns the arccosine (in degrees) of a number.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<fNumber\>**: a number.
 
   
-**Related Functions**  
+#### Related Functions
 
 [Function Reference](FunctionReference)
 

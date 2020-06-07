@@ -1,20 +1,20 @@
 **SobGroup_MakeSelectable(\<sSobgroupName\>,\<bFlag\>)**  
   
-**Description**  
+#### Description
 
 Makes ships in an [SobGroup](SobGroup) selectable or unselectable  
 Note: this function was introduced after the patch.
 
   
-**Example**  
+#### Example
   
-**Arguments**  
+#### Arguments
 
 **\<sSobgroupName\>**: the name of the sobgroup.  
 **\<bFlag\>**: 0 = unselectable, 1 = unselectable.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

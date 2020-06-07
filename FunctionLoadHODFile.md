@@ -1,22 +1,22 @@
 **LoadHODFile(\<rNewObjectType\>, \<bEnable\>)**  
   
-**Description**  
+#### Description
 
 The missile and subsystem equivalent of [LoadModel](FunctionLoadModel).
 
   
-**Example**  
+#### Example
 
 `LoadHODFile(NewSubSystemType, 1)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rNewObjectType\>:** the type of object being loaded (subystem or missile).  
 **\<bEnable\>:** 0 = false, 1 = true.
 
   
-**Related Pages:**  
+#### Related Pages
 
 - [Function Reference](FunctionReference)
 - [Object Scope](ScopeObject)

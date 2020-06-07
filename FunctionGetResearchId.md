@@ -1,26 +1,26 @@
 **[GetResearchId](GetResearchId)(\<sResearchName\>)**  
   
-**Description**  
+#### Description
 
 Returns the index number of \<sResearchName\>.  
 Note: always returns a number, regardless of whether the research item exists.  
 What number is returned if the research item doesn't exist? -Mikali
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<sResearchName\>:** the name of the research item.
 
   
-**Scope**  
+#### Scope
   
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

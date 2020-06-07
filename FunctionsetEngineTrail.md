@@ -1,16 +1,16 @@
 **setEngineTrail(\<rNewObjectType\>, \<iIndex\>, \<fTrailLingerTime\>, \<sTrailTextureName\>, \<fBulgeFrequency\>, \<fTextureScrollFactor\>, \<fTextureScaleactor\>, \<fDiameterFactor\>)**  
   
-**Description**  
+#### Description
 
 Fill me.
 
   
-**Example**  
+#### Example
 
 `setEngineTrail(NewShipType, 0, 4, "trail_ribbon.tga", 1, 2, 0.025, 3)`
 
   
-**Arguments**  
+#### Arguments
 
 **\<rNewObjectType\>**: [NewShipType](NewShipType) or [NewMissileType](NewMissileType).  
 **\<iIndex\>**:  
@@ -22,7 +22,7 @@ Fill me.
 **\<fDiameterFactor\>**: thickness.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

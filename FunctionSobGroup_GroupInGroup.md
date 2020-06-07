@@ -1,21 +1,21 @@
 **SobGroup_GroupInGroup(\<sSobGroupName\>, \<sSobGroupNameToFind\>)**  
   
-**Description**  
+#### Description
 
 Returns true if any member of \<sSobGroupToFind\> is in \<sSobGroupName\>.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

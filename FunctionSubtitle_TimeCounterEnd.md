@@ -5,17 +5,17 @@ Description**:
 Removes the subtitle at the bottom of the screen created with [Subtitle_TimeCounter](FunctionSubtitle_TimeCounter).
 
   
-**Example**:  
+#### Example
 
 `Subtitle_TimeCounterEnd()`
 
   
-**Arguments**:  
+#### Arguments
 
 None.
 
   
-**Related Pages**:  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

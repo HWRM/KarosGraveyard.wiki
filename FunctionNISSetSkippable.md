@@ -1,21 +1,21 @@
 **[NISSetSkippable](NISSetSkippable)(\<bSkippable\>)**  
   
-**Description**  
+#### Description
 
 Makes it so that any NISs currently active can be skipped using the escape key.
 
   
-**Example**  
+#### Example
 
 Note: no instances of this function being used within the game files can be found.
 
   
-**Arguments**  
+#### Arguments
 
 **\<bSkippable\>**: 0 = not skippable, 1 = skippable.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

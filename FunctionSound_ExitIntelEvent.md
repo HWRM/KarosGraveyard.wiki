@@ -1,26 +1,26 @@
 **Sound_ExitIntelEvent()**  
   
-**Description**  
+#### Description
 
 Call this at the end of an Intel event to return volume levels to normal.
 
   
-**Example**  
+#### Example
 
 `Sound_ExitIntelEvent()`
 
   
-**Arguments**  
+#### Arguments
 
 none
 
   
-**Scope**  
+#### Scope
 
 - [Event](ScopeEvent)
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

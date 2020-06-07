@@ -1,22 +1,22 @@
 **Universe_Fade(\<fPercentage\>, \<fTime\>)**  
   
-**Description**  
+#### Description
 
 Fades the screen over the given amount of time.
 
   
-**Example**  
+#### Example
 
 `Universe_Fade( 1, 2 )`
 
   
-**Arguments**  
+#### Arguments
 
 **\<fPercentage\>:** must be between 0 and 1. (0 = everything visible, 1 = black screen).  
 **\<fTime\>:** the amount of time in seconds it takes to complete the fade.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

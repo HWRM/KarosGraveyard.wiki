@@ -1,22 +1,22 @@
 **SobGroup_Resource(, )**  
   
-**Description**  
+#### Description
 
 Makes all resource collectors in \<sSobgroupName\> belonging to player \<iPlayerIndex\> begin harvesting.
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<iPlayerIndex\>**: the index number of the player.  
 **\<sSobgroupName\>**: the sobgroup containing the resource collectors.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

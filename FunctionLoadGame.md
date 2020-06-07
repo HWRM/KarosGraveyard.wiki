@@ -1,21 +1,21 @@
 **[LoadGame](LoadGame)(\<sSaveGamePath\>)**  
   
-**Description**  
+#### Description
 
 Loads a saved game.
 
   
-**Example**  
+#### Example
 
 `LoadGame("player:Campaign\Ascension\AutoSave_M01 1 Mission Start.sav")`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sSaveGamePath\>**: a full path, including alias (e.g., "data:" or "player:").
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

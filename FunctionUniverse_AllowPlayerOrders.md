@@ -1,21 +1,21 @@
 **Universe_AllowPlayerOrders(\<bEnable\>)**  
   
-**Description**  
+#### Description
 
 Disables/enables mouse selection, cursor, mouse-over, and all user commands except "cancel".
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 **\<bEnable\>:** 0 = disable, 1 = enable.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

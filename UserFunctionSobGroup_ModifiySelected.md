@@ -1,17 +1,17 @@
 **SobGroup_ModifySelected()**  
   
-**Description**  
+#### Description
 Aplies modifiers to the players currently selected units based upon a key press. Similar to HW1s unit aggression settings. Used in conjunction with innate subsystems any modifiable value or ability can be modified with a key press ( FunctionSobGroup_IsDoingAbility , [ModifiableValues](ModifiableValues) ) since the calculation is triggered and not a timed event it has a much smaller performance impact  
   
 Uses the SobGroup_ModifySelected Functions to operate on the ships that a player has currently selected, these must be referenced for the script to work.  
   
-**Example**  
+#### Example
 in The oninit() or ruleinit() function  
 
 UI_BindKeyEvent(F1KEY, "SobGroup_ModifySelected")
 
   
-**Arguments**  
+#### Arguments
 None right now but could be passed arguments on which modes to set  
   
 **Future Work**  
@@ -48,14 +48,14 @@ Kamikazie, causes ship to move into the nearest attacker weapons blazing
 Retreat, selected ships enter travel mode and head towards the nearest mothership  
   
   
-**Notes**  
+#### Notes
 should be called with UI_BindKeyEvent(), another UIBind function or an AI player script  
 May not work in Multiplayer games, this has not been tested, a workaround is available, at a performance cost.  
 If used in conjunction with an external array of current ship values this could be used for many things such as ship crews, experience, ship names etc.  
   
 possibly can reimplement kamikazie functionality with this (find the nearest attackers position, move ship to that position and turn off collision avoidance)  
   
-**Declaration**  
+#### Declaration
 This example puts the ship into a travel mode that increases speed but turns of the ability to attack, dock and use a HS inhibitor.  
 
 ```lua
@@ -131,12 +131,12 @@ end
 ```
   
   
-**Authors**  
+#### Authors
 
 - EvilleJedi
 
   
-**Related Pages:**  
+#### Related Pages
 
 [UserFunctionReference](UserFunctionReference)This example makes all selected ships launch their shipholds
 

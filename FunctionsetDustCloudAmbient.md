@@ -1,18 +1,18 @@
 **setDustCloudAmbient(\<tAmbientColor\>)**  
   
-**Description**  
+#### Description
   
-**Example**  
+#### Example
 
 `setDustCloudAmbient({0.5, 0.5, 0.5, 1,})`
 
   
-**Arguments**  
+#### Arguments
 
 - **\<tAmbientColor\>**: a table containing RGBA color components.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

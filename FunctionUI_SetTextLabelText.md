@@ -1,23 +1,23 @@
 **UI_SetTextLabelText(\<sScreenName\>, \<sElementName\>, \<sTextString\>)**  
   
-**Description**  
+#### Description
 
 Sets the text of screen element \<sElementName\> on screen \<sScreenName\> to the string \<sText\>.
 
   
-**Example**  
+#### Example
 
 `UI_SetTextLabelText("ResourceMenu", "lblResourceUnits", ..Player_GetRU( Universe_CurrentPlayer() ))""`
 
   
-**Arguments**  
+#### Arguments
 
 **\<sScreenName\>:** the name of the screen.  
 **\<sElementName\>:** the name of the screen element.  
 **\<sTextString\>:** the string to display on the element.
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 

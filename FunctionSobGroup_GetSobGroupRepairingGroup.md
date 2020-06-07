@@ -1,21 +1,21 @@
 **SobGroup_GetSobGroupRepairingGroup(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
-**Description**  
+#### Description
 
 Fills \<sOutputSobGroupName\> with all the squadrons that are in the process of repairing \<sSobGroupName\> (they're repairing and latched).
 
   
-**Example**  
+#### Example
 
 `  `
 
   
-**Arguments**  
+#### Arguments
 
 ****:
 
   
-**Related Pages:**  
+#### Related Pages
 
 [Function Reference](FunctionReference)
 
