@@ -74,7 +74,7 @@ Asteroid_5 = 3,
 The first distribution table is different than the second one. Specify the one you want by passing the name of the table as the **\<rDistribution\>** argument.
 
   
-**Definition** updated 01/27/06  
+**Definition** updated 2006-01-27  
 
 This portion must exist outside both the **DetermChunk()** and **NonDetermChunk()** functions, and must be left unchanged.
 

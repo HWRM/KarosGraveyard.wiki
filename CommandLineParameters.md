@@ -278,7 +278,7 @@ Updated -nosound 10-05-03
 
 --NickersonM (2003-10-05 04:19:04)
 
-Updated -noS3TC and -noMipMap 09/10/03 (US: 10/09/03)
+Updated -noS3TC and -noMipMap 2003-09-10
 
 --ScauturaCLC (2003-10-09 09:06:09)
 

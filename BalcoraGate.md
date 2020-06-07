@@ -11,7 +11,7 @@ Supports .level, .nebula and FX .lua scripts so far.
 
   
 
-#### 12/20/03 - UPDATED to vG1.3.0.153
+#### 2003-12-20 - UPDATED to vG1.3.0.153
 
 - Fixed any Library script loading problems people should have.
 - Updated Animatic.lua with instructions on how to repair them.

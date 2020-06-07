@@ -13,7 +13,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
       - [Download](http://web.archive.org/*/www.b5mods.com/tools/general/SpookyRATv200.rar)
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21054)
 - HW2 Big Extractor by Delphy.
-      - [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikail, 01/29/06]
+      - [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikail, 2006-01-29]
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15241)
 - archive.exe by Relic Entertainment.
       - [RDN Tools](RDNTools)
