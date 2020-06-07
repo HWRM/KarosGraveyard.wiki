@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionCommandMoveToSobGiven](FunctionCommandMoveToSobGiven)
 
-Defined in "data\\soundscripts\\speechlogic\\commands.lua".
+Defined in "data\soundscripts\speechlogic\commands.lua".
 
 # Comments
 

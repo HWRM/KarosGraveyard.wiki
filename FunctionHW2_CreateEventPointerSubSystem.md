@@ -5,7 +5,7 @@
 **Description:**  
 
 Creates an event pointer to the specified subsystem on the lead ship of the specified sobgroup and returns a pointer index.  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua". It is the same function as [AddSubSystemFromSobGroup](FunctionEventPointer_AddSubSystemFromSobGroup) with a predefined white colour.
+Note: this function is defined in "data\scripts\scar\scar_util.lua". It is the same function as [AddSubSystemFromSobGroup](FunctionEventPointer_AddSubSystemFromSobGroup) with a predefined white colour.
 
   
 **Example**  

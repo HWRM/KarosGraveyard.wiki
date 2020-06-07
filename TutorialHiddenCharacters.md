@@ -2,7 +2,7 @@
 
 **How to Unlock Hidden Characters** by Mikail  
   
-Create a file in your "[Homeworld2](Homeworld2)\\Bin\\" directory named "Autoexec.lua".  
+Create a file in your "Homeworld2\Bin\" directory named "Autoexec.lua".  
   
 In that file paste the following line:  
   

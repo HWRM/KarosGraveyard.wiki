@@ -13,7 +13,7 @@ HardEd is available [here](http://web.archive.org/*/forums.relicnews.com/showthr
 4\. Look at existing HODs to better understand the layout. Also, read existing threads that explain a little about what "Position", "Direction", "Rest", etc. mean (you'll learn about it by reading the docs in the RDN tools as well).  
 5\. To ADD a new hardpoint...  
 
-a. Click on the main "children" box (i.e., Root\\Children) to open it.  
+a. Click on the main "children" box (i.e., Root\Children) to open it.  
 b. Go to the top menu and select **Entry** \> **Add Child**.  
 c. Scroll to the bottom, you will now see "NewEntryX", where "X" is the number of the new entry. You can now set up this new hardpoint however you wish.  
 

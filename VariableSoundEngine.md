@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSoundEngine](VariableSoundEngine)
 
-Found in "data\\soundscripts\\soundengine.lua"/.  
+Found in "data\soundscripts\soundengine.lua"/.  
   
 
 -----

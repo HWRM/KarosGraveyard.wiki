@@ -41,7 +41,7 @@
       - AI never repairs its own ships.
       - AI never retires ships or subsystems.
       - AI doesn't use EMP.
-      - AI doesn't use Keeper ships. This is easily fixed by editing "data\\ai\\classdef.lua".
+      - AI doesn't use Keeper ships. This is easily fixed by editing "data\ai\classdef.lua".
       - AI quits playing after it runs out of production/resourcing options.
 - **Starting Fleets**
       - Starting fleets are per-race, only. Per-player-and-race starting fleets would be better. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=25411).
@@ -49,11 +49,11 @@
 - **Madstate**
       - Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=55428). Quote from the RDN docs: *"NEVER create keyframes at frame 0! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
 - **UI**
-      - On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911). Change the farClip value in "ui\\camera.lua".
+      - On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911). Change the farClip value in "ui\camera.lua".
       - Sometimes the "Edit Profile" menu doesn't leave the screen (e.g., when the host leaves the game setup screen while you're editing your profile). This happens with other menus, too.
       - Very laggy! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
       - The level name isn't displayed in the game setup screen when joining a game with a custom level.
-      - Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\\english\\scripts\\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikail
+      - Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\english\scripts\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikail
       - It would be nice to be able to view more than one thumbnail per map.
       - More substantial text level descriptions would have been nice. One workaround is to add the text to the level thumbnail in a graphics program.
       - It would be better if one were able to select levels from more than one directory. This would make it possible to distribute levels made to work with specific mods, while still allowing the player player to play on maps meant for 'vanilla' HW2 when running the mod.
@@ -105,7 +105,7 @@
 - "Fleet Defense" is mispelled in the description for the Defense Field Frigate.
 - The description for the Hgn Gun Turret should say "StaticDefense" instead of "StatiMinelayer".
 - There's a typo in "ShipTuning.xls". The string "RepairAbility" should be "MinelayerAbility" in the **Minelayer Ability** section.
-- 'data\\scripts\\scar\\scar_util.lua' contains many instances of poorly-formed strings.
+- 'data\scripts\scar\scar_util.lua' contains many instances of poorly-formed strings.
 - The 'vgr_prisonstation' (as well as its special sensors module) is missing an icon in 'shipicons.lua'.
 - If you zoom in real close to a ship, the level light source will shine through the model.
 - Level glare set using the [setGlareIntensity](FunctionsetGlareIntensity) function doesn't work with all graphics chipsets/drivers. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94053).

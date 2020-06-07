@@ -944,7 +944,7 @@ Should be fixed.
 
 --Thought (2004-02-20 03:06:46)
 
-If you open up "[Homeworld2](Homeworld2).exe" in a text-editor, you'll find all the functions listed, along with their error messages. You could use this information to determine what arguments the remaining functions take. Note, that some arguments return the same error message.
+If you open up "Homeworld2.exe" in a text-editor, you'll find all the functions listed, along with their error messages. You could use this information to determine what arguments the remaining functions take. Note, that some arguments return the same error message.
 
 --MiKail (2004-04-05 16:45:08)
 

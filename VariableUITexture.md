@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUITexture](VariableUITexture)
 
-From "data\\texture.lua", "data\\ui\\mapthumbnails\\texture.lua" and "data\\ui\\speechicons\\texture.lua".  
+From "data\texture.lua", "data\ui\mapthumbnails\texture.lua" and "data\ui\speechicons\texture.lua".  
   
 
 -----

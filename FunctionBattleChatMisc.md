@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionBattleChatMisc](FunctionBattleChatMisc)
 
-Defined in "data\\soundscripts\\speechlogic\\status.html".
+Defined in "data\soundscripts\speechlogic\status.html".
 
 # Comments
 

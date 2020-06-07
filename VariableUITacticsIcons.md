@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUITacticsIcons](VariableUITacticsIcons)
 
-From "data\\ui\\tacticsicons\\tacticsicons.lua".  
+From "data\ui\tacticsicons\tacticsicons.lua".  
   
 
 -----

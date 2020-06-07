@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeDriverConfig](ScopeDriverConfig)
 
-From "bin\\driverconfig.lua".  
+From "bin\driverconfig.lua".  
   
 
 -----

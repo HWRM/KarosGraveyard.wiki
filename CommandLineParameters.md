@@ -4,7 +4,7 @@
   
 **Instructions** (from the [HW2 Modding FAQ](FAQModding))  
 
-Go to the directory where you installed Homeworld 2 and go to the "\\bin\\release\\" folder and find the file called "homeworld2.exe"
+Go to the directory where you installed Homeworld 2 and go to the "\bin\release\" folder and find the file called "homeworld2.exe"
 
   
 
@@ -51,7 +51,7 @@ Finally, click on the **Ok** button.
 - -debug Unknown. but confirmed disabled by relic
 - --useRandomSeed Used to eliminate MP sync errors. probably deprecated with 1.1 patch
 - -dumpPlayBalanceStats Unknown, something to do with multiplayer.
-    Outputs a CSV file containing additional end-of-game stats to the "\\Bin\\LOGFILES\\" directory. -Mikail  
+    Outputs a CSV file containing additional end-of-game stats to the "\Bin\LOGFILES\" directory. -Mikail  
     Causes the game to lock up when entering Gamespy. -Mikail  
 - -quickLoad Appears to load HW2 without alot of graphical 'perks', textures being one of them -Tamerlane
 - -port \<port number\> Force Homeworld 2 to use the given port.
@@ -67,7 +67,7 @@ Finally, click on the **Ok** button.
 - -ssTGA Take screenshots in TGA format.
 - -ssJPG Take screenshots in JPG format.
 - -ssNoLogo Take screenshots without logo.
-- -startFleet \<int\> The files in the scripts\\startingfleets directory are Hiigaran00.lua and Vaygr00.lua. Create new ones with different contents called Hiigaran01.lua and Vaygr01.lua. Now you can use the -startFleet 0 or -startFleet 1 to switch between the starting lineups.
+- -startFleet \<int\> The files in the scripts\startingfleets directory are Hiigaran00.lua and Vaygr00.lua. Create new ones with different contents called Hiigaran01.lua and Vaygr01.lua. Now you can use the -startFleet 0 or -startFleet 1 to switch between the starting lineups.
 - -superTurbo Makes the in-game timer go **very** fast. (Eg, the Hiigaran Mothership moves about the same speed as a Hiigaran Fighter in normal speed.)
 - --bgSim Unknown.
 - -noS3TC Disables S3 Texture Compression.
@@ -115,7 +115,7 @@ Finally, click on the **Ok** button.
     Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. --MiKail  
 - -notForPublic Displays the not for public display ui in game, from mission 3 onwards in the campain.
     There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? --MiKail  
-    Possibly, perhaps something related to Beta versions of [Homeworld2](Homeworld2)? --Thought  
+    Possibly, perhaps something related to Beta versions of Homeworld2? --Thought  
 - -silentErrors Disables popup debug windows.
 - -campaign \<campaign name\> Select a 'custom' campaign to be used (best used in combination with -startinglevel)
 - -startinglevel \<level name\> Select a 'custom' level to load at start up (best used in combination with -campaign)
@@ -191,7 +191,7 @@ Finally, click on the **Ok** button.
 - -heap (x) Global memory size heap setter - set (x) to a number - in MB
 - -lightlines Light lines are shown in debug mode
 - -textfeedback All feedback you recieve is stored in a text file in the main HW2 directory
-- -luatrace Logs scripting errors to ..\\Homeworld 2\\Bin\\Release\\[Hw2](Hw2).log
+- -luatrace Logs scripting errors to ..\Homeworld 2\Bin\Release\Hw2.log
 
   
 **Multiplayer & Logging**  

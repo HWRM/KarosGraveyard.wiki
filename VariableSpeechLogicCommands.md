@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicCommands](VariableSpeechLogicCommands)
 
-Found in "data\\soundscripts\\speechlogic\\commands.lua".  
+Found in "data\soundscripts\speechlogic\commands.lua".  
   
 
 -----

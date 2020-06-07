@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableLocale](VariableLocale)
 
-From "data\\locale\\english\\localedat.lua".  
+From "data\locale\english\localedat.lua".  
   
 
 -----

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUIMRES](VariableUIMRES)
 
-From "data\\ui\\commandicons\\\*.mres" and "data\\ui\\tacticsicons\\\*.mres".  
+From "data\ui\commandicons\\*.mres" and "data\ui\tacticsicons\\*.mres".  
   
 
 -----

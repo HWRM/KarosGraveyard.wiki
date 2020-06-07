@@ -5,10 +5,10 @@
 **Description**  
 
 None.  
-Note: this function is called in "data\\ui\\subtitle.lua".
+Note: this function is called in "data\ui\subtitle.lua".
 
   
-**Example** *(from "data\\ui\\subtitle.lua")*  
+**Example** *(from "data\ui\subtitle.lua")*  
 
 `addTheme(0, {255, 255, 255,}, 0.1, 0.1, 1, "fleetintel#.tga", 1)`
 

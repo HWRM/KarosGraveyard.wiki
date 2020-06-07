@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionsetGlobalFrequencyMax](FunctionsetGlobalFrequencyMax)
 
-data\\soundscripts\\speechlogic\\chatter.lua
+data\soundscripts\speechlogic\chatter.lua
 
 # Comments
 

@@ -210,7 +210,7 @@ A. There are a number of things that could be wrong:
   
 
 1.  Check and make sure that your new ship has the following in it's directory: a ".ship" file, ".event" file, and ".hod" file with the exact same name as the folder, unless you are using a shared file.
-2.  Run the game with the "-luaTrace" command line switch (without quotes) and check your "hw2.log" file. You can find it in the "homeworld2\\bin\\release\\" directory. When Homeworld 2 crashes, check and see what error messege the file lists. It might help you out a great deal.
+2.  Run the game with the "-luaTrace" command line switch (without quotes) and check your "hw2.log" file. You can find it in the "homeworld2\bin\release\" directory. When Homeworld 2 crashes, check and see what error messege the file lists. It might help you out a great deal.
 3.  Check and make sure that everything you have in your ".ship" and ".event" file really exists. Make sure that nothing is pointing to an object that does not exist. Also, double-check for spelling errors.
 4.  If all else fails, and you still cannot work out what is going on, ask over at [RelicNews](RelicNews).
 
@@ -227,7 +227,7 @@ Note: use [ModPackager](RDNTools) instead.
 **Question #20**  
 
 *Q. I use the ".xls" sheets and i get errors when I click the **create/update/etc** button saying there is a error and it has something to do with directory's i think.. How do i fix it?*  
-A. This is because the tools presume that you have followed their installation instructions to the letter and have done everything in the readme file. Therefore, the entire directory structure should, technically, exist. But if it doesn't, simply look at where the file is (for the "shiptunning.lua" it will be "homeworld2\\Data\\ship\\"). This gives you the exact location you need to make in your "homeworld2" root folder. So, for the ship tunning sheet, you would need to make a folder named "ship" in your "homeworld2\\Data\\" folder. For a subsystems folder, you have to create a folder called "subsystem"; and, for a weapons folder, you have to make a folder called "weapon", etc.).
+A. This is because the tools presume that you have followed their installation instructions to the letter and have done everything in the readme file. Therefore, the entire directory structure should, technically, exist. But if it doesn't, simply look at where the file is (for the "shiptunning.lua" it will be "homeworld2\Data\ship\"). This gives you the exact location you need to make in your "homeworld2" root folder. So, for the ship tunning sheet, you would need to make a folder named "ship" in your "homeworld2\Data\" folder. For a subsystems folder, you have to create a folder called "subsystem"; and, for a weapons folder, you have to make a folder called "weapon", etc.).
 
   
   
@@ -247,7 +247,7 @@ Note: with the above, you will not be able to edit/create any excel files, but y
 **Question #22**  
 
 *Q. Can somebody please tell me how to make a shortcut to Homeworld 2 with that "-overrideBigFile" command line everybody keeps talking about?*  
-A. Go to the directory where you installed Homeworld 2 and go to the "homeworld2\\bin\\release\\" folder and find the file called "homeworld2.exe"
+A. Go to the directory where you installed Homeworld 2 and go to the "homeworld2\bin\release\" folder and find the file called "homeworld2.exe"
 
   
 
@@ -255,7 +255,7 @@ Example:
 
   
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe"
+"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"
 
   
 
@@ -266,7 +266,7 @@ Right-click on this icon again and click on **Properties** from the drop down me
 
   
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe"
+"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"
 
   
 
@@ -274,7 +274,7 @@ At the end of this line add a space and then "-overrideBigFile" (without quotes)
 
   
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe" -overrideBigFile
+"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe" -overrideBigFile
 
   
 
@@ -302,7 +302,7 @@ First, take all of the person's modded data and place it in the "Data" folder in
 
   
 
-"c:\\program files\\sierra\\homeworld2\\data"
+"c:\program files\sierra\homeworld2\data"
 
   
 
@@ -310,7 +310,7 @@ If you don't have a shortcut to homeworld 2 on your desktop, make a new shortcut
 
   
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe"
+"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"
 
   
 
@@ -322,7 +322,7 @@ Next, make a 2nd copy of your Homeworld 2 desktop shortcut. Right-click on the s
 
   
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe" -overrideBigFile  
+"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe" -overrideBigFile  
 Note: you have to type in a space before you type in "-overrideBigFile" (without quotes).
 
   
@@ -333,14 +333,14 @@ Now, simply start Homeworld 2 with the new shortcut. The changes should have tak
 
 **If the mod *is* packed into a single ".big" file:**  
 
-A. Copy the ".big" file into your "homeworld2\\Data\\" folder. You should not use the "-overrideBigFile" (without quotes) switch, but rather, just use the "-mod \<modname\>.big" (without quotes) switch. Replace \<modname\> with the name of the ".big" file.  
+A. Copy the ".big" file into your "homeworld2\Data\" folder. You should not use the "-overrideBigFile" (without quotes) switch, but rather, just use the "-mod \<modname\>.big" (without quotes) switch. Replace \<modname\> with the name of the ".big" file.  
 For further details, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21462).
 
   
 
 **If the mod *is* packed into a single ".big" or ".grm1" file *and* the mod is a Game Rule mod:**  
 
-A. Copy the ".big" or ".grm1" file into your "homeworld2\\Bin\\Gamerules\\" folder. You don't have to use the "-overrideBigFile" (without quotes) switch or the "-mod \<modname\>.big" (without quotes) switch. The mod will make itself available when you select the Game Type in a Multiplayer or Player vs CPU match.
+A. Copy the ".big" or ".grm1" file into your "homeworld2\Bin\Gamerules\" folder. You don't have to use the "-overrideBigFile" (without quotes) switch or the "-mod \<modname\>.big" (without quotes) switch. The mod will make itself available when you select the Game Type in a Multiplayer or Player vs CPU match.
 
   
   
@@ -352,7 +352,7 @@ Things you can do to bring it back:
   
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
-- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\\data\\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). [Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.]
+- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\data\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). [Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.]
 - Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 
@@ -431,7 +431,7 @@ If the file successfully registers a dialog box will appear telling you so... - 
 **Question #35**  
 
 *Q. Which directory should I extract "English.big" into?*  
-A. "English.big" files go in your "data\\locale\\english\\" folder.  
+A. "English.big" files go in your "data\locale\english\" folder.  
 And, yes, the "-overrideBigFile" switch will work for that, too. - [ZuiljiN](ZuiljiN)
 
   

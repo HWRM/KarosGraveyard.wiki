@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionresetPatchList](FunctionresetPatchList)
 
-data\\scripts\\macros\\\*.mc
+data\scripts\macros\\*.mc
 
 # Comments
 

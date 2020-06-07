@@ -5,7 +5,7 @@
 **Description:**  
 
 This function must be called from within an event table. It enables/disables the letterbox mode (usually appears when speech is spoken). Use [Camera_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI) for switching between letterbox modes from a normal chunk.  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
+Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
 **Arguments:**  

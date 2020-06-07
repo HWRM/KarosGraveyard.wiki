@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionClearAllControlGroups](FunctionClearAllControlGroups)
 
-data\\locale\\scripts\\keybindings.lua
+data\locale\scripts\keybindings.lua
 
 # Comments
 

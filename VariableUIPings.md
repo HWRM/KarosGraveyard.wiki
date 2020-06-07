@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUIPings](VariableUIPings)
 
-From "data\\ui\\pings\\pings.lua".  
+From "data\ui\pings\pings.lua".  
   
 
 -----

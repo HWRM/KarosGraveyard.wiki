@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionbindEffect](FunctionbindEffect)
 
-data\\scripts\\macros\\\*.mc
+data\scripts\macros\\*.mc
 
 # Comments
 

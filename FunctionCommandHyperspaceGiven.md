@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionCommandHyperspaceGiven](FunctionCommandHyperspaceGiven)
 
-Defined in "data\\soundscripts\\speechlogic\\commands.lua".
+Defined in "data\soundscripts\speechlogic\commands.lua".
 
 # Comments
 

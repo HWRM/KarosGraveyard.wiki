@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionsaveVar](FunctionsaveVar)
 
-Defined in data\\scripts\\save.lua
+Defined in data\scripts\save.lua
 
 # Comments
 

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUIBlobs](VariableUIBlobs)
 
-From "data\\ui\\sensorsmanager\\blobs.lua".  
+From "data\ui\sensorsmanager\blobs.lua".  
   
 
 -----

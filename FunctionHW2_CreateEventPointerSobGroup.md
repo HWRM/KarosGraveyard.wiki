@@ -5,7 +5,7 @@
 **Description:**  
 
 Creates an event pointer to the specified sobgroup and return a pointer index.  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua". It is the same function as [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup) with a predefined white colour.
+Note: this function is defined in "data\scripts\scar\scar_util.lua". It is the same function as [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup) with a predefined white colour.
 
   
 **Example**  

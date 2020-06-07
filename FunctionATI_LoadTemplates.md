@@ -13,7 +13,7 @@ Also loads **UIGraphics** if specified.
   
 **Example**  
 
-`ATI_LoadTemplates("data:LevelData\\Multiplayer\\ResourceRace\\ATI.lua")`
+`ATI_LoadTemplates("data:LevelData\Multiplayer\ResourceRace\ATI.lua")`
 
   
 **Arguments**  

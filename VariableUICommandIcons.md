@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUICommandIcons](VariableUICommandIcons)
 
-From "data\\ui\\commandicons\\commandicons.lua".  
+From "data\ui\commandicons\commandicons.lua".  
   
 
 -----

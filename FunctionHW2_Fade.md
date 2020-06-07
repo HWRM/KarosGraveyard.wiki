@@ -5,7 +5,7 @@
 **Description:**  
 
 This function must be called from an event table. It fades/unfades the screen. Use [Universe_Fade](FunctionUniverse_Fade) to do the same from a normal chunk.  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
+Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
 **Example:**  

@@ -17,36 +17,36 @@ Ok, I lied. This is the Final Note: *READ THE ENTIRE DOCUMENT BEFORE YOU BEGIN -
 **Step One: Creating the Mission Folder Hierarchy**  
   
 
-Go to your "[Homeworld2](Homeworld2)\\Data\\" directory and create the following directories:  
+Go to your "Homeworld2\Data\" directory and create the following directories:  
 
-"LevelData\\"  
-"LevelData\\Campaign\\"  
-"LevelData\\Campaign\\Ascension\\"
+"LevelData\"  
+"LevelData\Campaign\"  
+"LevelData\Campaign\Ascension\"
 
   
 
 For each level you want to have in the campaign, you need to create a directory, e.g.:  
 
-"LevelData\\Campaign\\Ascension\\m01\\"  
-"LevelData\\Campaign\\Ascension\\m02\\"  
+"LevelData\Campaign\Ascension\m01\"  
+"LevelData\Campaign\Ascension\m02\"  
 ...  
-"LevelData\\Campaign\\Ascension\\mNN\\"
+"LevelData\Campaign\Ascension\mNN\"
 
   
 
 You can name these directories whatever you want. I recommend the "m##" format or something similar. Relic used the following:  
 
-"LevelData\\Campaign\\Ascension\\m01_tanis\\"  
-"LevelData\\Campaign\\Ascension\\m02_hiigara\\"  
+"LevelData\Campaign\Ascension\m01_tanis\"  
+"LevelData\Campaign\Ascension\m02_hiigara\"  
 ...  
-"LevelData\\Campaign\\Ascension\\m15_homeworld\\"
+"LevelData\Campaign\Ascension\m15_homeworld\"
 
   
 
 For the Postmortem campaign, we are going to make two missions so that the use of persistent fleets can be demonstrated. So, create the following directories:  
 
-"LevelData\\Campaign\\Ascension\\m01\\"  
-"LevelData\\Campaign\\Ascension\\m02\\"
+"LevelData\Campaign\Ascension\m01\"  
+"LevelData\Campaign\Ascension\m02\"
 
   
 
@@ -54,21 +54,21 @@ While we are creating directories, we are also going to create the directories r
 
   
 
-In the "[Homeworld2](Homeworld2)\\Data\\" directory create the following directories:  
+In the "Homeworld2\Data\" directory create the following directories:  
 
-"Locale\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\m01\\"  
-"Locale\\\<[LanguageToSupport](LanguageToSupport)\>\\Campaign\\Ascension\\m02\\"
+"Locale\"  
+"Locale\\<[LanguageToSupport](LanguageToSupport)\>\"  
+"Locale\\<[LanguageToSupport](LanguageToSupport)\>\Campaign\"  
+"Locale\\<[LanguageToSupport](LanguageToSupport)\>\Campaign\Ascension\"  
+"Locale\\<[LanguageToSupport](LanguageToSupport)\>\Campaign\Ascension\m01\"  
+"Locale\\<[LanguageToSupport](LanguageToSupport)\>\Campaign\Ascension\m02\"
 
   
   
 **Step Two: Creating the Campaign File**  
   
 
-We now need to create the campaign file. So, in the "Leveldata\\Campaign\\" directory create a new file called:  
+We now need to create the campaign file. So, in the "Leveldata\Campaign\" directory create a new file called:  
 
 "Ascension.Campaign"
 
@@ -143,7 +143,7 @@ For the Postmortem campaign we need the following files.
 
   
 
-In "Ascension\\m01\\" we need:  
+In "Ascension\m01\" we need:  
 
 "M01.level"  
 "M01.lua"  
@@ -152,7 +152,7 @@ In "Ascension\\m01\\" we need:
 
   
 
-In "Ascension\\m02\\" we need:  
+In "Ascension\m02\" we need:  
 
 "M02.level"  
 "M02.lua"  
@@ -236,7 +236,7 @@ Open up "m01.lua". For this mission we are going to set it up so that if the pla
 
 ```lua
 -- Imports the library files
-dofilepath("Data:scripts\\SCAR\\SCAR_Util.lua")
+dofilepath("Data:scripts\SCAR\SCAR_Util.lua")
 
 -- Sets the objectives
 obj_prim_newobj_id = 0
@@ -356,7 +356,7 @@ Events.IntelEvent_Intro =
 { "Sound_EnableAllSpeech( 1 )", }, { "Sound_EnterIntelEvent()", },
 { "Universe_EnableSkip(1)", }, HW2_LocationCardEvent( "Postmortem Tutorial", 5 ), }, { HW2_Letterbox( 1 ), HW2_Wait( 2 ), }, { HW2_SubTitleEvent( Actor_FleetCommand, "Welcome to my test mission", 5 ), }, { HW2_Wait( 1 ), }, { { "obj_prim_newobj_id = Objective_Add( 'Scout building', OT_Primary )", },
 { "Objective_AddDescription( obj_prim_newobj_id, 'Description')", }, HW2_SubTitleEvent( Actor_FleetIntel, "Build a scout squadron to win the mission", 4 ), }, { HW2_Wait( 1 ), }, { HW2_Letterbox( 0 ), HW2_Wait( 2 ), { "Universe_EnableSkip(0)", },
-{ "Sound_ExitIntelEvent()", }, }, }## Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. **__Step Six: "m02.lua"__** Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: ##-- Makes it easy on the player and gives them fighter production SobGroup_CreateSubSystem("MotherShip", "FighterProduction") -- Tells the Mothership to exit hyperspace SobGroup_ExitHyperSpace ("MotherShip", "Mothership_EnterVolume")## to: ##sobGroup_LoadPersistantData("Hgn_Mothership") Players_Flagship = "PlayerStartPoint" SobGroup_Create(Players_Flagship) SobGroup_FillShipsByType(Players_Flagship, "Player_Ships0", "Hgn_Mothership")## This loads the fleet from the last mission into the current mission. The ship name can be ##hgn_mothership##, ##hgn_battlecruiser## or ##hgn_carrier## (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 0 then## to: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 1 then## At this point you should be able to run the SP campaign with the **-overrideBigFile** switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\Bin\Release\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' **__Step Seven: Localizing Missions__** Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\\ascension\\m01\\m01.dat", }, }## In "M02\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\\ascension\\m02\\m02.dat", }, }## Now that this is done, we need to go to the "locale\English\campaign\ascension\m01\" directory and create the "m01.dat" file. Add these lines to the file: ##filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat
+{ "Sound_ExitIntelEvent()", }, }, }## Once again, my knowledge is pretty limited when it comes to events, ATM. It's a case of playing around with what is there. **__Step Six: "m02.lua"__** Because I am lazy - and because I really only want to show one more thing in the "mission.lua" files - copy and paste the contents of "m01.lua" into "m02.lua". Then, change: ##-- Makes it easy on the player and gives them fighter production SobGroup_CreateSubSystem("MotherShip", "FighterProduction") -- Tells the Mothership to exit hyperspace SobGroup_ExitHyperSpace ("MotherShip", "Mothership_EnterVolume")## to: ##sobGroup_LoadPersistantData("Hgn_Mothership") Players_Flagship = "PlayerStartPoint" SobGroup_Create(Players_Flagship) SobGroup_FillShipsByType(Players_Flagship, "Player_Ships0", "Hgn_Mothership")## This loads the fleet from the last mission into the current mission. The ship name can be ##hgn_mothership##, ##hgn_battlecruiser## or ##hgn_carrier## (probably works for the Vaygr equivalents, as well, but am not sure). This essentially tells the ships to parade around the named vessel. You'll also need to change the following line so that you can see that it actually happens. Change: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 0 then## to: ##if (Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping( 0, "hgn_scout" ) ) > 1 then## At this point you should be able to run the SP campaign with the **-overrideBigFile** switch. Just go to the single player menu and play away. ''Note: if you are creating a new campaign instead of overriding the Ascension campaign, then (in order to play the campaign) you will have to change your Homeworld 2 shortcut so that it looks something like this: ..."Homeworld2\Bin\Release\Homeworld2.exe" -campaign -startingLevel The campaign should then immediately start on the specified level.'' **__Step Seven: Localizing Missions__** Earlier I mentioned the "datfiles.lua" in each of the mission directories. In "M01\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\ascension\m01\m01.dat", }, }## In "M02\datfiles.lua", add: ##Dictionaries = { { name = "locale:campaign\ascension\m02\m02.dat", }, }## Now that this is done, we need to go to the "locale\English\campaign\ascension\m01\" directory and create the "m01.dat" file. Add these lines to the file: ##filerange 8000 8999 rangestart 8000 8999 ""Strings for m01.dat
 8000 Welcome to my localised test mission.
 
 rangeend
@@ -387,7 +387,7 @@ Note: for additional information on creating localizations, refer to the [Locali
 **Step Eight: Localising the Mission Selection**  
   
 
-For each language you are supporting, you need to create a "ui.ucs" file in the "locale\\English\\", "locale\\French\\", "locale\\Braille\\" or "locale\\whatever\\" directory.
+For each language you are supporting, you need to create a "ui.ucs" file in the "locale\English\", "locale\French\", "locale\Braille\" or "locale\whatever\" directory.
 
   
 
@@ -398,13 +398,13 @@ However, this file also contains the strings necessary to create all of the Main
 The easiest way is to uncompress "English.big" using the archive tool and then copy/alter the file. To do this, follow the following steps:  
   
 
-Copy the "archive.exe" file to your "[Homeworld2](Homeworld2)\\Data\\" directory.
+Copy the "archive.exe" file to your "Homeworld2\Data\" directory.
 
-In a command prompt window, change to your "[Homeworld2](Homeworld2)\\Data\\" directory.
+In a command prompt window, change to your "Homeworld2\Data\" directory.
 
 Type: archive -a English.big -e \<whereYouWantToExtractItTo\>
 
-Then, copy & paste the "ui.ucs" file to the "Data\\locale\\English\\" directory.
+Then, copy & paste the "ui.ucs" file to the "Data\locale\English\" directory.
 
 Open it with Notepad (or whatever text editor you use) and add your data strings at the end.
 
@@ -428,7 +428,7 @@ to:
 
   
 
-If you want any of the other supported languages you are going to have to use the archive tool to unpack the "\<languagename\>.big" file located in the "Data\\" directory. However, as far as I can tell, Homeworld 2 only installs one language ".big" file.
+If you want any of the other supported languages you are going to have to use the archive tool to unpack the "\<languagename\>.big" file located in the "Data\" directory. However, as far as I can tell, Homeworld 2 only installs one language ".big" file.
 
   
   

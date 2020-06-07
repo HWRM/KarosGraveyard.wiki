@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctioninstantParadeOnSkip](FunctioninstantParadeOnSkip)
 
-Defined in data\\scripts\\scar\\scar_util.lua
+Defined in data\scripts\scar\scar_util.lua
 
 # Comments
 

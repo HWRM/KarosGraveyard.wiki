@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeSpeechLogic](ScopeSpeechLogic)
 
-data\\soundscripts\\speechlogic\\chatter.lua  
+data\soundscripts\speechlogic\chatter.lua  
   
 
 -----
@@ -14,8 +14,8 @@ data\\soundscripts\\speechlogic\\chatter.lua
 -----
 
   
-data\\soundscripts\\speechlogic\\status.html  
-data\\soundscripts\\speechlogic\\commands.html  
+data\soundscripts\speechlogic\status.html  
+data\soundscripts\speechlogic\commands.html  
   
 
 -----

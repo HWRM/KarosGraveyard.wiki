@@ -5,10 +5,10 @@
 The following tutorial describes how to create a new research item.  
 This tutorial assumes that you have the [undumped](DefinitionUndump) Lua files unzipped into your game's "Data" directory and that you have a basic understand of Microsoft Windows operations.  
   
-A research item can unlock a new ship, upgrade one of a ship's stats, add a new weapon to a ship, and so on. However, this tutorial will only explain how to create a new item; it will not list every possible research item that can be created. The examples in this tutorial describe how to create a research item that adds the anti-ship bomb launcher from the Hiigaran Attack Bomber to the Hiigaran Interceptor, and assumes that the game is installed in the "E:\\[Homeworld2](Homeworld2)" directory.  
+A research item can unlock a new ship, upgrade one of a ship's stats, add a new weapon to a ship, and so on. However, this tutorial will only explain how to create a new item; it will not list every possible research item that can be created. The examples in this tutorial describe how to create a research item that adds the anti-ship bomb launcher from the Hiigaran Attack Bomber to the Hiigaran Interceptor, and assumes that the game is installed in the "E:\Homeworld2" directory.  
   
 
-1\. Go to the game's "Data\\scripts\\building and research\\\<race\>" directory, where \<race\> is the name of the race for which you want to add the research item. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\scripts\\building and research\\hiigaran".
+1\. Go to the game's "Data\scripts\building and research\\<race\>" directory, where \<race\> is the name of the race for which you want to add the research item. E.g., "E:\Homeworld2\data\scripts\building and research\hiigaran".
 
   
 
@@ -94,7 +94,7 @@ If the research item adds a new ability to a ship via research, continue with th
 **New Ability Steps**  
   
 
-6\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn_interceptor".
+6\. Go to the game's "Data\ship\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in step 4. E.g., "E:\Homeworld2\data\ship\hgn_interceptor".
 
   
 
@@ -120,7 +120,7 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 **New Weapon Steps**  
   
 
-10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\\weapon\\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon\\hgn_antishipbomblauncher".
+10\. For a weapon, this tutorial will assume that you will add an existing weapon. Another tutorial will cover creating a new weapon. Go to the game's "Data\weapon\\<weapon\>" directory, where \<weapon\> is the name of that weapon. E.g., "E:\Homeworld2\data\weapon\hgn_antishipbomblauncher".
 
   
 
@@ -136,11 +136,11 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 
   
 
-14\. Go up one directory to the game's "Data\\weapon" directory. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\weapon".
+14\. Go up one directory to the game's "Data\weapon" directory. E.g., "E:\Homeworld2\data\weapon".
 
   
 
-15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\\weapon" directory. You will now have a copy named "Copy of \<weapon_dir\>", where \<weapon_dir\> is the individual weapon's directory name. E.g., copy the "hgn_antishipbomblauncher" directory, and paste it to "E:\\[Homeworld2](Homeworld2)\\data\\weapon". This will result in a new directory named "Copy of hgn_antishipbomblauncher".
+15\. Make a copy of the appropriate weapon's directory, and paste it to the game's "Data\weapon" directory. You will now have a copy named "Copy of \<weapon_dir\>", where \<weapon_dir\> is the individual weapon's directory name. E.g., copy the "hgn_antishipbomblauncher" directory, and paste it to "E:\Homeworld2\data\weapon". This will result in a new directory named "Copy of hgn_antishipbomblauncher".
 
   
 
@@ -168,7 +168,7 @@ See the [addAbility](FunctionaddAbility) function for more information on the pa
 
   
 
-21\. Go to the game's "Data\\ship\\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\\[Homeworld2](Homeworld2)\\data\\ship\\hgn_interceptor".
+21\. Go to the game's "Data\ship\\<TargetName\>" directory, where \<TargetName\> is the name of the ship for which you want to add the research item, as specified by the **TargetName** variable in the research code block in step 4. E.g., "E:\Homeworld2\data\ship\hgn_interceptor".
 
   
 

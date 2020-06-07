@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [DisplayFamily](DisplayFamily)
 
-[DisplayFamily](DisplayFamily) is a grouping system that organizes the build and research menus. Defined in Data\\scripts\\familylist.lua. For example, the corvette family reads thus:  
+[DisplayFamily](DisplayFamily) is a grouping system that organizes the build and research menus. Defined in Data\scripts\familylist.lua. For example, the corvette family reads thus:  
 ```lua
 {
 name = "Corvette",
@@ -13,7 +13,7 @@ numParam = 2,
 And in the ship definition file Vgr_lasercorvette.ship we have the line:  
 `  NewShipType.DisplayFamily = "Corvette" `  
   
-In Data\\ui\\newui\\build\\finalbuild.lua it is written:  
+In Data\ui\newui\build\finalbuild.lua it is written:  
 ```lua
 {
 type = "RadioButton",

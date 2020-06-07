@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeSubtitle](ScopeSubtitle)
 
-data\\ui\\subtitle.lua  
+data\ui\subtitle.lua  
   
 
 -----

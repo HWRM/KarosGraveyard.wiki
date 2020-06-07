@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionHW2_ReactiveInfo](FunctionHW2_ReactiveInfo)
 
-Defined in data\\scripts\\scar\\scar_util.lua
+Defined in data\scripts\scar\scar_util.lua
 
 # Comments
 

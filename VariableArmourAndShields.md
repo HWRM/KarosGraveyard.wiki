@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableArmourAndShields](VariableArmourAndShields)
 
-Found in "data\\scripts\\armourandshields.lua".  
+Found in "data\scripts\armourandshields.lua".  
   
 
 -----

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionplaySpeechFreq](FunctionplaySpeechFreq)
 
-Used in "data\\soundscripts\\speechlogic\\commands.lua" and "data\\soundscripts\\speechlogic\\status.lua".
+Used in "data\soundscripts\speechlogic\commands.lua" and "data\soundscripts\speechlogic\status.lua".
 
 # Comments
 

@@ -9,17 +9,17 @@ Note: at the moment, this tutorial will only work if you have Homeworld 2 instal
 With some help from other people in the Relic Community, I have put together a small batch file that makes creating a ".big" file a much easier process.  
   
 
-Note: if you did not install Homeworld 2 into "C:\\Program Files\\Sierra\\Homeworld2", then you will need to change all references to it so that they reflect the correct installation directory.  
+Note: if you did not install Homeworld 2 into "C:\Program Files\Sierra\Homeworld2", then you will need to change all references to it so that they reflect the correct installation directory.  
 Note: if you've set up your HW2 Root, you can replace all references to the HW2 installation directory with %HW2_ROOT%. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850) for more detailed instructions.
 
   
-Okay, before you do this tutorial, make sure you have copied the "archive.exe" tool into your "\\Homeworld2" directory. You can find it in "C:\\Program Files\\Relic Developer's Network\\tools\\bin".  
+Okay, before you do this tutorial, make sure you have copied the "archive.exe" tool into your "\Homeworld2" directory. You can find it in "C:\Program Files\Relic Developer's Network\tools\bin".  
   
 
 Note: "archive.exe" comes as part of the [RDN Tools](RDNTools) package, available for download upon registering with the [RDN](RDN). The documentation for "archive.exe" can be found [here](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).
 
   
-You will also need to have copied the "Msvcp70.dll" file into your "Homeworld2" directory. You can find it in "C:\\Program Files\\Sierra\\Homeworld2\\bin\\release".  
+You will also need to have copied the "Msvcp70.dll" file into your "Homeworld2" directory. You can find it in "C:\Program Files\Sierra\Homeworld2\bin\release".  
   
 **Step 1**  
   
@@ -106,11 +106,11 @@ When you go to save this file, click **Save As** and make it a batch file by sim
 **Step 4**  
   
 After your mod is finished, simply run the batch file from **Step 3** and your ".big" file will be generated. If you are running Windows2K or XP, the batch file will ask you what you want to name your ".big" file.  
-Every time you need to create a new ".big" file, simply delete whatever is in the "Homeworld2\\Moddata" folder and replace it with your new mod. Then, run the batch file again.  
+Every time you need to create a new ".big" file, simply delete whatever is in the "Homeworld2\Moddata" folder and replace it with your new mod. Then, run the batch file again.  
   
 **Step 5**  
   
-Put the ".big" file in your "Homeworld2\\Data" folder and create a new shortcut to Homeworld 2 with the following command line:  
+Put the ".big" file in your "Homeworld2\Data" folder and create a new shortcut to Homeworld 2 with the following command line:  
   
 
 \-mod \<Your mod's name here\>.big

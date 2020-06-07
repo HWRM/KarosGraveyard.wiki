@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicEventText](VariableSpeechLogicEventText)
 
-Found in "data\\soundscripts\\speechlogic\\eventtext.lua".  
+Found in "data\soundscripts\speechlogic\eventtext.lua".  
   
 
 -----

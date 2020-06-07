@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionAddLocalizedText](FunctionAddLocalizedText)
 
-data\\locale\\animatics\\a00_speech.lua
+data\locale\animatics\a00_speech.lua
 
 # Comments
 

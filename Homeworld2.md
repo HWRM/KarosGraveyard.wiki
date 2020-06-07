@@ -1,4 +1,4 @@
-**Homeworld Remastered Karos Graveyard** : [Homeworld2](Homeworld2)
+**Homeworld Remastered Karos Graveyard** : Homeworld2
 
 Insert nice description of [Homeworld 2](Homeworld2) here.
 

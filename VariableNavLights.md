@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableNavLights](VariableNavLights)
 
-data\\scripts\\navlights.lua  
+data\scripts\navlights.lua  
   
 lightTextureName = "effect/textures/navlight.tga"  
 lightPointSize = 1.1  

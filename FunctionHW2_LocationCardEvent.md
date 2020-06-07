@@ -5,7 +5,7 @@
 **Description:**  
 
 This function must be called from within an event table. It displays a text at the bottom of the screen with \<sText\> for \<fTime\>. Use [LocationCard](FunctionLocationCard) for an equivalent function called from a normal chunk (outside an event table).  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
+Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
 **Example:**  

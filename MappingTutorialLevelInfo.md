@@ -5,7 +5,7 @@
 **1. Creating the Map Directory**  
   
 
-Create a series of directories in your "[Homeworld2](Homeworld2)\\Data\\" folder, called "Data\\LevelData\\multiplayer\\deathmatch\\". This is where you should store all custom maps, since this is where HW2 will be looking for them.
+Create a series of directories in your "Homeworld2\Data\" folder, called "Data\LevelData\multiplayer\deathmatch\". This is where you should store all custom maps, since this is where HW2 will be looking for them.
 
   
   

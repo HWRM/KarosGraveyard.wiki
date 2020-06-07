@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionStatusResources](FunctionStatusResources)
 
-Defined in "data\\soundscripts\\speechlogic\\status.html".
+Defined in "data\soundscripts\speechlogic\status.html".
 
 # Comments
 

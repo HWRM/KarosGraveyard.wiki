@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableFlightManeuvers](VariableFlightManeuvers)
 
-Found in "data\\scripts\\flightmaneuvers.lua".  
+Found in "data\scripts\flightmaneuvers.lua".  
   
 
 -----

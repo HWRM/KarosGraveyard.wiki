@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functionversion](Functionversion)
 
-Defined in data\\scripts\\debugfunctions.lua.
+Defined in data\scripts\debugfunctions.lua.
 
 # Comments
 

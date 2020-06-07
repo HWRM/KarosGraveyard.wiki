@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [Functiondistlessthan](Functiondistlessthan)
 
-Defined in data\\scripts\\matvec.lua
+Defined in data\scripts\matvec.lua
 
 # Comments
 

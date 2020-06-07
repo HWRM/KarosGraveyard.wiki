@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionHW2_VaygrBuildShips](FunctionHW2_VaygrBuildShips)
 
-Defined in data\\scripts\\scar\\scar_util.lua
+Defined in data\scripts\scar\scar_util.lua
 
 # Comments
 

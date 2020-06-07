@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ScopeUnknown](ScopeUnknown)
 
-These are some juicy functions. However, they're not referenced anywere within "[Homeworld2](Homeworld2).big". Rather, they are referenced within "[Homeworld2](Homeworld2).exe" itself. Therefore, I don't think that they are accessible to modders.  
+These are some juicy functions. However, they're not referenced anywere within "Homeworld2.big". Rather, they are referenced within "Homeworld2.exe" itself. Therefore, I don't think that they are accessible to modders.  
   
 [SetGameOption](SetGameOption)  
 [SetGameType](SetGameType)  

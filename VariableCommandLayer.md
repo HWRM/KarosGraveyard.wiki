@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableCommandLayer](VariableCommandLayer)
 
-Found in "data\\scripts\\commandlayer.lua".  
+Found in "data\scripts\commandlayer.lua".  
   
 
 -----

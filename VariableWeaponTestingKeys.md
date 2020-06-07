@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableWeaponTestingKeys](VariableWeaponTestingKeys)
 
-Found in "data\\scripts\\weapontestingkeys.lua".  
+Found in "data\scripts\weapontestingkeys.lua".  
   
 
 -----

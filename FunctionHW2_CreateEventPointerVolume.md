@@ -5,7 +5,7 @@
 **Description:**  
 
 Creates an event pointer to the specified volume.  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua". It is the same function as [EventPointer_AddVolume](FunctionEventPointer_AddVolume) with a predefined white colour.
+Note: this function is defined in "data\scripts\scar\scar_util.lua". It is the same function as [EventPointer_AddVolume](FunctionEventPointer_AddVolume) with a predefined white colour.
 
   
 **Example:**  

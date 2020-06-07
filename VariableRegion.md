@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableRegion](VariableRegion)
 
-From "bin\\region.lua".  
+From "bin\region.lua".  
   
 
 -----

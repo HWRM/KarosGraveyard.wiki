@@ -5,7 +5,7 @@
 This is how I got the music out  
   
 
-1.  I opened up the "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)\\Data\\Music.big" file with a [Big Extractor](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21054).
+1.  I opened up the "C:\Program Files\Sierra\Homeworld2\Data\Music.big" file with a [Big Extractor](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21054).
 2.  I downloaded and installed [Winamp 2.91](http://web.archive.org/*/classic.winamp.com/) (I don't think 3.0 works for this).
 3.  I downloaded the [AIF plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll), then placed it into Winamp's "Plugins" folder.
 4.  In Winamp, I went to options\>preferences\>plugins\>output, then selected "Nullsoft Disc Writer" [sic] as the output plugin.

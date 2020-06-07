@@ -10,7 +10,7 @@ Note that many LUA files have no (or almost no) scope -- they are simply storage
 -----
 
   
-data\\leveldata\\multiplayer\\deathmatch.lua *[can dump]*  
+data\leveldata\multiplayer\deathmatch.lua *[can dump]*  
 
 **did work**  
 dofilepath  
@@ -30,7 +30,7 @@ globals
 dostring
 
   
-data\\ui\\newui\\main\\new\\newmainmenu.lua *[can dump if quoted]*  
+data\ui\newui\main\new\newmainmenu.lua *[can dump if quoted]*  
 
 **did work**  
 dofilepath  
@@ -47,14 +47,14 @@ globals
 dofilepath
 
   
-data\\art\\battlescar\\default.lua *[can't dump]*  
+data\art\battlescar\default.lua *[can't dump]*  
 
 **did work**  
 **didn't work**  
 globals
 
   
-data\\effect\\hyperspaceeffecttweaks.lua *[can't dump]*  
+data\effect\hyperspaceeffecttweaks.lua *[can't dump]*  
 
 **did work**  
 **didn't work**  
@@ -68,14 +68,14 @@ music.lua
 dofilepath
 
   
-bin\\driverConfig.lua *[can't dump]*  
+bin\driverConfig.lua *[can't dump]*  
 
 **did work**  
 **didn't work**  
 globals
 
   
-data\\scripts\\startingfleets\\vaygr00.lua *[can't dump]*  
+data\scripts\startingfleets\vaygr00.lua *[can't dump]*  
 
 **did work**  
 dofilepath  
@@ -83,7 +83,7 @@ dofilepath
 globals
 
   
-data\\ai\\cpumilitary.lua *[can dump]*  
+data\ai\cpumilitary.lua *[can dump]*  
 
 **did work**  
 dofilepath  
@@ -91,7 +91,7 @@ globals
 **didn't work**
 
   
-bin\\autoexec.lua *[can dump]*  
+bin\autoexec.lua *[can dump]*  
 
 **did work**  
 dofilepath  
@@ -107,7 +107,7 @@ dofilepath
 globals
 
   
-data\\scripts\\attack\\dogfight.lua *[can't dump]*  
+data\scripts\attack\dogfight.lua *[can't dump]*  
 
 **did work**  
 dofilepath  
@@ -130,26 +130,26 @@ globals
 globals
 
   
-data\\scripts\\debugfunctions.lua  
+data\scripts\debugfunctions.lua  
 
 *not loaded by the game engine by default*
 
   
-data\\scripts\\flightmaneuvers.lua *[can't dump]*  
+data\scripts\flightmaneuvers.lua *[can't dump]*  
 
 **did work**  
 **didn't work**  
 globals
 
   
-data\\scripts\\utilityfunctions.lua *[can't dump]*  
+data\scripts\utilityfunctions.lua *[can't dump]*  
 
 **did work**  
 **didn't work**  
 globals
 
   
-bin\\profiles\\profile1\\playercfg.lua *[can't dump, no namespaces recognized]*  
+bin\profiles\profile1\playercfg.lua *[can't dump, no namespaces recognized]*  
 
 **did work**  
 dofilepath  
@@ -157,7 +157,7 @@ dofilepath
 globals
 
   
-data\\locale\\english\\scripts\\keybindings.lua *[can't dump, even if quoted (curiously, no errors are produced if quoted)]*  
+data\locale\english\scripts\keybindings.lua *[can't dump, even if quoted (curiously, no errors are produced if quoted)]*  
 
 **did work**  
 dofilepath  

@@ -2,7 +2,7 @@
 
 **Misc 1**  
 _LuaConfig = "unknown type: userdata",  
-_LuaConfigName = "data:scripts\\thoughtdump.lua",  
+_LuaConfigName = "data:scripts\thoughtdump.lua",  
 _tagTable = {},  
 _VERSION = "Lua 4.0",  
   

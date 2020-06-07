@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [ResourceDeathmatch](ResourceDeathmatch)
 
-Here's a working, decompiled (and slightly edited) "Deathmatch.lua" for your reference, since the one decompiled from "[Homeworld2](Homeworld2).big" doesn't work.  
+Here's a working, decompiled (and slightly edited) "Deathmatch.lua" for your reference, since the one decompiled from "Homeworld2.big" doesn't work.  
   
 
 ```lua
@@ -58,7 +58,7 @@ GameSetupOptions =
     },
 }
 
-dofilepath("data:scripts\\scar\\restrict.lua")
+dofilepath("data:scripts\scar\restrict.lua")
 
 function OnInit()
     MPRestrict()

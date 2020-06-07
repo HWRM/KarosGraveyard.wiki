@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionformStrikeGroup](FunctionformStrikeGroup)
 
-data\\locale\\scripts\\keybindings.lua
+data\locale\scripts\keybindings.lua
 
 # Comments
 

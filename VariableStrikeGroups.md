@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableStrikeGroups](VariableStrikeGroups)
 
-Strikegroup files can be found in the "data\\scripts\\strike groups\\" directory.  
+Strikegroup files can be found in the "data\scripts\strike groups\" directory.  
   
 
 -----

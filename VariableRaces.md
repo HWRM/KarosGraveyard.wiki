@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableRaces](VariableRaces)
 
-Found in "data\\scripts\\race.lua".  
+Found in "data\scripts\race.lua".  
   
 
 -----

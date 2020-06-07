@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionSendCancelSubSystemOrder](FunctionSendCancelSubSystemOrder)
 
-data\\locale\\scripts\\keybindings.lua
+data\locale\scripts\keybindings.lua
 
 # Comments
 

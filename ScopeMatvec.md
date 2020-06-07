@@ -20,8 +20,8 @@ C
   
 D  
 [deg](Functiondeg)  
-[distlessthan](Functiondistlessthan) defined in "scripts\\matvec.lua"  
-[distsqvec3](Functiondistsqvec3) defined in "scripts\\matvec.lua"  
+[distlessthan](Functiondistlessthan) defined in "scripts\matvec.lua"  
+[distsqvec3](Functiondistsqvec3) defined in "scripts\matvec.lua"  
 [dofile](Functiondofile)  
 [dostring](Functiondostring)  
   
@@ -44,7 +44,7 @@ G
 [globals](Functionglobals)  
   
 I  
-[import](Functionimport) defined in "scripts\\utilityfunctions.lua"  
+[import](Functionimport) defined in "scripts\utilityfunctions.lua"  
   
 L  
 [ldexp](Functionldexp)  
@@ -57,8 +57,8 @@ M
 [math_shl](Functionmath_shl)  
 [math_shr](Functionmath_shr)  
 [max](Functionmax)  
-[mc](Functionmc) defined in "scripts\\utilityfunctions.lua"  
-[mc_init](Functionmc_init) defined in "scripts\\utilityfunctions.lua"  
+[mc](Functionmc) defined in "scripts\utilityfunctions.lua"  
+[mc_init](Functionmc_init) defined in "scripts\utilityfunctions.lua"  
 [min](Functionmin)  
 [mod](Functionmod)  
   
@@ -68,10 +68,10 @@ N
 [nextvar](Functionnextvar)  
   
 P  
-[p_import](Functionp_import) defined in "scripts\\utilityfunctions.lua"  
-[p_setpath](Functionp_setpath) defined in "scripts\\utilityfunctions.lua"  
+[p_import](Functionp_import) defined in "scripts\utilityfunctions.lua"  
+[p_setpath](Functionp_setpath) defined in "scripts\utilityfunctions.lua"  
 [print](Functionprint)  
-[printShipsFile](FunctionprintShipsFile) defined in "scripts\\utilityfunctions.lua"  
+[printShipsFile](FunctionprintShipsFile) defined in "scripts\utilityfunctions.lua"  
   
 R  
 [rad](Functionrad)  
@@ -87,7 +87,7 @@ R
 S  
 [setglobal](Functionsetglobal)  
 [settag](Functionsettag)  
-[settagmethod](Functionsettagmethod) defined in "scripts\\utilityfunctions.lua"  
+[settagmethod](Functionsettagmethod) defined in "scripts\utilityfunctions.lua"  
 [sin](Functionsin)  
 [sort](Functionsort)  
 [sqrt](Functionsqrt)  
@@ -97,7 +97,7 @@ T
 [tan](Functiontan)  
 [tinsert](Functiontinsert)  
 [tonumber](Functiontonumber)  
-[tostring](Functiontostring) defined in "scripts\\utilityfunctions.lua"  
+[tostring](Functiontostring) defined in "scripts\utilityfunctions.lua"  
 [tremove](Functiontremove)  
 [type](Functiontype)  
 [typeid](Functiontypeid)  

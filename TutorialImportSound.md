@@ -15,7 +15,7 @@ Rock on.
 **Changing the Sound Scripts** by Age2uN.  
   
 You need to have the ".fda" file with your music in it. Lets assume its name is "MY.fda".  
-In your "homeworld2\\data" directory create the path "Sound\\Music\\Mine". Put your "MY.fda" file there.  
+In your "homeworld2\data" directory create the path "Sound\Music\Mine". Put your "MY.fda" file there.  
 Create a file with the same name as your ".fda", but with the suffix ".lua" (e.g. "MY.lua") in the same directory and fill it with these commands with your editor (notepad.exe o.e.):  
   
 
@@ -36,7 +36,7 @@ Save it.
     The number at the end (e.g. 512) should correspond to the bitrate that Penesound reports for each file.  
 6.  Change each file's extension from ".aifr" to ".fda".
 7.  Create a ".lua" script with the same name of each ".fda" file.
-8.  Place each pair of ".fda" and ".lua" files into one of the following directories, depending on the type of sound you're adding: "\\Data\\Sound\\", "\\Data\\Speech\\" or "\\Data\\Sfx\\".
+8.  Place each pair of ".fda" and ".lua" files into one of the following directories, depending on the type of sound you're adding: "\Data\Sound\", "\Data\Speech\" or "\Data\Sfx\".
 
   
 **Related Pages:**  

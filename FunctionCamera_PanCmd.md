@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionCamera_PanCmd](FunctionCamera_PanCmd)
 
-data\\locale\\scripts\\keybindings.lua
+data\locale\scripts\keybindings.lua
 
 # Comments
 

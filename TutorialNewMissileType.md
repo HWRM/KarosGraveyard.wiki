@@ -8,12 +8,12 @@ This tutorial also assumes that you have the [undumped](DefinitionUndump) Lua fi
 From this point on the template missile will be referred to as **\<template_missile\>**, and the new missile will be referred to as **\<new_missile\>**. Replace these names with the appropriate missile names (e.g., `hgn_longrangetorpedo` for the template missile, and `rng_phoenix2missile` for the new missile).  
   
 
-1.  Using Spooky's [Relic Archive Tool](UtilityBIG), extract the ".hod" file for **\<template_missile\>** from the "homeworld2.big" file. The ".hod" file will automatically be placed in the game's "Data\\missile\\**\<template_missile\>**" directory.
-2.  Go to the game's "Data\\missile" directory.
+1.  Using Spooky's [Relic Archive Tool](UtilityBIG), extract the ".hod" file for **\<template_missile\>** from the "homeworld2.big" file. The ".hod" file will automatically be placed in the game's "Data\missile\**\<template_missile\>**" directory.
+2.  Go to the game's "Data\missile" directory.
 3.  Copy and paste the "**\<template_missile\>**" directory to your desktop. Rename the copy to "**\<new_missile\>**".
 4.  Go to the "**\<new_missile\>**" directory.
 5.  Rename the "**\<template_missile\>**.events", "**\<template_missile\>**.miss" and "**\<template_missile\>**.hod" files to "**\<new_missile\>**.events", "**\<new_missile\>**.miss" and "**\<new_missile\>**.hod", respectively.
-6.  Go to the game's "Data\\scripts\\weaponfire" directory.
+6.  Go to the game's "Data\scripts\weaponfire" directory.
 7.  Copy and paste the "**\<template_missile\>**" directory to your desktop. Rename the copy to "**\<new_missile\>**".
 8.  Go to the "**\<new_missile\>**" directory.
 9.  Rename "**\<template_missile\>**.wf" file to "**\<new_missile\>**.wf".

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctiongetType](FunctiongetType)
 
-Defined in "data\\soundscripts\\speechlogic\\commands.lua".
+Defined in "data\soundscripts\speechlogic\commands.lua".
 
 # Comments
 

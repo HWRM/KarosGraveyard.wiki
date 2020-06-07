@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableTuning](VariableTuning)
 
-Found in "data\\scripts\\tuning.lua".  
+Found in "data\scripts\tuning.lua".  
   
 
 -----

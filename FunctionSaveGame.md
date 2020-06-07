@@ -9,7 +9,7 @@ Saves the game to disk.
   
 **Example**  
 
-`SaveGame("player:Campaign\\Ascension\\AutoSave_M01 1 Mission Start.sav")`
+`SaveGame("player:Campaign\Ascension\AutoSave_M01 1 Mission Start.sav")`
 
   
 **Arguments**  

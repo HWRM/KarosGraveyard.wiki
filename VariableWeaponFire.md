@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableWeaponFire](VariableWeaponFire)
 
-Weaponfire files can be found in the "data\\scripts\\weaponfire\\" directory.  
+Weaponfire files can be found in the "data\scripts\weaponfire\" directory.  
   
 
 -----

@@ -9,7 +9,7 @@ Plays the \<sFilePath\&Name\> fda audio file.
   
 **Example**  
 
-`Sound_SpeechPlay("data:sound\\speech\\nis\\nis_03\\56062")` Example taken from the Complex mod
+`Sound_SpeechPlay("data:sound\speech\nis\nis_03\56062")` Example taken from the Complex mod
 
   
 **Arguments**  

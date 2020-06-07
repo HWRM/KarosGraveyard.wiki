@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUIAnim](VariableUIAnim)
 
-From "data\\ui\\pings\\meshes\\\*.anim".  
+From "data\ui\pings\meshes\\*.anim".  
   
 
 -----

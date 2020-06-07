@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionparadeSlot](FunctionparadeSlot)
 
-data\\scripts\\formations\\\*.lua
+data\scripts\formations\\*.lua
 
 # Comments
 

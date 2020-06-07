@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [DocumentationLogfiles](DocumentationLogfiles)
 
-**Explanation of the .CSV logfiles in "Homeworld2\\Bin\\Logfiles\\"** by Mikail.  
+**Explanation of the .CSV logfiles in "Homeworld2\Bin\Logfiles\"** by Mikail.  
   
 **Introduction**  
 
@@ -16,7 +16,7 @@ To enable the generation of these logfiles, you must add the "-dumpPlayBalanceSt
 
   
 
-Unfortunately, the information contained in the logfiles is not as detailed as it might have been--e.g., you're not told the time of construction, death, or completion of research. Fortunately, in addition to the aforementioned logfiles, there are a set of [stat files](VariableProfileStats) that you can find in your "Homeworld2\\Bin\\Profiles\\Profile\<n\>\\Stats" folder. These stat files tell you the same information that appears in the "Game Statistics" screen at the end of each multiplayer/skirmish game, and are generated automatically at the end of a game (e.g., you don't need a special command-line switch to generate these files).
+Unfortunately, the information contained in the logfiles is not as detailed as it might have been--e.g., you're not told the time of construction, death, or completion of research. Fortunately, in addition to the aforementioned logfiles, there are a set of [stat files](VariableProfileStats) that you can find in your "Homeworld2\Bin\Profiles\Profile\<n\>\Stats" folder. These stat files tell you the same information that appears in the "Game Statistics" screen at the end of each multiplayer/skirmish game, and are generated automatically at the end of a game (e.g., you don't need a special command-line switch to generate these files).
 
   
 **Logfile File-names**  

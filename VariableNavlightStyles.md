@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableNavlightStyles](VariableNavlightStyles)
 
-data\\scripts\\navlightstyles\\default.navs  
+data\scripts\navlightstyles\default.navs  
   
 climbTime = 0  
 topWaitTime = 0.1  

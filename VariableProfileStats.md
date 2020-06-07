@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableProfileStats](VariableProfileStats)
 
-Found in the "Bin\\Profiles\\Profile\<n\>\\Stats" directory.  
+Found in the "Bin\Profiles\Profile\<n\>\Stats" directory.  
   
 
 -----

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUITacticalOverlaySettings](VariableUITacticalOverlaySettings)
 
-From "data\\ui\\tacticaloverlaysettings.lua".  
+From "data\ui\tacticaloverlaysettings.lua".  
   
 
 -----

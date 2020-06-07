@@ -5,10 +5,10 @@
 **Description**  
 
 None.  
-Used in "data\\ui\\subtitle.lua".
+Used in "data\ui\subtitle.lua".
 
   
-**Example** *(from "data\\ui\\subtitle.lua")*  
+**Example** *(from "data\ui\subtitle.lua")*  
 
 `addRegion(1, "Region1_Text", "Region1_Icon", "Region1_TextNarrow")`
 

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionUC_FamilyOverride](FunctionUC_FamilyOverride)
 
-data\\scripts\\unitcaps\\\*.lua
+data\scripts\unitcaps\\*.lua
 
 # Comments
 

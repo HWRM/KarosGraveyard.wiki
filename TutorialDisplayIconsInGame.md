@@ -51,7 +51,7 @@ In the shipicons.lua file, add an entry for the ship, pointing to the picture fi
     { 
         LargeIcon = 
         { 
-            texture = "DATA:\\Ship\\Icons\\icon_ships_pds.mres", 
+            texture = "DATA:\Ship\Icons\icon_ships_pds.mres", 
             textureUV_TL = { 0, 128, }, 
             textureUV_WH = { 192, 64, }, 
             stretchOnDraw = 1, 

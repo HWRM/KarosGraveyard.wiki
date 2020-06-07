@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUITacticalIcons](VariableUITacticalIcons)
 
-From "data\\ui\\tacticalicons\\\*.ti".  
+From "data\ui\tacticalicons\\*.ti".  
   
 
 -----

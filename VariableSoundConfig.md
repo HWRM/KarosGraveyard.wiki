@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSoundConfig](VariableSoundConfig)
 
-Found in "data\\soundscripts\\soundconfig.lua".  
+Found in "data\soundscripts\soundconfig.lua".  
   
 
 -----

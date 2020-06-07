@@ -3,7 +3,7 @@
 **Misc 1**  
 _INPUT = "unknown type: userdata",  
 _LuaConfig = "unknown type: userdata",  
-_LuaConfigName = "data:leveldata\\multiplayer\\specialfleets.lua",  
+_LuaConfigName = "data:leveldata\multiplayer\specialfleets.lua",  
 _OUTPUT = "unknown type: userdata",  
 _STDERR = "unknown type: userdata",  
 _STDIN = "unknown type: userdata",  

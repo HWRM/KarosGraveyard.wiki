@@ -5,7 +5,7 @@
 Description**  
 
 This function must be called from within an event table. It displays at the left top of the screen an actor's image along with the specified text or pre-defined string. Use [SubtitleAdd](FunctionSubtitle_Add) to call a similar function from a normal chunk (outside a table event).  
-Note: this function is defined in "data\\scripts\\scar\\scar_util.lua".
+Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
   
 **Examples**  

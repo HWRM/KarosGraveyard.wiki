@@ -4,7 +4,7 @@
   
 **Introduction**  
 
-First, [download](http://web.archive.org/*/www.swcombine-asp.com/dl/FuelConsumptionDemo.zip) the "fuelburn.lua" script and install it into "Data\\Scripts\\Fuelburn\\".
+First, [download](http://web.archive.org/*/www.swcombine-asp.com/dl/FuelConsumptionDemo.zip) the "fuelburn.lua" script and install it into "Data\Scripts\Fuelburn\".
 
   
 

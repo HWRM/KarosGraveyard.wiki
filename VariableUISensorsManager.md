@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUISensorsManager](VariableUISensorsManager)
 
-From "data\\ui\\sensorsmanager\\sensorsmanager.lua".  
+From "data\ui\sensorsmanager\sensorsmanager.lua".  
   
 
 -----

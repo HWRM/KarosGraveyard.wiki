@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableUI](VariableUI)
 
-From "data\\ui\\ui.lua".  
+From "data\ui\ui.lua".  
   
 
 -----

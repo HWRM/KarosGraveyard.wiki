@@ -2,7 +2,7 @@
 
 **How to Change the Unit Caps** by rc mad  
   
-Download and install the [Decompiled Data](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) package into your "Data" directory, i.e. "C:\\Program Files\\Sierra\\Homeworld2\\Data". After you install the tools, the unit cap scripts for both singleplayer and multiplayer/skirmish will be in the "Data\\scripts\\unitcaps" directory. They'll open with [NotePad](NotePad). "large.lua", "normal.lua" and "small.lua" refer to multiplayer/skirmish and "singleplayer.lua" refers to singleplayer, obviously. You only want to change numbers, nothing else.  
+Download and install the [Decompiled Data](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) package into your "Data" directory, i.e. "C:\Program Files\Sierra\Homeworld2\Data". After you install the tools, the unit cap scripts for both singleplayer and multiplayer/skirmish will be in the "Data\scripts\unitcaps" directory. They'll open with [NotePad](NotePad). "large.lua", "normal.lua" and "small.lua" refer to multiplayer/skirmish and "singleplayer.lua" refers to singleplayer, obviously. You only want to change numbers, nothing else.  
   
 **Singleplayer**  
   

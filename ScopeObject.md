@@ -47,7 +47,7 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [globals](Functionglobals)  
   
 **I**  
-[import](Functionimport) defined in "data\\scripts\\utilityfunctions.lua"  
+[import](Functionimport) defined in "data\scripts\utilityfunctions.lua"  
   
 **L**  
 [LoadHODFile](FunctionLoadHODFile)  
@@ -56,8 +56,8 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [loadShipPatchList](FunctionloadShipPatchList)  
   
 **M**  
-[mc](Functionmc) defined in "data\\scripts\\utilityfunctions.lua"  
-[mc_init](Functionmc_init) defined in "data\\scripts\\utilityfunctions.lua"  
+[mc](Functionmc) defined in "data\scripts\utilityfunctions.lua"  
+[mc_init](Functionmc_init) defined in "data\scripts\utilityfunctions.lua"  
   
 **N**  
 [newtag](Functionnewtag)  
@@ -65,10 +65,10 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [nextvar](Functionnextvar)  
   
 **P**  
-[p_import](Functionp_import) defined in "data\\scripts\\utilityfunctions.lua"  
-[p_setpath](Functionp_setpath) defined in "data\\scripts\\utilityfunctions.lua"  
+[p_import](Functionp_import) defined in "data\scripts\utilityfunctions.lua"  
+[p_setpath](Functionp_setpath) defined in "data\scripts\utilityfunctions.lua"  
 [print](Functionprint)  
-[printShipsFile](FunctionprintShipsFile) defined in "data\\scripts\\utilityfunctions.lua"  
+[printShipsFile](FunctionprintShipsFile) defined in "data\scripts\utilityfunctions.lua"  
   
 **R**  
 [rawget](Functionrawget)  
@@ -88,7 +88,7 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [setMiscValues](FunctionsetMiscValues)  
 [setPenetration](FunctionsetPenetration)  
 [settag](Functionsettag)  
-[settagmethod](Functionsettagmethod) defined in "data\\scripts\\utilityfunctions.lua"  
+[settagmethod](Functionsettagmethod) defined in "data\scripts\utilityfunctions.lua"  
 [sort](Functionsort)  
 [SpawnDustCloudOnDeath](FunctionSpawnDustCloudOnDeath)  
 [SpawnSalvageOnDeath](FunctionSpawnSalvageOnDeath)  
@@ -110,7 +110,7 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 **T**  
 [tag](Functiontag)  
 [tinsert](Functiontinsert)  
-[tostring](Functiontostring) defined in "data\\scripts\\utilityfunctions.lua"  
+[tostring](Functiontostring) defined in "data\scripts\utilityfunctions.lua"  
 [tremove](Functiontremove)  
 [type](Functiontype)  
 [typeid](Functiontypeid)

@@ -25,7 +25,7 @@ This assumes you have an image you want to import into HW2 as a badge. I show ho
 1.  Open the file.
 2.  Erase the parts that you want to be transparent. You want to make sure that the checkered background is showing in these areas.
 3.  In the menu bar, select **Image** \> **Image Size..**. Make sure **Constrain Proportions** is unclicked, then change the two boxes under **Pixel Dimensions** to 64. Click **Ok**.
-4.  All that's left is to save out the image in the proper format. To do this, go to the menu bar. **File** \> **Save As...**. Save the file as a Targa (".tga") with 32bits/pixel resolution, in the folder "C:\\Program Files\\Sierra\\[Homeworld2](Homeworld2)\\Bin\\Profiles\\Badges\\".
+4.  All that's left is to save out the image in the proper format. To do this, go to the menu bar. **File** \> **Save As...**. Save the file as a Targa (".tga") with 32bits/pixel resolution, in the folder "C:\Program Files\Sierra\Homeworld2\Bin\Profiles\Badges\".
 
   
   

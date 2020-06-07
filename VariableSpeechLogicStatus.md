@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicStatus](VariableSpeechLogicStatus)
 
-Found in "data\\soundscripts\\speechlogic\\status.html".  
+Found in "data\soundscripts\speechlogic\status.html".  
   
 
 -----
@@ -49,8 +49,8 @@ attackMap table
 \<SquadronName\> table  
 
 [1] string beginning with "STATUS_"  
-[2] integer variable defined in "data\\soundscripts\\chatter.lua"  
-[3] integer variable defined in "data\\soundscripts\\chatter.lua"
+[2] integer variable defined in "data\soundscripts\chatter.lua"  
+[3] integer variable defined in "data\soundscripts\chatter.lua"
 
   
 attackMapFC table  

@@ -9,7 +9,7 @@ Loads a saved game.
   
 **Example**  
 
-`LoadGame("player:Campaign\\Ascension\\AutoSave_M01 1 Mission Start.sav")`
+`LoadGame("player:Campaign\Ascension\AutoSave_M01 1 Mission Start.sav")`
 
   
 **Arguments**  

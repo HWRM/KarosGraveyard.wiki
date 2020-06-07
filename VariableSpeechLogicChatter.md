@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicChatter](VariableSpeechLogicChatter)
 
-Found in "data\\soundscripts\\speechlogic\\chatter.lua".  
+Found in "data\soundscripts\speechlogic\chatter.lua".  
   
 
 -----

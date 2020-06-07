@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableProfilePlayerConfig](VariableProfilePlayerConfig)
 
-From "bin\\profiles\\profile\<n\>\\playercfg.lua".  
+From "bin\profiles\profile\<n\>\playercfg.lua".  
   
 
 -----

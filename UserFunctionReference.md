@@ -13,7 +13,7 @@ If you've created any functions that you feel are useful, and would like to shar
 - None.
 
   
-**Autoexec Functions** These functions go into "[Homeworld2](Homeworld2)\\Bin\\Autoexec.lua".  
+**Autoexec Functions** These functions go into "Homeworld2\Bin\Autoexec.lua".  
 
 - [updateTimer](UserFunctionupdateTimer) by Eiden & Mecha. Displays an in-game timer.
 

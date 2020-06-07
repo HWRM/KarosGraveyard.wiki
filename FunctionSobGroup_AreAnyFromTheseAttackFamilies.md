@@ -15,7 +15,7 @@ Returns true if any ship in \<sSobGroupName\> belongs to any of the specified at
 **Arguments**  
 
 **\<sSobGroupName\>:** the name of the sobgroup.  
-**\<sFamilies\>**: a comma separated string (e.g., "Frigate, Corvette, Fighter"), where each entry is an attack family name from "...\\data\\scripts\\FamilyList.lua".
+**\<sFamilies\>**: a comma separated string (e.g., "Frigate, Corvette, Fighter"), where each entry is an attack family name from "...\data\scripts\FamilyList.lua".
 
   
   

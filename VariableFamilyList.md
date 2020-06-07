@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableFamilyList](VariableFamilyList)
 
-Found in "data\\scripts\\familylist.lua"  
+Found in "data\scripts\familylist.lua"  
   
 
 -----

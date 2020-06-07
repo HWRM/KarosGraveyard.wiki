@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionUC_ShipType](FunctionUC_ShipType)
 
-data\\scripts\\unitcaps\\\*.lua
+data\scripts\unitcaps\\*.lua
 
 # Comments
 

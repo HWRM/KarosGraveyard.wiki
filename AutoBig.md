@@ -3,17 +3,17 @@
 To create a big file and execute homeworld 2 with one single mouseclick:  
   
 You need to modify all dirs/driveletters for your use.  
-Place Archive.exe, doBigProj1.bat, f.f, foot.txt, head.txt, msvcp70.dll, msvcr70.dll, y.y in D:\\HW2Proj\\  
+Place Archive.exe, doBigProj1.bat, f.f, foot.txt, head.txt, msvcp70.dll, msvcr70.dll, y.y in D:\HW2Proj\  
 msvcp70.dll and msvcr70.dll are needed for Archive.exe.  
-Place all your 'data' in d:\\HW2Proj\\[Proj1](Proj1)\\.  
-The archive created by the following batch files is recognized as "data" by [Homeworld2](Homeworld2).exe when placed in the [Homeworld2](Homeworld2)\\Data\\ folder because of the alias="data" parameter in "head.txt".  
+Place all your 'data' in d:\HW2Proj\Proj1\  
+The archive created by the following batch files is recognized as "data" by Homeworld2.exe when placed in the Homeworld2\Data\ folder because of the alias="data" parameter in "head.txt".  
 The batch file "doBigProj1.bat" compresses and puts the archive in the right folder which is called by [Proj1](Proj1).bat.  
   
-Create the following batchfile in your "[Homeworld2](Homeworld2)"-folder and create a shortcut to it on your desktop.  
+Create the following batchfile in your "Homeworld2"-folder and create a shortcut to it on your desktop.  
 This will be the file you will be executing with "one single mouse click".  
 (remove the yellow question marks, that's wickid, some kinde of feature of this page):  
   
-d:\\progra\~1\\sierra\\homewo\~1\\[Proj1](Proj1).bat:  
+d:\progra\~1\sierra\homewo\~1\Proj1.bat:  
   
 
     @echo off
@@ -25,7 +25,7 @@ d:\\progra\~1\\sierra\\homewo\~1\\[Proj1](Proj1).bat:
 
   
   
-D:\\HW2Proj\\doBigProj1.bat:  
+D:\HW2Proj\doBigProj1.bat:  
   
 
     @echo off
@@ -41,7 +41,7 @@ D:\\HW2Proj\\doBigProj1.bat:
 
   
   
-D:\\HW2Proj\\head.txt:  
+D:\HW2Proj\head.txt:  
   
 
     Archive name="Proj1"
@@ -57,14 +57,14 @@ D:\\HW2Proj\\head.txt:
 
   
   
-D:\\HW2Proj\\foot.txt:  
+D:\HW2Proj\foot.txt:  
   
 
     TOCEnd
 
   
   
-D:\\HW2Proj\\f.f:  
+D:\HW2Proj\f.f:  
   
 
 ``` 
@@ -73,7 +73,7 @@ f
 
   
   
-D:\\HW2Proj\\y.y:  
+D:\HW2Proj\y.y:  
   
 
 ``` 

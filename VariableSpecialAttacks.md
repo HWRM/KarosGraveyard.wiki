@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableSpecialAttacks](VariableSpecialAttacks)
 
-Found in "data\\scripts\\specialattacks.lua".  
+Found in "data\scripts\specialattacks.lua".  
   
 
 -----

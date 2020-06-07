@@ -10,7 +10,7 @@
 **Example**  
 
 `execute("dir > dir.text")`  
-This example will output the directory contents (from the DOS command "dir") to the file dir.text, which will be in the same folder as the homeworld2.exe (bin\\release).
+This example will output the directory contents (from the DOS command "dir") to the file dir.text, which will be in the same folder as the homeworld2.exe (bin\release).
 
   
 **Arguments**  

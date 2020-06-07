@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableMeshAnimation](VariableMeshAnimation)
 
-Found in "data\\scripts\\meshanimation.lua".  
+Found in "data\scripts\meshanimation.lua".  
   
 
 -----

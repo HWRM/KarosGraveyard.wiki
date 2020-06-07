@@ -5,7 +5,7 @@
   
 **Step 1: create a lua file containing the template to use**  
   
-Let's create a file named ATI.lua and put it in data:[LevelData](LevelData)\\\\ATI.lua. Note that we can put it anywhere except in the multiplayer folder (where it would be mistakenly taken for a gamerule).  
+Let's create a file named ATI.lua and put it in data:[LevelData](LevelData)\\ATI.lua. Note that we can put it anywhere except in the multiplayer folder (where it would be mistakenly taken for a gamerule).  
   
 There we create a template called "Message" with the following script:  
 
@@ -53,7 +53,7 @@ In the following example, the function is called with two arguments: the text an
 
 ```lua
 function OnInit()
-    ATI_LoadTemplates("data:LevelData\\ATI.lua")
+    ATI_LoadTemplates("data:LevelData\ATI.lua")
     local message = "Welcome"
     local rect = {0.49, 0.2, 0, 0}
     Display_Message(message, rect)
@@ -111,7 +111,7 @@ Then we can display the text in whatever colour we like using ATI_AddColour() in
 
 ```lua
 function OnInit()
-    ATI_LoadTemplates("data:LevelData\\ATI.lua")
+    ATI_LoadTemplates("data:LevelData\ATI.lua")
     local message = "Welcome in yellow"
     local rect = {0.49, 0.2, 0, 0}
     local colour = {1, 1, 0, 1}
@@ -135,7 +135,7 @@ It is possible to have several messages displayed and periodically updated on sc
 
 ```lua
 function OnInit()
-    ATI_LoadTemplates("data:LevelData\\campaign\\tutorial\\m02\\ATI.lua")
+    ATI_LoadTemplates("data:LevelData\campaign\tutorial\m02\ATI.lua")
     message = {}
     rect = {}
     colour = {}

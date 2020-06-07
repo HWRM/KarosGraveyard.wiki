@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [FunctionAdjustForBadDrivers](FunctionAdjustForBadDrivers)
 
-Defined in "bin\\driverconfig.lua".
+Defined in "bin\driverconfig.lua".
 
 # Comments
 

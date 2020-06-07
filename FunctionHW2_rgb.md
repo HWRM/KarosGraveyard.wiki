@@ -5,7 +5,7 @@
 **Description**  
 
 Converts standard RGB color components to an integer value required by the [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup) function.  
-Note: this function is defined in "\\[Homeworld2](Homeworld2)\\Data\\Scripts\\SCAR\\SCAR_Util.lua".
+Note: this function is defined in "\Homeworld2\Data\Scripts\SCAR\SCAR_Util.lua".
 
   
 **Example**  

@@ -18,7 +18,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
   
 **Prep Work:**  
 
-- Install Relic DDS plugin (which is actually an nvidia one) from "C:\\Program Files\\Relic Developer's Network\\tools\\Photoshop\\Plug-Ins\\File Formats" and move it to the "C:\\Program Files\\Adobe\\Photoshop Elements\\Plug-Ins\\File Formats" directory.
+- Install Relic DDS plugin (which is actually an nvidia one) from "C:\Program Files\Relic Developer's Network\tools\Photoshop\Plug-Ins\File Formats" and move it to the "C:\Program Files\Adobe\Photoshop Elements\Plug-Ins\File Formats" directory.
 - Take a screenshot (or any image you want really) to represent the level's thumbnail image.
 
   

@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [VariableProfilePlayerList](VariableProfilePlayerList)
 
-From "bin\\profiles\\profile\<n\>\\playerlist.lua".  
+From "bin\profiles\profile\<n\>\playerlist.lua".  
   
 
 -----
