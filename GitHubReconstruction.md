@@ -69,7 +69,7 @@ Make old links usable:
 	(http://
 	(http://web.archive.org/*/
 ```
-8. Ran additional find and replace operations as needed.
+8. Ran many additional find and replace operations as needed. The results of which can be seen in the [Revision History](_history) during May and June 2020.
 9. Some multiple-line code formatting did not get converted well. Opened the directory containing all original HTML pages in [Visual Studio Code](https://code.visualstudio.com/). Ran a series of RegEx find operations on all pages as documented below. Then manually corrected the code in the corresponding markdown files.
 ```
 ^[^t]*?</tt>
