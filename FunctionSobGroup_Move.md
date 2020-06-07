@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Move](FunctionSobGroup_Move)
-
 **SobGroup_Move(\<iPlayerIndex\>, \<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Makes all ships in \<sSobGroupName\> belonging to player \<iPlayerIndex\> move t
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

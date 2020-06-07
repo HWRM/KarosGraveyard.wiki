@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer_AddSubSystemFromSobGroup](FunctionEventPointer_AddSubSystemFromSobGroup)
-
 **EventPointer_AddSubSystemFromSobGroup(\<sSubSystemType\>, \<sSobGroupName\>, \<iColour\>, \<fRadius\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Displays an event pointer around the first subsystem of \<sSubSystemType\> in th
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

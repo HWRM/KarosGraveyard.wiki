@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Spawn](FunctionSobGroup_Spawn)
-
 **SobGroup_Spawn(\<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Makes \<sSobGroupName\> spawn (hyperspace without any visual effect and without 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

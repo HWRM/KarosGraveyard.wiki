@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_SubTitleEvent](FunctionHW2_SubTitleEvent)
-
 **HW2_SubTitleEvent(\<iActor\>, \<sText\>, \<fTime\>)  
   
 Description**  
@@ -48,8 +46,8 @@ Actor_FleetIntel
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

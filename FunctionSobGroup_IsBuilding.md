@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsBuilding](FunctionSobGroup_IsBuilding)
-
 **SobGroup_IsBuilding(\<sSobGroupName\>, \<sItemName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any ship in \<sSobGroupName\> is building the specified item.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

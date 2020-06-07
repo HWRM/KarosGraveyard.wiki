@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_Exist](FunctionCPU_Exist)
-
 **CPU_Exist(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if the player is a CPU player, and false if it is a human player or
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

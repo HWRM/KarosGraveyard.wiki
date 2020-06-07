@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusCameraPoint](FunctionCamera_FocusCameraPoint)
-
 **Camera_FocusCameraPoint(\<sCameraPoint\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Allows us to use a Camera Point with a transition time to the camera point.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

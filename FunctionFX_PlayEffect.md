@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffect](FunctionFX_PlayEffect)
-
 **FX_PlayEffect(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ If you want to trigger a large capital ship explosion ("dmg_capital_explosion_la
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

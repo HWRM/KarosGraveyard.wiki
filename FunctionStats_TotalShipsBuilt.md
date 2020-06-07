@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalShipsBuilt](FunctionStats_TotalShipsBuilt)
-
 **Stats_TotalShipsBuilt(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns the total number of squadrons spawned or built by a player during a game
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddAbility](FunctionaddAbility)
-
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
   
 **Description**  
@@ -695,7 +693,7 @@ No additional arguments.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 Added function description.  
 Added [CanAttack](CanAttack) example.  
@@ -746,6 +744,6 @@ While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on [CloakAbil
 
 --[PaulDiederich](PaulDiederich) (2006-05-12 21:00:23)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

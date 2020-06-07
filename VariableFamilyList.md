@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableFamilyList](VariableFamilyList)
-
 Found in "data\scripts\familylist.lua"  
   
 
@@ -96,8 +94,8 @@ numParam integer
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

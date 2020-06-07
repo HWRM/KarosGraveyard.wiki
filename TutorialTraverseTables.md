@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialTraverseTables](TutorialTraverseTables)
-
 **How to Retrieve Values from Within Different Files** by Mikali  
   
 **Retrieving Values**  
@@ -64,8 +62,8 @@ You could then compare the returned values against, for instance, the makeup of 
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

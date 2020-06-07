@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetPosition](FunctionSobGroup_GetPosition)
-
 **SobGroup_GetPosition(\<sSobGroupName\>)**  
   
 **Description**  
@@ -24,7 +22,7 @@ Returns a table consisting of the sobgroup's X, Y, and Z coordinates (in that or
 
 [Definition: handedness](DictionaryHandedness)
 
-# Comments
+## Comments
 
 Coordinates are returned in XYZ order. It's the handedness of the coordinate system that is backwards when compared to many other programs, not the order in which the coordinate values are stored in tables.
 
@@ -34,6 +32,6 @@ Starting with, using the example on the page, sob_position[1] to ..[3]
 
 --Mostly_harmless (2007-01-29 10:28:19)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

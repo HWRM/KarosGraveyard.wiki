@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialDisplayIconsInGame](TutorialDisplayIconsInGame)
-
 ## How To Display Custom Icons In Game (using Relic's method)
 
   
@@ -66,8 +64,8 @@ textureUV_TL indicates the top left coordinates of the box where the icon pictur
 SunTzu  
 9 June 2006
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

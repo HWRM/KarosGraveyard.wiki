@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetScreenEnabled](FunctionUI_SetScreenEnabled)
-
 **UI_SetScreenEnabled(\<sScreenName\>, \<bEnable\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Unknown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

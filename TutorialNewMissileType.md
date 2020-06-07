@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialNewMissileType](TutorialNewMissileType)
-
 **How to Create a New Missile Type** by [Ranger](RangerHW).  
   
 The following tutorial describes how to create a new missile type using an existing missile type as a template.  
@@ -31,8 +29,8 @@ Steps 10 and 11 are the only steps where you will need to edit the contents of a
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

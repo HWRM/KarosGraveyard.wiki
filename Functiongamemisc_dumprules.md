@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functiongamemisc_dumprules](Functiongamemisc_dumprules)
-
 **gamemisc_dumprules()**  
   
 **Description:**  
@@ -16,8 +14,8 @@ Prints the names of the currently active rules.
 
 None.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

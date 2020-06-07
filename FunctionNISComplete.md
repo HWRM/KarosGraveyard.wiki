@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionNISComplete](FunctionNISComplete)
-
 **NISComplete(\<iNISIndex\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if the given NIS is complete.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialBigFileCreator](TutorialBigFileCreator)
-
 **How to Create a ".big" File Using "archive.exe"** by jpaugh78, FrankDark, and Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)  
   
 
@@ -139,8 +137,8 @@ Thanks goes to FinalCat for actually figuring this out...but I helped him....kin
 - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
 - [How to Add the HW2_ROOT Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

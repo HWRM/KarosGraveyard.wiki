@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Empty](FunctionSobGroup_Empty)
-
 **SobGroup_Empty(\<sSobGroupName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Use this instead of [SobGroup_Count](FunctionSobGroup_Count) to check if the gro
 
 [SobGroup_Count](FunctionSobGroup_Count)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

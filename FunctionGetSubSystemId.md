@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetSubSystemId](FunctionGetSubSystemId)
-
 **[GetSubSystemId](GetSubSystemId)(\<sSubSystemName\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Always gives a number, even if there isn't a subsystem with the given name.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

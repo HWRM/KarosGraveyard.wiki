@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_UseCameraPoint](FunctionCamera_UseCameraPoint)
-
 **Camera_UseCameraPoint(\<sCameraName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Uses a camera point created in a .level file with [addCamera](FunctionaddCamera)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

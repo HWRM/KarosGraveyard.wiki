@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_ShareVision](FunctionPlayer_ShareVision)
-
 **Player_ShareVision(\<iPlayer1\>, \<iPlayer2\>, \<bVisible\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Allows \<iPlayer1\> and \<iPlayer2\> to each see what the other sees.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

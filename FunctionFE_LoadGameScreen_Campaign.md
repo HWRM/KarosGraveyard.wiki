@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE_LoadGameScreen_Campaign](FunctionFE_LoadGameScreen_Campaign)
-
 **FE_LoadGameScreen_Campaign()**  
   
 **Description**  
@@ -21,8 +19,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

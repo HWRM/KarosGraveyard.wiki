@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionfogAddInterpolator](FunctionfogAddInterpolator)
-
 **fogAddInterpolator(\<sBuf\>, \<fDuration\>, \<fTarget\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Adds an interpolator for fog.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

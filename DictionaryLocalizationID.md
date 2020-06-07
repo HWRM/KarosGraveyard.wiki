@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DictionaryLocalizationID](DictionaryLocalizationID)
-
 **Localization ID**  
   
 **Definition**  
@@ -16,8 +14,8 @@ The text for the "cancel" button is entry number **5156** in "ui.ucs".
 
 [HW2 Dictionary](DictionaryReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

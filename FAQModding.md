@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FAQModding](FAQModding)
-
 **HW2 Modding FAQ**  
   
 Please direct any comments or questions regarding this FAQ [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20011) or [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993).  
@@ -467,7 +465,7 @@ A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). B
 
 [Newbie Guide](FAQNewbie)
 
-# Comments
+## Comments
 
 Um, this is bad....
 
@@ -485,6 +483,6 @@ Hey! Where's the FAQ?
 
 --proxymv.mov.vic.gov.au (2005-03-20 00:10:54)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

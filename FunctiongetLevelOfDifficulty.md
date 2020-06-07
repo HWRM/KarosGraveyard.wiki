@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctiongetLevelOfDifficulty](FunctiongetLevelOfDifficulty)
-
 **getLevelOfDifficulty()**  
   
 **Description**  
@@ -17,8 +15,8 @@ The level of difficulty can be set using the [setLevelOfDifficulty](FunctionsetL
 
 None.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

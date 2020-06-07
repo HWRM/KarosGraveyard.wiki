@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionatan2](Functionatan2)
-
 **atan2(\<fY\>, \<fX\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Returns the angle (in degrees) from the X axis to a point (\<fY\>, \<fX\>).
 
 [LUA 4 Manual: 6.3 Mathematical Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.3)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

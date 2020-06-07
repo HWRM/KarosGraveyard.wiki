@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [LuaDC](LuaDC)
-
 jkl;kjl;
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [functionGetGameRubric](functionGetGameRubric)
-
 **[GetGameRubric](GetGameRubric)()**  
   
 **Description**  
@@ -20,8 +18,8 @@ GR_CAMPAIGN = 1
 
 None.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

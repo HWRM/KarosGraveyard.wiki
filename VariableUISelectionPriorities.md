@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUISelectionPriorities](VariableUISelectionPriorities)
-
 **Description**  
 
 *"Definitions for context-sensitive selection priority modifiers. These modifiers are multiplied by the selection priorities defined in ShipTuning and other tuning spreadsheets. Modifiers can be applied based on sobtype, "owner" (friendly, allied, enemy) (ships only) or by ability (ships only). By default all modifiers are 1.0."* - from "data\ui\selectionpriorities.lua" in the RDN Tools.
@@ -68,8 +66,8 @@ depthModifier float. *"Multiplied by `(dethLogMax - log(depth))`."*
 depthLogMax float. *"`log(max distance)`"*  
 priorityMin float. *"Minimum priority (factor of max) considered to pass band-box filtering."*
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_Pause](FunctionUniverse_Pause)
-
 **Universe_Pause(\<bPause\>, \<fNumSeconds\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: not sure why the first argument is necessary, unless the function works in
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

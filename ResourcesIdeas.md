@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesIdeas](ResourcesIdeas)
-
 **Speculation/Ideas**  
 
 [Mission Objective Brainstorming](MissionIdeas) by Mikali.
@@ -68,8 +66,8 @@
 
 [HW2 Tournament Idea](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=139876)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_IsMessageDone](FunctionSubtitle_IsMessageDone)
-
 **Subtitle_IsMessageDone()**  
   
 **Description**  
@@ -25,8 +23,8 @@ Returns true if there is no message displayed on screen when the function is cal
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

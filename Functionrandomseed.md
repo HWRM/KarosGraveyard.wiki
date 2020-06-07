@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionrandomseed](Functionrandomseed)
-
 **randomseed(\<fNumber\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Note: as of the 1.1 patch, this function no longer works in gamerules.
 
 [LUA 4 Manual: 6.3 Mathematical Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.3)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

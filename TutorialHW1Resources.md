@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialHW1Resources](TutorialHW1Resources)
-
 **HW1 to HW2 Map Conversion** by Mikali.  
 You can discuss this page [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611).  
   
@@ -291,8 +289,8 @@ Though not directly related to the conversion of maps, another difference that a
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

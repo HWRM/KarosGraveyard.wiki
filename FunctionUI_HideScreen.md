@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_HideScreen](FunctionUI_HideScreen)
-
 **UI_HideScreen(\<sScreenName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Hides (closes) the named screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

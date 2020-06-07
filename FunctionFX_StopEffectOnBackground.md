@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEffectOnBackground](FunctionFX_StopEffectOnBackground)
-
 **FX_StopEffectOnBackground(\<iIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Stops an effect playing on the background.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

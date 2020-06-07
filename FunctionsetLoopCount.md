@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetLoopCount](FunctionsetLoopCount)
-
 **setLoopCount(\<sShipName\>, \<sAnimName\>, \<nLoops\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Returns nothing
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

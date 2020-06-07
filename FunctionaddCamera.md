@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddCamera](FunctionaddCamera)
-
 **addCamera(\<sCameraName\>, \<tTarget\>, \<tOrigin\>)**  
   
 **Description**  
@@ -34,8 +32,8 @@ I think you can only have a maximum of 20 (set in "camera.lua"). --Mikali
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

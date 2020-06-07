@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CaptureSobGroup](FunctionSobGroup_CaptureSobGroup)
-
 **SobGroup_CaptureSobGroup(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes \<sSobGroupName\> capture \<sSobGroupTargetName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

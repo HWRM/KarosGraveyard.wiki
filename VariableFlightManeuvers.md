@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableFlightManeuvers](VariableFlightManeuvers)
-
 Found in "data\scripts\flightmaneuvers.lua".  
   
 
@@ -32,8 +30,8 @@ rotationAccelerationMultiplier integer
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

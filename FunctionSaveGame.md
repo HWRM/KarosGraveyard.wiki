@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSaveGame](FunctionSaveGame)
-
 **[SaveGame](SaveGame)(\<sSaveGamePath\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Saves the game to disk.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAddSubSystemMultiplier](FunctionAddSubSystemMultiplier)
-
 See [AddShipMultiplier](FunctionAddShipMultiplier).  
   
 **Related Pages:**  
@@ -8,8 +6,8 @@ See [AddShipMultiplier](FunctionAddShipMultiplier).
 
 [AddShipMultiplier](FunctionAddShipMultiplier)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

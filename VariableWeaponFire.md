@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableWeaponFire](VariableWeaponFire)
-
 Weaponfire files can be found in the "data\scripts\weaponfire\" directory.  
   
 
@@ -16,12 +14,12 @@ deathtype string
 hit_sfx string path  
 nopentrate_sfx string path
 
-# Comments
+## Comments
 
 only bulletfx seems to change anything wile the hitfx and nopentratefx seem to do nothing
 
 --DoGgets (2007-05-29 00:36:41)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetAttackTargetPriority](FunctionCPU_SetAttackTargetPriority)
-
 **CPU_SetAttackTargetPriority(\<iPlayerIndex\>, \<iAttackGroup\>, \<iAttackPriority\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Presumably sets the priority level of a certain type of enemy ships.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

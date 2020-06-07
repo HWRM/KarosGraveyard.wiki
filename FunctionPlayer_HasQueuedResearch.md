@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasQueuedResearch](FunctionPlayer_HasQueuedResearch)
-
 **Player_HasQueuedResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns true if \<iPlayerIndex\> is currently researching \<sResearch\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

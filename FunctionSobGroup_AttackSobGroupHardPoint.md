@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AttackSobGroupHardPoint](FunctionSobGroup_AttackSobGroupHardPoint)
-
 **SobGroup_AttackSobGroupHardPoint(\<sSobGroupName\>, \<sSobGroupTargetName\>, \<sTargetHardPoint\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Makes \<sSobGroupName\> attack all the subsystems on \<sTargetHardPoint\> that b
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

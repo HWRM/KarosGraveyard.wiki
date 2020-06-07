@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionupdateTimer](UserFunctionupdateTimer)
-
 **updateTimer()**  
   
 **Description**  
@@ -32,8 +30,8 @@ function updateTimer()
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

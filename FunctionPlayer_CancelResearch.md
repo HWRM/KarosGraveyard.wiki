@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_CancelResearch](FunctionPlayer_CancelResearch)
-
 **Player_CancelResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Only works if the reseach is actually in progress.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_FillShipsByType](FunctionPlayer_FillShipsByType)
-
 **Player_FillShipsByType(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
@@ -30,7 +28,7 @@ Note: \<sSobGroupNameOut\> must be created before the function is called.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 Clarified the description and added that docked ships are ignored by the function.
 
@@ -98,6 +96,6 @@ Are you referring to that extra **would**? Geez...
 
 --Mikali (2006-07-18 01:31:39)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionround](UserFunctionround)
-
 **round(\<fNumber\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Rounds a number to the nearest integer.
 
 [User-Function Reference](UserFunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

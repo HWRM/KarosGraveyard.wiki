@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetShipId](FunctionGetShipId)
-
 **GetShipId(\<sShipType\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Note: this is it being used in Mission 1 to determine if you've built at least 1
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

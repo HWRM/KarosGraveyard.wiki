@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDefendTargetCapturePriority](FunctionCPU_SetDefendTargetCapturePriority)
-
 **CPU_SetDefendTargetCapturePriority(\<iPlayerIndex\>, \<iTargetIndex\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Presumably sets the defense assignment indexed as \<iTargetIndex\> as a priority
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

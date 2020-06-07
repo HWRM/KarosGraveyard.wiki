@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace_SetStateForPlayer](FunctionHyperspace_SetStateForPlayer)
-
 **Hyperspace_SetStateForPlayer(\<iPlayerIndex\>, \<bHyperspaceState\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Enable/disable hyperspacing for a player.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFOW_ForceUpdate](FunctionFOW_ForceUpdate)
-
 **FOW_ForceUpdate()**  
   
 **Description**  
@@ -24,8 +22,8 @@ Forces an update to the fog-of-war (FOW) *only* if the universe is paused. Other
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

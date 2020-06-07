@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Modhiigaran00](Modhiigaran00)
-
 **Modified Starting/Persistant Fleet**  
   
 For your reference, here's a heavily modified "hiigaran00.lua".  
@@ -498,8 +496,8 @@ For your reference, here's a heavily modified "hiigaran00.lua".
   
 **Discussion:**  
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

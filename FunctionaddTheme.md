@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddTheme](FunctionaddTheme)
-
 **addTheme(\<iThemeNumber\>, \<tColour\>, \<fFadeIn\>, \<fFadeOut\> [, \<iPlayerColour\>, \<sBitmapBaseName\>, \<iNumBitmaps\>])**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: this function is called in "data\ui\subtitle.lua".
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

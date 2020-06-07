@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_GatheredRUs](FunctionStats_GatheredRUs)
-
 To be filled in later. --Thought
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SwitchOwner](FunctionSobGroup_SwitchOwner)
-
 **SobGroup_SwitchOwner(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,7 +26,7 @@ Note: The ships in \<sSobGroupName\> are removed from \<sSobGroupName\> unless t
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 The note above does not use a complete senetence. What are you trying to say?
 
@@ -38,6 +36,6 @@ looks to me that the sobgroup is emptied after ownership changes unless you use 
 
 --GreyGhost (2007-08-21 00:47:02)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

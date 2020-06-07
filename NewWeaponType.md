@@ -1,7 +1,5 @@
-**Homeworld Remastered Karos Graveyard** : [NewWeaponType](NewWeaponType)
+## Comments
 
-# Comments
-
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

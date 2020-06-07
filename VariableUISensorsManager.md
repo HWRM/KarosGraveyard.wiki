@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUISensorsManager](VariableUISensorsManager)
-
 From "data\ui\sensorsmanager\sensorsmanager.lua".  
   
 
@@ -74,8 +72,8 @@ invisibility table containing 0 (zero) or strings beginning with "SVF_"
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetLightColour](FunctionsetLightColour)
-
 **setLightColour (\<sLightName\>, \<tDiffuse\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Changes the diffuse parameter of the name light.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_BequeathResearch](UserFunctionPlayer_BequeathResearch)
-
 **Description**  
 Transfers all of [Player1](Player1)'s completed research to [Player2](Player2).  
   
@@ -21,8 +19,8 @@ function Player_BequeathResearch(iPlayer1, iPlayer2)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionplayAnimatic](FunctionplayAnimatic)
-
 .campaign files
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

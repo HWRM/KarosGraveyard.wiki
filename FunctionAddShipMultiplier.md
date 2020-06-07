@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAddShipMultiplier](FunctionAddShipMultiplier)
-
 **[AddShipMultiplier](FunctionAddShipMultiplier)(\<rShip\>, \<sMultiplierType\>, \<sTarget\>, \<sScaleType\>, \<fMinMultiplier\>, \<fMaxMultiplier\>, \<fRadius\>)**  
 **[AddSubSystemMultiplier](FunctionAddSubSystemMultiplier)(\<rSubSystem\>, \<sMultiplierType\>, \<sTarget\>, \<sScaleType\>, \<fMinMultiplier\>, \<fMaxMultiplier\>, \<fRadius\>)**  
   
@@ -35,7 +33,7 @@ These functions give a ship or subsystem the ability to increase or decrease the
 
 [Modifiable Values](ModifiableValues)
 
-# Comments
+## Comments
 
 Thanks, Nickerson, for inputting the basic info.  
 Reformated the entire page.  
@@ -61,6 +59,6 @@ forget about that, I got confused :(
 
 --SunTzu (2006-03-12 06:18:26)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

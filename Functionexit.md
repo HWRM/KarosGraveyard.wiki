@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionexit](Functionexit)
-
 **exit([\<iCode\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
@@ -25,8 +23,8 @@
 
 [exit() - Other standard C functions - C Programming Reference - eLook.org](http://web.archive.org/*/www.elook.org/programming/c/exit)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

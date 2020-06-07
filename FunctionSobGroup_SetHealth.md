@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetHealth](FunctionSobGroup_SetHealth)
-
 **SobGroup_SetHealth(\<sSobGroupName\>, \<fHealth\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Note: I think that setting a ships health to zero while it is in hyperspace caus
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

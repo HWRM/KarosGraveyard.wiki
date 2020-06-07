@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [RoadMap](RoadMap)
-
 An outline of the initiatives for the wiki are below. These initiatives can run in parallel, and are not sequential.
 
 ### Reconstruction
@@ -44,8 +42,8 @@ Add new pages and content for new features added in Homeworld Remastered.
 - Status: In-Progress, 5% complete  
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

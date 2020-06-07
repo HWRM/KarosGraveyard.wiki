@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalKills](FunctionStats_TotalKills)
-
 **Stats_TotalKills(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns the number of ships destroyed by a player during a game (SP or skirmish)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

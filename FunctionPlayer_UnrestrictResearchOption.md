@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_UnrestrictResearchOption](FunctionPlayer_UnrestrictResearchOption)
-
 **Player_UnrestrictResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: will fail if the research item does not exist and is not already restricte
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

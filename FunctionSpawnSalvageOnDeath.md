@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSpawnSalvageOnDeath](FunctionSpawnSalvageOnDeath)
-
 **SpawnSalvageOnDeath(..see Arguments..)**  
   
 **Description**  
@@ -41,8 +39,8 @@ Note: there are (sometimes rather severe) radomizations applied to all arguments
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

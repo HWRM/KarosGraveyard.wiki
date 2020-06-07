@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeDriverConfig](ScopeDriverConfig)
-
 From "bin\driverconfig.lua".  
   
 
@@ -21,8 +19,8 @@ From "bin\driverconfig.lua".
 [GL_suppressDriverError](FunctionGL_suppressDriverError)  
 [GL_workedAroundBadDriver](FunctionGL_workedAroundBadDriver)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

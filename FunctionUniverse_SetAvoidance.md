@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_SetAvoidance](FunctionUniverse_SetAvoidance)
-
 **Universe_SetAvoidance(\<bEnable\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Turns collision avoidance on/off.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

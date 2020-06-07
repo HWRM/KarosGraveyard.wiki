@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Tutorials](Tutorials)
-
 **IMPORTANT NOTE:** Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22508).  
 
 -----
@@ -157,7 +155,7 @@
 
 [Maya Plugs and getting shaders to work right.](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26790)
 
-# Comments
+## Comments
 
 I moved Ranger's tutorial to it's own page. :)
 
@@ -183,6 +181,6 @@ I'll add the mapping tutorial in its entirety (not just a URL) if I can create a
 
 --Mikali (2003-11-18 05:32:42)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

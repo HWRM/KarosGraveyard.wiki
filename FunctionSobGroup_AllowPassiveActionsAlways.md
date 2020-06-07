@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AllowPassiveActionsAlways](FunctionSobGroup_AllowPassiveActionsAlways)
-
 **SobGroup_AllowPassiveActionsAlways(\<sSobGroupName\>, \<bSet\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: not really a good idea. Used in Level 1 to enable docking on the mothershi
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

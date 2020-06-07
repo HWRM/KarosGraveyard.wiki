@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEffect](FunctionFX_StopEffect)
-
 **FX_StopEffect(\<iIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Stops the effect previously created by [FX_PlayEffectBetweenPoints](FunctionFX_P
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

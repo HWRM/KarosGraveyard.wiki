@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicCommands](VariableSpeechLogicCommands)
-
 Found in "data\soundscripts\speechlogic\commands.lua".  
   
 
@@ -85,8 +83,8 @@ stdCMap table
 
 \<SquadronName\> string: "STATUS_Constructed_1"
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

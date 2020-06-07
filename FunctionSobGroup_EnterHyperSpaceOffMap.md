@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_EnterHyperSpaceOffMap](FunctionSobGroup_EnterHyperSpaceOffMap)
-
 **SobGroup_EnterHyperSpaceOffMap(\<sGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Note: to make a sobgroup exit hyperspace and return to the map, use [SobGroup_Ex
 
 [Function: SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

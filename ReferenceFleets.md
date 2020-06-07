@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceFleets](ReferenceFleets)
-
 **How to Add Reference and Reactive Fleets in Singleplayer**  
   
 To add Reactive Fleet spots in singleplayer maps:  
@@ -85,8 +83,8 @@ function: [addReactiveFleetSlot](FunctionaddReactiveFleetSlot)
 
 thread: [discussion thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

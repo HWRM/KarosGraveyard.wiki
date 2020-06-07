@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceNonWorkingShips](ReferenceNonWorkingShips)
-
 **Non-Working Ships**  
   
 The following ship file cause errors when used:  
@@ -30,8 +28,8 @@ vgr_listeningpost
 
 vgr_transportfrigate
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableCommandNames](VariableCommandNames)
-
 **Command Names**  
 
 NoOrder
@@ -92,8 +90,8 @@ LeaveStrikeGroup
 
 Chat
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

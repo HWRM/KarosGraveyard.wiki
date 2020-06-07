@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLoadModel](FunctionLoadModel)
-
 **LoadModel(\<rNewObjectType\>, \<bEnable\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ According to [this post](http://web.archive.org/*/forums.relicnews.com/showthrea
 
 [LoadSharedModel](FunctionLoadSharedModel)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

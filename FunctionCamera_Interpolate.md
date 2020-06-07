@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_Interpolate](FunctionCamera_Interpolate)
-
 **Camera_Interpolate(\<sFromCameraPoint\>, \<sToCameraPoint\>, \<fTransitTime\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Use "here" for \<sFromCameraPoint\> in order to interpolate from the current cam
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

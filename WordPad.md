@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [WordPad](WordPad)
-
 levelDesc = "Hyperspace Arena"  
 maxPlayers = 6  
 player = {}  
@@ -814,8 +812,8 @@ setDefaultMusic("Data:sound/music/BATTLE/battle_06")
   
 end
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

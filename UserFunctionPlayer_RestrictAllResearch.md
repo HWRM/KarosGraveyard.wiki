@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch)
-
 ```lua
 -------------------------------------------------------------------------------
 -- restricts all research for a player
@@ -14,8 +12,8 @@ function Player_RestrictAllResearch(iPlayer)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

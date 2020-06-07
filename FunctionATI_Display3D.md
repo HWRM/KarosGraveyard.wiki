@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_Display3D](FunctionATI_Display3D)
-
 **ATI_Display3D(\<stemplateName\>, \<v3Position\>, \<v3Scale\>, \<real32ScreenSize\>, \<iVisibility\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Not Implemented.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeLevel](ScopeLevel)
-
 **A**  
 [addAmbientSound](FunctionaddAmbientSound)  
 [addAsteroid](FunctionaddAsteroid)  
@@ -62,8 +60,8 @@
 [setWorldBoundsInner](FunctionsetWorldBoundsInner)  
 [setWorldBoundsOuter](FunctionsetWorldBoundsOuter)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

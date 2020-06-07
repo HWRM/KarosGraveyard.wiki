@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIPiePlate](VariableUIPiePlate)
-
 pieTwkPiePieces integer. number of pieplate segments  
 pieTwkHorizonPieces integer  
 pieTwkPieClosestDistance float. the distance from ship drop-down to moveto point that will be considered close  
@@ -38,8 +36,8 @@ innerPieColour a table containing RGBA components. colour of the inner pieplate 
 rangePieColour a table containing RGBA components. colour of the alpha pieplate disc  
 outerPieColour a table containing RGBA components. colour of the outer pieplate disc
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_UnderAttack](FunctionSobGroup_UnderAttack)
-
 **SobGroup_UnderAttack(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any ship in \<sSobGroupName\> is under attack.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

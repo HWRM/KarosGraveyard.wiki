@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeUI](ScopeUI)
-
 **#**  
 [_ALERT](Function_ALERT) (UI, Gamerule, Autoexec, AI)  
 [_ERRORMESSAGE](Function_ERRORMESSAGE) (UI, Gamerule, Autoexec, AI)  
@@ -207,8 +205,8 @@
 [UI_ToggleScreen](FunctionUI_ToggleScreen) (UI, Gamerule, Autoexec)  
 [UI_ToggleScreenElement](FunctionUI_ToggleScreenElement) (UI, Gamerule, Autoexec)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

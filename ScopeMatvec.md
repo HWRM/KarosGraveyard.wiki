@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeMatvec](ScopeMatvec)
-
 A  
 [_ALERT](Function_ALERT)  
 [_ERRORMESSAGE](Function_ERRORMESSAGE)  
@@ -106,8 +104,8 @@ V
 [Vector2](FunctionVector2)  
 [Vector3](FunctionVector3)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

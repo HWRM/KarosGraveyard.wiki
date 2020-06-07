@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [OldNews](OldNews)
-
 ### Old News
 
 2006-04-21: Moved to new domain, upgraded to Wikka, and cleaned up lots of spam. You now need to have a user account to edit or comment on pages. Please report any problems on my user page. Thanks, --Thought
@@ -31,8 +29,8 @@ It has no comments.
 
 2004-02-10: I have made this page publically editable, feel free to update! --Thought
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

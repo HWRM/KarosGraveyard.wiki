@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddDustCloud](FunctionaddDustCloud)
-
 **addDustCloud(\<sObjName\>, \<sDustCloudType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>);**  
   
 **Description**  
@@ -49,8 +47,8 @@ Dust Clouds must be added to the DetermChunk() portion of the ".level" file.
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSobGroupDockedWithGroup](FunctionSobGroup_GetSobGroupDockedWithGroup)
-
 **SobGroup_GetSobGroupDockedWithGroup(\<sDockedWithName\>, \<sOutputName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Fills \<sOutputName\> with all the squadrons docked to any ship in \<sDockedWith
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

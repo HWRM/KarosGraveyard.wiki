@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_Kill](FunctionPlayer_Kill)
-
 **Player_Kill(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Kills the player and all their ships.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

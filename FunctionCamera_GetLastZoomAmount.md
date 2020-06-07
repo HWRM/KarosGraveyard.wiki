@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_GetLastZoomAmount](FunctionCamera_GetLastZoomAmount)
-
 **Camera_GetLastZoomAmount()**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns a real32 value.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

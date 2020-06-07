@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE_SaveGameScreen_Campaign](FunctionFE_SaveGameScreen_Campaign)
-
 **FE_SaveGameScreen_Campaign()**  
   
 **Description**  
@@ -21,8 +19,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

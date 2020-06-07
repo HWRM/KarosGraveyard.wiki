@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHEIGHT](FunctionHEIGHT)
-
 Defined and used in many UI files, e.g. "data\ui\sensorsmanager\blobs.lua".
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

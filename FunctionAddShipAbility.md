@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAddShipAbility](FunctionAddShipAbility)
-
 **[AddShipAbility](FunctionAddShipAbility)(\<rShipTable\>, \<sString\>, \<iInteger\>, \<sString\>, \<bBool\>)**  
   
 **Description**  
@@ -26,7 +24,7 @@ It works the same way as [AddSubSystemAbility](FunctionAddSubSystemAbility).
 
 [AddSubSystemAbility](FunctionAddSubSystemAbility)
 
-# Comments
+## Comments
 
 It's not pointless. If I understand this correctly, this is kind of like the fire conrol module.
 
@@ -44,6 +42,6 @@ Look in the multipliers section.
 
 --SunTzu (2006-04-13 09:42:35)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

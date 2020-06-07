@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableMissile](VariableMissile)
-
 **Missile Variables**  
   
 **Syntax**  
@@ -54,8 +52,8 @@ The following list needs a lot of work. If anyone has information about any of t
 
 [StartMissileConfig()](FunctionStartMissileConfig)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

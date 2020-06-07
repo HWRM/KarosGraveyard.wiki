@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementVisible](FunctionUI_SetElementVisible)
-
 **UI_SetElementVisible(\<sScreenName\>, \<sElementName\>, \<bVisibility\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Sets the visibility of the named screen element on the named screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

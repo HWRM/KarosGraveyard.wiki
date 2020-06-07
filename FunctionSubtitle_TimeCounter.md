@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_TimeCounter](FunctionSubtitle_TimeCounter)
-
 **Subtitle_TimeCounter(\<Index\>, \<LocalizedString\>)  
   
 Description**:  
@@ -22,8 +20,8 @@ Displays a subtitle at the bottom of the screen including the remaining time in 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

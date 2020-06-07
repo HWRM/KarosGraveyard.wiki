@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialBadges](TutorialBadges)
-
 **How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and Mikali  
   
 Welcome to the badge tutorial for HW2. Making a badge is a very simple process. Having done it once, you will be able to churn them out like some similie I can't even imagine.  
@@ -149,8 +147,8 @@ For additional assistance, view this [thread](http://web.archive.org/*/forums.re
 
 [Additional Help](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

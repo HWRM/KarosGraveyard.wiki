@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_ShowScreen](FunctionUI_ShowScreen)
-
 **UI_ShowScreen(\<sScreenName\>, \<iTransitionType\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Show the named screen using the given transition.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

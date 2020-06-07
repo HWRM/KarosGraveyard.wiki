@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_DialogAccept](FunctionUI_DialogAccept)
-
 **UI_DialogAccept()**  
   
 **Description**  
@@ -21,8 +19,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

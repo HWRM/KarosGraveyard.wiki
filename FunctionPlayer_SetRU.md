@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetRU](FunctionPlayer_SetRU)
-
 **Player_SetRU(\<iPlayerIndex\>, \<iRU\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Sets the RU total for the player.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

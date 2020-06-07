@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionread](Functionread)
-
 **read([\<[FileHandle](FileHandle)\>,] \<sFormat1\>, ...)**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
@@ -38,8 +36,8 @@ reads a string with up to that number of characters, or **nil** on end of file."
 
 [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

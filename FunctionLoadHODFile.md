@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLoadHODFile](FunctionLoadHODFile)
-
 **LoadHODFile(\<rNewObjectType\>, \<bEnable\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ The missile and subsystem equivalent of [LoadModel](FunctionLoadModel).
 - [Object Scope](ScopeObject)
 - [LoadModel](FunctionLoadModel)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

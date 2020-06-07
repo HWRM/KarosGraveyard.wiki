@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Selected](FunctionSobGroup_Selected)
-
 **SobGroup_Selected(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if all the ships in \<sSobGroupName\> are selected.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

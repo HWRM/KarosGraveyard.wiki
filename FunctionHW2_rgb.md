@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_rgb](FunctionHW2_rgb)
-
 **HW2_rgb(, , )**  
   
 **Description**  
@@ -26,8 +24,8 @@ Note: this function is defined in "\Homeworld2\Data\Scripts\SCAR\SCAR_Util.lua".
 
 [EventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_PlayerHasPanned](FunctionCamera_PlayerHasPanned)
-
 **Camera_PlayerHasPanned(\<fDistance\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns true if the user has panned the camera.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

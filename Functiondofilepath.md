@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondofilepath](Functiondofilepath)
-
 **dofilepath(\<sPath\> .. ":" .. \<sFilePath\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@
 
 [Global LUA Functions](ScopeGlobalLUA)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

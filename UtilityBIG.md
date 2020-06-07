@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UtilityBIG](UtilityBIG)
-
 **.Big Utilities**  
 Files extracted from ".big" archives (with one of the ".big" utilities listed, below) must first be converted into human-readable form (decompiled) before they can be edited using a text-editor. You can use Age2uN's [Lua Decompiler](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183) to decompile the extracted file.  
   
@@ -49,7 +47,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
 
 [Mod Data Precedence](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=91088)
 
-# Comments
+## Comments
 
 Or then you can get a .zipped archive with all those files extracted by someone else. At the time of writing this comment, no such archives are yet available for HW2 v1.1.
 
@@ -67,6 +65,6 @@ Sure, go ahead.
 
 --Mikali (2007-03-23 13:27:33)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

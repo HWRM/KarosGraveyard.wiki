@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup)
-
 **SobGroup_SplitGroup(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<iNumberToSplit\>)**  
   
 **Description**  
@@ -118,7 +116,7 @@ end
 
 [UserFunctionReference](UserFunctionReference)
 
-# Comments
+## Comments
 
 I don't understand the description.
 
@@ -140,6 +138,6 @@ Thanks for the info!
 
 --Mikali (2006-07-03 01:26:17)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

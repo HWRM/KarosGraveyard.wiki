@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasResearch](FunctionPlayer_HasResearch)
-
 **Player_HasResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns true if the player has already completed the named research.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

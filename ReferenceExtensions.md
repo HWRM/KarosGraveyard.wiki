@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceExtensions](ReferenceExtensions)
-
 **Homeworld 2 File-types/Formats**  
   
 Files with these extensions are valid Lua files:  
@@ -111,8 +109,8 @@ TF_LUMINANCEALPHA"
 
 [Logfiles Explained](DocumentationLogfiles)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

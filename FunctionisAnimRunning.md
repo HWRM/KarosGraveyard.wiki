@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionisAnimRunning](FunctionisAnimRunning)
-
 **isAnimRunning(\<sShipname\>, \<sAnimName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns true if the named animation is currently running.
 
 [Madstate Scope](ScopeMadstate)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

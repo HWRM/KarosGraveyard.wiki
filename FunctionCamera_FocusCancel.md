@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusCancel](FunctionCamera_FocusCancel)
-
 **Camera_FocusCancel()**  
   
 **Description**  
@@ -26,8 +24,8 @@ Cancels the focus on the current point and reverts back to the previous point.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

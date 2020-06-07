@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowSelect](FunctionUniverse_AllowSelect)
-
 **Universe_AllowSelect(\<bEnable\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Disables/enables whether a player is allowed to issue a select/deselect command.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

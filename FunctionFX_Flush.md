@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_Flush](FunctionFX_Flush)
-
 **FX_Flush()**  
   
 **Description**  
@@ -26,8 +24,8 @@ Flushes all loaded FX. They will be reloaded when played next.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

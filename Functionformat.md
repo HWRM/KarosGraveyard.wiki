@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionformat](Functionformat)
-
 **format(\<sFormatString\>, \<vElement1\>, \<vElement2\>, ...)**  
   
 **Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
@@ -44,8 +42,8 @@ Neither the format string nor the string values to be formatted with `%s` can co
 
 [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

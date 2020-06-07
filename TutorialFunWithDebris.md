@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialFunWithDebris](TutorialFunWithDebris)
-
 **How to Make a Ship Spawn Debris** by Bakuras. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19316)  
   
 This tiny little modification to a few ".ship" files can add so much more enjoyment to the game! By setting fighters to spawn a single piece of debris when they die, battles take on much more meaning. Suddenly, that empty patch of space you had committed your forces to is now a silent testament to the horrors of war; a virtual space graveyard as the remains of your valiant pilots and frigate crew lie strewn all over a trecherous debris field!  
@@ -27,8 +25,8 @@ More appropriate remains for larger ships. Once we get mod tools from Relic, I p
 
 [FunctionSpawnSalvageOnDeath](FunctionSpawnSalvageOnDeath)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

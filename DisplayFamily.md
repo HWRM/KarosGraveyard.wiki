@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DisplayFamily](DisplayFamily)
-
 [DisplayFamily](DisplayFamily) is a grouping system that organizes the build and research menus. Defined in Data\scripts\familylist.lua. For example, the corvette family reads thus:  
 ```lua
 {
@@ -32,8 +30,8 @@ Note that [DisplayFamily](DisplayFamily) is not tightly connected to [BuildFamil
   
 --VarisWiki
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

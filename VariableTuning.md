@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableTuning](VariableTuning)
-
 Found in "data\scripts\tuning.lua".  
   
 
@@ -300,8 +298,8 @@ VisualRange float
 PrimarySensorsRange float  
 SecondarySensorsRange float
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

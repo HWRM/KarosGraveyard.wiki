@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetWorldBoundsOuter](FunctionsetWorldBoundsOuter)
-
 **setWorldBoundsOuter(\<tPosition\>, \<tDimensions\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Notes: It seems to be automatically adjusted to match the inner bounds until a c
 
 [setWorldBoundsInner](FunctionsetWorldBoundsInner)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

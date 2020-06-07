@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DockSobGroupAndStayDocked](FunctionSobGroup_DockSobGroupAndStayDocked)
-
 **SobGroup_DockSobGroupAndStayDocked(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Once docked, the ships cannot launch until ordered to do so.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionexecute](Functionexecute)
-
 **execute(\<sCommand\>)**  
   
 **Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
@@ -26,8 +24,8 @@ This example will output the directory contents (from the DOS command "dir") to 
 
 [MS DOS Commands](http://web.archive.org/*/www.computerhope.com/msdos.htm#02)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetNebulaAmbient](FunctionsetNebulaAmbient)
-
 **setNebulaAmbient(\<tAmbientColor\>)**  
   
 **Description**  
@@ -20,8 +18,8 @@
 
 [Scope: Level](ScopeLevel)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

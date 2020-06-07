@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialWishlist](TutorialWishlist)
-
 **Tutorial Wishlist**  
   
 
@@ -13,7 +11,7 @@ How to make an in-game UI screen with clickable buttons.
 
 FDA sound editing
 
-# Comments
+## Comments
 
 So the UI screen tutorial is no longer desirable? I was starting to write one =)
 
@@ -24,6 +22,6 @@ I think it's because there are now some tutorials on the Tutorials page that fal
 
 --Mikali (2006-07-03 01:41:28)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

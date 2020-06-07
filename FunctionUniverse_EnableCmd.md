@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_EnableCmd](FunctionUniverse_EnableCmd)
-
 **Universe_EnableCmd(\<bEnable\>, \<iCommand\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Note: should add a list of commands.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

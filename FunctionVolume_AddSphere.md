@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume_AddSphere](FunctionVolume_AddSphere)
-
 **Volume_AddSphere(\<sVolumeName\>, \<tPosition\>, \<fRadius\>)**  
   
 **Description**  
@@ -34,8 +32,8 @@ HW 1.1 and up only.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

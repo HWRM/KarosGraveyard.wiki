@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesHomeworld](ResourcesHomeworld)
-
 **Resources for the original Homeworld**  
 
 **Homeworld Reference**
@@ -26,8 +24,8 @@
 
 [Compiling instructions](http://web.archive.org/*/warlords.swrebellion.com/plog/) by evillejedi.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

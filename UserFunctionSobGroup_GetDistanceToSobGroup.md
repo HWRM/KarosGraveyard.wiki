@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup)
-
 **SobGroup_GetDistanceToSobGroup(\<sg_Group1\>, \<sg_Group2\>)**  
 This simple little function returns the distance between two sobGroups. It can be useful when you need to assess the relative distance of ships/squadrons with a given space object. -SunTzu  
   
@@ -19,8 +17,8 @@ function SobGroup_GetDistanceToSobGroup(sg_Group1, sg_Group2)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

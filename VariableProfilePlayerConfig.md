@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableProfilePlayerConfig](VariableProfilePlayerConfig)
-
 From "bin\profiles\profile\<n\>\playercfg.lua".  
   
 
@@ -111,8 +109,8 @@ orderFeedbackDelay float
 lastsplevel table: char IDs (integers)  
 warnings table
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

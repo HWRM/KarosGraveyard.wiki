@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableEffects](VariableEffects)
-
 Found in "\*.events" files.  
   
 
@@ -33,8 +31,8 @@ event1 table
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

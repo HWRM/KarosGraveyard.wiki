@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionBreakAlliance](FunctionBreakAlliance)
-
 **BreakAlliance(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes \<iPlayerIndex1\> and \<iPlayerIndex2\> enemies.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

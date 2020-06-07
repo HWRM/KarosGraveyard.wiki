@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetName](FunctionPlayer_GetName)
-
 **Player_GetName(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Note: this appears to be unusable for anything except ATI_AddWString().
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

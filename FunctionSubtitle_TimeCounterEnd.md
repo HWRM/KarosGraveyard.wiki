@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_TimeCounterEnd](FunctionSubtitle_TimeCounterEnd)
-
 **Subtitle_TimeCounterEnd()  
   
 Description**:  
@@ -23,8 +21,8 @@ None.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

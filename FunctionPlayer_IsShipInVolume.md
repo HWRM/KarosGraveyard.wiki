@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_IsShipInVolume](FunctionPlayer_IsShipInVolume)
-
 **Player_IsShipInVolume(\<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: this function doesn't accept Point Volumes.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

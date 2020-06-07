@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCampaign_QuickSaveNb](FunctionCampaign_QuickSaveNb)
-
 **Campaign_QuickSaveNb(\<iId\>, \<sDescription\>)**  
   
 **Description**  
@@ -39,8 +37,8 @@ The string "Autosave_" will be always be appended to the beginning of the descri
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

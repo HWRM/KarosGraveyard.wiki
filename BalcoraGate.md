@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [BalcoraGate](BalcoraGate)
-
 **Balcora Gate:**  
 
 Automatic translation utility, now with GUI!
@@ -45,8 +43,8 @@ Balcora Gate Console (No longer supported)
 
 [Balcora.lua](http://web.archive.org/*/archives.hw2.info/utilities/old/Balcora.lua) \~7kb
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

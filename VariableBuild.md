@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableBuild](VariableBuild)
-
 **build.lua Variables**  
   
 **Description**  
@@ -38,8 +36,8 @@ Description = "$7065",
 
 **Description = \<sDescription\>**: The description of the unit. See **DisplayedName** regarding the value.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

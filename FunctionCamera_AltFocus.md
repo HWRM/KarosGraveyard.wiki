@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AltFocus](FunctionCamera_AltFocus)
-
 **Camera_AltFocus(\<sSobGroupName\>, \<bCloseZoom\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Performs a simple Alt-focus on a sobgroup as a whole.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

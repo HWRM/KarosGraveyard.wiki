@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FollowPath](FunctionSobGroup_FollowPath)
-
 **SobGroup_FollowPath(\<sSobGroupName\>, \<sPathName\>, \<bForward\>, \<bLoop\>, \<bAttackMove\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Each squadron will try and find the closest waypoint that lies along the path.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

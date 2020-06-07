@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_EnableAll](FunctionCPU_EnableAll)
-
 **CPU_EnableAll(\<bEnable\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Note: this function doesn't affect sobgroups removed using [CPU_RemoveSobGroup](
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddCloud](FunctionaddCloud)
-
 **addCloud(\<sObjName\>, \<sCloudType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>)**  
   
 **Description**  
@@ -45,8 +43,8 @@ Clouds, dust clouds, and nebulae are only colored on the side that is lit by the
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

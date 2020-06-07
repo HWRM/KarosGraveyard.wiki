@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnySquadronsOutsideDustCloud](FunctionSobGroup_AreAnySquadronsOutsideDustCloud)
-
 **SobGroup_AreAnySquadronsOutsideDustCloud(\<sSobGroupName\>, \<sDustCloudName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if any squadron from \<sSobGroupName\> is outside \<sDustCloudName\
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

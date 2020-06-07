@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Launch](FunctionSobGroup_Launch)
-
 **SobGroup_Launch(\<sSobGroupToLaunchName\>, \<sSobGroupToLaunchFromName\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Only works if \<sSobGroupToLaunchName\> is currently docked with the first ship 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

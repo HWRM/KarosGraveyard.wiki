@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse_SortTeams](UserFunctionUniverse_SortTeams)
-
 **Description**  
   
 Sorts the list of players into teams, and stores the result in a table.  
@@ -35,8 +33,8 @@ function Universe_SortTeams()
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

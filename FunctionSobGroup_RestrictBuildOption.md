@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_RestrictBuildOption](FunctionSobGroup_RestrictBuildOption)
-
 **SobGroup_RestrictBuildOption(\<sSobGroupName\>, \<sBuildTypeName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Restricts all build capable ships in \<sSobGroupName\> from building \<sBuildTyp
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

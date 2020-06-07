@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetButtonPressed](FunctionUI_SetButtonPressed)
-
 **UI_SetButtonPressed(\<sScreenName\>, \<sButtonName\>, \<bPressedState\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Note: returns the button to its original state.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddShield](FunctionaddShield)
-
 **addShield(\<rShipTable\>,\<sShieldType\>,\<iMaxShield\>,\<iShieldRechargeTime\>)**  
   
 **Description:**  
@@ -24,8 +22,8 @@ Adds a shield of \<sShieldType\> to a ship.
 
 [Object](ScopeObject)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

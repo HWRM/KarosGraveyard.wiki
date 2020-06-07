@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionasteroidAdd](UserFunctionasteroidAdd)
-
 **asteroidAdd(\<tPosition\>, \<sLayout\>, \<rDistribution\>, \<iNumResources\>, \<fA\>, \<fB\>, \<fC\>, \<fRotY\>, \<fRotZ\>)**  
   
 **Description**  
@@ -137,12 +135,12 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
 
 [HW2 Mapping: Basic Shapes](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20865)
 
-# Comments
+## Comments
 
 Updated the function.
 
 --Mikali (2006-01-27 18:16:34)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

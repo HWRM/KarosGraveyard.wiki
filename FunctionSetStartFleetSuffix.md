@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSetStartFleetSuffix](FunctionSetStartFleetSuffix)
-
 **SetStartFleetSuffix()**  
   
 **Description**  
@@ -24,8 +22,8 @@ Note: this function must be called from within the [OnInit](FunctionOnInit) func
 
 [OnInit](FunctionOnInit)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionShowLevelVolumes](FunctionShowLevelVolumes)
-
 **ShowLevelVolumes(\<iFlag\>)**  
   
 **Description**  
@@ -35,8 +33,8 @@ In autoexec.lua, add the following:
 
 [Volume_AddSphere](FunctionVolume_AddSphere)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

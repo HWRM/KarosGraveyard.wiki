@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddSalvage](FunctionaddSalvage)
-
 **addSalvage(\<sChunkType\>, \<tPosition\>, \<fRU\>, ?, ?, ?, ?)**  
   
 **Description**  
@@ -34,8 +32,8 @@ Adds a piece of salvageable debris to a ".level" file.
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialLevelThumbnails](TutorialLevelThumbnails)
-
 **How to Create MP Level Thumbnails** by UberJumper. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23057)  
   
 The following tutorial explains how to create image thumbnails for your level files using Photoshop Elements (much cheaper than Real Photoshop). I've done this tutorial because none of the image software I have appears to save TGA files correctly for use as level thumbnails. I'll be looking into trying to get TGA files to work with Photoshop Elements as well (can't use it to create badges either).  
@@ -67,8 +65,8 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 
 [How to Create Custom Badges](TutorialBadges)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

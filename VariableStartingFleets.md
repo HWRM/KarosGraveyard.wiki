@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableStartingFleets](VariableStartingFleets)
-
 Starting fleet files can be found in "data\scripts\startingfleets\" as well as somewhere in the "bin\profiles\" directory (for singleplayer starting fleets).  
   
 
@@ -67,8 +65,8 @@ hotkey integer
 StrikeGroups table  
 RUs integer
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

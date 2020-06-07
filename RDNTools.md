@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [RDNTools](RDNTools)
-
 **RDN Tools**  
   
 **Downloading the Tools**  
@@ -169,8 +167,8 @@ Note: for further details regarding the setup and usage of the HW2_ROOT environm
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
 - [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

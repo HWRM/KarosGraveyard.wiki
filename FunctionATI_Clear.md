@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_Clear](FunctionATI_Clear)
-
 **ATI_Clear()**  
   
 **Description**  
@@ -28,8 +26,8 @@ None.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

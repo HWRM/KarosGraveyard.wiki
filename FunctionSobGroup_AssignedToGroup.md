@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AssignedToGroup](FunctionSobGroup_AssignedToGroup)
-
 **SobGroup_AssignedToGroup(\<sSobGroupName\>, \<iGroup\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if \<sSobGroupName\> is assigned to the specified group.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

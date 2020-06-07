@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetShipsByType](FunctionPlayer_GetShipsByType)
-
 **Player_GetShipsByType (\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Note: it is the same function as [Player_FillShipsByType](FunctionPlayer_FillShi
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnyOfTheseTypes](FunctionSobGroup_AreAnyOfTheseTypes)
-
 **SobGroup_AreAnyOfTheseTypes(\<sSobGroupName\>, \<sShipTypes\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if any ship in \<sSobGroupName\> is any of the specified ships.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

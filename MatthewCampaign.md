@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [MatthewCampaign](MatthewCampaign)
-
 [NewAge](NewAge)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionpostLevelComplete](FunctionpostLevelComplete)
-
 **postLevelComplete()**  
   
 **Description**  
@@ -28,8 +26,8 @@ None.
 
 [Campaign Tutorial](TutorialCampaign)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SubtitleNarrow](FunctionUI_SubtitleNarrow)
-
 **UI_SubtitleNarrow()**  
   
 **Description**  
@@ -21,8 +19,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

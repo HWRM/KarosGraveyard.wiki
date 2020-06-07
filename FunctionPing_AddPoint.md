@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing_AddPoint](FunctionPing_AddPoint)
-
 **Ping_AddPoint(\<sPingName\>, \<sTemplateName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Returns the index number of the ping for later use.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

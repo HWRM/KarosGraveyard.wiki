@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective_Select](FunctionObjective_Select)
-
 **Objective_Select(\<iObjectiveIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Makes an objective selectable in the Objective List.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

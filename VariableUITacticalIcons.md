@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUITacticalIcons](VariableUITacticalIcons)
-
 From "data\ui\tacticalicons\\*.ti".  
   
 
@@ -24,8 +22,8 @@ lineWeight integer
 renderFlags table containing two strings  
 LODs table containing integer/string path pairs
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

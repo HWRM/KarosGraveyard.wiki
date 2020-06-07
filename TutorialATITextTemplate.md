@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialATITextTemplate](TutorialATITextTemplate)
-
 ### How to display text on screen using ATI templates
 
   
@@ -185,7 +183,7 @@ end
 Updated 25 June 2006  
 SunTzu
 
-# Comments
+## Comments
 
 Have you managed to change the color of the text using the gamerule? All my attempts have failed.
 
@@ -208,6 +206,6 @@ Timer example added
 
 --SunTzu (2006-06-26 06:13:18)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

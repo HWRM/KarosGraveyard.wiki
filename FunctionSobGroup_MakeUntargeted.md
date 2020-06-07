@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_MakeUntargeted](FunctionSobGroup_MakeUntargeted)
-
 **SobGroup_MakeUntargeted(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Makes it so that the named sobgroup is no longer targetted by any squadrons.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

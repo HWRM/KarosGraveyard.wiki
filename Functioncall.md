@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functioncall](Functioncall)
-
 **call(\<fFunction\>, \<tArguments\> [, \<sMode\> [, \<fErrorHandler\>]])**  
   
 **Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
@@ -39,8 +37,8 @@ If \<fErrorHandler\> is provided, the error function [_ERRORMESSAGE](Function_ER
 
 [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

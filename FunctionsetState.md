@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetState](FunctionsetState)
-
 **setState(\<sShipName\>, \<sStateName\>, \<bState\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Returns nothing.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

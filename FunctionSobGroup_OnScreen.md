@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_OnScreen](FunctionSobGroup_OnScreen)
-
 **SobGroup_OnScreen(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any ships in \<sSobGroupName\> are currently on the screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

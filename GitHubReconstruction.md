@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [GitHubReconstruction](GitHubReconstruction)
-
 
 In May 2020 all 1,088 pages of the original Karos Graveyard were fully reconstructed on GitHub. The process is documented below:
 
@@ -84,8 +82,8 @@ manual fix
 10. As of this writing, this conversion appears to have worked very effectively. The most notable loss seems to be the loss of HTML indent formatting. It did not appear possible to properly convert the old inconsistent HTML indents into Markdown bullet trees. Attempts produced significant inconsistencies and issues. Hence some pages may need to be manually formatted with Markdown bullet trees as needed.
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

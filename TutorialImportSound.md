@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialImportSound](TutorialImportSound)
-
 **How to Import Sound Into Homeworld 2** by Slamoid  
   
 
@@ -47,8 +45,8 @@ Save it.
 
 [AIFR Encoder Documentation](DocumentationAIFREncoder)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

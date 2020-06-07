@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_FillProximitySobGroup](FunctionPlayer_FillProximitySobGroup)
-
 **Player_FillProximitySobGroup(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sSobGroupName\>, \<fDistance\>)**  
   
 **Description**  
@@ -35,8 +33,8 @@ Note: if sSobGroupName belongs to iPlayerIndex, it is put in sSobGroupNameOut. -
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

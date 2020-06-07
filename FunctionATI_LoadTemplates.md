@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_LoadTemplates](FunctionATI_LoadTemplates)
-
 **ATI_LoadTemplates(\<sFileName\>)**  
   
 **Description**  
@@ -31,7 +29,7 @@ Also loads **UIGraphics** if specified.
 
 [Basic tutorial for ATI text templates](TutorialATITextTemplate)
 
-# Comments
+## Comments
 
 I can't understand the description.
 
@@ -57,6 +55,6 @@ Example given in a tutorial page (last link in related pages)
 
 --SunTzu (2006-06-01 08:31:34)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_AddDefendTarget](FunctionCPU_AddDefendTarget)
-
 **CPU_AddDefendTarget(\<iPlayerIndex\>, \<sVolumeName\>, \<fPriority\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Returns an index number of the target.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

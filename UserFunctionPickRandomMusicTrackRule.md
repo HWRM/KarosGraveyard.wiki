@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPickRandomMusicTrackRule](UserFunctionPickRandomMusicTrackRule)
-
 **PickRandomMusicTrackRule()**  
   
 **Description**  
@@ -132,8 +130,8 @@ end
 
 [User-Created Functions](UserFunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

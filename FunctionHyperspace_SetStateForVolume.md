@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHyperspace_SetStateForVolume](FunctionHyperspace_SetStateForVolume)
-
 **Hyperspace_SetStateForVolume(\<sVolumeName\>, \<bHyperspaceState\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Enable/disable hyperspacing within the specified volume.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

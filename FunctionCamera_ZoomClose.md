@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_ZoomClose](FunctionCamera_ZoomClose)
-
 **Camera_ZoomClose(\<bClose\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Toggles between setting the camera zoom to close or far.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

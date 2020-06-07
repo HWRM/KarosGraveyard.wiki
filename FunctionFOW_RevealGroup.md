@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFOW_RevealGroup](FunctionFOW_RevealGroup)
-
 **FOW_RevealGroup(\<sSobGroupName\>, \<iVisibility\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Sets all of the ships in \<sSobGroupName\> to the specified visibilty setting.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

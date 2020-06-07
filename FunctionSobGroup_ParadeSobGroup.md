@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ParadeSobGroup](FunctionSobGroup_ParadeSobGroup)
-
 **SobGroup_ParadeSobGroup(\<sSobGroupName\>, \<sSobGroupParadeRoundName\>, \<iParadeMode\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Note: the instant modes cause damage to small ships.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_MusicPlayType](FunctionSound_MusicPlayType)
-
 **Sound_MusicPlayType(\<sFileName\>, \<iType\>)**  
   
 **Description**  
@@ -35,8 +33,8 @@ Note: serves what purpose, I don't know
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

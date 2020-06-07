@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStartDustCloudConfig](FunctionStartDustCloudConfig)
-
 .dustcloud files
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSoundEngine](VariableSoundEngine)
-
 Found in "data\soundscripts\soundengine.lua"/.  
   
 
@@ -27,8 +25,8 @@ SoundDriver string
 DefaultFilter string  
 DefaultEnvType integer
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

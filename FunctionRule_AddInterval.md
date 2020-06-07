@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule_AddInterval](FunctionRule_AddInterval)
-
 **Rule_AddInterval(\<sRuleName\>, \<iFrameInterval\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Rule_AddInterval("updateTimer", 1)
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

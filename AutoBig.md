@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [AutoBig](AutoBig)
-
 To create a big file and execute homeworld 2 with one single mouseclick:  
   
 You need to modify all dirs/driveletters for your use.  
@@ -80,8 +78,8 @@ D:\HW2Proj\y.y:
 y
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

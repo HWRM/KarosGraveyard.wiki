@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule_Remove](FunctionRule_Remove)
-
 **Rule_Remove(\<sRuleName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Deactivates a rule.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSubsystem](VariableSubsystem)
-
 **Subsystem Variables**  
   
 **Syntax**  
@@ -35,8 +33,8 @@ The following list needs a lot of work. If anyone has information about any of t
 
 To do...
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

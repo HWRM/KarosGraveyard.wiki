@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_GiveFocus](FunctionUI_GiveFocus)
-
 **UI_GiveFocus(\<sFieldName\>, \<sScreenName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Gives focus to the named form field on the named screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

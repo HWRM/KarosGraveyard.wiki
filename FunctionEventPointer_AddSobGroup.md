@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer_AddSobGroup](FunctionEventPointer_AddSobGroup)
-
 **EventPointer_AddSobGroup(\<sSobGroupName\>, \<iColour\>, \<fRadius\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Displays an event pointer around the lead ship of \<sSobGroupName\> and returns 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AttackPlayer](FunctionSobGroup_AttackPlayer)
-
 **SobGroup_AttackPlayer(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Makes \<sSobGroupName\> attack Player \<iPlayerIndex\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

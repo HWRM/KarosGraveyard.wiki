@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MappingTutorialMapExtra](MappingTutorialMapExtra)
-
 **Go Back to [MappingTutorial](MappingTutorial)**  
   
 **10. Adding Map Info**  
@@ -94,8 +92,8 @@ Once you've finished creating your level, you have the option of compiling your 
 
 **decompiling the compiled file is either impossible, or results in messy code.** This depends on the command-line options you use with [LuaC](LuaC), and could be considered a boon if you do not wish other people to view your code. Note: to decompile a file, use Age2un's [Lua Decompiler](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183).
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

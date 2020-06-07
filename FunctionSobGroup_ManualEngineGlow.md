@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ManualEngineGlow](FunctionSobGroup_ManualEngineGlow)
-
 **SobGroup_ManualEngineGlow(\<sSobGroupName\>, \<fThrust\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Manually sets the engine glow for all ships in \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

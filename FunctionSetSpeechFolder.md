@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSetSpeechFolder](FunctionSetSpeechFolder)
-
 data\locale\animatics\a00_speech.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

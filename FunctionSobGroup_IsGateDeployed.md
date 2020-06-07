@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsGateDeployed](FunctionSobGroup_IsGateDeployed)
-
 **SobGroup_IsGateDeployed(\<sGate1Name\>, \<sGate2Name\>)**  
   
 **Description**  
@@ -24,7 +22,7 @@ Note: use [SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate) to 
 
 [SobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
 
-# Comments
+## Comments
 
 Modified as the arguments were somewhat incorrectly stated
 
@@ -38,6 +36,6 @@ I realise 'gate' and 'deployed' were misleading. It should be clear now. I hope 
 
 --SunTzu (2006-01-10 14:33:21)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

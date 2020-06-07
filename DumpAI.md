@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DumpAI](DumpAI)
-
 This dump gotten from cpumilitary.lua.  
   
 
@@ -1587,8 +1585,8 @@ This dump was gotten from cpumilitary.lua.
         eRefinery = 2,
     }
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

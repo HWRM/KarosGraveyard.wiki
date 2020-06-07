@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserHelp](UserHelp)
-
 
 ## Add a Comment
 First Sign up for a GitHub account. Then you can click Edit in the top right of any page and leave a comment at the very bottom of the Comments section. Sign your comment with --UserName (YYYY-MM-DD). Please note that GitHub wiki's do not have comment notifications. So its best to comment on the [Karos Graveyard thread](CommingSoon!!!) on Gearbox Forums. Or you can chat on the #hwrm-modding channel of the official [Homeworld Discord](https://discordapp.com/invite/homeworld) chat server.
@@ -25,8 +23,8 @@ URL: https://github.com/HWRM/KarosGraveyard.wiki.git
 Now click the History tab to view a list of commited changes, pages affected, and page contents changed.
 Periodically click Fetch origin to download the latest updates.  
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

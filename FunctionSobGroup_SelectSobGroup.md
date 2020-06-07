@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SelectSobGroup](FunctionSobGroup_SelectSobGroup)
-
 **SobGroup_SelectSobGroup(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Selects all squadrons of \<sSobGroupName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

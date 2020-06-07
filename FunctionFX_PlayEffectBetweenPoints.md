@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffectBetweenPoints](FunctionFX_PlayEffectBetweenPoints)
-
 **FX_PlayEffectBetweenPoints(\<sEffectName\>, \<sVolumeName1\>, \<sVolumeName2\>, \<fScale\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Returns an index number.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

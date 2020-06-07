@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveSobGroup](FunctionCPU_RemoveSobGroup)
-
 **CPU_RemoveSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: to restore AI control over a sobgroup, use the [CPU_AddSobGroup](FunctionC
 
 [CPU_Enable](FunctionCPU_Enable)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

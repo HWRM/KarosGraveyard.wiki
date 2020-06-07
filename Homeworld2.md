@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : Homeworld2
-
 Insert nice description of [Homeworld 2](Homeworld2) here.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

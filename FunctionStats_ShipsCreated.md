@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_ShipsCreated](FunctionStats_ShipsCreated)
-
 **Stats_ShipsCreated(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ It's used in Mission 1 to determine when you've built Fighter Module and Interce
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

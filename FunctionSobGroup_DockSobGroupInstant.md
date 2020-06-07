@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DockSobGroupInstant](FunctionSobGroup_DockSobGroupInstant)
-
 **SobGroup_DockSobGroupInstant(\<sSobGroupDockingName\>, \<sSobGroupDockWithName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: To be clear, the ship is teleported into the shiphold.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

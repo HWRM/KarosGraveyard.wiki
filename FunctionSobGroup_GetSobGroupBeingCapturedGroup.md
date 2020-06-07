@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSobGroupBeingCapturedGroup](FunctionSobGroup_GetSobGroupBeingCapturedGroup)
-
 **SobGroup_GetSobGroupBeingCapturedGroup(\<sSobGroup\>, \<sOutputSobGroup\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Puts all ships belonging to \<sSobGroup\> that are being captured into \<sOutput
 
 [Gametype Scope](ScopeGameType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeUnitCaps](ScopeUnitCaps)
-
 Unitcaps files can be found in the "data\scripts\unitcaps\" directory.  
   
 
@@ -11,8 +9,8 @@ Unitcaps files can be found in the "data\scripts\unitcaps\" directory.
 [UC_ShipType](FunctionUC_ShipType)  
 [UC_ShipTypeOverride](FunctionUC_ShipTypeOverride)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

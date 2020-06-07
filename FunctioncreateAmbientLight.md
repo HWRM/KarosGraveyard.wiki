@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctioncreateAmbientLight](FunctioncreateAmbientLight)
-
 **createAmbientLight (\<sLightName\>, \<tDiffuse\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Creates a new Ambient Light.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

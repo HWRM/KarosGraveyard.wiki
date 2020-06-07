@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionUniverse_RandomPlayerList](UserFunctionUniverse_RandomPlayerList)
-
 **Universe_RandomPlayerList()**  
   
 **Description**  
@@ -51,8 +49,8 @@ end
 
 [User-Function Reference](UserFunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

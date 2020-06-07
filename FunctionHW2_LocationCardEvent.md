@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_LocationCardEvent](FunctionHW2_LocationCardEvent)
-
 **HW2_LocationCardEvent(\<sText\>, \<fTime\>)**  
   
 **Description:**  
@@ -23,8 +21,8 @@ Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ModificationsHomeworld](ModificationsHomeworld)
-
 **Homeworld & Homeworld: Cataclysm Mods**  
   
   
@@ -8,8 +6,8 @@
   
 **Homeworld: Cataclysm**
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

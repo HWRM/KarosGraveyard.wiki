@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_HarvestersBuilt](FunctionStats_HarvestersBuilt)
-
 **Stats_HarvestersBuilt(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns the number of resource collectors built/created by player \<iPlayerIndex
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

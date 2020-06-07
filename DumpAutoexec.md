@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DumpAutoexec](DumpAutoexec)
-
 Gotten from "autoexec.lua".  
   
 
@@ -617,8 +615,8 @@ Gotten from "autoexec.lua".
         eHarvest = 10,
     }
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

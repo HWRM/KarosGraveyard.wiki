@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialNewShip](TutorialNewShip)
-
 **How to Create a New Ship** by Hiigaran|SF ([BlueTech](BlueTech) on Relic Forums)  
   
 This tutorial shows how to create a completely new ship, instead of replacing an existing one. For this tutorial, we will be making a new scout, called the "Super Scout". The Super Scout will not have any new abilities, but they can be added later.  
@@ -56,8 +54,8 @@ If you have not already done so, create a new shortcut to Homeworld 2 on your de
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

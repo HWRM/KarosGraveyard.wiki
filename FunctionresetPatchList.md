@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionresetPatchList](FunctionresetPatchList)
-
 data\scripts\macros\\*.mc
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

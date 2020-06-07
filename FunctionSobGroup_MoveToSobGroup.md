@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_MoveToSobGroup](FunctionSobGroup_MoveToSobGroup)
-
 **SobGroup_MoveToSobGroup(\<sSobGroupBeingMovedName\>, \<sSobGroupMovingToName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes \<sSobGroupBeingMovedName\> move to and follow \<sSobGroupMovingToName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

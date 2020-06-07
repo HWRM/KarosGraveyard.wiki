@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetRace](FunctionPlayer_GetRace)
-
 **Player_GetRace(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Note: Player_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entr
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

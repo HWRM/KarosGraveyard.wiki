@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [Functiongcinfo](Functiongcinfo)
-
 <http://lua-users.org/wiki/CoreFunctionsTutorial>
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

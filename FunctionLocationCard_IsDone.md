@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLocationCard_IsDone](FunctionLocationCard_IsDone)
-
 **LocationCard_IsDone()**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns true if there is no location card being displayed when the function is c
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

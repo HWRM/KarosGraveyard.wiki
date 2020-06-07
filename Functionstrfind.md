@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionstrfind](Functionstrfind)
-
 **strfind(\<sString\>, \<sPattern\> [, \<iInit\> [, \<bPlain\>]])**  
   
 **Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
@@ -28,8 +26,8 @@
 
 [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

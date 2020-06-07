@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetMusicPath](FunctionsetMusicPath)
-
 **setMusicPath(\<sPath\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Sets the path that Music patches will try to use when playing music.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

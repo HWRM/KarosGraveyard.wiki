@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_SetLetterboxState](FunctionCamera_SetLetterboxState)
-
 **Camera_SetLetterboxState(\<bState\>, \<fNumSeconds\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Sets the letter box state. The UI, if active, stays there. Note: the only reason
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

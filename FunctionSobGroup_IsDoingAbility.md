@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsDoingAbility](FunctionSobGroup_IsDoingAbility)
-
 **SobGroup_IsDoingAbility(\<sSobGroupName\>, \<iAbility\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ AB_None AB_Move AB_Attack AB_Guard AB_Repair AB_Cloak AB_Harvest AB_Mine AB_Capt
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

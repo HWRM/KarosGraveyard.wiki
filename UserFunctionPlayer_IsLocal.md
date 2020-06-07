@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_IsLocal](UserFunctionPlayer_IsLocal)
-
 **Player_IsLocal()**  
   
 **Description**  
@@ -41,8 +39,8 @@ end
 
 [User-Function Reference](UserFunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

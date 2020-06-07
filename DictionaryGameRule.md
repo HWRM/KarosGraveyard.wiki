@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DictionaryGameRule](DictionaryGameRule)
-
 **Game Rule (or, just Rule)**  
   
 Quote from "HW2_SCAR.pdf":  
@@ -11,8 +9,8 @@ function: [Rule_Add](FunctionRule_Add)
 
 function: [Rule_AddInterval](FunctionRule_AddInterval)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialLocalization](TutorialLocalization)
-
 **How to Add Language Localizations to HW2** by IcePirate  
   
 Adding language localization to your new game type or mod is a nice touch that will allow people of other languages to play your mod with dialog and options that they can understand. Using localizations will not cause sync errors, according to the RDN documentation.  
@@ -159,8 +157,8 @@ Happy modding ! Make your mods international so more people can play them.
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

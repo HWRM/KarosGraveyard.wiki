@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetLabelTextHotkey](FunctionUI_SetLabelTextHotkey)
-
 **UI_SetLabelTextHotkey(\<sScreenName\>, \<sElementName\>, \<sTextLabel\>, \<iKeyNumber?\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Unknown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

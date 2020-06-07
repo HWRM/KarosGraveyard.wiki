@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Stop](FunctionSobGroup_Stop)
-
 **SobGroup_Stop(\<iPlayerIndex\>, \<sSobGroupName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Makes all ships in \<sSobGroupName\> stop.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

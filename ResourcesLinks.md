@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesLinks](ResourcesLinks)
-
 **Links**  
 
 **General**
@@ -49,7 +47,7 @@
 
 [LuaForge](http://web.archive.org/*/luabinaries.luaforge.net/) Download site for Lua binaries.
 
-# Comments
+## Comments
 
 The link to 'Homeworld IRC Chat' no longer seems to work.
 
@@ -59,6 +57,6 @@ Fixed.
 
 --Thought (2006-04-24 03:33:25)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsCloaked](FunctionSobGroup_IsCloaked)
-
 **SobGroup_IsCloaked(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if all the ships in \<sSobGroupName\> are cloaked.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

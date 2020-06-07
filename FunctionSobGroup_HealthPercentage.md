@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_HealthPercentage](FunctionSobGroup_HealthPercentage)
-
 **SobGroup_HealthPercentage(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns the health of all the ships in \<sSobGroupName\> as a number between 0 a
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

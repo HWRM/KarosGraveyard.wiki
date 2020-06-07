@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_GetDistanceToSobGroup](FunctionCamera_GetDistanceToSobGroup)
-
 **Camera_GetDistanceToSobGroup(\<sSobGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns the distance between the camera and \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

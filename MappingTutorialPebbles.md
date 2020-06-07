@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MappingTutorialPebbles](MappingTutorialPebbles)
-
 **Go back to [MappingTutorial](MappingTutorial)**  
   
 **9. Adding Pebbles & Clouds**  
@@ -61,8 +59,8 @@ Note: *"Clouds, dust clouds, and nebulae are only colored on the side that is li
 
 **Size** is the dust cloud's diameter.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetHardPointHealth](FunctionSobGroup_GetHardPointHealth)
-
 **SobGroup_GetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Returns the health of the subsystem on the first \<sHardPointName\> in \<sSobGro
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

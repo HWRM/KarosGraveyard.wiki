@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_GetWorldBounds](FunctionUniverse_GetWorldBounds)
-
 **[Universe_GetWorldBounds](FunctionUniverse_GetWorldBounds)()**  
   
 **Description**  
@@ -24,8 +22,8 @@ HW 1.1 and up only.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

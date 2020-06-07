@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_InstantDockAndParade](FunctionPlayer_InstantDockAndParade)
-
 **Player_InstantDockAndParade(\<iPlayerIndex\>, \<sSobGroupName\>, \<bUseHyperspaceEffect\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Note: this function temporarily overrides the default launching behavior for shi
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

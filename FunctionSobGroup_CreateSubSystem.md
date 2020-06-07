@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CreateSubSystem](FunctionSobGroup_CreateSubSystem)
-
 **SobGroup_CreateSubSystem(\<sSobGroupName\>, \<sSubSystemNameOrType\>)**  
   
 **Description:**  
@@ -28,8 +26,8 @@ Creates \<sSubSystemName\> on all the ships in \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

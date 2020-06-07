@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume_Delete](FunctionVolume_Delete)
-
 **[Volume_Delete](FunctionVolume_Delete)(\<sVolumeName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ HW 1.1 and up only.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

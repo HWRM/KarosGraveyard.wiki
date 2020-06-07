@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAllInRealSpace](FunctionSobGroup_AreAllInRealSpace)
-
 **SobGroup_AreAllInRealSpace(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if every ship in \<sSobGroupName\> is in real space (may be docked 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

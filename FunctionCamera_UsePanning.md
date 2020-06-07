@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_UsePanning](FunctionCamera_UsePanning)
-
 **Camera_UsePanning(\<bPanning\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns the current flag the user had.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

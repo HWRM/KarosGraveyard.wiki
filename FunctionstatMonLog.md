@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionstatMonLog](FunctionstatMonLog)
-
 To be filled in later. -nickersonm
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

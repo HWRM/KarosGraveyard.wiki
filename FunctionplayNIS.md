@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionplayNIS](FunctionplayNIS)
-
 Probably works the same way as the [nisPlay](FunctionNISPlay) function.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

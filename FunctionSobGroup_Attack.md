@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Attack](FunctionSobGroup_Attack)
-
 **SobGroup_Attack(\<iPlayerIndex\>, \<sSobGroupName\>, \<sTargetSobGroupName\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Makes all ships in \<sSobGroupName\> belonging to player \<iPlayerIndex\> attack
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)
-
 **SobGroup_UseHyperspaceGate(\<sSobGroupName\>, \<sGateName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Note: \<sGateName\> must already be deployed. To check if a gate has been deploy
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

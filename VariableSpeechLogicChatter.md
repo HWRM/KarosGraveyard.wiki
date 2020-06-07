@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicChatter](VariableSpeechLogicChatter)
-
 Found in "data\soundscripts\speechlogic\chatter.lua".  
   
 
@@ -44,8 +42,8 @@ actor table
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

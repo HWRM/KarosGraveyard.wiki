@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionopenfile](Functionopenfile)
-
 **openfile(\<sFilename\>, \<sMode\>)**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
@@ -46,8 +44,8 @@ The mode string may also have a 'b' at the end, which is needed in some systems 
 
 [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

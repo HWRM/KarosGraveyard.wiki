@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors_SetCameraMinMax](FunctionSensors_SetCameraMinMax)
-
 **Sensors_SetCameraMinMax(\<fMin\>, \<fMax\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Sets the minimum and maximum zoom distance for the camera while the sensors mana
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

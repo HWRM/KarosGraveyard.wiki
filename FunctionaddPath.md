@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddPath](FunctionaddPath)
-
 **addPath(\<sPathName\>, \<sPoint\>, \<sPoint\>, ...)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Creates a path out of any number of points.
 
 [FunctionReference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

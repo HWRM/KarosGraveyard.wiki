@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctioncreateSOBGroup](FunctioncreateSOBGroup)
-
 **createSOBGroup(\<sSobGroupName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Note: use [SobGroup_Create](FunctionSobGroup_Create) to create sobgroups in game
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

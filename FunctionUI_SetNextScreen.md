@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetNextScreen](FunctionUI_SetNextScreen)
-
 **UI_SetNextScreen(\<sNextScreenName\>, \<sCurrentScreenName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Sets (preloads?) the next screen before loading it using [UI_NextScreen()](Funct
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

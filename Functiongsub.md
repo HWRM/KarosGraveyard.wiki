@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functiongsub](Functiongsub)
-
 **gsub(\<sString\>, \<sPattern\>, \<Replacement\> [, \<iLimit\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2))*  
@@ -62,8 +60,8 @@ The last, optional parameter \<iLimit\> limits the maximum number of substitutio
 
 [LUA 4 Manual: 6.2 String Manipulation](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.2)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondr_clear](Functiondr_clear)
-
 **dr_clear(sName)**  
 
 Used in timer script. Clears text element sName from screen.
@@ -18,8 +16,8 @@ Used in timer script. Clears text element sName from screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

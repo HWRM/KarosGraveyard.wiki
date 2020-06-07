@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DockSobGroup](FunctionSobGroup_DockSobGroup)
-
 **SobGroup_DockSobGroup(\<sSobGroupName\>, \<sSobGroupDockToName\>)**  
   
 **Description**  
@@ -26,7 +24,7 @@ Makes \<sSobGroupName\> dock with \<sSobGroupDockToName\>. Note: if several ship
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 From my experience with this function, not only does it send all \<sSobGroupName\> to the closest \<sSobGroupDockToName\> even if it's [ShipHold](ShipHold) is full, but will actually overload the \<sSobGroupDockToName\>. Example: I once saw a [BattleCruiser](BattleCruiser) repairing 12 [StrikeCraft](StrikeCraft) even though it's max capacity was 5.
 
@@ -56,6 +54,6 @@ The real "bug" with this function is that it sends the squadron to the nearest c
 
 --SunTzu (2006-08-17 11:00:50)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

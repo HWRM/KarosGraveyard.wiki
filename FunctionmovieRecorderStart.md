@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionmovieRecorderStart](FunctionmovieRecorderStart)
-
 **movieRecorderStart(\<sString\>, \<iInteger\>)**  
   
 **Description**  
@@ -20,8 +18,8 @@ Unknown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

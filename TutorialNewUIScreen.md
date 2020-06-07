@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialNewUIScreen](TutorialNewUIScreen)
-
 **How to Create a New UI Screen and Main Menu Item** by Mikali  
   
 **Step One**  
@@ -35,8 +33,8 @@ Change the value of the duplicated **filename** variable, from:
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

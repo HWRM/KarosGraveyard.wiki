@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalKillsInRUs](FunctionStats_TotalKillsInRUs)
-
 **Stats_TotalKillsInRUs(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns the size in RUs of the ships destroyed by a player during a game (SP or 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

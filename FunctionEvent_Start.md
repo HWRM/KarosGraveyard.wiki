@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEvent_Start](FunctionEvent_Start)
-
 **Event_Start(sEventName)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Event_Start("intelevent_intro")
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

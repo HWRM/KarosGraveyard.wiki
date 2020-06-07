@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStartShipHardPointConfig](FunctionStartShipHardPointConfig)
-
 **[StartShipHardPointConfig](StartShipHardPointConfig)(\<rObject\>, \<sHardpointName\>, \<sJointName\>, \<sHardpointType\>, \<sHardpointFamilyName\>, \<sHealthType\>, \<sDefaultSubsystem\>, \<sFittingSubsystem1\>, \<sFittingSubsystem2\>, \<sFittingSubsystem3\>, \<sFittingSubsystem4\>, \<sFittingSubsystem5\>, \<sFittingSubsystem6\>, \<sFittingSubsystem7\>, \<sFittingSubsystem8\>)**  
   
 **Description**  
@@ -36,8 +34,8 @@ Note: the above example defines a hardpoint on a Vaygr carrier, able to build on
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

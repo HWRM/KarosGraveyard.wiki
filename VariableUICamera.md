@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUICamera](VariableUICamera)
-
 **Camera Variables** This stuff is taken directly from "Camera.lua".  
   
 **From Camera.cpp:**  
@@ -86,8 +84,8 @@ retainDistanceFocusFarther retain distance if focussing on an on-screen object t
 
 farClipCullFactor factor of the camera's max zoom that will be used for the focus culling radius
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

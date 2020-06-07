@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableAttackStyles](VariableAttackStyles)
-
 AttackStyleName a variable of unknown type  
 Data table  
 
@@ -32,8 +30,8 @@ Type a variable of unknown type
 Weighting probably integer  
 FlightManeuverName string
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

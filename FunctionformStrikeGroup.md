@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionformStrikeGroup](FunctionformStrikeGroup)
-
 data\locale\scripts\keybindings.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

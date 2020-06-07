@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionparadeSlot](FunctionparadeSlot)
-
 data\scripts\formations\\*.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

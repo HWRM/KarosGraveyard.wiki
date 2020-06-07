@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetAttackers](FunctionSobGroup_GetAttackers)
-
 **SobGroup_GetAttackers(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Creates the group, after emptying it, if it does not already exist.
 
 [FunctionReference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

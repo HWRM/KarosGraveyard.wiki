@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetControlTabs](FunctionGetControlTabs)
-
 Is defined in "[FEGameOptions](FEGameOptions).lua".
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CountByPlayer](FunctionSobGroup_CountByPlayer)
-
 **SobGroup_CountByPlayer(\<sSobGroupName\>, \<iPlayerIndex\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns the number of ships within \<sSobGroupName\> that are owned by player \<
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

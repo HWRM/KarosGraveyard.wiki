@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [Functionfunction_set_error](Functionfunction_set_error)
-
 To be filled in later. --Thought
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

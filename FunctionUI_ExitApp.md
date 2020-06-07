@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_ExitApp](FunctionUI_ExitApp)
-
 **UI_ExitApp()**  
   
 **Description**  
@@ -21,8 +19,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

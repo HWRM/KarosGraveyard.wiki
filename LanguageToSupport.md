@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [LanguageToSupport](LanguageToSupport)
-
 English
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

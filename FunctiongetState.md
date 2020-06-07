@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctiongetState](FunctiongetState)
-
 **getState(\<sShipName\>, \<sStateName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Returns bool (0/1) Is state on or off
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

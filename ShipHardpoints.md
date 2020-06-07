@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ShipHardpoints](ShipHardpoints)
-
 **List of Ship Hardpoints**  
 (A work in progress.)  
 Might also be good to list what weapon is attached to the hardpoint by default, as well as the different types of modules that can be attached to a given hardpoint (if more than one are possible).  
@@ -252,8 +250,8 @@ neu_soundtest
 neu_transport  
 borgcone
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

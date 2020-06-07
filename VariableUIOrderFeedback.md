@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIOrderFeedback](VariableUIOrderFeedback)
-
 **Description**  
 *"Lua config file for the command feedback system, defines the appearance of the feedback lines and circles."*  
   
@@ -36,8 +34,8 @@ pulseColour a table containing RGBA components. the colour of the pulse of the f
 headColour a table containing RGBA components. the colour of the head of the feedback line  
 tailColour a table containing RGBA components. the colour of the tail of the feedback line
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

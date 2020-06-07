@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GrantResearchOption](FunctionPlayer_GrantResearchOption)
-
 **Player_GrantResearchOption(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Grants the named research item to \<iPlayerIndex\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

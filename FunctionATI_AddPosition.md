@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddPosition](FunctionATI_AddPosition)
-
 **ATI_AddPosition(\<iATIIndex\>, \<tPosition\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Add a 3D position parameter.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

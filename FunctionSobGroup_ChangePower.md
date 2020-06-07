@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ChangePower](FunctionSobGroup_ChangePower)
-
 **SobGroup_ChangePower(\<sSobGroupName\>, \<sJointName\>, \<bWeaponPower\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Enables or disables all weapons mounted on \<sJointName\> on all the squadrons i
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

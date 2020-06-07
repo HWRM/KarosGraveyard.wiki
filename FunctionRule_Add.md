@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule_Add](FunctionRule_Add)
-
 **Rule_Add(\<sRuleName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Rule_Add("foo")
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

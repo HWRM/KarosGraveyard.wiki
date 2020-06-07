@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillProximitySobGroup](FunctionSobGroup_FillProximitySobGroup)
-
 **SobGroup_FillProximitySobGroup(\<sSobGroupOut\>, \<sSobGroupName\>, \<sSobGroupProximityOf\>, \<fRadius\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Note: \<sSobGroupOut\> must already have been created before this function may b
 
 [Gametype Scope](ScopeGameType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

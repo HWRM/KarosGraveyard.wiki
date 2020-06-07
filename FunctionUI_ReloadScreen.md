@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_ReloadScreen](FunctionUI_ReloadScreen)
-
 **UI_ReloadScreen(\<sScreenName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Reloads \<sScreenName\> from the script (thereby cancelling any modifications ma
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillBattleScar](FunctionSobGroup_FillBattleScar)
-
 **SobGroup_FillBattleScar(\<sSobGroupName\>, \<sScarTypeName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Fills ships in \<sSobGroupName\> with \<sScarTypeName\>, up to min(health-cap, t
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableAIGlobalVariables](VariableAIGlobalVariables)
-
 **Misc 1**  
 _INPUT = "unknown type: userdata",  
 _LuaConfig = "unknown type: userdata",  
@@ -344,8 +342,8 @@ VGR_SY_PRODUCTION_CAPSHIP = 2009768931,
 VGR_WEAPONPLATFORM_GUN = 204886190,  
 VGR_W
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

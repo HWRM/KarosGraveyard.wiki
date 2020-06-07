@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusSobGroupWithBuffer](FunctionCamera_FocusSobGroupWithBuffer)
-
 **Camera_FocusSobGroupWithBuffer(\<sSobGroupName\>, \<fBufferDistance\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Movement is instantaneous if the camera is already within \<fBufferDistance\> of
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

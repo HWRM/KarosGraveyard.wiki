@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetEngineBurn](FunctionsetEngineBurn)
-
 **setEngineBurn(\<rNewObjectType\>, \<iSparksPerPath\>, \<fSpeedLow\>, \<fSpeedHigh\>, \<fSparkSize\>, \<fSpeedSparkSize\>, \<fFlareMin\>, \<fFlarePos\>, \<fFlareSize\>)**  
   
 **Description**  
@@ -53,8 +51,8 @@ Somebody update and show what [FlareMin](FlareMin) is!
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

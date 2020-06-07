@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MissionIdeas](MissionIdeas)
-
 **Mission Ideas**  
   
 The purpose of this page is to compile a list of mission ideas that can then later be assembled into working missions, possibly using automation. The ideas are in subject/verb/object/modifier format (e.g., player must engage and defeat the enemy unit docked to the enemy station, while remaining undetected).  
@@ -19,8 +17,8 @@ The purpose of this page is to compile a list of mission ideas that can then lat
             repair
             dock w/
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

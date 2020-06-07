@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowClicks](FunctionUniverse_AllowClicks)
-
 **Universe_AllowClicks(\<bEnable\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Disables/enables left and right mouse button click events.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

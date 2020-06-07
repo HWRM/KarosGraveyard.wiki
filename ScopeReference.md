@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeReference](ScopeReference)
-
 **A**  
 [AI](ScopeAI)  
 [Autoexec](ScopeAutoexec)  
@@ -40,7 +38,7 @@
 [UnitCaps](ScopeUnitCaps)  
 [Unknown](ScopeUnknown)
 
-# Comments
+## Comments
 
 A nested tree might be better than an alphabetical list.
 
@@ -90,6 +88,6 @@ OK, I screwed this whole scope business up. Check out [Error Messages](ErrorMess
 
 --Mikali (2004-11-07 12:29:13)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

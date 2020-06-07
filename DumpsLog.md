@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DumpsLog](DumpsLog)
-
 This page lists the status of various files in regards to whether a successful dump was accomplished using them. Also listed is whether certian functions can be called from within them.  
   
 It's important to know if the globals(), print(), and dofilepath() functions are accessible, since these functions can be used to glean information about a particular script's environment, or scope. I think that print() and dofilepath() are in the same library, so only one of them has to be checked for, and not both.  
@@ -164,8 +162,8 @@ dofilepath
 **didn't work**  
 globals
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

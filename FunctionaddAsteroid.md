@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddAsteroid](FunctionaddAsteroid)
-
 **addAsteroid(\<sAsteroidType\>, \<tPosition\>, \<fRU\>, ?, ?, ?, ?)**  
   
 **Description**  
@@ -40,8 +38,8 @@ Default asteroid stats: Level 3 asteroids have 9000 RU, level 4s have 18,000 RU,
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUI](VariableUI)
-
 From "data\ui\ui.lua".  
   
 
@@ -94,8 +92,8 @@ pingTwkPointerStart table
 
 pingTwkPointerOriginAlpha float
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

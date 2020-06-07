@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionplayBgLightAnim](FunctionplayBgLightAnim)
-
 **playBgLightAnim(\<sRefFxName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Plays a background light animation.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

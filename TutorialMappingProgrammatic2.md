@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialMappingProgrammatic2](TutorialMappingProgrammatic2)
-
 **Making Maps Programatically -- Part 2**  
   
 In addition to making map data easier to manage, another benifit of creating maps programatically is a decrease in file size (thereby cutting download times over [GameSpy](GameSpy)). The two examples, below, show the before-and-after effects upon Mission 1 of the Ascension campaign, after having placed all map data into tables, and then iterating over those tables using `for` loops. A file-size reduction of about 37% occurs as a result. Even more substantial gains can be realized when using an algorithm to generate the coordinates.  
@@ -2086,8 +2084,8 @@ Example 2: After (37KB)
         end
     end
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctiongetTime](FunctiongetTime)
-
 **getTime(\<sShipName\>, \<sAnimName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Returns float Time (seconds) in animation to jump to.
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

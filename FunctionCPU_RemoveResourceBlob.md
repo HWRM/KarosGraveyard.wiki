@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveResourceBlob](FunctionCPU_RemoveResourceBlob)
-
 **CPU_RemoveResourceBlob(\<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Tells a CPU player to not harvest within the named volume.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

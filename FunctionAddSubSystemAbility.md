@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAddSubSystemAbility](FunctionAddSubSystemAbility)
-
 **AddSubSystemAbility(\<rSubSystem\>, \<sAbility\>, \<?\>, \<sTarget\>, \<fRadius\>)**  
   
 **Description**:  
@@ -32,8 +30,8 @@ This function is called within a .subs file. It grants the ability specified wit
 
 [addAbility](FunctionaddAbility)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_RepairSobGroup](FunctionSobGroup_RepairSobGroup)
-
 **SobGroup_RepairSobGroup(\<sSobGroupRepairingName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Makes \<sSobGroupRepairingName\> repair \<sSobGroupTargetName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

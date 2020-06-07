@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_CreateEventPointerSobGroup](FunctionHW2_CreateEventPointerSobGroup)
-
 **HW2_CreateEventPointerSobGroup(\<sSobGroupName\>)**  
   
 **Description:**  
@@ -22,8 +20,8 @@ Note: this function is defined in "data\scripts\scar\scar_util.lua". It is the s
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

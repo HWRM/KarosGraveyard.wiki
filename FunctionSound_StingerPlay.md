@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_StingerPlay](FunctionSound_StingerPlay)
-
 **Sound_StingerPlay(\<sFileName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Will turn off any music that is already playing and restart it after stinger is 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

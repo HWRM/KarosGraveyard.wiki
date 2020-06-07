@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEnableBuildInBadges](FunctionEnableBuildInBadges)
-
 **EnableBuildInBadges()**  
   
 **Description**  
@@ -28,8 +26,8 @@ The badge file- and path-names, and the profiles that they correspond to, are as
 `builtin:badges\1.tga` (BizouBizou)  
 `builtin:badges\0.tga`
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

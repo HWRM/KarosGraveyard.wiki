@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIBlobs](VariableUIBlobs)
-
 From "data\ui\sensorsmanager\blobs.lua".  
   
 
@@ -79,8 +77,8 @@ visibility table containing numbers of some type
 invisibility table containing strings beginning with "BVF_"  
 invisibility1 table containing strings beginning with "BVF_"
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

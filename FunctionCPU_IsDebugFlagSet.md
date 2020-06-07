@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_IsDebugFlagSet](FunctionCPU_IsDebugFlagSet)
-
 **CPU_IsDebugFlagSet(?)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Unknown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

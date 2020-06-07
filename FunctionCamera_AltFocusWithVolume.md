@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AltFocusWithVolume](FunctionCamera_AltFocusWithVolume)
-
 **Camera_AltFocusWithVolume(\<sSobGroupName\>, \<bCloseZoom\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Same as Camera_AltFocus, except a volume can be added to the focus.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

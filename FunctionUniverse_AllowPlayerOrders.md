@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_AllowPlayerOrders](FunctionUniverse_AllowPlayerOrders)
-
 **Universe_AllowPlayerOrders(\<bEnable\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Disables/enables mouse selection, cursor, mouse-over, and all user commands exce
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

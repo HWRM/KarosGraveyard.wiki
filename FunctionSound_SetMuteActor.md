@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_SetMuteActor](FunctionSound_SetMuteActor)
-
 **Sound_SetMuteActor(\<sActorName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Un-mutes when called with an empty string.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

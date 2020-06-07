@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionProfile_SetSingleMissionComplete](FunctionProfile_SetSingleMissionComplete)
-
 **Profile_SetSingleMissionComplete(\<sCampaignName\>, \<iMissionIndex\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Sets mission \<iMissionindex\> in campaign \<sCampaignName\> to "complete" in th
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

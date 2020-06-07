@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetTactics](FunctionSobGroup_SetTactics)
-
 **SobGroup_SetTactics(\<sSobGroupName\>, \<iTactics\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Sets the tactics for all the squadrons in \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

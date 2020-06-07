@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DocumentationDockPathEditor](DocumentationDockPathEditor)
-
 **Documentation for the Text-Based Hardpoint/Dockpath/Marker Editor**  
   
 **Description**  
@@ -33,8 +31,8 @@ See "HW2_DockLaunchLatchPathsRDNHelp.pdf" in the [RDN Toolkit](RDNTools) for hel
 
 [text-based dockpath editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22032)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

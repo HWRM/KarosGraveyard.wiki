@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_InstantlyGatherAllResources](FunctionPlayer_InstantlyGatherAllResources)
-
 **Player_InstantlyGatherAllResources(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Don't call this multiple times!
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

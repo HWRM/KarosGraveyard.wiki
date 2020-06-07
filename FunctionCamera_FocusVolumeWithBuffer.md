@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffer)
-
 **Camera_FocusVolumeWithBuffer(\<sVolumeName\>, \<fDistance\>, \<fBufferDistance\>, \<fTime\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ If a time and distance is given, the [ZoomClose](FunctionCamera_ZoomClose) flag 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

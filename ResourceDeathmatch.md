@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourceDeathmatch](ResourceDeathmatch)
-
 Here's a working, decompiled (and slightly edited) "Deathmatch.lua" for your reference, since the one decompiled from "Homeworld2.big" doesn't work.  
   
 
@@ -130,8 +128,8 @@ Events =
 }
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

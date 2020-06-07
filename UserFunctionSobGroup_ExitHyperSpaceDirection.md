@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_ExitHyperSpaceDirection](UserFunctionSobGroup_ExitHyperSpaceDirection)
-
 **SobGroup_ExitHyperSpaceDirection(\<sSobGroupName\>, \<fRotation\>)**  
   
 **Description**  
@@ -43,8 +41,8 @@ end
   
 Note needs Apollyon470 [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

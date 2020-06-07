@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSobGroupRepairingGroup](FunctionSobGroup_GetSobGroupRepairingGroup)
-
 **SobGroup_GetSobGroupRepairingGroup(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Fills \<sOutputSobGroupName\> with all the squadrons that are in the process of 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

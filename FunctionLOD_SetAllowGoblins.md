@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLOD_SetAllowGoblins](FunctionLOD_SetAllowGoblins)
-
 To be filled in later. -nickersonm
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

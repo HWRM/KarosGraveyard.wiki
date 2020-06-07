@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SobGroupAdd](FunctionSobGroup_SobGroupAdd)
-
 **SobGroup_SobGroupAdd(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Adds the contents of \<sSobGroupName2\> to \<sSobGroupName1\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

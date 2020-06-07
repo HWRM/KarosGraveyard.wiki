@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ForceStayDockedIfDocking](FunctionSobGroup_ForceStayDockedIfDocking)
-
 **SobGroup_ForceStayDockedIfDocking(\<sSobGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Makes ships in \<sSobGroupName\> stay docked if they are docking.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

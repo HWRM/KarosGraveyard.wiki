@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_MoveRestrictToVolume](FunctionUniverse_MoveRestrictToVolume)
-
 **Universe_MoveRestrictToVolume(\<bEnable\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns true if executed successfully.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

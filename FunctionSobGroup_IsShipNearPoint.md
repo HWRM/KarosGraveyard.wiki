@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsShipNearPoint](FunctionSobGroup_IsShipNearPoint)
-
 **SobGroup_IsShipNearPoint(\<sSobGroupName\>, \<sVolumeName\>, \<fDistance\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if \<sSobGroupName\> is within \<fDistance\> of \<sVolumeName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DumpGamerule](DumpGamerule)
-
 The following dump was gotten by calling "[ThoughtDump](ThoughtDump).lua" from both a skirmish and a campaign gamerule script. I then concatenated the results into a single table.  
 
 -----
@@ -821,8 +819,8 @@ The following dump was gotten by calling "[ThoughtDump](ThoughtDump).lua" from b
         ZKEY = 90,
     }
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

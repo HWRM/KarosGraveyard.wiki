@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetSpeed](FunctionSobGroup_SetSpeed)
-
 **SobGroup_SetSpeed(\<sSobGroupName\>, \<fSpeed\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Sets the speed of all ships in \<sSobGroupName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

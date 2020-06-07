@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_DoString](FunctionCPU_DoString)
-
 **CPU_DoString(\<iPlayerIndex\>, \<sStringToEvaluate\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ There are all sorts of commands you'd normally call in the AI LUAs; but this fun
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GuardSobGroup](FunctionSobGroup_GuardSobGroup)
-
 **SobGroup_GuardSobGroup(\<sSobGroupName\>, \<sSobGroupToGuardName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes \<sSobGroupName\> guard \<sSobGroupToGuardName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

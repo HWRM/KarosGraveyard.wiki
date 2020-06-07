@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableShip](VariableShip)
-
 **Ship Variables**  
   
 **Syntax**  
@@ -340,7 +338,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 
 [Variable Reference](VariableReference)
 
-# Comments
+## Comments
 
 Renamed page to [VariableShip](VariableShip).
 
@@ -366,6 +364,6 @@ This page should be renamed VariableObjectShip.
 
 --Mikali (2006-01-29 03:21:02)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

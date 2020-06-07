@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_GetScreenID](FunctionUI_GetScreenID)
-
 **UI_GetScreenID(\<sScreenName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns the index number of the named screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

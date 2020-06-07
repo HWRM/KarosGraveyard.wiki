@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddFloat](FunctionATI_AddFloat)
-
 **ATI_AddFloat(\<iATIIndex\>, \<fParameter\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Adds a float parameter to an ATI display item.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetTextLabelText](FunctionUI_SetTextLabelText)
-
 **UI_SetTextLabelText(\<sScreenName\>, \<sElementName\>, \<sTextString\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Sets the text of screen element \<sElementName\> on screen \<sScreenName\> to th
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DocumentationAIFREncoder](DocumentationAIFREncoder)
-
 **AIFR Encoder Documentation** from a post made to [RelicNews](RelicNews) by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)  
   
 The AIFR encoder is the one that Relic put out. I guess that they didn't need to worry about optimization during development. Some things can take a long time.  
@@ -21,8 +19,8 @@ The underwater sound can either be an incorrect header or just too low of a bitr
 
 [Mamboman!](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

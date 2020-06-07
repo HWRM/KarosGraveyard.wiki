@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUICommandIcons](VariableUICommandIcons)
-
 From "data\ui\commandicons\commandicons.lua".  
   
 
@@ -15,8 +13,8 @@ LODs table
 [1] float  
 [2] string path
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

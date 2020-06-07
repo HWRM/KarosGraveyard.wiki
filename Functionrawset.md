@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionrawset](Functionrawset)
-
 **rawset(\<tTable\>, \<Index\>, \<Value\>)**  
   
 **Description** *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*  
@@ -25,8 +23,8 @@
 
 [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

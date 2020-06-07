@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicEventText](VariableSpeechLogicEventText)
-
 Found in "data\soundscripts\speechlogic\eventtext.lua".  
   
 
@@ -232,8 +230,8 @@ STATUS_UNITCAPREACHEDCAPTURE_1 = "$5831"
 COMMAND_MARINEFRIGATE_CAPTURE_WHEN_OVER_UNITLIMIT = "$5832"  
 STATUS_RESOURCEPOCKETEXHAUSTEDGOINGIDLE_1 = "$5850"
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

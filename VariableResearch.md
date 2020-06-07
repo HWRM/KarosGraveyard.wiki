@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableResearch](VariableResearch)
-
 **research.lua Variables**  
   
 **Description**  
@@ -57,8 +55,8 @@ ShortDisplayedName = "$7244",
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

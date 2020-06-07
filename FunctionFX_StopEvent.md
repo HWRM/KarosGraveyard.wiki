@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_StopEvent](FunctionFX_StopEvent)
-
 **FX_StopEvent(\<sSobGroupName\>, \<sEventName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Stop playing an effect event started with [FX_StartEvent](FunctionFX_StartEvent)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

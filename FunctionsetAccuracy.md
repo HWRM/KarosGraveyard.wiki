@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetAccuracy](FunctionsetAccuracy)
-
 **setAccuracy(\<vObjectType\>, \<bEnable\>, {\<vFamilyName1\> = \<fValue1\>,}, {\<vFamilyName2\> = \<fValue2\>,}, ... , {\<vFamilyNameN\> = \<fValueN\>,},)**  
   
 **Description**  
@@ -27,7 +25,7 @@
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 Does it matter how many families are passed to the function as arguments?
 
@@ -41,6 +39,6 @@ quite right,\<bEnable\> actually the default accuracy setting for all Families
 
 --TryanZhu (2007-08-23 02:06:05)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

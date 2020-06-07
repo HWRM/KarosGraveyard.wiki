@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableWeaponTestingKeys](VariableWeaponTestingKeys)
-
 Found in "data\scripts\weapontestingkeys.lua".  
   
 
@@ -23,8 +21,8 @@ keys table
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

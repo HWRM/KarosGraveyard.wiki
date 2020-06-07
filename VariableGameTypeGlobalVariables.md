@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableGameTypeGlobalVariables](VariableGameTypeGlobalVariables)
-
 **Misc 1**  
 _INPUT = "unknown type: userdata",  
 _LuaConfig = "unknown type: userdata",  
@@ -292,8 +290,8 @@ TT_Refinery = 2,
 **Unknown ([GameType](GameType), AI)**  
 kNumModes = 8,
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

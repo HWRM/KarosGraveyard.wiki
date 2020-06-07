@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesReference](ResourcesReference)
-
 **Reference Material/Documentation**  
 
 [Modding FAQ](FAQModding) This is a compiled list of Frequently Asked Questions from the [RelicNews](RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
@@ -52,8 +50,8 @@
 
 [Map of the Homeworld universe](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=134776)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

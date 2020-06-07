@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionNISPlayFromGroup](FunctionNISPlayFromGroup)
-
 **[NISPlayFromGroup](NISPlayFromGroup)(\<sNISPath\>, \<sSobGroupName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Unknown. Presumably plays the given NIS from the point of view of the named sobg
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

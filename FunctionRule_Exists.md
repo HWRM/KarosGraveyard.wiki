@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRule_Exists](FunctionRule_Exists)
-
 **Rule_Exists(\<sRuleName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if the named rule is currently active.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

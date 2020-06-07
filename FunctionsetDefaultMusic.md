@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetDefaultMusic](FunctionsetDefaultMusic)
-
 **setDefaultMusic(\<sScriptName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Sets the music to the named track for the level.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

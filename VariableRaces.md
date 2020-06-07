@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableRaces](VariableRaces)
-
 Found in "data\scripts\race.lua".  
   
 
@@ -22,8 +20,8 @@ races table
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

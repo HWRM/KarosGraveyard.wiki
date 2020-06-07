@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUITacticsIcons](VariableUITacticsIcons)
-
 From "data\ui\tacticsicons\tacticsicons.lua".  
   
 
@@ -18,8 +16,8 @@ icons table
 
 LODs table containing integer/string path pairs
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_StopFlashButton](FunctionUI_StopFlashButton)
-
 **UI_StopFlashButton(\<sScreenName\>, \<sButtonName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes button \<sButtonName\> on screen \<sScreenName\> stop flashing if started 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

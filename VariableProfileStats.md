@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableProfileStats](VariableProfileStats)
-
 Found in the "Bin\Profiles\Profile\<n\>\Stats" directory.  
   
 
@@ -56,8 +54,8 @@ TotalRUSpent integer: the total number of RUs spent by the player.
 
 TotalTime string: the string "GAME LENGTH" followed by the game length in hours:minutes:seconds format.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

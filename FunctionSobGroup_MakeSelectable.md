@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_MakeSelectable](FunctionSobGroup_MakeSelectable)
-
 **SobGroup_MakeSelectable(\<sSobgroupName\>,\<bFlag\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Note: this function was introduced after the patch.
 
 [Scope: Gametype](ScopeGameType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

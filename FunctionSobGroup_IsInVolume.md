@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsInVolume](FunctionSobGroup_IsInVolume)
-
 **SobGroup_IsInVolume(\<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Note: Sleeping ships, such as those docked within a ship in the Volume, **will**
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

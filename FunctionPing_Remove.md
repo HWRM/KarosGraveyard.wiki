@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing_Remove](FunctionPing_Remove)
-
 **Ping_Remove(\<iPingIndex\>)**  
   
 **Description**  
@@ -28,12 +26,12 @@ Removes a ping.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 Very important to notice that the \<iPingIndex\> is not in Quotation or "\<\*\>".
 
 --Mostly_harmless (2006-12-31 08:58:37)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

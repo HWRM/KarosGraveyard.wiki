@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_SquadronsActive](FunctionStats_SquadronsActive)
-
 **Stats_SquadronsActive(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Returns the number of squadrons of type \<iShipTypeNumber\> currently owned by p
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

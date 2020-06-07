@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetMadState](FunctionSobGroup_SetMadState)
-
 **SobGroup_SetMadState(\<sSobGroupName\>, \<sStateName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Makes all ships in \<sSobGroupName\> play the named animation.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

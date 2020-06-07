@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DumpUI](DumpUI)
-
 The following dump was gotten by calling "[ThoughtDump](ThoughtDump).lua" in "newmainmenu.lua" via the onmouseclicked variable.  
 
 -----
@@ -387,8 +385,8 @@ The following dump was gotten by calling "[ThoughtDump](ThoughtDump).lua" in "ne
         ZKEY = 90,
     }
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

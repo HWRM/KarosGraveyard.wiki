@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_UnRestrictBuildOption](FunctionSobGroup_UnRestrictBuildOption)
-
 **SobGroup_UnRestrictBuildOption(\<sSobGroupName\>, \<sBuildTypeName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ It will only work with normally buildable, restricted items.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Despawn](FunctionSobGroup_Despawn)
-
 **SobGroup_Despawn(\<sSobGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Bring it back with [SobGroup_Spawn](FunctionSobGroup_Spawn), [SobGroup_ExitHyper
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

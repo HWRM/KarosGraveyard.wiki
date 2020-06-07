@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_MusicPlay](FunctionSound_MusicPlay)
-
 **Sound_MusicPlay(\<sFileName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Will turn off any music that is already playing.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

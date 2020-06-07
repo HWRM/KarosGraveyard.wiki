@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_CurrentPlayer](FunctionUniverse_CurrentPlayer)
-
 **Universe_CurrentPlayer()**  
   
 **Description**  
@@ -27,8 +25,8 @@ none.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

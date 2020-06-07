@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionRandomRange](FunctionRandomRange)
-
 **[RandomRange](RandomRange)(\<fMin\>, \<fMax\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns a random, floating-point number between \<fMin\> and \<fMax\> (inclusive
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

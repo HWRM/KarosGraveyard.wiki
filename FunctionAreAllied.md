@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAreAllied](FunctionAreAllied)
-
 **AreAllied(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns true if \<iPlayerIndex1\> and \<iPlayerIndex2\> are allies.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

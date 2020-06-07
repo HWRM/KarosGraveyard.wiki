@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [BugsReference](BugsReference)
-
 **HW2 Bugs, Issues, and Workarounds**  
   
 **Game Exploits**  
@@ -125,8 +123,8 @@
 
 [Elite modding taskforce: what needs to be figured out?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29009)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

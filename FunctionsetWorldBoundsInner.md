@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetWorldBoundsInner](FunctionsetWorldBoundsInner)
-
 **setWorldBoundsInner(\<tPosition\>, \<tDimensions\>)**  
   
 **Description**  
@@ -28,12 +26,12 @@ The dimensions set by this function also affect the size of compass world plane 
 
 [setWorldBoundsOuter](FunctionsetWorldBoundsOuter)
 
-# Comments
+## Comments
 
 Y is the 'up' vector, and the order of the coordinates is XYZ.
 
 --Mikali (2006-02-01 05:42:18)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

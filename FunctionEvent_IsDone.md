@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEvent_IsDone](FunctionEvent_IsDone)
-
 **Event_IsDone(\<sEventName\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Used in SP scripts to prevent two events from running simultaneously or to wait 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

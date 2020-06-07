@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnySquadronsOutsideNebula](FunctionSobGroup_AreAnySquadronsOutsideNebula)
-
 **SobGroup_AreAnySquadronsOutsideNebula(\<sSobGroupName\>, \<sNebulaName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any squadron from \<sSobGroupName\> is outside \<sNebulaName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

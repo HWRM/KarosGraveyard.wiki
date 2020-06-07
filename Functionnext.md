@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionnext](Functionnext)
-
 **next(\<tTable\>, [\<Index\>])**  
   
 **Description**  
@@ -29,8 +27,8 @@ The behavior of **next** is undefined *if you change the table during the traver
 
 [foreachi](Functionforeachi)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

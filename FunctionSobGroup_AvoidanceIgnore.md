@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AvoidanceIgnore](FunctionSobGroup_AvoidanceIgnore)
-
 **SobGroup_AvoidanceIgnore(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Makes \<sSobGroupName1\> ignore the collision boxes of \<sSobGroupName2\>, so th
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

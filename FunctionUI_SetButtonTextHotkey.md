@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetButtonTextHotkey](FunctionUI_SetButtonTextHotkey)
-
 **UI_SetButtonTextHotkey(\<sScreenName\>, \<sButtonName\>, \<sButtonText\>, \<iButtonNumber?\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Unknown. Presumably passes the index number \<iButtonNumber?\> of a key on the k
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,10 +1,8 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionMPRestrict](FunctionMPRestrict)
-
 This is a declared function.  
 We could create a special section for them, or put them in (or merge them with) the [UserFunction](UserFunction) section.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

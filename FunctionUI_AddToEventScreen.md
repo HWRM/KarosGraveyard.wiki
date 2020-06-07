@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_AddToEventScreen](FunctionUI_AddToEventScreen)
-
 **UI_AddToEventScreen(\<sIndexString\>)**  
   
 **Description**  
@@ -25,12 +23,12 @@ Note: the example above is the only instance of this function found being used i
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 Added the reference to the eventtext file.
 
 --SunTzu (2006-01-10 16:16:08)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

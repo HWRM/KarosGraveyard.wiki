@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_IsNamedElementVisible](FunctionUI_IsNamedElementVisible)
-
 **UI_IsNamedElementVisible(\<sScreenName\>, \<sElementName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if the named screen element on the named screen is visible.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

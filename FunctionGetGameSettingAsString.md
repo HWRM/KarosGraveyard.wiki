@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetGameSettingAsString](FunctionGetGameSettingAsString)
-
 **[GetGameSettingAsString](FunctionGetGameSettingAsString)(\<sSettingName\>)**  
   
 **Description**  
@@ -20,8 +18,8 @@ Returns the value of the given game setting in the form of a string. Note: this 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

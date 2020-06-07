@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialNewIonTurretSS](TutorialNewIonTurretSS)
-
 **How to Create a New Weapon Subsystem (kinetic, ion, etc)** by MultiPlicity. Edited by Mikali.  
   
 dir = directory  
@@ -23,8 +21,8 @@ The weapon name is the **2nd** parameter (the **1st** parameter being `NewSubSys
 
 [How to Create a New Missile Type](TutorialNewMissileType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

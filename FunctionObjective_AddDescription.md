@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective_AddDescription](FunctionObjective_AddDescription)
-
 **Objective_AddDescription(\<iObjectiveIndex\>, \<sDescription\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Adds a description to an objective.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

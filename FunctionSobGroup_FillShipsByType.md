@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillShipsByType](FunctionSobGroup_FillShipsByType)
-
 **SobGroup_FillShipsByType(\<sSobGroupToFillName\>, \<sSobGroupName\>, \<sShipTypeName\>)**  
   
 **Description**  
@@ -26,12 +24,12 @@ Note: inactive ships are not considered if "Player_Ships" is used, because it co
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 Previous error re inactive/active ships now corrected. Player_Ships won't fool me again \>:)
 
 --SunTzu (2006-01-30 18:04:47)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

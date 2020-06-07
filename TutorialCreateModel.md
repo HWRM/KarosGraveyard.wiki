@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialCreateModel](TutorialCreateModel)
-
 **How to Create New Ship Models** by pipakin  
   
 If you're using the [RDN Tools](RDNTools) you'll need:  
@@ -65,8 +63,8 @@ Same as above.
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

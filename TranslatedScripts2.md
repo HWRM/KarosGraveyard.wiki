@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TranslatedScripts2](TranslatedScripts2)
-
 **Collections**  
 
 - [LeftHandBlack's "data.zip"](ArchiveDataZip) A collection of translated Lua scripts, mainly .ship and .wepn files, and many others. [Use evillejedi's archive, instead.]
@@ -31,8 +29,8 @@
 - [List of Files That Don't Decompile Properly](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66843) [Closed thread. See **RDN Lua scripts - versions**, below, instead.]
 - [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181) Comparison of the script sources included in the RDN Toolkit with their translated counterparts. Includes a short list of files that weren't decompiled properly.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

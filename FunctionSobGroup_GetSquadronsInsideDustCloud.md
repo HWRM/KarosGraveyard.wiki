@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSquadronsInsideDustCloud](FunctionSobGroup_GetSquadronsInsideDustCloud)
-
 **SobGroup_GetSquadronsInsideDustCloud(\<sSobGroupOutName\>, \<sDustCloudName\>, \<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,7 +24,7 @@ Note: SunTzu wasn't able to get the function to return a boolean value.
 
 - [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 It seems that the function rather fills \<sSobGroupName\> with the ships of \<iPlayerIndex\> that are inside \<sDustCloudName\> - SunTzu
 
@@ -56,6 +54,6 @@ Thanks :)
 
 --Mikali (2006-04-23 23:35:20)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

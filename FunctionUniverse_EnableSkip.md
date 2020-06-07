@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_EnableSkip](FunctionUniverse_EnableSkip)
-
 **Universe_EnableSkip(\<bEnable\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Disables/enables the cut-scene skipping key (e.g., "Escape").
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

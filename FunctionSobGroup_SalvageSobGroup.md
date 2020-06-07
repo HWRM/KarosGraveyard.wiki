@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SalvageSobGroup](FunctionSobGroup_SalvageSobGroup)
-
 **SobGroup_SalvageSobGroup(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Makes \<sSobGroupName\> salvage the first ship in \<sSobGroupTargetName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

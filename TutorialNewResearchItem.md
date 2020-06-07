@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialNewResearchItem](TutorialNewResearchItem)
-
 **How to Create a New Research Item** by [Ranger](RangerHW).  
   
 The following tutorial describes how to create a new research item.  
@@ -223,8 +221,8 @@ This code can technically go anywhere in the file after the `NewShipType = Start
 
 [Tutorials](Tutorials)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

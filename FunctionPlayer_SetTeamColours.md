@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetTeamColours](FunctionPlayer_SetTeamColours)
-
 **Player_SetTeamColours(\<iPlayerIndex\>, \<tBaseColour\>, \<tStripeColour\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Sets the base and stripe colour for the player.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

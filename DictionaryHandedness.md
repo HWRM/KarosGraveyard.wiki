@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DictionaryHandedness](DictionaryHandedness)
-
 **handedness**  
   
 Handedness refers to the orientation of the coordinate system. There are two types of coordinate systems: left-handed and right-handed.  
@@ -11,8 +9,8 @@ If you were to mirror the position of your right hand with that of your left han
 Homeworld 2 uses a right-handed coorinate system, where the x-axis extends from the origin to the left; the y-axis extends upward; and, the z-axis extends forward.  
 Homeworld 1 uses a right-handed coordinate system, as well--however, its x-axis points to the right, its y-axis points forward, and its z-axis points upward.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

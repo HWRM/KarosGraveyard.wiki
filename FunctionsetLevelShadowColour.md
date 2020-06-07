@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetLevelShadowColour](FunctionsetLevelShadowColour)
-
 **setLevelShadowColour(?, ?, ?, ?)**  
   
 **Description**  
@@ -23,12 +21,12 @@
 
 [Scope: Level](ScopeLevel)
 
-# Comments
+## Comments
 
 I assume the missing variables are RGBA color components.
 
 --Mikali (2006-07-03 01:18:07)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

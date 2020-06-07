@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetHardPointHealth](FunctionSobGroup_SetHardPointHealth)
-
 **SobGroup_SetHardPointHealth(\<sSobGroupName\>, \<sHardPointName\>, \<fNewHealth\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Sets the health of the subsystem on the first \<sHardPointName\> in \<sSobGroupN
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

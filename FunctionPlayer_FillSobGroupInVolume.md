@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_FillSobGroupInVolume](FunctionPlayer_FillSobGroupInVolume)
-
 **Player_FillSobGroupInVolume(\<sSobGroupNameOut\>, \<iPlayerIndex\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Note: Sleeping ships, such as those docked within a ship in the Volume, are **no
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

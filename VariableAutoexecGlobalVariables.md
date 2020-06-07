@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableAutoexecGlobalVariables](VariableAutoexecGlobalVariables)
-
 **Misc 1**  
 _LuaConfig = "unknown type: userdata",  
 _LuaConfigName = "bin:autoexec.lua",  
@@ -298,8 +296,8 @@ PS_ModUp = 4,
 PS_Right = 3,  
 PS_Up = 0,
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

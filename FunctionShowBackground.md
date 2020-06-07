@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionShowBackground](FunctionShowBackground)
-
 **ShowBackground(\<iFlag\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ In autoexec.lua, add the following:
 
 only works in autoexec.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

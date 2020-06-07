@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionseek](Functionseek)
-
 **seek(\<[FileHandle](FileHandle)\> [, \<sWhence\>] [, \<iOffset\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
@@ -39,8 +37,8 @@ The default value for \<sWhence\> is "cur", and for \<iOffset\> is 0. Therefore,
 
 [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

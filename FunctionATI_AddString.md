@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddString](FunctionATI_AddString)
-
 **ATI_AddString(\<iATIIndex\>, \<sParameter\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Adds a string parameter to an ATI display item.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

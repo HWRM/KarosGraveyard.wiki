@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddReactiveFleetResourceSlot](FunctionaddReactiveFleetResourceSlot)
-
 **addReactiveFleetResourceSlot(\<sResourceType\>, \<tPos\>, ?, ?, ?)**  
   
 **Description**  
@@ -24,8 +22,8 @@
 
 [Scope: Level](ScopeLevel)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

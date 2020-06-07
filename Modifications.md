@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Modifications](Modifications)
-
 **Completed Modifications**  
   
 **External Indices**  
@@ -146,8 +144,8 @@ The Homeworld Legacy Map Pack Over 140 HW1 maps converted to HW2 format.
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

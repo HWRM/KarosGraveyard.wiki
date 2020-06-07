@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_PlaySound](FunctionUI_PlaySound)
-
 **UI_PlaySound(?)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Presumably the string pathname of the sound file to play.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

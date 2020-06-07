@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetMiscValues](FunctionsetMiscValues)
-
 **setMiscValues(, , )**  
   
 **Description**  
@@ -27,8 +25,8 @@ Determines barrel recoil and slave firing delay for the associated weapon (this 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

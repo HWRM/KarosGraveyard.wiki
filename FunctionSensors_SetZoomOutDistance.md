@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors_SetZoomOutDistance](FunctionSensors_SetZoomOutDistance)
-
 **Sensors_SetZoomOutDistance(\<fDistance\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ These can be modified using [Sensors_SetCameraMinMax](FunctionSensors_SetCameraM
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

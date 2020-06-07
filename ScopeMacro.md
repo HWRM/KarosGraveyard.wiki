@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeMacro](ScopeMacro)
-
 Macro files are found in the data\scripts\macro directory.  
   
 
@@ -23,8 +21,8 @@ Macro files are found in the data\scripts\macro directory.
 [setSfxPath](FunctionsetSfxPath)  
 [showPatchVol](FunctionshowPatchVol)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

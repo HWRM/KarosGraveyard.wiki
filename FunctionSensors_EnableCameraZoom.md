@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors_EnableCameraZoom](FunctionSensors_EnableCameraZoom)
-
 **Sensors_EnableCameraZoom(\<bEnable\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ The player will lose control over the camera in SM.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

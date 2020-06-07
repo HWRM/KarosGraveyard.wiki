@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DeSelectAll](FunctionSobGroup_DeSelectAll)
-
 **SobGroup_DeSelectAll()**  
   
 **Description**  
@@ -24,8 +22,8 @@ Clears the player's current selections.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

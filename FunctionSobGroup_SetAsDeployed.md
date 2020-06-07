@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetAsDeployed](FunctionSobGroup_SetAsDeployed)
-
 **SobGroup_SetAsDeployed(\<sSobGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Disables further movement for all ships in \<sSobGroupName\> that have one-shot 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

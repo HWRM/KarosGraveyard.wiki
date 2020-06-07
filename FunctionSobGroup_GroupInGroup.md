@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GroupInGroup](FunctionSobGroup_GroupInGroup)
-
 **SobGroup_GroupInGroup(\<sSobGroupName\>, \<sSobGroupNameToFind\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any member of \<sSobGroupToFind\> is in \<sSobGroupName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsSelectable](FunctionSobGroup_IsSelectable)
-
 **SobGroup_IsSelectable(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,12 +19,12 @@ Returns true if the named sobgroup can be selected using the mouse.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 Not sure if this considers *all* ships or *any* ships in the sobgroup.
 
 --Mikali (2006-06-22 23:05:24)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

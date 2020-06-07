@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetBadgeTexture](FunctionPlayer_SetBadgeTexture)
-
 **Player_SetBadgeTexture(\<iPlayerIndex\>, \<sBadgeTexture\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Sets the badge texture for a player.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

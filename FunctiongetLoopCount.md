@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctiongetLoopCount](FunctiongetLoopCount)
-
 **getLoopCount(\<sShipName\>, \<sAnimName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Returns the number of times the animation will loop. Current loop is included. W
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsInControlGroup](FunctionSobGroup_IsInControlGroup)
-
 **SobGroup_IsInControlGroup(size_t ctrlGroup, \<sSobGroupName\>)**  
   
 **Description**  
@@ -21,7 +19,7 @@ Returns true if every ship in \<sSobGroupName\> belongs to the specified control
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 What is a control group?
 
@@ -39,6 +37,6 @@ Hmmm, not sure what type the first argument is.
 
 --Mikali (2006-07-18 01:26:10)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

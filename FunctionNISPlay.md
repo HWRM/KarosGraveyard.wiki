@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionNISPlay](FunctionNISPlay)
-
 **NISPlay(\<sNISPath\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Note: no instances of this function being used within the game files can be foun
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

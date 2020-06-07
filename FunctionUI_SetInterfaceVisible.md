@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetInterfaceVisible](FunctionUI_SetInterfaceVisible)
-
 **UI_SetInterfaceVisible(?)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Unkown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionaddObjective](UserFunctionaddObjective)
-
 ```lua
 -- Adds the named objective from the "objectives" table.
 -- Modified version of the function found in the tutorial missions.
@@ -18,8 +16,8 @@ function addObjective(sObj, bSecondary)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetLightSpecular](FunctionsetLightSpecular)
-
 **setLightSpecular (\<sLightName\>, \<tSpecular\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Changes the specular parameter of the name light.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

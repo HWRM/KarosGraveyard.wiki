@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSpeechLogicStatus](VariableSpeechLogicStatus)
-
 Found in "data\soundscripts\speechlogic\status.html".  
   
 
@@ -73,8 +71,8 @@ ssMap table
 [2] string: "STATUS__Damaged_1"  
 [3] string: "STATUS__Destroyed_1"
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

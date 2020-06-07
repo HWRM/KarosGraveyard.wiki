@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffectOnBackgroundVolume](FunctionFX_PlayEffectOnBackgroundVolume)
-
 **FX_PlayEffectOnBackgroundVolume(\<sEffectName\>, \<sVolumeName\>, \<fScale\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Spawns the given effect on the background, in the direction and with the orienta
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

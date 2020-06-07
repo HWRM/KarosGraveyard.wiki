@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusSobGroup](FunctionCamera_FocusSobGroup)
-
 **Camera_FocusSobGroup(\<sSobGroupName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Focus on first squadron in the sobgroup.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

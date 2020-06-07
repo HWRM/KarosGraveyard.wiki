@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableLocale](VariableLocale)
-
 From "data\locale\english\localedat.lua".  
   
 
@@ -14,8 +12,8 @@ name string path to "\*.dat" file
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

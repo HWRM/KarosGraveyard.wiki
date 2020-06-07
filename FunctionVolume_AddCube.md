@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionVolume_AddCube](FunctionVolume_AddCube)
-
 **Volume_AddCube(\<sVolumeName\>, \<tPosition\>, \<f_Length\>)**  
   
 **Description**  
@@ -34,8 +32,8 @@ HW 1.1 and up only.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

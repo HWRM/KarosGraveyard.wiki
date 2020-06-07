@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_NumberOfAwakeShips](FunctionPlayer_NumberOfAwakeShips)
-
 **Player_NumberOfAwakeShips(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns the number of awake (e.g. not in hyperspace or docked) ships in the play
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

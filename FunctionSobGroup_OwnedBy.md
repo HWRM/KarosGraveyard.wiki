@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_OwnedBy](FunctionSobGroup_OwnedBy)
-
 **SobGroup_OwnedBy(\<sSobGroupName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Returns the owner of the first owned ship in \<sSobGroupName\>, in the case of m
 - [Scope: Gametype](ScopeGameType)
 - [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

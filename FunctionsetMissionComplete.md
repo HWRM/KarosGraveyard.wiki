@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetMissionComplete](FunctionsetMissionComplete)
-
 **setMissionComplete(\<bMissionComplete\>)**  
   
 **Description**  
@@ -27,7 +25,7 @@ Note: this function can only be used inside singleplayer campaigns. Use [setGame
 
 [setGameOver](FunctionsetGameOver)
 
-# Comments
+## Comments
 
 Modified to explain how it works with psotlevelComplete
 
@@ -37,6 +35,6 @@ Slight grammar fix.
 
 --0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:11:25)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

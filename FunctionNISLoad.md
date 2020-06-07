@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionNISLoad](FunctionNISLoad)
-
 **NISLoad(\<sNISPath\>)**  
   
 **Description**  
@@ -33,8 +31,8 @@
 A variant of the above that uses a different spelling. Probably does the same thing, but is a different function (Lua is case-sensitive).  
 This variant is found in "data\scripts\macros\\*.mc" files.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

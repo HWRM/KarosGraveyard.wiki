@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddColour](FunctionATI_AddColour)
-
 **ATI_AddColour(\<iATIIndex\>, \<tParameter\>)**  
   
 **Description**  
@@ -26,12 +24,12 @@ Add a colour parameter.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 I can't get this function to work. No errors either.
 
 --Mikali (2006-01-26 01:03:19)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

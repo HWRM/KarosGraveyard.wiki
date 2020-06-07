@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetAutoLaunch](FunctionSobGroup_SetAutoLaunch)
-
 **SobGroup_SetAutoLaunch(\<sSobGroupName\>, \<iLaunchSetting\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Sets the auto-launch setting for \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

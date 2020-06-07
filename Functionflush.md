@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionflush](Functionflush)
-
 **flush([\<[FileHandle](FileHandle)\>])**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
@@ -24,8 +22,8 @@ Note: I'm not sure whether this is a string or some other type of element. -Mika
 
 [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer_Add](FunctionTimer_Add)
-
 Defined in data\scripts\scar\scar_util.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

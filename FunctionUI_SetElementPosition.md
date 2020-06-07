@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementPosition](FunctionUI_SetElementPosition)
-
 **UI_SetElementPosition(?)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Presumably the string name of a screen, the string name of a screen element, and
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

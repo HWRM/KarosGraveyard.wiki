@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStartWeaponConfig](FunctionStartWeaponConfig)
-
 **[StartWeaponConfig](FunctionStartWeaponConfig)(\<sWeaponName\>, \<sWeaponType\>, \<sWeaponFireType\>, \<sWeaponFireName\>, \<sActivation\>, \<fWeaponFireSpeed\>, \<fWeaponFireRange\>, \<fWeaponFireRadius\>, \<fWeaponFireLifetime\>, \<fWeaponFireMisc1\>, \<iWeaponFireAxis\>, \<iMaxEffectsSpawned\>, \<iUseVelocityPred\>, \<iCheckLineOfFire\>, \<fFireTime\>, \<fBurstFireTime\>, \<fBurstWaitTime\>, \<iShootAtSecondaries\>, \<iShootAtSurroundings\>, \<fMaxAzimuthSpeed\>, \<fMaxDeclinationSpeed\>, \<fSpeedMultiplierWhenPointingAtTarget\>, \<sWeaponShieldPenetration\>, \<iTrackTargetsOutsideRange\>, \<fWaitUntillCodeRedState\>, \<iInstantHitThreshold\>)**  
   
 **Description**  
@@ -54,7 +52,7 @@ This function is called within a ".wepn" file, and defines the characteristics o
 
 [setMiscValues](FunctionsetMiscValues)
 
-# Comments
+## Comments
 
 Updated with mecha's descriptions (slightly modified) from [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17988).
 
@@ -111,6 +109,6 @@ Question: where is the variable `NewWeaponType` defined? Is it really a string? 
 
 --Mikali (2006-01-20 13:48:45)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

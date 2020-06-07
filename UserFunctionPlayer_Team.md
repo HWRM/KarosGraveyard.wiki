@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_Team](UserFunctionPlayer_Team)
-
 Returns the team number of a player (may be a different number than what is in the game-setup screen).  
   
 
@@ -30,8 +28,8 @@ function Player_Team(iPlayer)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

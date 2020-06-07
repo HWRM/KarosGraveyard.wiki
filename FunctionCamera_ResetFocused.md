@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_ResetFocused](FunctionCamera_ResetFocused)
-
 **Camera_ResetFocused()**  
   
 **Description**  
@@ -26,8 +24,8 @@ Resets the camera focus point history.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

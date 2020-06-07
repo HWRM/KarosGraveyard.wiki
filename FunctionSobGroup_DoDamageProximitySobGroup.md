@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DoDamageProximitySobGroup](FunctionSobGroup_DoDamageProximitySobGroup)
-
 **SobGroup_DoDamageProximitySobGroup(\<sSobGroupName\>, \<iPlayerIndex\>, \<fDamage\>, \<fProximity\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Makes all ships belonging to \<iPlayerIndex\> that are within \<fProximity\> of 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

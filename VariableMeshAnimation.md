@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableMeshAnimation](VariableMeshAnimation)
-
 Found in "data\scripts\meshanimation.lua".  
   
 
@@ -9,8 +7,8 @@ Found in "data\scripts\meshanimation.lua".
 inclusive a table containing strings  
 exclusive a table containing strings
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

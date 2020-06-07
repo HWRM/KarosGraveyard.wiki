@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSpeed](FunctionSobGroup_GetSpeed)
-
 **SobGroup_GetSpeed(\<sSobGroupName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns the speed, as a multiplier between 0 and 1, of the lead ship of the firs
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

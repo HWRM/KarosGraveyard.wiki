@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_InWorldBound](FunctionSobGroup_InWorldBound)
-
 **SobGroup_InWorldBound(\<sSobGroupName\>, \<iBoundaries\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if all ships of \<sSobGroupName\> are within the world boundaries; 
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

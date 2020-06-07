@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIGlobalVariables](VariableUIGlobalVariables)
-
 **Misc 1**  
 _LuaConfig = "unknown type: userdata",  
 _LuaConfigName = "data:scripts\thoughtdump.lua",  
@@ -209,8 +207,8 @@ eZoom = 29,
 **LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
 PI = 3.141592653589793,
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

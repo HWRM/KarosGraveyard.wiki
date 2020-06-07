@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_Fade](FunctionUniverse_Fade)
-
 **Universe_Fade(\<fPercentage\>, \<fTime\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Fades the screen over the given amount of time.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusVolumeKeepingEyePosition](FunctionCamera_FocusVolumeKeepingEyePosition)
-
 **Camera_FocusVolumeKeepingEyePosition(\<sVolumeName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Performs an (instant) focus on the given volume, keeping the camera's current po
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

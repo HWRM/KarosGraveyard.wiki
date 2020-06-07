@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddToSOBGroup](FunctionaddToSOBGroup)
-
 **addToSOBGroup(\<sSquadronName\>, \<sSobGroupName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Adds \<sSquadronName\> to \<sSobGroupName\>. This function can only be used in "
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

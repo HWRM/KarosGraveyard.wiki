@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionAddWeaponResult](FunctionAddWeaponResult)
-
 **AddWeaponResult(\<rWeapon\>, \<sCondition\>, \<sEffect\>, \<sTarget\>, \<fMinimumEffect\>, \<fMaximumEffect\>, \<sSpawnedWeaponEffect\>)**  
   
 **Description**  
@@ -33,8 +31,8 @@ This function is called in a ".wepn" file, and is used to define the effect that
 
 [setPenetration](FunctionsetPenetration)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

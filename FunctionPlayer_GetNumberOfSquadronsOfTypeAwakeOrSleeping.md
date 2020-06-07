@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping](FunctionPlayer_GetNumberOfSquadronsOfTypeAwakeOrSleeping)
-
 **Player_GetNumberOfSquadronsOfTypeAwakeOrSleeping(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns the total number of squadrons belonging to \<iPlayerIndex\> that contain
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillSubstract](FunctionSobGroup_FillSubstract)
-
 **SobGroup_FillSubstract(\<sSobGroupReturnName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Fills \<sSobGroupReturnName\> with the remainder obtained after substracting \<s
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

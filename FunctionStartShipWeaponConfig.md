@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStartShipWeaponConfig](FunctionStartShipWeaponConfig)
-
 **[StartShipWeaponConfig](FunctionStartShipWeaponConfig)(\<rShip\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
 **[StartSubSystemWeaponConfig](FunctionStartSubSystemWeaponConfig)(\<rSubSystem\>, \<sWeapon\>, \<sHardpoint\>, \<sAnimation\>)**  
   
@@ -30,8 +28,8 @@
 
 [StartWeaponConfig](FunctionStartWeaponConfig)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

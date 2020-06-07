@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_MoveDirection](UserFunctionSobGroup_MoveDirection)
-
 **SobGroup_MoveDirection(\<sSobGroupName\>, \<fRotation\>, \<Distance\>, \<iPlayerIndex\>)**  
   
 **Description**  
@@ -40,8 +38,8 @@ Here is a script to trigger a sobgroup to move a distance at a angle. Keeping th
   
 Note needs Apollyon470 [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) to work
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionHW2Path](UserFunctionHW2Path)
-
 **HW2Path()**  
   
 **Description**  
@@ -51,8 +49,8 @@ Finds the path of the [Homeword2](Homeword2) folder. Returns nil if nothing is f
 
 [UserFunctionReference](UserFunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

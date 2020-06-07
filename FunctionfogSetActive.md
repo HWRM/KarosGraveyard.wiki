@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionfogSetActive](FunctionfogSetActive)
-
 **fogSetActive(\<bActive\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Enables fog for the level.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

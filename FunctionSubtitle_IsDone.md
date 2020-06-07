@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_IsDone](FunctionSubtitle_IsDone)
-
 **Subtitle_IsDone(\<iActor\>)**  
   
 **Description**  
@@ -41,8 +39,8 @@ Actor_FleetIntel
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

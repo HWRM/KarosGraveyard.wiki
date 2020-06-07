@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeUnknown](ScopeUnknown)
-
 These are some juicy functions. However, they're not referenced anywere within "Homeworld2.big". Rather, they are referenced within "Homeworld2.exe" itself. Therefore, I don't think that they are accessible to modders.  
   
 [SetGameOption](SetGameOption)  
@@ -22,8 +20,8 @@ These are some juicy functions. However, they're not referenced anywere within "
 [GetMPScenarioName](GetMPScenarioName)  
 [GetMPScenarioCount](GetMPScenarioCount)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

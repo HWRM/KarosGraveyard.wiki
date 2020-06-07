@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialMusic2MP3](TutorialMusic2MP3)
-
 **How to Convert Homeworld 2 Music to MP3** by gorillaman  
   
 This is how I got the music out  
@@ -42,7 +40,7 @@ Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can ju
 
 [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17565)
 
-# Comments
+## Comments
 
 i couldn't find any files labeled "aif" or "aifr" but i DID find that i could extract ".fda" files and rename them to "aif" and it worked just fine.  
   
@@ -150,6 +148,6 @@ I gots it to work, thanks to putitng this tutorial up. Also the comments helped.
 
 --host86-139-10-121.range86-139.btcentralplus.com (2006-02-04 06:02:26)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

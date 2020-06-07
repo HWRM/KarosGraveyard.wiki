@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [Functionmath_shl](Functionmath_shl)
-
 To be filled in later. --Thought
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

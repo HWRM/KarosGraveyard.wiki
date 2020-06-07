@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FormHyperspaceGate](FunctionSobGroup_FormHyperspaceGate)
-
 **SobGroup_FormHyperspaceGate(\<sGate1Name\>, \<sGate2Name\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: the linked gates remain independent sobGroups -- i.e., the order of the ar
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

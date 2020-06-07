@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetBuildSpeedMultiplier](FunctionSobGroup_SetBuildSpeedMultiplier)
-
 **SobGroup_SetBuildSpeedMultiplier(\<sSobGroupName\>, \<fNewMultiplier\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns the old multiplier.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

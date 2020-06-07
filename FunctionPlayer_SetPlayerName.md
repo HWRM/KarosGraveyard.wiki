@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetPlayerName](FunctionPlayer_SetPlayerName)
-
 **Player_SetPlayerName(\<iPlayerIndex\>, \<sPlayerName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Sets the name of the player to \<sPlayerName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

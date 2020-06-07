@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Create](FunctionSobGroup_Create)
-
 **SobGroup_Create(\<sSobGroupName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Creates an empty \<sSobGroupName\> if it doesn't already exist.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

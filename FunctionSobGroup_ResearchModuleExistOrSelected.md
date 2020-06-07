@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_ResearchModuleExistOrSelected](FunctionSobGroup_ResearchModuleExistOrSelected)
-
 **SobGroup_ResearchModuleExistOrSelected(\<sSobGroupName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns 1 if RM exists but is not selected, 2 if RM exists and is selected, 0 if
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

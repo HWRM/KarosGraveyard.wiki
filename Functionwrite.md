@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionwrite](Functionwrite)
-
 **write([\<[FileHandle](FileHandle)\>, ] \<[Value1](Value1)\>, ...)**  
   
 **Description** *(from [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4))*  
@@ -28,8 +26,8 @@
 
 [LUA 4 Manual: 6.4 I/O Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.4)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

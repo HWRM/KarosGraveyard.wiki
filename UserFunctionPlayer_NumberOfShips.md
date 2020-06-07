@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionPlayer_NumberOfShips](UserFunctionPlayer_NumberOfShips)
-
 ```lua
 -------------------------------------------------------------------------------
 -- counts the total number of ships in a player's fleet
@@ -18,8 +16,8 @@ function Player_NumberOfShips(iPlayer)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

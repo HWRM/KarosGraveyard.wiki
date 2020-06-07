@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_ReloadAllScreens](FunctionUI_ReloadAllScreens)
-
 **UI_ReloadAllScreens(?)**  
   
 **Description**  
@@ -18,8 +16,8 @@ Note: no instances of this function could be found within the game files.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

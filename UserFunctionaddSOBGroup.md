@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionaddSOBGroup](UserFunctionaddSOBGroup)
-
 **addSOBGroup(\<sSobName\>, \<sShipName1\>, \<sShipName2\>, ... , \<sShipNameN\>)**  
   
 **Description**  
@@ -42,12 +40,12 @@ end
 
 [addPath](FunctionaddPath)
 
-# Comments
+## Comments
 
 Nice and useful.
 
 --SunTzu (2006-05-19 04:22:59)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

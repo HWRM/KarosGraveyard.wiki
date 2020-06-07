@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MappingTutorialLevelInfo](MappingTutorialLevelInfo)
-
 **Go Back to [MappingTutorial](MappingTutorial)**  
   
 **1. Creating the Map Directory**  
@@ -67,8 +65,8 @@ Tip: to add comments in your ".level" file, simply precede a line with two hypen
 
   
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

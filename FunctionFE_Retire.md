@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE_Retire](FunctionFE_Retire)
-
 **FE_Retire(\<sStringToEvaluate\>)**  
   
 **Description**  
@@ -18,8 +16,8 @@ Evaluates a string as a chunk before retiring the player's fleet and exiting the
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

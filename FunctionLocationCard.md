@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLocationCard](FunctionLocationCard)
-
 **LocationCard(, )**  
   
 **Description**  
@@ -29,8 +27,8 @@ Displays a text at the bottom centre of the screen for a given time. [HW2_Locati
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

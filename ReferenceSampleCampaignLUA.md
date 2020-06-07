@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceSampleCampaignLUA](ReferenceSampleCampaignLUA)
-
 **Reference Sample Campaign Mission ".lua" File**  
 Here's a cleaned-up version of Mission 1's ".lua" file. The event tables have been tidied up, and the Localization IDs have been replaced with their respective dialogue strings. This should make it easier for you to figure out what's going on.  
   
@@ -2334,12 +2332,12 @@ function Rule_PlayerLose()
 end
 ```
 
-# Comments
+## Comments
 
 The file is truncated when it is displayed (too many lines?). If you want to pick it up, do it from the edit page.
 
 --SunTzu (2006-09-08 12:07:58)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

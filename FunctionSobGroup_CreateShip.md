@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_CreateShip](FunctionSobGroup_CreateShip)
-
 **SobGroup_CreateShip(\<sSobGroupName\>, \<sSquadronName\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ This would add a Vaygr Laser corvette to the first player in the game (player 0)
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionWait_Start](FunctionWait_Start)
-
 **Wait_Start(\<fTime\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Waits for a time, then returns the index number of the wait instance.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

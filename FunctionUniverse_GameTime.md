@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_GameTime](FunctionUniverse_GameTime)
-
 **Universe_GameTime()**  
   
 **Description**  
@@ -26,8 +24,8 @@ None.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

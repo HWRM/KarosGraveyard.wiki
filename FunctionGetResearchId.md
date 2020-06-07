@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetResearchId](FunctionGetResearchId)
-
 **[GetResearchId](GetResearchId)(\<sResearchName\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ What number is returned if the research item doesn't exist? -Mikali
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TranslatedScripts](TranslatedScripts)
-
 **Translated Scripts by Thought:**  
 
 I do not claim these are perfect, use at your own risk. :)  
@@ -22,8 +20,8 @@ See [data/](http://web.archive.org/*/archives.hw2.info/data/) for a more complet
 [ship/icons/icon_subsystem.mres](http://web.archive.org/*/archives.hw2.info/data/ship/icons/icon_subsystem.mres)  
 [ui/camera.lua](http://web.archive.org/*/archives.hw2.info/data/ui/camera.lua)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_SquadronsMax](FunctionStats_SquadronsMax)
-
 **Stats_SquadronsMax(\<iPlayerIndex\>, \<iShipTypeNumber\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Returns the maximum number of squadrons of type \<iShipTypeNumber\> ever owned b
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

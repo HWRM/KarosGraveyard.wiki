@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [SphereBurst](SphereBurst)
-
 **[SphereBurst](SphereBurst) Weapon Fire Type**  
   
 **Used by**  
@@ -19,8 +17,8 @@
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

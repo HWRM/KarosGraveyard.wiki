@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Pause](FunctionHW2_Pause)
-
 **HW2_Pause(\<bOn/Off\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Use [Universe_Pause](FunctionUniverse_Pause) to call a similar function from a n
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

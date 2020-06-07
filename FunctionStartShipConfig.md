@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStartShipConfig](FunctionStartShipConfig)
-
 **[StartShipConfig](FunctionStartShipConfig)()**  
   
 **Description**  
@@ -25,8 +23,8 @@ None.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeObject](ScopeObject)
-
 Object files include things like ships, weapons, missiles, clouds, dustclouds, nebulae, asteroids and salvage.  
   
 
@@ -115,8 +113,8 @@ Object files include things like ships, weapons, missiles, clouds, dustclouds, n
 [type](Functiontype)  
 [typeid](Functiontypeid)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

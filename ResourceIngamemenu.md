@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourceIngamemenu](ResourceIngamemenu)
-
     FRM_SPACER =
     {
         type = "Frame",
@@ -504,8 +502,8 @@
         },
     }
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

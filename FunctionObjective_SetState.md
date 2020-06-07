@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective_SetState](FunctionObjective_SetState)
-
 **Objective_SetState(\<iObjectiveIndex\>, \<iState\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Sets the state of an objective.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasQueuedBuild](FunctionPlayer_HasQueuedBuild)
-
 **Player_HasQueuedBuild(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns true if \<iPlayerIndex\> is currently building \<sShipType\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

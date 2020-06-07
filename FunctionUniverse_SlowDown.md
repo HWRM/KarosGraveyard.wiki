@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_SlowDown](FunctionUniverse_SlowDown)
-
 **Universe_SlowDown(\<fFactor\>, \<fNumSeconds\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Slows down the universe to a multiple (specified by \<fFactor\>) of the normal s
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

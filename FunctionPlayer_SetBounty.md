@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetBounty](FunctionPlayer_SetBounty)
-
 **Player_SetBounty(\<iPlayerIndex\>, \<iMultiplier\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Note: this function only applies within the Homeworld Classic mod by B1FF.
 
 [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

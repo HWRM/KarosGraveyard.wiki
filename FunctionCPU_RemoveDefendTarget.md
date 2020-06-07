@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_RemoveDefendTarget](FunctionCPU_RemoveDefendTarget)
-
 **CPU_RemoveDefendTarget(\<iPlayerIndex\>, \<iTargetIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Unknown. Presumably tells a CPU player to cease defending a target.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

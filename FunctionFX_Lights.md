@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_Lights](FunctionFX_Lights)
-
 **FX_Lights(\<iMaxPriority\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Sets the maximum visible light priority (-1 is no lights).
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddScale](FunctionATI_AddScale)
-
 **ATI_AddScale(\<iATIIndex\>, \<tParameter\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Add a 3D scale parameter.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

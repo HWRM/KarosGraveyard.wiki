@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ErrorMessages](ErrorMessages)
-
 Note: I've tried my best to guess which items are varaibles, which are functions, and which libraries they belong to. Please fix any errors or update the list with new information.  
 Note: three question marks ("???") mean I don't know, or am unsure about the accuracy of my guess.  
   
@@ -2052,8 +2050,8 @@ MUS_Ambient
 **luauserinterface** *???* (Autoexec, UI, Gamerule)  
 **statlogging** *???* (Autoexec, UI, Gamerule, AI)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

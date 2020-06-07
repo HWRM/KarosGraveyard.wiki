@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionTimer_End](FunctionTimer_End)
-
 **Timer_End(\<Index\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

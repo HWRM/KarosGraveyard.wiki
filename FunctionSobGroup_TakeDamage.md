@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_TakeDamage](FunctionSobGroup_TakeDamage)
-
 **SobGroup_TakeDamage(\<sSobGroupName\>, \<fDamage\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Note: this is a mirror function of [SobGroup_SetHealth](FunctionSobGroup_SetHeal
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

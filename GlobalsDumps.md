@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [GlobalsDumps](GlobalsDumps)
-
 **Globals dumps generated using "ThoughtDump.lua".**  
 
 - [UI Dump](DumpUI)
@@ -16,8 +14,8 @@
 
 [First global heap from Homerworld2.exe](DumpHeap) For finding functions - [Veltro](Veltro01)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

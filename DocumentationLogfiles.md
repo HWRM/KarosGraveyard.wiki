@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DocumentationLogfiles](DocumentationLogfiles)
-
 **Explanation of the .CSV logfiles in "Homeworld2\Bin\Logfiles\"** by Mikali.  
   
 **Introduction**  
@@ -68,8 +66,8 @@ The upgrades section only contains three values per line: the word "upgrade" (si
 
 If an upgrade appears in the list, it means that the payer completed research of that item. If the upgrade does not appear in the list, then the upgrade was never completed by the player.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

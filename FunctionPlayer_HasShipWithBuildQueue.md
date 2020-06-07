@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_HasShipWithBuildQueue](FunctionPlayer_HasShipWithBuildQueue)
-
 **Player_HasShipWithBuildQueue(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns true if the player has a build-capable ship. Note: this is used to asses
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

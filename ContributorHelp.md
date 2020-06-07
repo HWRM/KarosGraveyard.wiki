@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ContributorHelp](ContributorHelp)
-
 
 ## Editing Pages
 ### On the Website
@@ -118,8 +116,8 @@ Variable types examples:
 - Some information, links, or tools may no longer be useful or valid for Homeworld Remastered. You can ~~strike-through~~ the text like this `~~strike-through~~`, or delete/replace the information and any related links to it.
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

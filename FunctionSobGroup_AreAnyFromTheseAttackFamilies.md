@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AreAnyFromTheseAttackFamilies](FunctionSobGroup_AreAnyFromTheseAttackFamilies)
-
 **SobGroup_AreAnyFromTheseAttackFamilies(\<sSobGroupName\>, \<sFamilies\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Returns true if any ship in \<sSobGroupName\> belongs to any of the specified at
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

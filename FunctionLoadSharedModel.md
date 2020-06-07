@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionLoadSharedModel](FunctionLoadSharedModel)
-
 **LoadSharedModel(\<rNewObjectType\>, \<sObjectToShareModelWith\>)**  
   
 **Description** (information adapted from "ShipTuning.xls")  
@@ -21,8 +19,8 @@ Note: according to [this post](http://web.archive.org/*/forums.relicnews.com/sho
 **\<rNewObjectType\>:** the type of object being modified (ship, resource, etc.).  
 **\<sObjectToShareModelWith\>:** the name of the object to borrow the model from.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

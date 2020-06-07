@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSetAlliance](FunctionSetAlliance)
-
 **SetAlliance(\<iPlayerIndex1\>, \<iPlayerIndex2\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ eg.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

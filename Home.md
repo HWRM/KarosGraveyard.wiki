@@ -3,7 +3,7 @@
 Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date. This site was reconstructed in May 2020 and is currently under heavy construction. So hold off on making edits until an announcement is made that the site is ready.  
 
 ### News
-- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](About)). Huge thanks to all the original contributors! -- **Cloaked**
+- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](About)). Huge thanks to all the original contributors! --Cloaked
 - See [Old News](OldNews) for older news.  
 
 ### Resources
@@ -22,9 +22,9 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 ### Scripting
 - [Translated (Decompiled) Scripts](TranslatedScripts2)
 - [Globals Dumps](GlobalsDumps)
-- [Scope Reference](ScopeReference) List of functions specific to scope. [Overhauled 06/30/05. -Mikail]
 - [Function Reference](FunctionReference) List of functions regardless of scope ("environment").
 - [User-Created Functions](UserFunctionReference)
+- [Scope Reference](ScopeReference) List of functions specific to scope.
 - [Variable Reference](VariableReference)
 
 ### Wiki

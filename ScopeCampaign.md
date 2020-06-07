@@ -1,13 +1,11 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeCampaign](ScopeCampaign)
-
 [playAnimatic](FunctionplayAnimatic)  
 [postLevelComplete](FunctionpostLevelComplete)  
 [loadNIS](FunctionloadNIS)  
 [playNIS](FunctionplayNIS)  
 [playAnimaticNis](FunctionplayAnimaticNis)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

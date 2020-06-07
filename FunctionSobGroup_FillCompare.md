@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillCompare](FunctionSobGroup_FillCompare)
-
 **SobGroup_FillCompare(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Fills \<sSobGroupOutName\> with all squadrons that \<sSobGroupName1\> and \<sSob
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

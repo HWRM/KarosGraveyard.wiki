@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_SetLetterboxStateNoUI](FunctionCamera_SetLetterboxStateNoUI)
-
 **Camera_SetLetterboxStateNoUI(\<bState\>, \<fNumSeconds\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Sets the letter box state and disables the UI.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

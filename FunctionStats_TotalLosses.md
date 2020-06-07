@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_TotalLosses](FunctionStats_TotalLosses)
-
 **Stats_TotalLosses(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Returns the number of ships lost by a player during a game (SP or skirmish). It 
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

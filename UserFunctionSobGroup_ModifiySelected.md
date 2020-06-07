@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionSobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected)
-
 **SobGroup_ModifySelected()**  
   
 **Description**  
@@ -142,12 +140,12 @@ end
 
 [UserFunctionReference](UserFunctionReference)This example makes all selected ships launch their shipholds
 
-# Comments
+## Comments
 
 According to evillejedi, this function will cause MP games to de-sync.
 
 --Mikali (2006-04-28 03:26:48)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

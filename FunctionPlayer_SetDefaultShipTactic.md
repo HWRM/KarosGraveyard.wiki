@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_SetDefaultShipTactic](FunctionPlayer_SetDefaultShipTactic)
-
 **Player_SetDefaultShipTactic(\<iPlayerIndex\>, \<iTactic\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Note: the above tactics are the same as entering an index number.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

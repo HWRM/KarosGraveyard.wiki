@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SalvagedByPlayer](FunctionSobGroup_SalvagedByPlayer)
-
 **SobGroup_SalvagedByPlayer(\<sSobGroupName\>, \<iPlayerID\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if \<sSobGroupName\> is owned by the player and is sleeping.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

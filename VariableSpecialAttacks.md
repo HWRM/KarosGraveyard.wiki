@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSpecialAttacks](VariableSpecialAttacks)
-
 Found in "data\scripts\specialattacks.lua".  
   
 
@@ -15,8 +13,8 @@ Attacks table
 
 ]
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

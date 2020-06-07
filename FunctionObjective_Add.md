@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionObjective_Add](FunctionObjective_Add)
-
 **Objective_Add(\<sObjectiveName\>, \<iType\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Adds a new objective. Returns the index number of the objective.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_ExitIntelEvent](FunctionSound_ExitIntelEvent)
-
 **Sound_ExitIntelEvent()**  
   
 **Description**  
@@ -28,8 +26,8 @@ none
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

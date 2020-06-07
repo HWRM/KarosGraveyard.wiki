@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors_EnableToggle](FunctionSensors_EnableToggle)
-
 **Sensors_EnableToggle(\<bTurnOn\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Enables/Disables the player to toggle on and off the sensors manager.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

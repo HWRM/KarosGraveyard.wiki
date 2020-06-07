@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetSensorsManagerCameraDistances](FunctionsetSensorsManagerCameraDistances)
-
 **setSensorsManagerCameraDistances(\<fMinDistance\>, \<fMaxDistance\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Notes: min and max distances significantly different from the standard Relic map
 
 [Level](ScopeLevel)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

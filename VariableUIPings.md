@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIPings](VariableUIPings)
-
 From "data\ui\pings\pings.lua".  
   
 
@@ -82,8 +80,8 @@ visibility table containing strings beginning with "PVF_"
 invisibility table containing strings beginning with "PVF_"  
 placementFlags table containing two strings
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

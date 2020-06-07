@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE_GetCurrentPlayerIndex](FunctionFE_GetCurrentPlayerIndex)
-
 **FE_GetCurrentPlayerIndex()**  
   
 **Description**  
@@ -24,8 +22,8 @@ None.
 
 [Universe_CurrentPlayer](FunctionUniverse_CurrentPlayer)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

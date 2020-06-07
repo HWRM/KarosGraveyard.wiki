@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_PlayerIsInSensorRange](FunctionSobGroup_PlayerIsInSensorRange)
-
 **SobGroup_PlayerIsInSensorRange(\<sSobGroupName\>, \<iPlayerID\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Returns true if at least one ship in \<sSobGroupName\> is within sensor range of
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

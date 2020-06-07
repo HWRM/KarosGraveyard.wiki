@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [DictionaryReference](DictionaryReference)
-
 **HW2 Dictionary**  
   
 
@@ -45,8 +43,8 @@
 **U**  
 [undump](DefinitionUndump)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

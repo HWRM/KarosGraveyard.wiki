@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUpgradeIDs](VariableUpgradeIDs)
-
 **Upgrade IDs (AI)**  
   
 ADVANCEDARRAY = 3163088727,  
@@ -320,8 +318,8 @@ VGR_WEAPONPLATFORM_GUN = 204886190,
 VGR_WEAPONPLATFORM_MISSILE = 2608517524,  
 WEAKVGRHEAVYMISSILES = 916140811,
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

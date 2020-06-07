@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableSoundConfig](VariableSoundConfig)
-
 Found in "data\soundscripts\soundconfig.lua".  
   
 
@@ -40,8 +38,8 @@ MaxAmbients integer
 SpeechQueueTimeout float  
 SpeechQueueInterruptPriority float
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

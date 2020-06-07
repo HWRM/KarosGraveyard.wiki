@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetActualPlayerFleetSizeInRU](FunctionGetActualPlayerFleetSizeInRU)
-
 **GetActualPlayerFleetSizeInRU()**  
   
 **Description**  
@@ -24,8 +22,8 @@ None.
 
 [Scope: Gametype](ScopeGameType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

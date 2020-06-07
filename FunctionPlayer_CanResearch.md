@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_CanResearch](FunctionPlayer_CanResearch)
-
 **Player_CanResearch(\<iPlayerIndex\>, \<sResearch\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Returns true if the reseach item is currently available to the player.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSubtitle_Message](FunctionSubtitle_Message)
-
 **Subtitle_Message(\<sText\>, \<fTime\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Displays a text at the centre top of the screen during a given time.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

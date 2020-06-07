@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_AllowControl](FunctionCamera_AllowControl)
-
 **Camera_AllowControl(\<bEnable\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Turns camera rotation on/off.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

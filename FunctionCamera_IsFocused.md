@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_IsFocused](FunctionCamera_IsFocused)
-
 **Camera_IsFocused(\<sSobGroupName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns true if the camera is currently focused on \<sSobGroupName\>.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

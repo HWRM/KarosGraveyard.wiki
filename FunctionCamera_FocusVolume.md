@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_FocusVolume](FunctionCamera_FocusVolume)
-
 **Camera_FocusVolume(\<sVolumeName\>, \<bCloseZoom\>, \<fDistance\>, \<fTime\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Obsolete, use [Camera_FocusVolumeWithBuffer](FunctionCamera_FocusVolumeWithBuffe
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_ScreenIsActive](FunctionUI_ScreenIsActive)
-
 **UI_ScreenIsActive(\<sScreenName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if a named screen is active (visible and, apparently, on the foregr
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

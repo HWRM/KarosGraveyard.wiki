@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetAngles](FunctionsetAngles)
-
 **setAngles(\<vObjectType\>, \<fTriggerHappy\>, \<fMinAzimuth\>, \<fMaxAzimuth\>, \<fMinDeclination\>, \<fMaxDeclination\>)**  
   
 **Description**  
@@ -33,8 +31,8 @@ This function must be called from within a ".wepn" file.
 
 [StartWeaponConfig](FunctionStartWeaponConfig)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddSquadron](FunctionaddSquadron)
-
 **addSquadron(\<sSquadronName\>, \<sSquadronType\>, \<tPosition\>, \<iPlayerIndex\>, \<tRotation\>, \<iNumberShips\>, \<bHyperspace\>)**  
   
 **Description**  
@@ -34,8 +32,8 @@ Adds a ship or squadron to a player's fleet. Only used in ".level" files.
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

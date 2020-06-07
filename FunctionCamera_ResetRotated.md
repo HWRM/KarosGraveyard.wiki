@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCamera_ResetRotated](FunctionCamera_ResetRotated)
-
 **Camera_ResetRotated()**  
   
 **Description**  
@@ -26,8 +24,8 @@ Resets the camera rotation flag.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableReference](VariableReference)
-
 **A**  
 [AIGlobalVariables](VariableAIGlobalVariables)  
 [ArmourAndShields](VariableArmourAndShields)  
@@ -90,7 +88,7 @@
 [WeaponFire](VariableWeaponFire)  
 [WeaponTestingKeys](VariableWeaponTestingKeys)
 
-# Comments
+## Comments
 
 The 'ID Codes' link on this page is no longer working.
 
@@ -100,6 +98,6 @@ That's because it has a space in the name. Best bet would be to rename the page 
 
 --Thought (2006-04-25 04:58:36)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

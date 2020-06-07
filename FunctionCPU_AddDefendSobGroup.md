@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_AddDefendSobGroup](FunctionCPU_AddDefendSobGroup)
-
 **CPU_AddDefendSobGroup(\<iPlayerIndex\>, \<sSobGroupName\>, \<iUnknown\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Presumably returns an index number of the target.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

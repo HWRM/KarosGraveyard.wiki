@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialModPackager](TutorialModPackager)
-
 **How to Create a ".big" File Using ModPackager** by UberJumper and Mikali.  
   
 This tutorial explains how to use Relic's Mod Packager.  
@@ -85,8 +83,8 @@ Hopefully you'll find this tutorial useful. If you have any questions or concern
 
 [Tutorial: Using Mod Packager](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23071)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

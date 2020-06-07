@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [KeyboardShortcuts](KeyboardShortcuts)
-
 **HW2 Keyboard Shortcuts**  
 
 Visit [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21881) for a printable graphical chart.
@@ -158,8 +156,8 @@ Visit [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php
 
 [Print & Cut HW2 Keyboard Diagram (Large Images)](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21881)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

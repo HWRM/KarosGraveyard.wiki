@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_IsAlive](FunctionPlayer_IsAlive)
-
 **Player_IsAlive(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns true if the player is alive.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

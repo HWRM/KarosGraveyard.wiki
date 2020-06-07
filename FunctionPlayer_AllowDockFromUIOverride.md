@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_AllowDockFromUIOverride](FunctionPlayer_AllowDockFromUIOverride)
-
 **Player_AllowDockFromUIOverride(\<iPlayerIndex\>, \<sShipType\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Will not grant the ability to ships which don't have it.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

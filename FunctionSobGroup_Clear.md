@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Clear](FunctionSobGroup_Clear)
-
 **SobGroup_Clear(\<sSobGroupName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Clears \<sSobGroupName\> of all ships.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

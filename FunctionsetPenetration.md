@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetPenetration](FunctionsetPenetration)
-
 **setPenetration(, , , { = ,}, { = ,}, ..., { = ,})**  
   
 **Description**  
@@ -31,8 +29,8 @@ This function is called within a ".wepn" file, and is used to determine a weapon
 
 [StartWeaponConfig](FunctionStartWeaponConfig)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

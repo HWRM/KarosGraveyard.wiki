@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionloadBackground](FunctionloadBackground)
-
 **loadBackground(\<sBackgroundName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Loads the background graphics of the level.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

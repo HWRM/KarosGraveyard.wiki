@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Markdown Examples](MarkdownExamples)
-
 [Contributor Help](ContributorHelp)  
 
 # Header
@@ -38,8 +36,8 @@ addExampleFunction(ExampleType,<x>, <y>,)
 ```
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [About](About)
-
 Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date.  
 
 
@@ -28,16 +26,16 @@ The wiki mirrors below have a static copy of the information as of September 200
 ## Credits
 ### Contributors
 If you've contributed to this wiki on GitHub, please add your name below:  
-**[Cloaked](https://github.com/cloaked2222), [Mikali](https://github.com/mjhorvath), [Corodius](https://github.com/Corodius), [Sastrei](https://github.com/Sastrei), [EatThePath](https://github.com/EatThePath)**  
+[Cloaked](https://github.com/cloaked2222), [Mikali](https://github.com/mjhorvath), [Corodius](https://github.com/Corodius), [Sastrei](https://github.com/Sastrei), [EatThePath](https://github.com/EatThePath)  
 
 ### Original Contributors
 Huge thanks to all the original Karos Graveyard contributors from 2003-2007!  
-**ThoughtProcess, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, FilippelliChris, GreyGhost, IcePirate, InquisitiveIdiot, LiangDy, MiKali, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, ScauturaCLC, SunTzu, TamerLane, TheBlind, thesamonthemoon, TmPhoenix, ToxicFrog, TryanZhu, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.**  
+ThoughtProcess, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, FilippelliChris, GreyGhost, IcePirate, InquisitiveIdiot, LiangDy, MiKali, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, ScauturaCLC, SunTzu, TamerLane, TheBlind, thesamonthemoon, TmPhoenix, ToxicFrog, TryanZhu, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.  
 
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

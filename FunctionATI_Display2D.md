@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_Display2D](FunctionATI_Display2D)
-
 **ATI_Display2D(\<sTemplateName\>, \<tRectangle\>, \<bVisibility\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Displays an ATI template using the current parameters.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

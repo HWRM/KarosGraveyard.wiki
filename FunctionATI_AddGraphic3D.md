@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_AddGraphic3D](FunctionATI_AddGraphic3D)
-
 **ATI_AddGraphic3D(\<iATIIndex\>, \<sParameter\>)**  
   
 **Description**  
@@ -31,8 +29,8 @@ Add a 3D graphic parameter.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

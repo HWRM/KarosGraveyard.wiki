@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeGameType](ScopeGameType)
-
 **#**  
 [_ALERT](Function_ALERT) (UI, Gamerule, Autoexec, AI)  
 [_ERRORMESSAGE](Function_ERRORMESSAGE) (UI, Gamerule, Autoexec, AI)  
@@ -620,8 +618,8 @@
 [write](Functionwrite) (Gamerule, AI)  
 [writeto](Functionwriteto) (Gamerule, AI)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

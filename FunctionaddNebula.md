@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddNebula](FunctionaddNebula)
-
 **addNebula(\<sNebulaName\>, \<sNebulaType\>, \<tPosition\>, \<tColor\>, ?, \<fSize\>)**  
   
 **Description**  
@@ -54,8 +52,8 @@ This function must be called from within the DetermChunk() function.
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

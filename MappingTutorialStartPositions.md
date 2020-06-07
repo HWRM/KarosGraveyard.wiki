@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MappingTutorialStartPositions](MappingTutorialStartPositions)
-
 **Go Back to [MappingTutorial](MappingTutorial)**  
   
 **5. Adding Player Start Position Information**  
@@ -81,8 +79,8 @@ Now set the size of your map:
 
 Don't change the values in the first bracket! Those effect position, and may give you a lopsided map if changed from 0. The second bracket has the X, Z, and Y size values you want.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functiongetenv](Functiongetenv)
-
 **getenv(\<sVarName\>)**  
   
 **Description** *(from [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5))*  
@@ -24,8 +22,8 @@ Note: not sure what this means. Would "%HW2_PATH%" work? -Mikali
 
 [LUA 4 Manual: 6.5 System Facilities](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.5)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [CommandLineParameters](CommandLineParameters)
-
 **Homeworld2.exe Command-Line Parameters**  
   
 **Instructions** (from the [HW2 Modding FAQ](FAQModding))  
@@ -272,7 +270,7 @@ Finally, click on the **Ok** button.
 
 - -luaplayer_console
 
-# Comments
+## Comments
 
 Updated -nosound 10-05-03
 
@@ -298,6 +296,6 @@ Added definations for ATI_combine and nv command lines
 
 --belf-cache-3.server.ntli.net (2006-02-25 03:18:12)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

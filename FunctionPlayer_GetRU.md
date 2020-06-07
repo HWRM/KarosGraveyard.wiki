@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_GetRU](FunctionPlayer_GetRU)
-
 **Player_GetRU(\<iPlayerIndex\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Returns the total RUs belonging to \<iPlayerIndex\>. Note: the number returned i
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

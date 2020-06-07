@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSensors_FlashWorldPlane](FunctionSensors_FlashWorldPlane)
-
 **Sensors_FlashWorldPlane(\<bFlash\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Makes the world-plane flash. The world plane will continue to flash until turned
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

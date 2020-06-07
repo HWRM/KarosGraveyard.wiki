@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_SpeechSubtitlePath](FunctionSound_SpeechSubtitlePath)
-
 **Sound_SpeechSubtitlePath(\<sSpeechFolderPath\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Sets the directory to the speech files subtitled on screen (localized data).
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

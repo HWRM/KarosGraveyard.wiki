@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetDisplayedRestrictedHardpoint](FunctionSobGroup_SetDisplayedRestrictedHardpoint)
-
 **SobGroup_SetDisplayedRestrictedHardpoint(\<sSobGroupName\>, \<iSlot\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Makes the UI display the proper number of hardpoints.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

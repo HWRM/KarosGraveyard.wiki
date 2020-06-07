@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionsetGlareIntensity](FunctionsetGlareIntensity)
-
 **setGlareIntensity (\<fIntensity\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Note: setting glare above 0 doesn't work with all graphics chipsets/drivers. See
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

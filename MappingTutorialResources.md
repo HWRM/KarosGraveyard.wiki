@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [MappingTutorialResources](MappingTutorialResources)
-
 **Go back to [MappingTutorial](MappingTutorial)**  
   
 **8. Adding Resources & Clouds**  
@@ -103,7 +101,7 @@ Note: damage is done at about 200 HP per second. And, damage can't stack (i.e., 
   
   
 
-# Comments
+## Comments
 
 The last four parameters of the addAsteroid and addSalvage commands can be used to set the orientation and spin of the object. The first three are the X, Z, Y orientation of the object. Use them so all your objects don't line up the same way. The last parameter appears to be a toggle. Set it to 1 to turn on spin. Objects set this way don't always spin. Whether they spin and how fast appears to be randomly set.
 
@@ -117,6 +115,6 @@ FYI, I was never able to get them to spin.
 
 --Mikali (2006-07-03 01:35:48)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

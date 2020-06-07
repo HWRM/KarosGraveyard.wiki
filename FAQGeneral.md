@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FAQGeneral](FAQGeneral)
-
 stuff here
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

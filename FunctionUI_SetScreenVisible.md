@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetScreenVisible](FunctionUI_SetScreenVisible)
-
 **UI_SetScreenVisible(\<sScreenName\>, \<bVisible\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Unknown.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

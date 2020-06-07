@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FormStrikeGroup](FunctionSobGroup_FormStrikeGroup)
-
 **SobGroup_FormStrikeGroup(\<sSobGroupName\>, \<sStrikeGroupType\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Note: in the Ascension SP campaign, the following formation types are valid: "mo
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

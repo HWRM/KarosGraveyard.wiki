@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_StartEvent](FunctionFX_StartEvent)
-
 **FX_StartEvent(\<sSobGroupName\>, \<sEventName\>)**  
   
 **Description**  
@@ -26,8 +24,8 @@ Where Gate is the name of a SOB containing a Balcora Gate model.
 
 [Effect Functions](ScopeEffect)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

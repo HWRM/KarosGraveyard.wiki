@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPlayer_UnrestrictBuildOption](FunctionPlayer_UnrestrictBuildOption)
-
 **Player_UnrestrictBuildOption(\<iPlayerIndex\>, \<sBuildOption\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Note: will fail if the build option is not already restricted.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

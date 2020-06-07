@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialHardEd](TutorialHardEd)
-
 **How to Use HardEd** by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23651)  
   
 NOTE: as far as I know, you cannot create new HODs from scratch. You need to open an existing one and then save it as something else.  
@@ -36,8 +34,8 @@ When inputting a number, always place a space before the number. See [this threa
 
 [HardEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19788)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

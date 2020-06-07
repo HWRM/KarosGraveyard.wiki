@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_IsDockedSobGroup](FunctionSobGroup_IsDockedSobGroup)
-
 **SobGroup_IsDockedSobGroup(\<sSobGroupName\>, \<sSobGroupNameDockedWith\>)**  
   
 **Description**  
@@ -22,12 +20,12 @@ Returns true if \<sSobGroupName\> is docked with \<sSobGroupNameDockedWith\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
 Not sure if this function returns true if *any* or *all* ships in \<sSobGroupName\> are docked.
 
 --Mikali (2006-06-22 22:59:29)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

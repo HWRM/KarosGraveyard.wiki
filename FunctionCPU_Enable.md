@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_Enable](FunctionCPU_Enable)
-
 **CPU_Enable(\<iPlayerIndex\>, \<bEnable\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Note: the CPU squadrons' behavior in combat is unaffected by this setting.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_FillSobGroupInVolume](FunctionSobGroup_FillSobGroupInVolume)
-
 **SobGroup_FillSobGroupInVolume(\<sSobGroupOutName\>, \<sSobGroupName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -33,7 +31,7 @@ Note: \<sSobGroupOutName\> must already have been created before this function m
 
 [Gametype Scope](ScopeGameType)
 
-# Comments
+## Comments
 
 Edited (it returns true even if only one ships is in volume) and completed (re the filling part).
 
@@ -43,6 +41,6 @@ Slight grammar and formatting fixes.
 
 --0-3pool107-112.nas29.houston4.tx.us.da.qwest.net (2006-01-09 23:17:56)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

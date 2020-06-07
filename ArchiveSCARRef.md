@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ArchiveSCARRef](ArchiveSCARRef)
-
 **SCAR (SCripting at Relic) Reference**  
 
 Relic's custom additions to the Lua scripting language.  
@@ -10,8 +8,8 @@ Relic's custom additions to the Lua scripting language.
 
 [SCAR Reference in HTML Help Format](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

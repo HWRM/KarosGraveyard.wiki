@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_DialogCancelID](FunctionUI_DialogCancelID)
-
 **UI_DialogCancelID(\<iScreenIndex\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ Note: no instance of this function having been used in the game can be found. On
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

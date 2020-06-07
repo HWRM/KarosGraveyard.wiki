@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionHW2_Wait](FunctionHW2_Wait)
-
 **HW2_Wait(\<fTime\>)**  
   
 **Description**:  
@@ -30,8 +28,8 @@ Note: use [Wait_Start](FunctionWait_Start) and [Wait_End](FunctionWait_End) or [
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

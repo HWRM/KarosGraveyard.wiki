@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeMadstate](ScopeMadstate)
-
 **\<sShipName\>_\<sState\>_\<sEvent\>** *(Information taken from HW2_Madstate.pdf)*  
   
 **ShipNames**  
@@ -68,8 +66,8 @@
 [stopAnim](FunctionstopAnim)  
 [unpauseAnim](FunctionunpauseAnim)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

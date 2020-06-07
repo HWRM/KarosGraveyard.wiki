@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFX_PlayEffectOnBackground](FunctionFX_PlayEffectOnBackground)
-
 **FX_PlayEffectOnBackground(\<sEffectName\>, \<v3Direction\>, \<fScale\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Spawns the given effect on the background.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

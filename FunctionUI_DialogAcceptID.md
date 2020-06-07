@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_DialogAcceptID](FunctionUI_DialogAcceptID)
-
 **UI_DialogAcceptID(\<iScreenIndex\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Triggers an "Accept" condition in a "Yes/No" dialog on the screen with the given
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetElementEnabled](FunctionUI_SetElementEnabled)
-
 **UI_SetElementEnabled(\<sScreenName\>, \<sButtonName\>, \<bEnable\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Enables/disables a button of a UI screen.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

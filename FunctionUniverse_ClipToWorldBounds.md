@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUniverse_ClipToWorldBounds](FunctionUniverse_ClipToWorldBounds)
-
 **Universe_ClipToWorldBounds(?)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Presumably one boolian argument.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

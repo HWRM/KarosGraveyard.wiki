@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_DeployMines](FunctionSobGroup_DeployMines)
-
 **SobGroup_DeployMines(\<sSobGroupName\>, \<sVolumeName\>, \<fDensity\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ The mine field will be a cuboid, although all volume types are handled.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

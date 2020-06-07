@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionfogSetColour](FunctionfogSetColour)
-
 **fogSetColour(\<tColour\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Sets the colour and opacity for fog.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

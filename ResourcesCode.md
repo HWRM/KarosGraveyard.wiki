@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ResourcesCode](ResourcesCode)
-
 **Usable Code & Files**  
 
 [Modified "hiigaran00.lua"](Modhiigaran00) for your reference, a heavily modified "hiigaran00.lua" (starting fleet file for the singleplayer campaign).
@@ -58,8 +56,8 @@
 
 [modular single player scripts](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=97055) by evillejedi.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionCPU_SetDefendTargetRadius](FunctionCPU_SetDefendTargetRadius)
-
 **CPU_SetDefendTargetRadius(\<iPlayerIndex\>, \<iTargetIndex\>, \<fDistance\>)**  
   
 **Description**  
@@ -25,8 +23,8 @@ Sets the distance within which to defend the target. In other words, the CPU wil
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

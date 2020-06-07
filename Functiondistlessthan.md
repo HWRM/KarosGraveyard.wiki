@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [Functiondistlessthan](Functiondistlessthan)
-
 Defined in data\scripts\matvec.lua
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

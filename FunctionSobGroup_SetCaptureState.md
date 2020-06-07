@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetCaptureState](FunctionSobGroup_SetCaptureState)
-
 **SobGroup_SetCaptureState(\<sSobGroupName\>, \<iState\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Only affects ships without a capture point or the "can be captured" ability.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctiongetPauseTime](FunctiongetPauseTime)
-
 **getPauseTime(\<sShipName\>, \<sAnimName\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Returns the time when the specified animation will pause. A very large number me
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

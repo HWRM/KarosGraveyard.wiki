@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionReference](FunctionReference)
-
 **A**  
 [abs](Functionabs)  
 [acos](Functionacos)  
@@ -902,7 +900,7 @@
 [_ALERT](Function_ALERT)  
 [_ERRORMESSAGE](Function_ERRORMESSAGE)
 
-# Comments
+## Comments
 
 Added a bunch of functions.
 
@@ -960,6 +958,6 @@ The page-creation form is missing on the main page.
 
 --Mikali (2005-06-11 20:11:11)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

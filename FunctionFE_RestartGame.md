@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionFE_RestartGame](FunctionFE_RestartGame)
-
 **FE_RestartGame(\<bConfirm\>)**  
   
 **Description**  
@@ -23,8 +21,8 @@ Restarts the current mission/skirmish from the beginning.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

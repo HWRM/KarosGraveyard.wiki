@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionEventPointer_AddVolume](FunctionEventPointer_AddVolume)
-
 **EventPointer_AddVolume(\<sVolumeName\>, \<iColour\>, \<fRadius\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Displays an event pointer around \<sVolumeName\> and returns a pointer index.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

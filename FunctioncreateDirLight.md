@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctioncreateDirLight](FunctioncreateDirLight)
-
 **createDirLight(\<sLightName\>, \<tPosition\>, \<tColour\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Creates a new directional light.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

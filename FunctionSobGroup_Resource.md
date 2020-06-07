@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Resource](FunctionSobGroup_Resource)
-
 **SobGroup_Resource(, )**  
   
 **Description**  
@@ -22,8 +20,8 @@ Makes all resource collectors in \<sSobgroupName\> belonging to player \<iPlayer
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

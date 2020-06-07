@@ -1,9 +1,7 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionStats_PlayerCount](FunctionStats_PlayerCount)
-
 To be filled in later. --Thought
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

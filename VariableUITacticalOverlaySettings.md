@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUITacticalOverlaySettings](VariableUITacticalOverlaySettings)
-
 From "data\ui\tacticaloverlaysettings.lua".  
   
 
@@ -45,8 +43,8 @@ rallyPointsSelected: shows rally points for selected ships only
 
 rallyPointsAll: shows all rally points
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

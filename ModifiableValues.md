@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ModifiableValues](ModifiableValues)
-
 ([Information provided by mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18844))  
   
 
@@ -45,8 +43,8 @@ Note: the maximum cumulative factors are given in "tuning.lua".
 
 [Research Variables](VariableResearch)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_UnBindKeyEvent](FunctionUI_UnBindKeyEvent)
-
 **UI_UnBindKeyEvent(\<iKey\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Bind the function using [UI_BindKeyEvent()](FunctionUI_BindKeyEvent).
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

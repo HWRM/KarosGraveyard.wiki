@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_GetSobGroupSalvagingGroup](FunctionSobGroup_GetSobGroupSalvagingGroup)
-
 **SobGroup_GetSobGroupSalvagingGroup(\<sSobGroupName\>, \<sOutputSobGroupName\>)**  
   
 **Description**  
@@ -22,8 +20,8 @@ If \<sOutputSobGroupName\> does not exist it will be created. If it does exist i
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

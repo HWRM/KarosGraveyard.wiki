@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_AbilityActivate](FunctionSobGroup_AbilityActivate)
-
 **SobGroup_AbilityActivate(\<sSobGroupName\>, \<iAbilityIndex\>, \<bActivate\>)**  
   
 **Description**  
@@ -33,8 +31,8 @@ Note: only works if the ship has the ability.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

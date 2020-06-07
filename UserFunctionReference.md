@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctionReference](UserFunctionReference)
-
 **User-Created Functions**  
   
 If you've created any functions that you feel are useful, and would like to share them, please list them here.  
@@ -85,7 +83,7 @@ If you've created any functions that you feel are useful, and would like to shar
 
 [HW2Path](UserFunctionHW2Path) by TamerLane. Finds and returns the full HW2 path
 
-# Comments
+## Comments
 
 Could use one of those auto-create-page thingies here.
 
@@ -95,6 +93,6 @@ I'll do it later.
 
 --Thought (2004-02-20 17:14:49)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

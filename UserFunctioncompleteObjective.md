@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [UserFunctioncompleteObjective](UserFunctioncompleteObjective)
-
 ```lua
 --------------------------------------------------------------------------------
 -- Sets the named objective in the "objectives" table to "complete".
@@ -11,8 +9,8 @@ function completeObjective(sObj)
 end
 ```
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

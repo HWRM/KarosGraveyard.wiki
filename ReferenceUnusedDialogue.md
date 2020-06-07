@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ReferenceUnusedDialogue](ReferenceUnusedDialogue)
-
 **Unused Dialogue**  
 The following list consists of the [Localization ID](DictionaryLocalizationID), followed by the text string. Strings may possibly be accompanied by unused recorded dialogue.  
 Note: the dialogue listed for each mission may be used in other missions.  
@@ -34,8 +32,8 @@ Note: the dialogue listed for each mission may be used in other missions.
 40917 Form the Interceptors and Bombers into a Strike Group to ensure your Interceptors protect the Bombers  
 40980 Destroy the Vaygr Bombers by selecting the Interceptors, then issuing an Attack Order.
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddPebble](FunctionaddPebble)
-
 **addPebble(\<sPebbleType\>, \<tPosition\>, ?, ?, ?)**  
   
 **Description**  
@@ -38,8 +36,8 @@ Adds a pebble (the little brown specks which show up in sensors manager but do n
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

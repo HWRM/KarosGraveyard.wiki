@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [VariableUIHUD](VariableUIHUD)
-
 **HUD Variables** This stuff is taken directly from "hud.lua"  
   
 **Variables**  
@@ -143,8 +141,8 @@ specialBaseTextureName
 
 resourceBaseTextureName
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

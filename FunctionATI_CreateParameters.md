@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionATI_CreateParameters](FunctionATI_CreateParameters)
-
 **ATI_CreateParameters(\<iLength\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Create a parameter list to be filled out and passed to [ATI_Display2D](FunctionA
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

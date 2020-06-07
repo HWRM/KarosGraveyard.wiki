@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [Functionmod](Functionmod)
-
 **mod(\<fNumber1\>, \<fNumber2\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Divides two numbers and returns only the remainder.
 
 [LUA 4 Manual: 6.3 Mathematical Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.3)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

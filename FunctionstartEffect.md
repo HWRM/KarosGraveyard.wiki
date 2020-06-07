@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionstartEffect](FunctionstartEffect)
-
 **startEffect(\<sShipName\>, \<sEventName\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Returns Effect handle (Handle to started effect). This is mentioned in the RDN d
 
 [HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

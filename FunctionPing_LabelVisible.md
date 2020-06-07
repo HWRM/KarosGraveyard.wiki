@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing_LabelVisible](FunctionPing_LabelVisible)
-
 **Ping_LabelVisible(\<iPingIndex\>, \<bVisible\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ Sets the visibility of the text label for the ping with the given ID.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

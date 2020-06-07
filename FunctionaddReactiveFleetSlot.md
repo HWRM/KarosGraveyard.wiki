@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddReactiveFleetSlot](FunctionaddReactiveFleetSlot)
-
 **addReactiveFleetSlot(\<sSobGroupName\>, \<iPlayerIndex\>, ?, \<tPosition\>, ?, ?, ?, \<sShipType\>)**  
   
 **Description**  
@@ -29,8 +27,8 @@ See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=2
 
 [Post by Mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SetTeamColours](FunctionSobGroup_SetTeamColours)
-
 **SobGroup_SetTeamColours(\<sSobGroupName\>, \<v3BaseColour\>, \<v3StripeColour\>, \<sBadgeName\>)**  
   
 **Description:**  
@@ -30,8 +28,8 @@ Only works in SP campaigns.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

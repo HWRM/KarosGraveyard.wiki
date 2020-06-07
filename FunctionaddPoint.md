@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionaddPoint](FunctionaddPoint)
-
 **addPoint(\<sPointName\>, \<tPosition\>, \<tRotation\>)**  
   
 **Description**  
@@ -30,8 +28,8 @@ Adds a point to a ".level" file.
 
 [Malignus's Mapping Tutorial](MappingTutorial)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

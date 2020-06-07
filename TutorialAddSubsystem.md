@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [TutorialAddSubsystem](TutorialAddSubsystem)
-
 **How to Add a Subsystem to a Ship**  
   
 Note: I patched this stuff together from what was in the FAQ. I didn't check for mistakes. Please fix anything that's wrong, or make additions. -Mikali  
@@ -26,8 +24,8 @@ and change "\<modulename\>" to the name of the subsystem you want to be there wh
 
 <http://forums.relicnews.com/showthread.php?s=&threadid=21842>
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

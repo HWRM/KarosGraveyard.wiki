@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_SpawnNewShipInSobGroup](FunctionSobGroup_SpawnNewShipInSobGroup)
-
 **SobGroup_SpawnNewShipInSobGroup(\<iPlayerIndex\>, \<sShipType\>, \<sSquadronName\>, \<sSobGroupToAddToName\>, \<sVolumeName\>)**  
   
 **Description**  
@@ -32,8 +30,8 @@ Note: any type of ship may be spawned, unlike [SobGroup_CreateShip](FunctionSobG
 
 [Function: SobGroup_CreateShip](FunctionSobGroup_CreateShip)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

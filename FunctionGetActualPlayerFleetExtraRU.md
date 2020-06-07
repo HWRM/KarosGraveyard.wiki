@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionGetActualPlayerFleetExtraRU](FunctionGetActualPlayerFleetExtraRU)
-
 **GetActualPlayerFleetExtraRU()**  
   
 **Description**  
@@ -24,8 +22,8 @@ None.
 
 [Scope: Gametype](ScopeGameType)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

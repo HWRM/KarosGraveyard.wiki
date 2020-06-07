@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_HasUpgrade](FunctionSobGroup_HasUpgrade)
-
 **SobGroup_HasUpgrade(\<sSobGroupName\>, \<sUpgradeName\>)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Returns true if any ship in \<sSobGroupName\> has \<sUpgradeName\>.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

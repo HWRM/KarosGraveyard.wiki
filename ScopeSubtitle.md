@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [ScopeSubtitle](ScopeSubtitle)
-
 data\ui\subtitle.lua  
   
 
@@ -9,8 +7,8 @@ data\ui\subtitle.lua
 [addTheme](FunctionaddTheme)  
 [addRegion](FunctionaddRegion)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

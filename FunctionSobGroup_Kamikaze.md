@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSobGroup_Kamikaze](FunctionSobGroup_Kamikaze)
-
 **SobGroup_Kamikaze(\<sSobGroupName\>, \<sSobGroupTargetName\>)**  
   
 **Description**  
@@ -27,8 +25,8 @@ Makes \<sSobGroupName\> fly straight into \<sSobGroupTargetName\> in a suicide a
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

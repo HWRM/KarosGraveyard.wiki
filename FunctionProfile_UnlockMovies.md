@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionProfile_UnlockMovies](FunctionProfile_UnlockMovies)
-
 **Profile_UnlockMovies(?)**  
   
 **Description**  
@@ -21,8 +19,8 @@ Unknown. Probably none.
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

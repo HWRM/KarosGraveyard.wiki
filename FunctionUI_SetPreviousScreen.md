@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionUI_SetPreviousScreen](FunctionUI_SetPreviousScreen)
-
 **UI_SetPreviousScreen(\<sCurrentScreenName\>, \<sPreviousScreenName\>)**  
   
 **Description**  
@@ -24,8 +22,8 @@ Sets (preloads?) the previous screen before loading it using [UI_PreviousScreen(
 
 [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

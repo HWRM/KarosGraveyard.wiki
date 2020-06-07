@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionSound_EnableAllSpeech](FunctionSound_EnableAllSpeech)
-
 **Sound_EnableAllSpeech(\<bEnable\>)**  
   
 **Description**  
@@ -28,8 +26,8 @@ Enable/disable all speech.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

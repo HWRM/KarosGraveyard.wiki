@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [SimilarWikis](SimilarWikis)
-
 Similar wikis to the Karos Graveyard are discussed below. For information on Karos Graveyard, see the ([About](About)) page.
 
 
@@ -61,8 +59,8 @@ In May 2020 I fully reconstructed all 1,088 pages of the Karos Graveyard on GitH
 - Missing the vast majority of the content from the original Karos Graveyard. Bitbucket's wiki website is extremely basic. No wiki search bar. No wiki top/side/bottom navigation bar. No wiki recently changed pages.
 
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  

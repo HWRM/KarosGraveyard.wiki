@@ -1,5 +1,3 @@
-**Homeworld Remastered Karos Graveyard** : [FunctionPing_AddDescription](FunctionPing_AddDescription)
-
 **Ping_AddDescription(\<iPingIndex\>, \<iLineNum\>, \<sDescription\>)**  
   
 **Description**  
@@ -32,13 +30,13 @@ Adds a description to a ping.
 
 [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
 
-# Comments
+## Comments
 
 iLineNum does mean "the line number of the description to add" :D  
 line 0 is the upper line, line 1 the second one, and so on - the target drones in M01 are an example of multiple line ping description
 
 --SunTzu (2005-11-22 16:44:27)
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  
