@@ -49,7 +49,7 @@ rangeend
   
 **Getting it to work**  
   
-Note: you can skip this part of the tutorial and read the [Mod Packager Tutorial](TutorialModPackager) instead, as the information here is a bit outdated. -Mikail  
+Note: you can skip this part of the tutorial and read the [Mod Packager Tutorial](TutorialModPackager) instead, as the information here is a bit outdated. -Mikali  
   
 To get localization to work properly, your ".big" file's "compile.list" must be expanded for multiple Tables Of Content. Why this is, I am unclear, and beat myself over the head for several hours until I got it right. Call me dense.  
   

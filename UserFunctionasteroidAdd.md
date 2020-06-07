@@ -81,7 +81,7 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
   
 
     function asteroidAdd(tPosition, sLayout, rDistribution, iNumResources, fA, fB, fC, fRotY, fRotZ)
-        -- function created by Mikail
+        -- function created by Mikali
         local Relative = 0
         local Amount = 0
         local Modulos = 0
@@ -141,7 +141,7 @@ This portion must exist outside both the **DetermChunk()** and **NonDetermChunk(
 
 Updated the function.
 
---MiKail (2006-01-27 18:16:34)
+--Mikali (2006-01-27 18:16:34)
 
 # Page Status
 Updated Formatting? Initial  

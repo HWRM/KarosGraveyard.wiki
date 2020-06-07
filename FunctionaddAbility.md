@@ -244,8 +244,8 @@ No additional arguments.
 **\<fCostFactor\>**: multiplier for the cost of hyperspace.  
 **\<fCostMin\>**: minimum RU cost of hyperspacing.  
 **\<fCostMax\>**: maximum RU cost of hyperspacing.  
-**\<fRecoveryTime\>**: hyperspace recovery time. Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton  
-**\<fTransitTime\>** hyperspace transit time. Note: this is kind of vague. -Mikail - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton
+**\<fRecoveryTime\>**: hyperspace recovery time. Note: this is kind of vague. -Mikali - this denotes time it takes till the ship responds to orders after arrival - Daton  
+**\<fTransitTime\>** hyperspace transit time. Note: this is kind of vague. -Mikali - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton
 
   
   
@@ -532,7 +532,7 @@ No additional arguments.
 **Arguments**  
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikail In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
+**\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikali In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
 **\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
 **\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
 **\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
@@ -711,11 +711,11 @@ Fixed 3rd argument for [CanAttack](CanAttack). Even though it's obsolete, it's s
 
 Is the [CanAttack](CanAttack) ability limited to eight exceptions?
 
---MiKail (2004-01-24 18:23:13)
+--Mikali (2004-01-24 18:23:13)
 
 Where can I find a full list of abilities?
 
---MiKail (2004-01-24 18:50:06)
+--Mikali (2004-01-24 18:50:06)
 
 Can't change the [DefenseFieldAbility](DefenseFieldAbility). There are errors in it. Here are the correct arguments:  
 1\. Ability Enabled By Default (Boolean)  

@@ -9,7 +9,7 @@ Note: compiling .level files using [LuaC](LuaC) can result in even greater file-
 Example 1: Before (59KB)  
   
 
-    -- Pretty-Printed using HW2 Pretty-Printer 1.24 by Mikail.
+    -- Pretty-Printed using HW2 Pretty-Printer 1.24 by Mikali.
     -- LuaDC version 0.9.19
     -- 5/23/2004 11:11:55 PM
     -- LuaDC by Age2uN
@@ -1008,7 +1008,7 @@ Example 1: Before (59KB)
 Example 2: After (37KB)  
   
 
-    -- Pretty-Printed using HW2 Pretty-Printer 1.24 by Mikail.
+    -- Pretty-Printed using HW2 Pretty-Printer 1.24 by Mikali.
     -- LuaDC version 0.9.19
     -- 5/23/2004 11:11:55 PM
     -- LuaDC by Age2uN

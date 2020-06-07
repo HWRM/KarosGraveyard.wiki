@@ -42,7 +42,7 @@ When I say repairing 12 [StrikeCraft](StrikeCraft) I mean all at the same time. 
 
 Yes, this happens during normal gameplay, as well. I guess it could be considered a bug.
 
---MiKail (2006-07-03 01:27:52)
+--Mikali (2006-07-03 01:27:52)
 
 I just assumed the game didn't allow this nomally, but I know now that I was wrong. The dock procedure is apparently pretty simple. The buggy part about it is each **new docked ship** becomes the main repair focus for that ship. So if you have 5 ships docked in a Battlecruiser one of which is just about to finish repairing, it stops getting repaired if more ships dock.
 
@@ -50,7 +50,7 @@ I just assumed the game didn't allow this nomally, but I know now that I was wro
 
 I never noticed that.
 
---MiKail (2006-07-18 01:27:44)
+--Mikali (2006-07-18 01:27:44)
 
 The real "bug" with this function is that it sends the squadron to the nearest carrier no matter what, whereas the dock order given by UI selects the carrier on the basis of distance -and- available ship hold.
 

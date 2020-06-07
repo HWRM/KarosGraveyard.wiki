@@ -31,7 +31,7 @@
 
 Does it matter how many families are passed to the function as arguments?
 
---MiKail (2005-07-10 23:24:44)
+--Mikali (2005-07-10 23:24:44)
 
 Isn't \<bEnable\> actually the default accuracy setting for all Families? The vFamilyName & fValue are then used to override the default setting.
 

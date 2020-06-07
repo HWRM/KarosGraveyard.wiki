@@ -32,7 +32,7 @@ The dimensions set by this function also affect the size of compass world plane 
 
 Y is the 'up' vector, and the order of the coordinates is XYZ.
 
---MiKail (2006-02-01 05:42:18)
+--Mikali (2006-02-01 05:42:18)
 
 # Page Status
 Updated Formatting? Initial  

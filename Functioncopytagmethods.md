@@ -16,7 +16,7 @@
 
 **\<tagto\>**: a tag.  
 **\<tagfrom\>**: a tag.  
-Note: I'm not sure what types of elements these arguments are. -Mikail
+Note: I'm not sure what types of elements these arguments are. -Mikali
 
   
 **Related Functions**  

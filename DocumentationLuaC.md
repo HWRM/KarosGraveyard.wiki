@@ -46,13 +46,13 @@ usage: luac [options] [filenames]. Available options are:
 **To Compile Files...**  
 
 `luac -o [outputfile] [inputfile]`  
-Note: AFAIK you must be using the second version or LuaC to do this. -Mikail
+Note: AFAIK you must be using the second version or LuaC to do this. -Mikali
 
   
 **To Undump Files...**  
 
 `luac -u [inputfile] > [outputfile]`  
-Note: AFAIK you must be using the Thought's modified version to do this, though I haven't been able to get it to work. -Mikail
+Note: AFAIK you must be using the Thought's modified version to do this, though I haven't been able to get it to work. -Mikali
 
   
 **To Decompile Files...**  

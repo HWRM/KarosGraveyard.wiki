@@ -5,7 +5,7 @@
 **Description**  
 
 Pauses the universe for \<fNumSeconds\>, and then unpauses it.  
-Note: not sure why the first argument is necessary, unless the function works in the reverse manner, as well. -Mikail
+Note: not sure why the first argument is necessary, unless the function works in the reverse manner, as well. -Mikali
 
   
 **Example**  

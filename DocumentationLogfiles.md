@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [DocumentationLogfiles](DocumentationLogfiles)
 
-**Explanation of the .CSV logfiles in "Homeworld2\Bin\Logfiles\"** by Mikail.  
+**Explanation of the .CSV logfiles in "Homeworld2\Bin\Logfiles\"** by Mikali.  
   
 **Introduction**  
 

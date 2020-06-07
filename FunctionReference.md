@@ -926,7 +926,7 @@ Yes but an empty page for a function would just result in a ? being placed next 
 
 No, because all the [WikiPages](WikiPages) have names beginning with "Function". You'd have to have a bit of text consisting of the function name, as well the word "Function" in front of it, for the question mark to appear. Because of this, all links to the function pages must be created manually (I would prefer it the way you assumed it actually was).
 
---MiKail (2003-12-21 21:23:53)
+--Mikali (2003-12-21 21:23:53)
 
 why dosn't someone go and knock on relic's door and ask them to stop the #&#@ and GIVE US ALL THE DAMNED INFO!!!!!!!!!!!!!
 
@@ -934,11 +934,11 @@ why dosn't someone go and knock on relic's door and ask them to stop the #&#@ an
 
 Most of these functions are defined in the [SCAR Reference](ArchiveSCARRef) or the [Lua 4.0 Reference Manual](http://web.archive.org/*/www.lua.org/manual/4.0/).
 
---MiKail (2004-02-09 09:15:41)
+--Mikali (2004-02-09 09:15:41)
 
 The Create Page form is busted.
 
---MiKail (2004-02-20 01:33:55)
+--Mikali (2004-02-20 01:33:55)
 
 Should be fixed.
 
@@ -946,19 +946,19 @@ Should be fixed.
 
 If you open up "Homeworld2.exe" in a text-editor, you'll find all the functions listed, along with their error messages. You could use this information to determine what arguments the remaining functions take. Note, that some arguments return the same error message.
 
---MiKail (2004-04-05 16:45:08)
+--Mikali (2004-04-05 16:45:08)
 
 Also, if you call a function with an incorrect number of arguments, an error message will be returned informing ou of this. Just keep calling the function with a different number of arguments (starting at 0), until this error message is not returned. As far as I know, only global some LUA functions can be called with a variable number of arguments. Therefore, you don't have to worry about functions that could be called with, for instance, two *or* three arguments.
 
---MiKail (2004-04-05 16:49:04)
+--Mikali (2004-04-05 16:49:04)
 
 Also, I think the error messages are listed in the correct order.
 
---MiKail (2004-04-05 16:51:04)
+--Mikali (2004-04-05 16:51:04)
 
 The page-creation form is missing on the main page.
 
---MiKail (2005-06-11 20:11:11)
+--Mikali (2005-06-11 20:11:11)
 
 # Page Status
 Updated Formatting? Initial  

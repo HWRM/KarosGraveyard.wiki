@@ -6,7 +6,7 @@
 
 Sets the health of all ships in \<sSobGroupName\> to \<fHealth\> times the maximum value.  
 Note: this function is a mirror function of [SobGroup_TakeDamage](FunctionSobGroup_TakeDamage).  
-Note: I think that setting a ships health to zero while it is in hyperspace causes the ship's debris to remain in hyperspace, as well. -Mikail
+Note: I think that setting a ships health to zero while it is in hyperspace causes the ship's debris to remain in hyperspace, as well. -Mikali
 
   
 **Example**  

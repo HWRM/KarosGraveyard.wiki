@@ -35,7 +35,7 @@ Also loads **UIGraphics** if specified.
 
 I can't understand the description.
 
---MiKail (2006-04-25 14:40:33)
+--Mikali (2006-04-25 14:40:33)
 
 It is Relic's :D The function just loads tables from a script that are used to format text/graphics displayed with ATI_ functions. There is an example of those tables in the resource race gametype in RDN documents.
 
@@ -43,7 +43,7 @@ It is Relic's :D The function just loads tables from a script that are used to f
 
 er... huh?
 
---MiKail (2006-05-06 08:49:03)
+--Mikali (2006-05-06 08:49:03)
 
 lol I can't see where is the problem. Did you look at the resource race files from the RDN package?
 

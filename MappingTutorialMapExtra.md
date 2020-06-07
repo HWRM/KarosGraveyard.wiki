@@ -32,11 +32,11 @@ Tracks in the Battle directory include:
 Planet_Killers is pretty dramatic. Battle_Keeper, Battle_Movers, Bentus_Arrival and Battle_Sajuuk are pretty cool Arabic-sounding tracks. Battle_01, Battle_04 and Battle_06 are your typical menacing orchestral tracks.
 
 **Min** and **Max** are the minimum and maximum zooming distances.  
-Note: despite whatever values you set here, the HW2 graphics engine has a threshold beyond which nothing will be displayed. If you make a map that is larger than this threshold, everything will still function properly. You can move from place to place, and the enemy fleets will continue to build and harvest. You can even zoom far beyond this threshold. However, anything beyond that distance (from the camera) will simply not appear, and will be painted black. -MiKail
+Note: despite whatever values you set here, the HW2 graphics engine has a threshold beyond which nothing will be displayed. If you make a map that is larger than this threshold, everything will still function properly. You can move from place to place, and the enemy fleets will continue to build and harvest. You can even zoom far beyond this threshold. However, anything beyond that distance (from the camera) will simply not appear, and will be painted black. -Mikali
 
   
   
-**11. Adding Fog** - blood_angel, [Sp3ctre](Sp3ctre), MiKail  
+**11. Adding Fog** - blood_angel, [Sp3ctre](Sp3ctre), Mikali  
   
 
 **`fogSetActive (C) fogSetStart (S) fogSetEnd (E) fogSetDensity (D) fogSetColour (R, G, B, A) fogSetType (T) fogAddInterpolator (buff, length, target)`**  

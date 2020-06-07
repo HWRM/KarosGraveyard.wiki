@@ -6,7 +6,7 @@ Returns the team number of a player (may be a different number than what is in t
 ```lua
 -------------------------------------------------------------------------------
 -- returns the team number of a player (may be different than what is in the game-setup screen)
--- function created by Mikail
+-- function created by Mikali
 --
 function Player_Team(iPlayer)
     local TeamsTable = {}

@@ -94,7 +94,7 @@
 
 The 'ID Codes' link on this page is no longer working.
 
---MiKail (2006-04-24 23:18:31)
+--Mikali (2006-04-24 23:18:31)
 
 That's because it has a space in the name. Best bet would be to rename the page itself to maybe "[VariableIDCodes](VariableIDCodes)" instead of "[VariableID](VariableID) Codes".
 

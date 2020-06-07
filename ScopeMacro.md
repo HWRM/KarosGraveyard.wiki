@@ -8,7 +8,7 @@ Macro files are found in the data\scripts\macro directory.
   
 [addSoundEmitter](FunctionaddSoundEmitter) (map files or scar luas) allows you to place an ambient sound in an area not bound to an object (though it needs a volume I believe)  
 [bindEffect](FunctionbindEffect) allows you to set an effect to a object in a map (though it won't start automatically, attempted to use this to simulate planetary atmospheres, talk to supernova I believe)  
-[loadPatchList](FunctionloadPatchList) There's a similarily named function called loadShipPatchList. I don't know if they're related. -Mikail  
+[loadPatchList](FunctionloadPatchList) There's a similarily named function called loadShipPatchList. I don't know if they're related. -Mikali  
 [musicPlay](FunctionmusicPlay) found in "nis.mc", along with some ".level" functions. plays a music file this works similar to the documented SCAR sound playing functions  
 [nisLoad](FunctionNISLoad)  
 [nisPlay](FunctionNISPlay)  

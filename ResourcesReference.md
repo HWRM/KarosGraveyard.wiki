@@ -14,7 +14,7 @@
 
 [Logfiles Explained](DocumentationLogfiles)
 
-[List of ship hardpoints](ShipHardpoints) [Needs work. -Mikail]
+[List of ship hardpoints](ShipHardpoints) [Needs work. -Mikali]
 
 [Unused Dialogue](ReferenceUnusedDialogue)
 
@@ -38,9 +38,9 @@
 
 [HW Universe Timeline Project](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70267)
 
-[Function Reference in HTML Help Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) by Mikail.
+[Function Reference in HTML Help Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) by Mikali.
 
-[Updated RDN Tuning Spreadsheets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=75811) by Mikail. Cleaned-up versions of Relic's Tuning spreadsheets.
+[Updated RDN Tuning Spreadsheets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=75811) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
 
 [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
 

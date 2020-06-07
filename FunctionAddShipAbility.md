@@ -30,15 +30,15 @@ It works the same way as [AddSubSystemAbility](FunctionAddSubSystemAbility).
 
 It's not pointless. If I understand this correctly, this is kind of like the fire conrol module.
 
---MiKail (2006-04-12 09:41:58)
+--Mikali (2006-04-12 09:41:58)
 
 I can't find the function anywhere in [ShipRuning](ShipRuning).xls. Where is it?
 
---MiKail (2006-04-12 10:00:56)
+--Mikali (2006-04-12 10:00:56)
 
 ShipTuning.xls
 
---MiKail (2006-04-12 10:01:11)
+--Mikali (2006-04-12 10:01:11)
 
 Look in the multipliers section.
 

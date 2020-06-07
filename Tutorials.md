@@ -80,13 +80,13 @@
 **User Interface, Dialogue, and Audio/Video Related**  
 
 - [How to Add Language Localizations to HW2](TutorialLocalization) by IcePirate. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
-- [How to Create Custom Badges](TutorialBadges) by Starfisher, Malignus, Wolf359, and Mikail. These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15092)
-- [How to Import Sound Into Homeworld 2](TutorialImportSound) by Slamoid, Age2uN, and Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=295798)
+- [How to Create Custom Badges](TutorialBadges) by Starfisher, Malignus, Wolf359, and Mikali. These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15092)
+- [How to Import Sound Into Homeworld 2](TutorialImportSound) by Slamoid, Age2uN, and Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=295798)
 - [How to Convert Homeworld 2 Music to MP3](TutorialMusic2MP3) by gorillaman [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21181)
-- [How to Create a New UI Screen and Main Menu Item](TutorialNewUIScreen) by Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24345)
-- [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
+- [How to Create a New UI Screen and Main Menu Item](TutorialNewUIScreen) by Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24345)
+- [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikali.
 - [How to Create Multiplayer Level Thumbnails](TutorialLevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
-- [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikail.
+- [How to Unlock Hidden Characters](TutorialHiddenCharacters) by Mikali.
 - [How to Display Text on Screen Using ATI Templates](TutorialATITextTemplate) by SunTzu
 - [How to Display Custom Ship Icons in Game](TutorialDisplayIconsInGame) by SunTzu
 - [How to Add New Icons for Build and Research](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22325)
@@ -130,7 +130,7 @@
   
 **General Scripting Related**  
 
-- [How to Retrieve Values from within Different Files](TutorialTraverseTables) by Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24344)
+- [How to Retrieve Values from within Different Files](TutorialTraverseTables) by Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24344)
 - [Lua 5 Tutorial](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HW2 uses Lua version 4; but, this tutorial may still be useful.]
 - [Reading and Writing to Files](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29676) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=54872)
@@ -141,9 +141,9 @@
 
 [How to Use HardEd](TutorialHardEd) by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23651)
 
-[How to Create a ".big" File Using "archive.exe"](TutorialBigFileCreator) by jpaugh78, FrankDark, and Mikail. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
+[How to Create a ".big" File Using "archive.exe"](TutorialBigFileCreator) by jpaugh78, FrankDark, and Mikali. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
 
-[How to Create a ".big" File Using ModPackager](TutorialModPackager) by UberJumper and Mikail. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](RDNTools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
+[How to Create a ".big" File Using ModPackager](TutorialModPackager) by UberJumper and Mikali. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](RDNTools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
 
 [How to Use LuaC](DocumentationLuaC)
 
@@ -169,19 +169,19 @@ Added link to the Newbie Guide to HW2 Editing thread on the Relic Forums. Though
 
 Maybe the newbie stuff should be moved to its own section, e.g. Newbie Guide to the Universe or something. I stumbled across this purely by accident. Don't assume newbies will too!
 
---MiKail (2003-11-17 01:52:14)
+--Mikali (2003-11-17 01:52:14)
 
 Also, I think the campaign, mapping ship/subsystem/etc. headings should be given their own subsection under Homeworld 2 Lua Scripting. Each of these sections should then (maybe) have a seperate tutorial section, if deemed necessary. These are my suggestions...
 
---MiKail (2003-11-17 02:03:44)
+--Mikali (2003-11-17 02:03:44)
 
 Above, I meant "Don't assume other newbies will too!" ;)
 
---MiKail (2003-11-17 02:04:39)
+--Mikali (2003-11-17 02:04:39)
 
 I'll add the mapping tutorial in its entirety (not just a URL) if I can create a page.
 
---MiKail (2003-11-18 05:32:42)
+--Mikali (2003-11-18 05:32:42)
 
 # Page Status
 Updated Formatting? Initial  

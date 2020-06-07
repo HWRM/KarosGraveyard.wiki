@@ -15,7 +15,7 @@
 **Arguments**  
 
 **\<sVarName\>**: the name of the process environment variable.  
-Note: not sure what this means. Would "%HW2_PATH%" work? -Mikail
+Note: not sure what this means. Would "%HW2_PATH%" work? -Mikali
 
   
 **Related Functions**  

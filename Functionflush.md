@@ -15,7 +15,7 @@
 **Arguments**  
 
 **\<[FileHandle](FileHandle)\>**: the handle of the file to flush.  
-Note: I'm not sure whether this is a string or some other type of element. -Mikail
+Note: I'm not sure whether this is a string or some other type of element. -Mikali
 
   
 **Related Functions**  

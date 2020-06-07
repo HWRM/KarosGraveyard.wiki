@@ -14,8 +14,8 @@
   
 **Arguments**  
 
-**\<Tag\>**: the tag. Note: I'm not sure what type of variable this is. -Mikail  
-**\<Event\>**: the event. Note: I'm not sure what type of variable this is. -Mikail  
+**\<Tag\>**: the tag. Note: I'm not sure what type of variable this is. -Mikali  
+**\<Event\>**: the event. Note: I'm not sure what type of variable this is. -Mikali  
 **\<[NewMethod](NewMethod)\>**: the new method.
 
   

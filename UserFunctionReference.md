@@ -24,17 +24,17 @@ If you've created any functions that you feel are useful, and would like to shar
 - [SobGroup_SplitGroup](UserFunctionSobGroup_SplitGroup) by Apollyon470. Splits sobgroups.
 - [SobGroup_SplitGroupReference](UserFunctionSobGroup_SplitGroupReference) by Apollyon470.
 - [SobGroup_ModifiySelected](UserFunctionSobGroup_ModifiySelected) by EvilleJedi.
-- [Player_Team](UserFunctionPlayer_Team) by Mikail. Returns the team number that a player belongs to.
-- [Player_NumberOfShips](UserFunctionPlayer_NumberOfShips) by Mikail. Counts the number of ships, regardless of type, in a player's fleet.
-- [Player_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch) by Mikail. Restricts all research for a given player.
-- [Player_BequeathResearch](UserFunctionPlayer_BequeathResearch) by Mikail. Grants all of Player 1's completed research to Player 2.
-- [Player_BequeathRUs](UserFunctionPlayer_BequeathRUs) by Mikail. Transfers all of Player 1's RUs to Player 2.
-- [Universe_SortTeams](UserFunctionUniverse_SortTeams) by Mikail. Sorts players based on their alliances, and stores the results in a table.
+- [Player_Team](UserFunctionPlayer_Team) by Mikali. Returns the team number that a player belongs to.
+- [Player_NumberOfShips](UserFunctionPlayer_NumberOfShips) by Mikali. Counts the number of ships, regardless of type, in a player's fleet.
+- [Player_RestrictAllResearch](UserFunctionPlayer_RestrictAllResearch) by Mikali. Restricts all research for a given player.
+- [Player_BequeathResearch](UserFunctionPlayer_BequeathResearch) by Mikali. Grants all of Player 1's completed research to Player 2.
+- [Player_BequeathRUs](UserFunctionPlayer_BequeathRUs) by Mikali. Transfers all of Player 1's RUs to Player 2.
+- [Universe_SortTeams](UserFunctionUniverse_SortTeams) by Mikali. Sorts players based on their alliances, and stores the results in a table.
 - [addObjective](UserFunctionaddObjective) Adds the named objective from the "objectives" table. [Modified version of the function found in the tutorial missions.]
 - [completeObjective](UserFunctioncompleteObjective) Sets the named objective in the "objectives" table to "complete". [Modified version of the function found in the tutorial missions.]
 - [SobGroup_GetDistanceToSobGroup](UserFunctionSobGroup_GetDistanceToSobGroup) by SunTzu.
-- [Player_IsLocal](UserFunctionPlayer_IsLocal) by Mikail. Returns true if the player is the local player.
-- [Universe_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikail. Returns a randomized list of player indices as the contents of a table.
+- [Player_IsLocal](UserFunctionPlayer_IsLocal) by Mikali. Returns true if the player is the local player.
+- [Universe_RandomPlayerList](UserFunctionUniverse_RandomPlayerList) by Mikali. Returns a randomized list of player indices as the contents of a table.
 - [Player_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
 - [Player_ActivateGravwellOnSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
 - [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
@@ -43,9 +43,9 @@ If you've created any functions that you feel are useful, and would like to shar
   
 **Level Functions**  
 
-- [asteroidAdd](UserFunctionasteroidAdd) by Mikail. Uses the HW1 method of populating volumes with resources, instead of placing each asteroid individually.
-- [Map Functions](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. A collection of custom map functions. Includes a library of vector functions.
-- [addSOBGroup](UserFunctionaddSOBGroup) by Mikail. A shortcut for creating a new sobgroup. Works like the [addPath](FunctionaddPath) function.
+- [asteroidAdd](UserFunctionasteroidAdd) by Mikali. Uses the HW1 method of populating volumes with resources, instead of placing each asteroid individually.
+- [Map Functions](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A collection of custom map functions. Includes a library of vector functions.
+- [addSOBGroup](UserFunctionaddSOBGroup) by Mikali. A shortcut for creating a new sobgroup. Works like the [addPath](FunctionaddPath) function.
 
   
 **Madstate Functions**  
@@ -65,10 +65,10 @@ If you've created any functions that you feel are useful, and would like to shar
 **Mathematical Functions**  
 
 - [round](UserFunctionround) rounds a number to the nearest integer.
-- [Random Number Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85101) by Mikail.
-- [Trigonometric Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72808) by Mikail. Some extra trig functions not found by default in Lua.
-- [Vector Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84993) by Mikail. Some vector manipulation functions.
-- [Shape Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=119499) by Mikail. Some 2D and 3D curve and surface functions.
+- [Random Number Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85101) by Mikali.
+- [Trigonometric Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72808) by Mikali. Some extra trig functions not found by default in Lua.
+- [Vector Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84993) by Mikali. Some vector manipulation functions.
+- [Shape Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=119499) by Mikali. Some 2D and 3D curve and surface functions.
 
   
 **String Manipulation**  
@@ -78,7 +78,7 @@ If you've created any functions that you feel are useful, and would like to shar
   
 **Table Manipulation**  
 
-- [Table Manipulation Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85103) by Mikail.
+- [Table Manipulation Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85103) by Mikali.
 
   
 **System Facilities**  
@@ -89,7 +89,7 @@ If you've created any functions that you feel are useful, and would like to shar
 
 Could use one of those auto-create-page thingies here.
 
---MiKail (2004-02-20 05:12:38)
+--Mikali (2004-02-20 05:12:38)
 
 I'll do it later.
 

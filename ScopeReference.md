@@ -44,11 +44,11 @@
 
 A nested tree might be better than an alphabetical list.
 
---MiKail (2004-02-21 03:08:30)
+--Mikali (2004-02-21 03:08:30)
 
 Can we get any more dumps?
 
---MiKail (2004-02-24 07:32:36)
+--Mikali (2004-02-24 07:32:36)
 
 Did a mission dump..only found one more --\>"instantParadeOnSkip()"
 
@@ -60,7 +60,7 @@ here's thought's script btw - <http://hw2.tproc.org/data/leveldata/multiplayer/t
 
 How do I use it and what does it do?
 
---MiKail (2004-02-25 13:24:54)
+--Mikali (2004-02-25 13:24:54)
 
 The script in that case is in a gametype.lua..so you just run a skirmish game and it outputs the globals to the hw.log.
 
@@ -72,7 +72,7 @@ The script in that case is in a gametype.lua..so you just run a skirmish game an
 
 What is the list of namespaces?
 
---MiKail (2004-02-26 19:38:55)
+--Mikali (2004-02-26 19:38:55)
 
 I don't know.
 
@@ -84,11 +84,11 @@ I don't know.
 
 Oh.
 
---MiKail (2004-03-02 10:46:33)
+--Mikali (2004-03-02 10:46:33)
 
 OK, I screwed this whole scope business up. Check out [Error Messages](ErrorMessages). Is that more along the lines of what you were thinking?
 
---MiKail (2004-11-07 12:29:13)
+--Mikali (2004-11-07 12:29:13)
 
 # Page Status
 Updated Formatting? Initial  

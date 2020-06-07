@@ -34,11 +34,11 @@ It seems that the function rather fills \<sSobGroupName\> with the ships of \<iP
 
 I think it does both. Updated.
 
---MiKail (2005-10-08 10:00:25)
+--Mikali (2005-10-08 10:00:25)
 
 Nevermind, it *can't* do both.
 
---MiKail (2005-10-08 10:03:24)
+--Mikali (2005-10-08 10:03:24)
 
 I've tested it again: 1) I couldn't get a boolean 2) it fills a sobgroup with colliding ships but fails to empty it each time it is executed (!) 3) in conclusion, this function is not scripter-friendly ;D. Unless you tested it with different results, I'll update the page with this info.
 
@@ -46,7 +46,7 @@ I've tested it again: 1) I couldn't get a boolean 2) it fills a sobgroup with co
 
 Can't edit this page for some reason :(.
 
---MiKail (2006-04-23 01:58:40)
+--Mikali (2006-04-23 01:58:40)
 
 Problem is fixed :)
 
@@ -54,7 +54,7 @@ Problem is fixed :)
 
 Thanks :)
 
---MiKail (2006-04-23 23:35:20)
+--Mikali (2006-04-23 23:35:20)
 
 # Page Status
 Updated Formatting? Initial  

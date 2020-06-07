@@ -27,7 +27,7 @@
 
 I assume the missing variables are RGBA color components.
 
---MiKail (2006-07-03 01:18:07)
+--Mikali (2006-07-03 01:18:07)
 
 # Page Status
 Updated Formatting? Initial  

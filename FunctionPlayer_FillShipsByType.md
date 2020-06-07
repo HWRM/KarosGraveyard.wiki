@@ -38,7 +38,7 @@ Clarified the description and added that docked ships are ignored by the functio
 
 I'm guessing that inactive ships includes ships that are in hyperspace.
 
---MiKail (2006-01-15 07:28:07)
+--Mikali (2006-01-15 07:28:07)
 
 Docked ships seem to be ignored by many functions. I sure do wish there was a command just like this that filled a [SobGroup](SobGroup) with inactive(docked) ships.
 
@@ -80,7 +80,7 @@ Actually what would really be ideal is a way to count inactive squadrons(not shi
 Since `"Player_Ships"..iPlayerIndex` only contains active ships, you could use something like the following:\<br /\>  
 `SobGroup_FillSubstract(sSobGroupNameOut, sSobGroupName, "Player_Ships"..iPlayerIndex)`
 
---MiKail (2006-06-22 23:26:53)
+--Mikali (2006-06-22 23:26:53)
 
 Er.. wouldn't all the ships in sSobGroupName would fill sSobGroupNameOut regardless of which "Player_Ships"..iPlayerIndex I used, because none of them are in any "Player_Ships"..iPlayerIndex's.
 
@@ -88,7 +88,7 @@ Er.. wouldn't all the ships in sSobGroupName would fill sSobGroupNameOut regardl
 
 Try using *English* grammar.
 
---MiKail (2006-07-03 01:19:12)
+--Mikali (2006-07-03 01:19:12)
 
 Are you referring to that extra **would**? Geez...
 
@@ -96,7 +96,7 @@ Are you referring to that extra **would**? Geez...
 
 'Will' is an important verb.
 
---MiKail (2006-07-18 01:31:39)
+--Mikali (2006-07-18 01:31:39)
 
 # Page Status
 Updated Formatting? Initial  

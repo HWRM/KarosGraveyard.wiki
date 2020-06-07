@@ -122,7 +122,7 @@ end
 
 I don't understand the description.
 
---MiKail (2004-02-22 16:45:32)
+--Mikali (2004-02-22 16:45:32)
 
 Why not return the names of the created groups too? Lua supports multiple return values from a function.
 
@@ -138,7 +138,7 @@ It splits a [SobGroup](SobGroup) into individual [SobGroups](SobGroups). So 5 sh
 
 Thanks for the info!
 
---MiKail (2006-07-03 01:26:17)
+--Mikali (2006-07-03 01:26:17)
 
 # Page Status
 Updated Formatting? Initial  

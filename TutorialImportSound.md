@@ -6,7 +6,7 @@
 1.  Download [Audacity](http://web.archive.org/*/audacity.sourceforge.net/), a free sound-editing utility, and install it. Then use it to convert your sound file to a standard ".wav" file.
 2.  Download the [AIFR Encoder](http://web.archive.org/*/www.kgcooper.com/jg/resources/aifr_encoder.zip) and put it in a folder. You'll have to do some thinking for yourself from here on.
 3.  Use the above program on the ".wav" file, with a 512 setting.
-4.  Download the [Relic Sound Tools](http://web.archive.org/*/www.kgcooper.com/jg/resources/rlc_sound_tools.exe) and open the ".aifr" file that resulted from the last step with this. Change to the proper settings and save. [Make sure and read the [AIFR Encoder Documentation](DocumentationAIFREncoder). It gives some explanantion as to what the proper settings should be. --MiKail]
+4.  Download the [Relic Sound Tools](http://web.archive.org/*/www.kgcooper.com/jg/resources/rlc_sound_tools.exe) and open the ".aifr" file that resulted from the last step with this. Change to the proper settings and save. [Make sure and read the [AIFR Encoder Documentation](DocumentationAIFREncoder). It gives some explanantion as to what the proper settings should be. --Mikali]
 5.  Copy to the proper directory, rename to ".fda", and change scripts [see next section] if necessary!
 
   
@@ -24,7 +24,7 @@ Create a file with the same name as your ".fda", but with the suffix ".lua" (e.g
   
 Save it.  
   
-**Importing HW & Cata sounds/music into HW2** by Mikail  
+**Importing HW & Cata sounds/music into HW2** by Mikali  
   
 
 1.  First, extract the ".bnk", ".vce", or ".wxd" files using [Penesound](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/penesound.zip).

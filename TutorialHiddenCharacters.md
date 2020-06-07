@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialHiddenCharacters](TutorialHiddenCharacters)
 
-**How to Unlock Hidden Characters** by Mikail  
+**How to Unlock Hidden Characters** by Mikali  
   
 Create a file in your "Homeworld2\Bin\" directory named "Autoexec.lua".  
   

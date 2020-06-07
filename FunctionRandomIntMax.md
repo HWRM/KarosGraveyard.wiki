@@ -14,7 +14,7 @@ Returns a random, integer number between 0 and \<fMax\> (inclusive).
   
 **Arguments**  
 
-**\<fMax\>**: a number. Note: not sure if this needs to be an integer, or can be a float. -Mikail
+**\<fMax\>**: a number. Note: not sure if this needs to be an integer, or can be a float. -Mikali
 
   
 **Related Pages:**  
@@ -31,7 +31,7 @@ On paper, it is exactly the same as the stock lua random(Integer); in practice, 
 
 You can also try my random number functions in the User Function section.
 
---MiKail (2005-12-19 17:56:57)
+--Mikali (2005-12-19 17:56:57)
 
 # Page Status
 Updated Formatting? Initial  

@@ -12,8 +12,8 @@ Please list only sites/lists, below, where the public can either upload their mo
 
 - [Modification Projects Catalogue](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21342) at [Relic Forums](http://web.archive.org/*/forums.relicnews.com/).
 - [Mods Index](http://web.archive.org/*/www.relic.com/community/homeworld2/mods.php) at Relic Entertainment.
-- [Mod Shack](http://web.archive.org/*/mods.relicnews.com/) at [RelicNews](RelicNews). User-uploads don't seem to function, ATM. [Dead link. -Mikail]
-- [Vesta Fleet Yards](http://web.archive.org/*/homeworld.star-fleet.org/mods/) [Dead link. -Mikail]
+- [Mod Shack](http://web.archive.org/*/mods.relicnews.com/) at [RelicNews](RelicNews). User-uploads don't seem to function, ATM. [Dead link. -Mikali]
+- [Vesta Fleet Yards](http://web.archive.org/*/homeworld.star-fleet.org/mods/) [Dead link. -Mikali]
 - [Mod Database](http://web.archive.org/*/moddb.com/)
 - [Mods & Total Conversions](http://web.archive.org/*/www.rakrent.com/rtsc/html/hwii7.htm) A great, categorized and frequently updated list of mods.
 - [Jst-Online](http://web.archive.org/*/jstonline.homeworldarchives.com/) HW2 mod & map repository.
@@ -23,9 +23,9 @@ Please list only sites/lists, below, where the public can either upload their mo
 **Maps:**  
 
 - [Completed Map Index](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19159) at [RelicNews](RelicNews).
-- [Map Archive](http://web.archive.org/*/www.homeworldladder.com/maps/) at Homeworld Ladder. [Dead link. -Mikail]
-- [Mod Shack](http://web.archive.org/*/mods.relicnews.com/) at [RelicNews](RelicNews). User-uploads don't seem to function, ATM. [Dead link. -Mikail]
-- [Vesta Fleet Yards](http://web.archive.org/*/homeworld.star-fleet.org/mods/) [Dead link. -Mikail]
+- [Map Archive](http://web.archive.org/*/www.homeworldladder.com/maps/) at Homeworld Ladder. [Dead link. -Mikali]
+- [Mod Shack](http://web.archive.org/*/mods.relicnews.com/) at [RelicNews](RelicNews). User-uploads don't seem to function, ATM. [Dead link. -Mikali]
+- [Vesta Fleet Yards](http://web.archive.org/*/homeworld.star-fleet.org/mods/) [Dead link. -Mikali]
 - [Jst-Online](http://web.archive.org/*/jstonline.homeworldarchives.com/) HW2 mod & map repository.
 
   
@@ -80,7 +80,7 @@ Add your modification below, please do not remove others, thank you :) !!
 
   
 
-**Mikail:**  
+**Mikali:**  
 
 - Credits Menu Item This mod adds a "Credits" menu item to the Homeworld 2 main menu. Modders can include this in their own mods.
     [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24060)  
@@ -98,13 +98,13 @@ Add your modification below, please do not remove others, thank you :) !!
 **rgreat, Bern:**  
 
 - Galactic Conquest Online A 4X multiplayer game that uses Homeworld to resolve battles.
-    [Homepage](http://web.archive.org/*/www.curseuppl.com/) [Dead link. -Mikail]
+    [Homepage](http://web.archive.org/*/www.curseuppl.com/) [Dead link. -Mikali]
 
   
 
 **Tel'Quessir:**  
 
-- Point Defense Systems A "total overhaul" project. [Link changed to homepage -Mikail]
+- Point Defense Systems A "total overhaul" project. [Link changed to homepage -Mikali]
     [Homepage](http://web.archive.org/*/www.pds.hwaccess.net/news.php)
 
   
@@ -126,9 +126,9 @@ Add your maps below, please do not remove others, thank you :) !!
 
   
 
-**Mikail:**  
+**Mikali:**  
 
-- Mikail's Map Collection Several maps for multiplayer.
+- Mikali's Map Collection Several maps for multiplayer.
     [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=48818)
 
   

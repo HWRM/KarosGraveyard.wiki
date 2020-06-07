@@ -26,7 +26,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 
 - Open the Screenshot you want to use as a thumb for your level
 - Open in Photoshop
-- Click **Image** \> **Resize...** to 365 wide 265 (you can resize your screenshot to 365 and just constrain proportions). Note: I think this may actually be 360 by 270, but am not sure. -Mikail
+- Click **Image** \> **Resize...** to 365 wide 265 (you can resize your screenshot to 365 and just constrain proportions). Note: I think this may actually be 360 by 270, but am not sure. -Mikali
 - Click **Select** \> **All**
 - Click **Image** \> **Rotate** \> **Flip Vertically** Note: your image will be mirrored when you are creating the DDS file, when shown in game, it's right way up.  
 - Click **Edit** \> **Copy**
@@ -37,7 +37,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 - Name the file the same as your ".level" name + "_thumb" (ex: "2p_foundry.level" needs a file called "2p_foundry_thumb.dds")
 - When prompted for the options on the DDS file, select **DTX1 - 1 Bit Alpha** (this works)
 - Click **Save**  
-    Note: if you don't have Photoshop, then you could also create a 32-bit .TGA image and convert it using the .DDS converter, found [here](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236). -Mikail
+    Note: if you don't have Photoshop, then you could also create a 32-bit .TGA image and convert it using the .DDS converter, found [here](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236). -Mikali
 
   
 **ROT file Creation:**  

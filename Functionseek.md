@@ -28,9 +28,9 @@ The default value for \<sWhence\> is "cur", and for \<iOffset\> is 0. Therefore,
   
 **Arguments**  
 
-**\<[FileHandle](FileHandle)\>**: the handle of the file. Note: I'm not sure what type of variable this is. -Mikail  
-**\<sWhence\>**: Note: not really sure... -Mikail  
-**\<iOffset\>**: Note: not really sure... -Mikail
+**\<[FileHandle](FileHandle)\>**: the handle of the file. Note: I'm not sure what type of variable this is. -Mikali  
+**\<sWhence\>**: Note: not really sure... -Mikali  
+**\<iOffset\>**: Note: not really sure... -Mikali
 
   
 **Related Functions**  

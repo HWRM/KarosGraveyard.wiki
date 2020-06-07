@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialNewUIScreen](TutorialNewUIScreen)
 
-**How to Create a New UI Screen and Main Menu Item** by Mikail  
+**How to Create a New UI Screen and Main Menu Item** by Mikali  
   
 **Step One**  
 

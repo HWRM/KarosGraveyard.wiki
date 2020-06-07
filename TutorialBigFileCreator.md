@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialBigFileCreator](TutorialBigFileCreator)
 
-**How to Create a ".big" File Using "archive.exe"** by jpaugh78, FrankDark, and Mikail. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)  
+**How to Create a ".big" File Using "archive.exe"** by jpaugh78, FrankDark, and Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)  
   
 
 Note: at the moment, this tutorial will only work if you have Homeworld 2 installed in a directory that has no spaces in its name (e.g., "Program Files"). You can manually fix this by replacing "Program Files" with "Progra\~1". This also means you'll have trouble adding the "build and research" directory to you mod. You'll have to open up the ".list" file and surround any paths with this directory in them with quotes. Don't change any directory names to their short path names if the directories are anywhere in the "Homeworld2" directory.

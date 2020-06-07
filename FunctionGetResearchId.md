@@ -6,7 +6,7 @@
 
 Returns the index number of \<sResearchName\>.  
 Note: always returns a number, regardless of whether the research item exists.  
-What number is returned if the research item doesn't exist? -Mikail
+What number is returned if the research item doesn't exist? -Mikali
 
   
 **Example**  

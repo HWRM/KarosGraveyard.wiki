@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialBadges](TutorialBadges)
 
-**How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and MiKail  
+**How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and Mikali  
   
 Welcome to the badge tutorial for HW2. Making a badge is a very simple process. Having done it once, you will be able to churn them out like some similie I can't even imagine.  
   
@@ -57,7 +57,7 @@ Doing this in PSP 7.02 is a cinch.
 
   
   
-**Paint Shop Pro 4** by MiKail and Malignus  
+**Paint Shop Pro 4** by Mikali and Malignus  
   
 
 This is slightly different than using Paint Shop Pro 5 and above.  
@@ -68,7 +68,7 @@ This is slightly different than using Paint Shop Pro 5 and above.
 
   
   
-**Paint Shop Pro 3** by MiKail and Malignus  
+**Paint Shop Pro 3** by Mikali and Malignus  
 Note: the demo version of PSP 3 doesn't expire or change any registry settings.  
   
 

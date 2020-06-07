@@ -2,7 +2,7 @@
 
 **How to Add a Subsystem to a Ship**  
   
-Note: I patched this stuff together from what was in the FAQ. I didn't check for mistakes. Please fix anything that's wrong, or make additions. -Mikail  
+Note: I patched this stuff together from what was in the FAQ. I didn't check for mistakes. Please fix anything that's wrong, or make additions. -Mikali  
   
 As an example let's look at the hyperspace module on the carrier. Look for this line (in the corresponding ".ship" file):  
   

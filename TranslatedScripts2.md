@@ -6,7 +6,7 @@
 - [Scripts Translated by Thought](TranslatedScripts) An index of translated scripts created by Thought.
 - [RDN Tools](RDNTools) There's a bunch of them in the "data" directory.
 - [Fully decompiled 1.1 data directory zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) by evillejedi. [Deprecated. Use the pretty-printed version, below, instead.]
-- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) by Mikail. This is evillejedi's data directory zip after having been run through a pretty-printer.
+- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) by Mikali. This is evillejedi's data directory zip after having been run through a pretty-printer.
 
   
 
@@ -15,9 +15,9 @@
   
 **Single Files**  
 
-- [Data\leveldata\multiplayer\Deathmatch.lua](ResourceDeathmatch) by Mikail. A working, decompiled "Deathmatch.lua".
-- [Data\leveldata\campaign\ascension\m01_tanis\m01_tanis.lua](ReferenceSampleCampaignLUA) by Mikail. A tidied-up version of Mission 1's ".lua" file.
-- [Data\ui\newui\ingamemenu.lua](ResourceIngamemenu) by Mikail. A working, decompiled "ingamemenu.lua".
+- [Data\leveldata\multiplayer\Deathmatch.lua](ResourceDeathmatch) by Mikali. A working, decompiled "Deathmatch.lua".
+- [Data\leveldata\campaign\ascension\m01_tanis\m01_tanis.lua](ReferenceSampleCampaignLUA) by Mikali. A tidied-up version of Mission 1's ".lua" file.
+- [Data\ui\newui\ingamemenu.lua](ResourceIngamemenu) by Mikali. A working, decompiled "ingamemenu.lua".
 - [Data\ai\Default.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20678)
 - [Data\ai\ClassDef.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19578)
 

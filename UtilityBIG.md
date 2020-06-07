@@ -13,7 +13,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
       - [Download](http://web.archive.org/*/www.b5mods.com/tools/general/SpookyRATv200.rar)
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21054)
 - HW2 Big Extractor by Delphy.
-      - [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikail, 2006-01-29]
+      - [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikali, 2006-01-29]
       - [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15241)
 - archive.exe by Relic Entertainment.
       - [RDN Tools](RDNTools)
@@ -29,7 +29,7 @@ Files extracted from ".big" archives (with one of the ".big" utilities listed, b
 
 - ModPackager by Relic Entertainment.
       - [RDN Tools](RDNTools)
-      - [ModPackager Tutorial](TutorialModPackager) by UberJumper and Mikail.
+      - [ModPackager Tutorial](TutorialModPackager) by UberJumper and Mikali.
 
   
 
@@ -57,7 +57,7 @@ Or then you can get a .zipped archive with all those files extracted by someone 
 
 evillejedi made one, but the download link is down ATM.
 
---MiKail (2005-06-17 16:46:13)
+--Mikali (2005-06-17 16:46:13)
 
 Would it be worth adding a download shortcut for unfBig to hw-access were the file is?
 
@@ -65,7 +65,7 @@ Would it be worth adding a download shortcut for unfBig to hw-access were the fi
 
 Sure, go ahead.
 
---MiKail (2007-03-23 13:27:33)
+--Mikali (2007-03-23 13:27:33)
 
 # Page Status
 Updated Formatting? Initial  

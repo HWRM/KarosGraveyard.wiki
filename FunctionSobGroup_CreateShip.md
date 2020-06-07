@@ -7,7 +7,7 @@
 Creates a \<sSquadronName\> in \<sSobGroupName\> and returns a runtime [SobGroup](SobGroup) containing the squadron.  
 The squadron will exit the shiphold or hyperspace in, depending on its normal build behavior, as set in ship tuning.  
 Note: this works only, if the original sobgroup contains a builder, e.g. a Mothership, Carrier or Shipyard. -Age2uN  
-Note: if the sobgroup doesn't contain a builder, use **[SobGroup_SpawnNewShipInSobGroup()](FunctionSobGroup_SpawnNewShipInSobGroup)** instead. -Mikail
+Note: if the sobgroup doesn't contain a builder, use **[SobGroup_SpawnNewShipInSobGroup()](FunctionSobGroup_SpawnNewShipInSobGroup)** instead. -Mikali
 
   
 **Example**  

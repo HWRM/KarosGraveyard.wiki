@@ -189,7 +189,7 @@ SunTzu
 
 Have you managed to change the color of the text using the gamerule? All my attempts have failed.
 
---MiKail (2006-06-17 01:52:17)
+--Mikali (2006-06-17 01:52:17)
 
 I never tried. I will now :D
 

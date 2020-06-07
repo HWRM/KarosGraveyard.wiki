@@ -12,9 +12,9 @@
 **Homeworld Modding**
 
 - [Homeworld & Homeworld: Cataclysm Mods](ModificationsHomeworld)
-- [Ship Stats Spreadsheet](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/files/index.html?HW1_ShipTuning.zip) by Mikail.
+- [Ship Stats Spreadsheet](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/files/index.html?HW1_ShipTuning.zip) by Mikali.
 - [The Map Makers' Archives](http://web.archive.org/*/www.strategyplanet.com/homeworld/mma/) A repository of Homeworld & HW Cataclysm custom maps, map-making guides, and other resources.
-- [Map-Making Web Forms](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail.
+- [Map-Making Web Forms](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali.
 
 **Homeworld Source Code**
 

@@ -3,7 +3,7 @@
 **LeftHandBlack's "Data.zip"**  
 
 A collection of translated Lua scripts, mainly ".ship" and ".wepn" files, and many others.  
-Note: this archive has been deprecated. Use evillejedi's 1.1 Data.zip instead (link is on the front page). -Mikail  
+Note: this archive has been deprecated. Use evillejedi's 1.1 Data.zip instead (link is on the front page). -Mikali  
 
 [Download](http://web.archive.org/*/home.carolina.rr.com/dhmtb/Data.zip) - DEAD LINK!
 

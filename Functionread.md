@@ -28,7 +28,7 @@ reads a string with up to that number of characters, or **nil** on end of file."
   
 **Arguments**  
 
-**\<[FileHandle](FileHandle)\>**: the handle of the file to read. Note: I'm not sure what type of variable this is. -Mikail  
+**\<[FileHandle](FileHandle)\>**: the handle of the file to read. Note: I'm not sure what type of variable this is. -Mikali  
 **\<sFormat1\>** to **\<sFormatN\>**: strings specifying what to read.
 
   

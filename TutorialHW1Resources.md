@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialHW1Resources](TutorialHW1Resources)
 
-**HW1 to HW2 Map Conversion** by Mikail.  
+**HW1 to HW2 Map Conversion** by Mikali.  
 You can discuss this page [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611).  
   
 Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)). Recently, I created my own map converter (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533)), and used it to create my own archive of converted maps.  
@@ -185,7 +185,7 @@ properties is
 
   
 
-Note: In HW2, X is to the left, Y is up, and Z is forward when looking at the 180 marker on the Sensors Manager pie-plate. In HW1, X is to the right, Z is up, and Y is forward when looking at the 300 marker on the Sensors Manager. Both games use a right-handed coordinate system. -Mikail  
+Note: In HW2, X is to the left, Y is up, and Z is forward when looking at the 180 marker on the Sensors Manager pie-plate. In HW1, X is to the right, Z is up, and Y is forward when looking at the 300 marker on the Sensors Manager. Both games use a right-handed coordinate system. -Mikali  
 Note: for the Rectangle layout (actually a box-shaped prism), `radius`, `length` and `roty` refer to its x, y, and z dimensions, respectively. (There's no way, in this case, to rotate it around the y-axis.) Also for boxes, the length, width, and height paramaters are the distances from the box's center to the its sides--not the distance from one end to the other as in the case of cylinders.
 
   

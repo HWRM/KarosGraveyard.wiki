@@ -28,7 +28,7 @@ Returns a table consisting of the sobgroup's X, Y, and Z coordinates (in that or
 
 Coordinates are returned in XYZ order. It's the handedness of the coordinate system that is backwards when compared to many other programs, not the order in which the coordinate values are stored in tables.
 
---MiKail (2007-01-10 01:46:22)
+--Mikali (2007-01-10 01:46:22)
 
 Starting with, using the example on the page, sob_position[1] to ..[3]
 

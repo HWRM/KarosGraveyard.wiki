@@ -109,7 +109,7 @@ Somebody forgot to include "\<fMaxDeclinationSpeed\>" in the syntax line at the 
 
 Question: where is the variable `NewWeaponType` defined? Is it really a string? Does the engine automatically insert the name of the weapon or something? This question applies to all the other **StartConfig** functions, as well.
 
---MiKail (2006-01-20 13:48:45)
+--Mikali (2006-01-20 13:48:45)
 
 # Page Status
 Updated Formatting? Initial  

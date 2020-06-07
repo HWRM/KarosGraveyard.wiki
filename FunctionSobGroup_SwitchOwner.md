@@ -32,7 +32,7 @@ Note: The ships in \<sSobGroupName\> are removed from \<sSobGroupName\> unless t
 
 The note above does not use a complete senetence. What are you trying to say?
 
---MiKail (2007-01-10 01:38:12)
+--Mikali (2007-01-10 01:38:12)
 
 looks to me that the sobgroup is emptied after ownership changes unless you use that other function
 

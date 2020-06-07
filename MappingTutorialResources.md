@@ -115,7 +115,7 @@ The last four parameters of the addAsteroid and addSalvage commands can be used 
 
 FYI, I was never able to get them to spin.
 
---MiKail (2006-07-03 01:35:48)
+--Mikali (2006-07-03 01:35:48)
 
 # Page Status
 Updated Formatting? Initial  

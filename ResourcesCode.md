@@ -6,9 +6,9 @@
 
 [Core and core fragments](CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)
 
-[Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. A "Credits" menu item for the main menu, so that you can display a list of contributers.
+[Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A "Credits" menu item for the main menu, so that you can display a list of contributers.
 
-[Campaign Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikail. An unfinished "Campaign" menu item for the main menu. Includes an example singleplayer campaign with 15 missions called "Postmortem".
+[Campaign Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An unfinished "Campaign" menu item for the main menu. Includes an example singleplayer campaign with 15 missions called "Postmortem".
 
 [HW2 Fansite Kit](ftp://ftp.sierra.com/pub/sierra/homeworld2/other/si_homeworld2_fansitekit.zip) Contains large HW2-related graphics.
 
@@ -18,7 +18,7 @@
 
 [Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 
-[Homeworld Font (Download)](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip) [Dead link. -Mikail]
+[Homeworld Font (Download)](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip) [Dead link. -Mikali]
 
 ["Dust Wars" -Style Engine Trails](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20038) by Ammon Ra.
 
@@ -26,7 +26,7 @@
 
 [Cataclysm Music in Homeworld 2](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21285) by Slamoid.
 
-[RandomSeed Generator Code](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22896) by BlueTech. Not really necessary since the 1.1 patch, but listed anyway. -Mikail
+[RandomSeed Generator Code](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22896) by BlueTech. Not really necessary since the 1.1 patch, but listed anyway. -Mikali
 
 [Engine Trail MODs/Enhancements](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23566) by Tefeari.
 
@@ -36,17 +36,17 @@
 
 [Glowing Ships!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34530) by MazerRackham.
 
-[Map Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=40779) by Mikail.
+[Map Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=40779) by Mikali.
 
 [Solar System Planets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=51333) by evillejedi.
 
-[Random Music Script](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=52251) by Mikail and evillejedi. Randomly plays music tracks from a playlist.
+[Random Music Script](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=52251) by Mikali and evillejedi. Randomly plays music tracks from a playlist.
 
 [New Bentusi Voices!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64002) by nemesis11f.
 
 [The EMP Minelayer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70931) by ZaTcH.
 
-[Non-Linear Gameplay Example](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70138) by Mikail. A proof-of-concept of nonlinear gameplay.
+[Non-Linear Gameplay Example](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70138) by Mikali. A proof-of-concept of nonlinear gameplay.
 
 [Homeworld Ships Converted to Lightwave Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=83396)
 

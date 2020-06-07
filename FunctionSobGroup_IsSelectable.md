@@ -25,7 +25,7 @@ Returns true if the named sobgroup can be selected using the mouse.
 
 Not sure if this considers *all* ships or *any* ships in the sobgroup.
 
---MiKail (2006-06-22 23:05:24)
+--Mikali (2006-06-22 23:05:24)
 
 # Page Status
 Updated Formatting? Initial  

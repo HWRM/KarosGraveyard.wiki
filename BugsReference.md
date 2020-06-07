@@ -53,7 +53,7 @@
       - Sometimes the "Edit Profile" menu doesn't leave the screen (e.g., when the host leaves the game setup screen while you're editing your profile). This happens with other menus, too.
       - Very laggy! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
       - The level name isn't displayed in the game setup screen when joining a game with a custom level.
-      - Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\english\scripts\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikail
+      - Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\english\scripts\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikali
       - It would be nice to be able to view more than one thumbnail per map.
       - More substantial text level descriptions would have been nice. One workaround is to add the text to the level thumbnail in a graphics program.
       - It would be better if one were able to select levels from more than one directory. This would make it possible to distribute levels made to work with specific mods, while still allowing the player player to play on maps meant for 'vanilla' HW2 when running the mod.
@@ -79,9 +79,9 @@
 **Engine Limitations** *(also, see this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=91387))*  
 
 - **Object Size Limit:**
-      - Objects cannot be larger than somewhere around 25000 units. One solution is to split a model up into several sections and then bind them together. Please update this with the correct info, and a link to a discussion thread, preferably. -Mikail
+      - Objects cannot be larger than somewhere around 25000 units. One solution is to split a model up into several sections and then bind them together. Please update this with the correct info, and a link to a discussion thread, preferably. -Mikali
 - **Object Number Limit:**
-      - Through testing I have found out that you can have 5000 asteroids in a map, but not 10000. I don't know the exact cut-off number, and whether this applies to all objects. -Mikail
+      - Through testing I have found out that you can have 5000 asteroids in a map, but not 10000. I don't know the exact cut-off number, and whether this applies to all objects. -Mikali
 - **Render Distance Limit:**
       - There is a **farClip** value in "camera.lua". Objects beyond this distance from the camera are not rendered. This makes creating/playing on large maps difficult.
 - **Very Large Objects (VLOs) & Collision:**

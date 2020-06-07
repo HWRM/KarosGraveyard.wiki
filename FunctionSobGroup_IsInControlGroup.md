@@ -29,7 +29,7 @@ What is a control group?
 
 A Control Group is a group that you assign ships to, while playing the game, using the CTRL + Number Key keyboard combinations.
 
---MiKail (2006-07-03 01:22:13)
+--Mikali (2006-07-03 01:22:13)
 
 Yeah I thought as much. Must be a command for a Tutorial.
 
@@ -37,7 +37,7 @@ Yeah I thought as much. Must be a command for a Tutorial.
 
 Hmmm, not sure what type the first argument is.
 
---MiKail (2006-07-18 01:26:10)
+--Mikali (2006-07-18 01:26:10)
 
 # Page Status
 Updated Formatting? Initial  

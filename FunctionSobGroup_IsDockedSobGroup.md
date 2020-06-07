@@ -26,7 +26,7 @@ Returns true if \<sSobGroupName\> is docked with \<sSobGroupNameDockedWith\>.
 
 Not sure if this function returns true if *any* or *all* ships in \<sSobGroupName\> are docked.
 
---MiKail (2006-06-22 22:59:29)
+--Mikali (2006-06-22 22:59:29)
 
 # Page Status
 Updated Formatting? Initial  

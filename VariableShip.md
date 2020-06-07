@@ -30,7 +30,7 @@ See below...
 
   
 The following list needs a lot of work. If anyone with information about any of these values, please help fill in the details. Thanks!  
-Much of this information can also be found in "ShipTuning.xls", or Mikail's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
+Much of this information can also be found in "ShipTuning.xls", or Mikali's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
 A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309) (in the "ShipStatic" table).  
   
 **Variables**  
@@ -263,7 +263,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **alternativeHyperspaceV = \<sHyperspaceVisual\>**: Hyperspace visual effect file. Overrides "race.lua".
 - **alternativeHyperspaceA = \<sHyperspaceSound\>**: Hyperspace audio effect file. Overrides "race.lua".
 - **alternativeHyperspaceTime = \<fHyperspaceTime\>**: Hyperspace effect duration. Overrides "race.lua".
-- **canBlink = \<bEnable\>**: Can Blink in Sensors Manager. This is how many seconds it will take for a ship to go from no thrust to 100% thrust. Looks like descriptions for two different things -Mikail.
+- **canBlink = \<bEnable\>**: Can Blink in Sensors Manager. This is how many seconds it will take for a ship to go from no thrust to 100% thrust. Looks like descriptions for two different things -Mikali.
 - **canHaveFog = \<bEnable\>**
 - **canHaveShadows = \<bEnable\>**
 - **[SMHighlightDistMin](SMHighlightDistMin) = \<fDistance\>**: Cedric Lee: Minimum distance between ship and camera before SM ship highlighting starts kicking in. Leave this blank for no highlighting.
@@ -356,15 +356,15 @@ The munition-specific Ship variables (clusterDistance, proximityDetonationDist, 
 
 You could add them here, but place \<Munition-Ship Only\>, or something, in the description.
 
---MiKail (2004-01-24 16:50:12)
+--Mikali (2004-01-24 16:50:12)
 
 Added spawnShipOnDeath, selectionSizeMax, selectionSizeMin and pixelColour.
 
---MiKail (2006-01-29 03:19:09)
+--Mikali (2006-01-29 03:19:09)
 
 This page should be renamed VariableObjectShip.
 
---MiKail (2006-01-29 03:21:02)
+--Mikali (2006-01-29 03:21:02)
 
 # Page Status
 Updated Formatting? Initial  

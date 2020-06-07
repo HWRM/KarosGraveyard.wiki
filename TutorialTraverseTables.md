@@ -1,6 +1,6 @@
 **Homeworld Remastered Karos Graveyard** : [TutorialTraverseTables](TutorialTraverseTables)
 
-**How to Retrieve Values from Within Different Files** by Mikail  
+**How to Retrieve Values from Within Different Files** by Mikali  
   
 **Retrieving Values**  
   

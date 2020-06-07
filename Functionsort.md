@@ -19,7 +19,7 @@ The sort algorithm is not stable (that is, elements considered equal by the give
 **Arguments**  
 
 **\<tTable\>**: the table to sort.  
-**\<Comp\>**: Not really sure what this is. -Mikail. Example taken from 'Programming in lua' to show how the 'comp' function works; it is useful to sort complex tables or a table in accordance to another table with common entries. -Sun Tzu
+**\<Comp\>**: Not really sure what this is. -Mikali. Example taken from 'Programming in lua' to show how the 'comp' function works; it is useful to sort complex tables or a table in accordance to another table with common entries. -Sun Tzu
 
   
 **Related Functions**  

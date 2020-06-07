@@ -128,7 +128,7 @@ Can someone please just send the homeworld 2 music files to me in a zip file? I 
 
 --66-188-68-153.cpe.ga.charter.com (2005-02-20 10:37:40)
 
-The link is fixed. -Mikail
+The link is fixed. -Mikali
 
 --milton.monroe.lib.in.us (2005-03-03 17:28:02)
 

@@ -51,8 +51,8 @@ Finally, click on the **Ok** button.
 - -debug Unknown. but confirmed disabled by relic
 - --useRandomSeed Used to eliminate MP sync errors. probably deprecated with 1.1 patch
 - -dumpPlayBalanceStats Unknown, something to do with multiplayer.
-    Outputs a CSV file containing additional end-of-game stats to the "\Bin\LOGFILES\" directory. -Mikail  
-    Causes the game to lock up when entering Gamespy. -Mikail  
+    Outputs a CSV file containing additional end-of-game stats to the "\Bin\LOGFILES\" directory. -Mikali  
+    Causes the game to lock up when entering Gamespy. -Mikali  
 - -quickLoad Appears to load HW2 without alot of graphical 'perks', textures being one of them -Tamerlane
 - -port \<port number\> Force Homeworld 2 to use the given port.
 - -freeMouse In windowed mode free the mouse from being constrained by the window boundaries.
@@ -112,9 +112,9 @@ Finally, click on the **Ok** button.
 - -noWinLose \<bool\> Unknown.
 - -outOfSync \<int\> Unknown.
 - -exec \<str\> Unknown.
-    Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. --MiKail  
+    Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. --Mikali  
 - -notForPublic Displays the not for public display ui in game, from mission 3 onwards in the campain.
-    There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? --MiKail  
+    There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? --Mikali  
     Possibly, perhaps something related to Beta versions of Homeworld2? --Thought  
 - -silentErrors Disables popup debug windows.
 - -campaign \<campaign name\> Select a 'custom' campaign to be used (best used in combination with -startinglevel)
@@ -124,7 +124,7 @@ Finally, click on the **Ok** button.
 **Unverified**  
 
 - -bunny
-    As in, Easter Bunny? I thought I remembered a Relic developer mentioning something about this on the Relic forums soon after the game was released. -Mikail  
+    As in, Easter Bunny? I thought I remembered a Relic developer mentioning something about this on the Relic forums soon after the game was released. -Mikali  
 - -noShadowBatch
 - -persist
 - -Init \<?\>

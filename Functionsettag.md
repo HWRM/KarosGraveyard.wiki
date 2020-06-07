@@ -15,7 +15,7 @@
 **Arguments**  
 
 **\<tTable\>**: the table to set the tag of.  
-**\<Tag\>**: the tag to set. Note: I'm not sure what type of variable this is. -Mikail
+**\<Tag\>**: the tag to set. Note: I'm not sure what type of variable this is. -Mikali
 
   
 **Related Functions**  

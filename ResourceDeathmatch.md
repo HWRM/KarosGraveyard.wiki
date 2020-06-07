@@ -62,7 +62,7 @@ dofilepath("data:scripts\scar\restrict.lua")
 
 function OnInit()
     MPRestrict()
-    -- changed this from 'Rule_Add' to 'RuleAdd_Interval' to speed the game up -Mikail
+    -- changed this from 'Rule_Add' to 'RuleAdd_Interval' to speed the game up -Mikali
     Rule_AddInterval("MainRule", 1)
 end
 
