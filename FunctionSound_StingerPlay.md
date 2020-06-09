@@ -23,7 +23,7 @@ Will turn off any music that is already playing and restart it after stinger is 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -24,7 +24,7 @@ Note: not really a good idea. Used in Level 1 to enable docking on the mothershi
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

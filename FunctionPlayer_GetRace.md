@@ -23,7 +23,7 @@ Note: Player_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entr
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

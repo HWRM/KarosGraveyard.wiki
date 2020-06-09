@@ -22,7 +22,7 @@ Performs an (instant) focus on the given volume, keeping the camera's current po
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

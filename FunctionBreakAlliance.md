@@ -20,7 +20,7 @@ Makes \<iPlayerIndex1\> and \<iPlayerIndex2\> enemies.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

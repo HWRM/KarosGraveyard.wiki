@@ -22,7 +22,7 @@ Note: inactive ships are not considered if "Player_Ships" is used, because it co
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

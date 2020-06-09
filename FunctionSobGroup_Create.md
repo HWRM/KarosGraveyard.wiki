@@ -20,7 +20,7 @@ Creates an empty \<sSobGroupName\> if it doesn't already exist.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

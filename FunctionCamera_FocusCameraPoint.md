@@ -22,7 +22,7 @@ Allows us to use a Camera Point with a transition time to the camera point.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

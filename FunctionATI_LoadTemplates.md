@@ -25,7 +25,7 @@ Also loads **UIGraphics** if specified.
 
 [Gametype Scope](ScopeGameType)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 [Basic tutorial for ATI text templates](TutorialATITextTemplate)
 

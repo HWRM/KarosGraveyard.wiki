@@ -26,7 +26,7 @@ Note: use [Wait_Start](FunctionWait_Start) and [Wait_End](FunctionWait_End) or [
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

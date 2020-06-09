@@ -20,7 +20,7 @@ Returns the owner of the first owned ship in \<sSobGroupName\>, in the case of m
 
 - [Function Reference](FunctionReference)
 - [Scope: Gametype](ScopeGameType)
-- [SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+- [SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

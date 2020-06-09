@@ -23,7 +23,7 @@ Restricts all build capable ships in \<sSobGroupName\> from building \<sBuildTyp
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

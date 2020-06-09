@@ -35,7 +35,7 @@ The string "Autosave_" will be always be appended to the beginning of the descri
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

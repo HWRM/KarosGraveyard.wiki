@@ -24,7 +24,7 @@ Note: not sure why the first argument is necessary, unless the function works in
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

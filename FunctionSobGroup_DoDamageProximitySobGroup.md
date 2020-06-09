@@ -20,7 +20,7 @@ Makes all ships belonging to \<iPlayerIndex\> that are within \<fProximity\> of 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

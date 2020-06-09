@@ -25,7 +25,7 @@ Note: Sleeping ships, such as those docked within a ship in the Volume, are **no
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

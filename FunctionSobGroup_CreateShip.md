@@ -27,7 +27,7 @@ This would add a Vaygr Laser corvette to the first player in the game (player 0)
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

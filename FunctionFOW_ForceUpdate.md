@@ -20,7 +20,7 @@ Forces an update to the fog-of-war (FOW) *only* if the universe is paused. Other
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

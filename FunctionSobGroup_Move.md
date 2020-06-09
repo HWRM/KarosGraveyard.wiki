@@ -23,7 +23,7 @@ Makes all ships in \<sSobGroupName\> belonging to player \<iPlayerIndex\> move t
 
 [Gametype Scope](ScopeGameType)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

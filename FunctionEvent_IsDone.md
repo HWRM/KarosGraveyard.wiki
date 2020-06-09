@@ -27,7 +27,7 @@ Used in SP scripts to prevent two events from running simultaneously or to wait 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

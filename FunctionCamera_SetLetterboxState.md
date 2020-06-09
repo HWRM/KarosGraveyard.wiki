@@ -25,7 +25,7 @@ Sets the letter box state. The UI, if active, stays there. Note: the only reason
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

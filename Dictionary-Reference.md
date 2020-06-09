@@ -8,7 +8,7 @@
 [alias](Dictionary;-Alias)  
   
 **C**  
-[control group](Dictionary;-ControlGroup)  
+[control group](Dictionary;-Control-Group)  
   
 **D**  
 [decompile](Dictionary;-Undump)  
@@ -24,7 +24,7 @@
 [Immelmann turn](ImmelMann)  
   
 **L**  
-[localization ID](Dictionary;-LocalizationID)  
+[localization ID](Dictionary;-Localization-ID)  
   
 **N**  
 [NewShipType](NewShipType)  

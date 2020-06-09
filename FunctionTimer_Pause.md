@@ -20,7 +20,7 @@ Note: this function is defined in "data\scripts\scar\scar_util.lua".
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -24,7 +24,7 @@ Allows \<iPlayer1\> and \<iPlayer2\> to each see what the other sees.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

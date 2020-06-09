@@ -24,7 +24,7 @@ Turns on/off sensors manager. Same as [Sensors_Switch](FunctionSensors_Switch) e
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

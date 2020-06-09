@@ -22,7 +22,7 @@ Returns true if the camera is currently focused on \<sSobGroupName\>.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

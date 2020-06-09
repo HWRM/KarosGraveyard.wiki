@@ -25,7 +25,7 @@ Displays a text at the bottom centre of the screen for a given time. [HW2_Locati
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -22,7 +22,7 @@ Manually sets the engine glow for all ships in \<sSobGroupName\>.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

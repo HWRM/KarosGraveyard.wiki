@@ -76,7 +76,7 @@ Examples of effects used in Homeworld 2. For use with the FX Tool.
 
   
 
-**[BigFile](BigFile) Examples:**  
+**BigFile Examples:**  
 
 Examples of the archived file format used by Homeworld 2.
 

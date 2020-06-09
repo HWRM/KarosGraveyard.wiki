@@ -2,7 +2,7 @@
 
 [Mission Objective Brainstorming](MissionIdeas) by Mikali.
 
-[HW2 Bugs, Issues, and Workarounds](BugsReference)
+[HW2 Bugs, Issues, and Workarounds](Bugs-Reference)
 
 [HW1 to HW2 Map Conversion](TutorialHW1Resources) by Mikali.
 

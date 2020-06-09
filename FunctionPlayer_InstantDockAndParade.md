@@ -26,7 +26,7 @@ Note: this function temporarily overrides the default launching behavior for shi
 
 [SobGroup_Launch](FunctionSobGroup_Launch)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

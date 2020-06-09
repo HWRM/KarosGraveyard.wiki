@@ -21,7 +21,7 @@ Note: this function is defined in "\Homeworld2\Data\scripts\scar\scar_util.lua".
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

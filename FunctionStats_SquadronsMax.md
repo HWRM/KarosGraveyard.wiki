@@ -25,7 +25,7 @@ Returns the maximum number of squadrons of type \<iShipTypeNumber\> ever owned b
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

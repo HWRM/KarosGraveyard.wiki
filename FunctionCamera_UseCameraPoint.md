@@ -24,7 +24,7 @@ Uses a camera point created in a .level file with [addCamera](FunctionaddCamera)
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

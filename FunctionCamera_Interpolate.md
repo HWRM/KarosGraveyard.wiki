@@ -27,7 +27,7 @@ Use "here" for \<sFromCameraPoint\> in order to interpolate from the current cam
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

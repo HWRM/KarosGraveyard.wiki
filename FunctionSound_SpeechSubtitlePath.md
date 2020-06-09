@@ -24,7 +24,7 @@ Sets the directory to the speech files subtitled on screen (localized data).
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

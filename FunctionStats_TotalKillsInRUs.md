@@ -24,7 +24,7 @@ Returns the size in RUs of the ships destroyed by a player during a game (SP or 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

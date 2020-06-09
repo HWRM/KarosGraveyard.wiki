@@ -24,7 +24,7 @@ Returns the number of ships destroyed by a player during a game (SP or skirmish)
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

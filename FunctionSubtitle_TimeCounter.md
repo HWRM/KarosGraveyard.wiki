@@ -18,7 +18,7 @@ Displays a subtitle at the bottom of the screen including the remaining time in 
   
 #### Related Pages
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

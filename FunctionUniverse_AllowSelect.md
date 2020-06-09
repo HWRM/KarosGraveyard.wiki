@@ -19,7 +19,7 @@ Disables/enables whether a player is allowed to issue a select/deselect command.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

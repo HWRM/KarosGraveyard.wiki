@@ -22,7 +22,7 @@ Returns the number of awake (e.g. not in hyperspace or docked) ships in the play
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

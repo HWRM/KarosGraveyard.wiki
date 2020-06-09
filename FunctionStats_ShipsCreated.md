@@ -27,7 +27,7 @@ It's used in Mission 1 to determine when you've built Fighter Module and Interce
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

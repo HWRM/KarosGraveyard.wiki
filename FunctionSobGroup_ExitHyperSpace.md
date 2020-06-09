@@ -20,7 +20,7 @@ Makes \<sSobGroupName\> exit hyperspace at the center of \<sVolumeName\>.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

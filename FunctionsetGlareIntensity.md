@@ -25,7 +25,7 @@ Note: setting glare above 0 doesn't work with all graphics chipsets/drivers. See
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

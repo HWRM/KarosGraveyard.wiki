@@ -25,7 +25,7 @@ Note: any type of ship may be spawned, unlike [SobGroup_CreateShip](FunctionSobG
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 [Scope: Gametype](ScopeGameType)
 

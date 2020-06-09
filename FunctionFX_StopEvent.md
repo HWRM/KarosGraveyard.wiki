@@ -25,7 +25,7 @@ Stop playing an effect event started with [FX_StartEvent](FunctionFX_StartEvent)
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

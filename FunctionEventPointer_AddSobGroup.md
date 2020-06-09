@@ -24,7 +24,7 @@ Displays an event pointer around the lead ship of \<sSobGroupName\> and returns 
 
 [HW2_rgb](FunctionHW2_rgb)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

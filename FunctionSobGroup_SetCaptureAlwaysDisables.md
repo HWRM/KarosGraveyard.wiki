@@ -20,7 +20,7 @@ Makes all ships in \<sSobGroupName\> only be disabled instead of being captured.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

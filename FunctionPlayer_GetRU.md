@@ -22,7 +22,7 @@ Returns the total RUs belonging to \<iPlayerIndex\>. Note: the number returned i
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

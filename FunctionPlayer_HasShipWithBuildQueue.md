@@ -22,7 +22,7 @@ Returns true if the player has a build-capable ship. Note: this is used to asses
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

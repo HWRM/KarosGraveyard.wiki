@@ -25,7 +25,7 @@ Displays an ATI template using the current parameters.
 
 [Gametype Scope](ScopeGameType)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

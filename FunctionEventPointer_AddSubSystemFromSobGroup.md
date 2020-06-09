@@ -24,7 +24,7 @@ Displays an event pointer around the first subsystem of \<sSubSystemType\> in th
 
 [HW2_rgb](FunctionHW2_rgb)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

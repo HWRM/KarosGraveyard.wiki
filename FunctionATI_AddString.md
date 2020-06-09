@@ -22,7 +22,7 @@ Adds a string parameter to an ATI display item.
 
 [Gametype Scope](ScopeGameType)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

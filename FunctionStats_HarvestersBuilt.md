@@ -24,7 +24,7 @@ Returns the number of resource collectors built/created by player \<iPlayerIndex
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -24,7 +24,7 @@ Makes \<sSobGroupName\> spawn (hyperspace without any visual effect and without 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -25,7 +25,7 @@ Note: this is it being used in Mission 1 to determine if you've built at least 1
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

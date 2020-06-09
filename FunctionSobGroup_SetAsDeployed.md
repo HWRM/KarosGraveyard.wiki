@@ -22,7 +22,7 @@ Disables further movement for all ships in \<sSobGroupName\> that have one-shot 
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

@@ -22,7 +22,7 @@ Restores the camera to the point saved with [FocusSave](FunctionCamera_FocusSave
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

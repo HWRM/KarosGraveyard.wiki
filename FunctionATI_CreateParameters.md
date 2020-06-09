@@ -25,7 +25,7 @@ Create a parameter list to be filled out and passed to [ATI_Display2D](FunctionA
 
 [Gametype Scope](ScopeGameType)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

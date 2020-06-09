@@ -26,7 +26,7 @@ Same as Camera_AltFocus, except a volume can be added to the focus.
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

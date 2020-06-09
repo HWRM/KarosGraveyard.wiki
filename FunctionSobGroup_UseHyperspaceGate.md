@@ -23,7 +23,7 @@ Note: \<sGateName\> must already be deployed. To check if a gate has been deploy
 
 [SobGroup_IsGateDeployed](FunctionSobGroup_IsGateDeployed)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

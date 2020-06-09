@@ -21,7 +21,7 @@ Sets the fog density.
 
 [Scope: Level](ScopeLevel)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

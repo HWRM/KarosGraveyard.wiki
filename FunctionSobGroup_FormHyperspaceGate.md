@@ -24,7 +24,7 @@ Note: the linked gates remain independent sobGroups -- i.e., the order of the ar
 
 [SobGroup_UseHyperspaceGate](FunctionSobGroup_UseHyperspaceGate)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

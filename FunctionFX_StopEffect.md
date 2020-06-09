@@ -24,7 +24,7 @@ Stops the effect previously created by [FX_PlayEffectBetweenPoints](FunctionFX_P
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

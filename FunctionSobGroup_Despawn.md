@@ -22,7 +22,7 @@ Bring it back with [SobGroup_Spawn](FunctionSobGroup_Spawn), [SobGroup_ExitHyper
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

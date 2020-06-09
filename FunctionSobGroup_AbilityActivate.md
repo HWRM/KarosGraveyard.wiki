@@ -29,7 +29,7 @@ Note: only works if the ship has the ability.
 
 [SobGroup_CanDoAbility](FunctionSobGroup_CanDoAbility)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

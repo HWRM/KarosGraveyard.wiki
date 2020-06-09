@@ -930,7 +930,7 @@ why dosn't someone go and knock on relic's door and ask them to stop the #&#@ an
 
 --dialup3591.wnskvtao.sover.net (2004-01-03 15:21:33)
 
-Most of these functions are defined in the [SCAR Reference](ArchiveSCARRef) or the [Lua 4.0 Reference Manual](http://web.archive.org/*/www.lua.org/manual/4.0/).
+Most of these functions are defined in the [SCAR Reference](SCARRef) or the [Lua 4.0 Reference Manual](http://web.archive.org/*/www.lua.org/manual/4.0/).
 
 --Mikali (2004-02-09 09:15:41)
 

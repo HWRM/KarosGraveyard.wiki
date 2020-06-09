@@ -25,7 +25,7 @@ Note: it is the same function as [Player_FillShipsByType](FunctionPlayer_FillShi
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

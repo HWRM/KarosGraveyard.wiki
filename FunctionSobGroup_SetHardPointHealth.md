@@ -22,7 +22,7 @@ Sets the health of the subsystem on the first \<sHardPointName\> in \<sSobGroupN
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

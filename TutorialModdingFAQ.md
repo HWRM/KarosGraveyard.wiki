@@ -456,14 +456,13 @@ A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). B
 
   
 **Question #**  
-  
+
+[Newbie Guide](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=18633)
+
+
 #### Related Pages
 
 [Tutorials](Tutorials)
-
-[General HW2 FAQ](FAQ;-General)
-
-[Newbie Guide](FAQ;-Newbie)
 
 ## Comments
 

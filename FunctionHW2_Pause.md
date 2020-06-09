@@ -26,7 +26,7 @@ Use [Universe_Pause](FunctionUniverse_Pause) to call a similar function from a n
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

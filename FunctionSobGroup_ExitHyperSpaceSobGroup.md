@@ -20,7 +20,7 @@ Makes \<sSobGroupToExitName\> exit hyperspace along the axis of, and within \<fP
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

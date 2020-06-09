@@ -20,7 +20,7 @@ Fills \<sSobGroupOutName\> with all squadrons that \<sSobGroupName1\> and \<sSob
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

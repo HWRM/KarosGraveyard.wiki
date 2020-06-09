@@ -22,7 +22,7 @@ Saves a focus point for later use with [FocusRestore](FunctionCamera_FocusRestor
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

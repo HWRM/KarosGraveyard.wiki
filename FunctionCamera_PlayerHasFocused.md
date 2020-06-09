@@ -22,7 +22,7 @@ Returns true if the lead ship in \<sSobGroupName\> is in the camera's current se
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

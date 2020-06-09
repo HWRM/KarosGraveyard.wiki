@@ -24,7 +24,7 @@ Note: will fail if the build option does not exist, is not available, or is alre
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

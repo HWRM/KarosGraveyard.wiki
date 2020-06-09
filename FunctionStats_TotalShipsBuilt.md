@@ -24,7 +24,7 @@ Returns the total number of squadrons spawned or built by a player during a game
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 ## Comments
 

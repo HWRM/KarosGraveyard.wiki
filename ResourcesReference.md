@@ -1,14 +1,14 @@
 **Reference Material/Documentation**  
 
-[Modding FAQ](FAQ;-Modding) This is a compiled list of Frequently Asked Questions from the [RelicNews](RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
+[Modding FAQ](TutorialModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
 
-[Command-line Parameters](CommandLineParameters)
+[Command-line Parameters](Command-Line-Parameters)
 
 [Keyboard Shortcuts](KeyboardShortcuts)
 
 [Homeworld 2 Data File-Types/Formats](ReferenceExtensions)
 
-[HW2 Dictionary](Dictionary;-Reference)
+[HW2 Dictionary](Dictionary-Reference)
 
 [Logfiles Explained](Documentation;-Logfiles)
 
@@ -16,7 +16,7 @@
 
 [Unused Dialogue](ReferenceUnusedDialogue)
 
-[SCAR (SCripting At Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting At Relic) Reference](SCARRef)
 
 [List of non-functional ships](ReferenceNonWorkingShips)
 

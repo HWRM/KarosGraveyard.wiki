@@ -20,7 +20,7 @@ Note: to make a sobgroup exit hyperspace and return to the map, use [SobGroup_Ex
 
 [Function Reference](FunctionReference)
 
-[SCAR (SCripting at Relic) Reference](ArchiveSCARRef)
+[SCAR (SCripting at Relic) Reference](SCARRef)
 
 [Function: SobGroup_ExitHyperSpace](FunctionSobGroup_ExitHyperSpace)
 
