@@ -1,7 +1,7 @@
 **How to Create a New Research Item** by [Ranger](RangerHW).  
   
 The following tutorial describes how to create a new research item.  
-This tutorial assumes that you have the [undumped](DefinitionUndump) Lua files unzipped into your game's "Data" directory and that you have a basic understand of Microsoft Windows operations.  
+This tutorial assumes that you have the [undumped](Dictionary;-Undump) Lua files unzipped into your game's "Data" directory and that you have a basic understand of Microsoft Windows operations.  
   
 A research item can unlock a new ship, upgrade one of a ship's stats, add a new weapon to a ship, and so on. However, this tutorial will only explain how to create a new item; it will not list every possible research item that can be created. The examples in this tutorial describe how to create a research item that adds the anti-ship bomb launcher from the Hiigaran Attack Bomber to the Hiigaran Interceptor, and assumes that the game is installed in the "E:\Homeworld2" directory.  
   

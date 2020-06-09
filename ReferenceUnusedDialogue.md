@@ -1,5 +1,5 @@
 **Unused Dialogue**  
-The following list consists of the [Localization ID](DictionaryLocalizationID), followed by the text string. Strings may possibly be accompanied by unused recorded dialogue.  
+The following list consists of the [Localization ID](Dictionary;-LocalizationID), followed by the text string. Strings may possibly be accompanied by unused recorded dialogue.  
 Note: the dialogue listed for each mission may be used in other missions.  
   
 **Mission 1**  

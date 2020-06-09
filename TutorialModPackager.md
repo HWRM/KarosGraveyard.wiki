@@ -23,7 +23,7 @@ This tutorial explains how to use Relic's Mod Packager.
 - When it opens, click on **File** \> **New**.
 - Select **Create Archive**, and click **Ok**.
 - When it asks you to, type in the name of your mod (e.g, "Capture the Megalith") and click **Ok**.
-- On the **Create TOC** screen, where it says **Name**, type in the name of your archive (this could be the name of your mod, or something else). Where it says **Alias** type in "Data". Where it says **Root**, select or type in the location where your mod is currently unpacked. Usually this will be the directory that you test your mod in, but it could be a special directory where you store your mods. Mine is "X:\games\Sierra\Homeworld2\Data". Note: for a better explanation of what an **Alias** is, as well as all the values it can take, see [this page](DictionaryAlias).
+- On the **Create TOC** screen, where it says **Name**, type in the name of your archive (this could be the name of your mod, or something else). Where it says **Alias** type in "Data". Where it says **Root**, select or type in the location where your mod is currently unpacked. Usually this will be the directory that you test your mod in, but it could be a special directory where you store your mods. Mine is "X:\games\Sierra\Homeworld2\Data". Note: for a better explanation of what an **Alias** is, as well as all the values it can take, see [this page](Dictionary;-Alias).
 
   
 
@@ -79,7 +79,7 @@ Hopefully you'll find this tutorial useful. If you have any questions or concern
 
 [Tutorials](Tutorials)
 
-[Definition: alias](DictionaryAlias)
+[Definition: alias](Dictionary;-Alias)
 
 [Tutorial: Using Mod Packager](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23071)
 

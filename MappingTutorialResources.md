@@ -5,7 +5,7 @@
 
 The following objects must be placed in the **DetermChunk** portion of your level file.  
 These you can copy and paste into your maps. Just tweak the settings, assign coordinates, and voila you have stuff in your map!  
-FYI: The word "Determ" in **DetermChunk** refers to [deterministic data](DictionaryDeterministic).
+FYI: The word "Determ" in **DetermChunk** refers to [deterministic data](Dictionary;-Deterministic).
 
   
 

@@ -107,7 +107,7 @@ TF_LUMINANCEALPHA"
 
 [Tools & Utilities](ResourcesTools)
 
-[Logfiles Explained](DocumentationLogfiles)
+[Logfiles Explained](Documentation;-Logfiles)
 
 ## Comments
 

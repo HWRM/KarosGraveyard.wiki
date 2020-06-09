@@ -8,9 +8,9 @@
 
 [Homeworld 2 Data File-Types/Formats](ReferenceExtensions)
 
-[HW2 Dictionary](DictionaryReference)
+[HW2 Dictionary](Dictionary;-Reference)
 
-[Logfiles Explained](DocumentationLogfiles)
+[Logfiles Explained](Documentation;-Logfiles)
 
 [List of ship hardpoints](ShipHardpoints) [Needs work. -Mikali]
 

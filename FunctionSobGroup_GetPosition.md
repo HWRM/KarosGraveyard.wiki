@@ -20,7 +20,7 @@ Returns a table consisting of the sobgroup's X, Y, and Z coordinates (in that or
 
 [Function Reference](FunctionReference)
 
-[Definition: handedness](DictionaryHandedness)
+[Definition: handedness](Dictionary;-Handedness)
 
 ## Comments
 

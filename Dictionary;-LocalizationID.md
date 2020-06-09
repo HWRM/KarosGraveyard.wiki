@@ -12,7 +12,7 @@ The text for the "cancel" button is entry number **5156** in "ui.ucs".
   
 #### Related Pages
 
-[HW2 Dictionary](DictionaryReference)
+[HW2 Dictionary](Dictionary;-Reference)
 
 ## Comments
 

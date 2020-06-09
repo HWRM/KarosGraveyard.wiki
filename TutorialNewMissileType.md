@@ -1,7 +1,7 @@
 **How to Create a New Missile Type** by [Ranger](RangerHW).  
   
 The following tutorial describes how to create a new missile type using an existing missile type as a template.  
-This tutorial also assumes that you have the [undumped](DefinitionUndump) Lua files unzipped into your game's "Data" directory and that you have a basic understanding of Microsoft Windows operations.  
+This tutorial also assumes that you have the [undumped](Dictionary;-Undump) Lua files unzipped into your game's "Data" directory and that you have a basic understanding of Microsoft Windows operations.  
   
 From this point on the template missile will be referred to as **\<template_missile\>**, and the new missile will be referred to as **\<new_missile\>**. Replace these names with the appropriate missile names (e.g., `hgn_longrangetorpedo` for the template missile, and `rng_phoenix2missile` for the new missile).  
   

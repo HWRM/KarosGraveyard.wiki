@@ -84,7 +84,7 @@ Tip: for additional file-size savings, you can convert the ".tga" file to ".dds"
 **13. Compiling Your Level**  
   
 
-Once you've finished creating your level, you have the option of compiling your level using a program called [LuaC](LuaC). For instructions on how to compile your code using [LuaC](LuaC), see [this page](DocumentationLuaC). Compiling your level has two clear bonuses, and an additional effect that could be interpreted as a major drawback:  
+Once you've finished creating your level, you have the option of compiling your level using a program called [LuaC](LuaC). For instructions on how to compile your code using [LuaC](LuaC), see [this page](Documentation;-LuaC). Compiling your level has two clear bonuses, and an additional effect that could be interpreted as a major drawback:  
 
 **compiling your map decreases its size.** This means that other players will spend less time downloading your map when you host it over [GameSpy](GameSpy). (Oddly, in many cases if you compress the compiled file using WinZip or WinRAR, the file will actually be larger than if you had simply compressed the uncompiled file.)
 

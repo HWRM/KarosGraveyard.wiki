@@ -143,11 +143,11 @@
 
 [How to Create a ".big" File Using ModPackager](TutorialModPackager) by UberJumper and Mikali. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](RDNTools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
 
-[How to Use LuaC](DocumentationLuaC)
+[How to Use LuaC](Documentation;-LuaC)
 
-[How to Use the AIFR Encoder](DocumentationAIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
+[How to Use the AIFR Encoder](Documentation;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
 
-[Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](DocumentationDockPathEditor)
+[Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Documentation;-DockPathEditor)
 
 [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22850) by ZeroSF.
 
