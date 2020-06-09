@@ -17,7 +17,7 @@ Returns the number of resource collectors built/created by player \<iPlayerIndex
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

@@ -17,7 +17,7 @@ Returns the number of ships lost by a player during a game (SP or skirmish). It 
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

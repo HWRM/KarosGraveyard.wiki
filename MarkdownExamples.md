@@ -1,4 +1,4 @@
-[Contributor Help](ContributorHelp)  
+[Contributor Help](Wiki;-Contributor-Help)  
 
 # Header
 
@@ -26,7 +26,7 @@ And line 2 are combined.
 ![Image](https://steamcdn-a.akamaihd.net/steam/apps/244160/header.jpg?t=1573071664)
 
 [Global Link](https://www.homeworldremastered.com/)  
-[Local Link](ContributorHelp)  
+[Local Link](Wiki;-Contributor-Help)  
 
 Use backslash to escape special characters \` \*
 

@@ -12,7 +12,7 @@ _VERSION = "Lua 4.0",
 **Misc 2**  
 NISHandle_Invalid = 0,  
   
-**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
+**Namespaces (UI, GameType, Autoexec, AI)**  
 _LIBReg_luaATI = 1,  
 _LIBReg_luacamera = 1,  
 _LIBReg_luacampaign = 1,  
@@ -35,7 +35,7 @@ _LIBReg_luauniverse = 1,
 _LIBReg_luauserinterface = 1,  
 _LIBReg_statlogging = 1,  
   
-**Input IDs (UI, [GameType](GameType), Autoexec)**  
+**Input IDs (UI, GameType, Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -148,14 +148,14 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType), Autoexec)**  
+**Event IDs (UI, GameType, Autoexec)**  
 ePopup = 0,  
 eTransition = 1,  
   
-**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
+**LUA Keywords (UI, GameType, Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Ability IDs ([GameType](GameType))**  
+**Ability IDs (GameType)**  
 AB_AcceptDocking = 10,  
 AB_Attack = 2,  
 AB_Builder = 11,  
@@ -187,7 +187,7 @@ AB_Stop = 12,
 AB_Targeting = 27,  
 AB_UseSpecialWeaponsInNormalAttack = 25,  
   
-**Actor IDs ([GameType](GameType))**  
+**Actor IDs (GameType)**  
 Actor_AllShips = 10,  
 Actor_AllShips2 = 11,  
 Actor_AllShips3 = 12,  
@@ -203,17 +203,17 @@ Actor_Shipyard = 8,
 Actor_Talorn = 6,  
 Actor_Tanis = 9,  
   
-**Tactic IDs ([GameType](GameType), Autoexec)**  
+**Tactic IDs (GameType, Autoexec)**  
 AggressiveTactics = 0,  
 DefensiveTactics = 1,  
 PassiveTactics = 2,  
   
-**[GameType](GameType) Information ([GameType](GameType), Autoexec)**  
+**GameType Information (GameType, Autoexec)**  
 GR_CAMPAIGN = 1,  
 GR_MULTIPLAYER = 3,  
 GR_SKIRMISH = 2,  
   
-**MainUI Command IDs ([GameType](GameType), Autoexec)**  
+**MainUI Command IDs (GameType, Autoexec)**  
 MUI_AttackCommand = 7,  
 MUI_CancelCommand = 0,  
 MUI_CaptureCommand = 37,  
@@ -257,37 +257,37 @@ MUI_WaypointCommand = 1,
 MUI_WaypointModeCommand = 2,  
 MUI_ZoomCommand = 21,  
   
-**Race IDs ([GameType](GameType), Autoexec, AI)**  
+**Race IDs (GameType, Autoexec, AI)**  
 Race_Hiigaran = 1,  
 Race_Vaygr = 2,  
   
-**Music Type IDs ([GameType](GameType))**  
+**Music Type IDs (GameType)**  
 MUS_Ambient = 0,  
 MUS_Battle = 2,  
 MUS_Staging = 1,  
 MUS_Stinger = 3,  
   
-**Objective Status IDs ([GameType](GameType))**  
+**Objective Status IDs (GameType)**  
 OS_Complete = 2,  
 OS_Failed = 3,  
 OS_Incomplete = 1,  
 OS_Off = 0,  
   
-**Objective Type IDs ([GameType](GameType))**  
+**Objective Type IDs (GameType)**  
 OT_Primary = 0,  
 OT_Secondary = 1,  
   
-**ShipHold Information ([GameType](GameType))**  
+**ShipHold Information (GameType)**  
 ShipHoldLaunch = 0,  
 ShipHoldStayDockedAlways = 2,  
 ShipHoldStayDockedUpToLimit = 1,  
   
-**Unknown ([GameType](GameType))**  
+**Unknown (GameType)**  
 TT_Builder = 1,  
 TT_MotherShip = 0,  
 TT_Refinery = 2,  
   
-**Unknown ([GameType](GameType), AI)**  
+**Unknown (GameType, AI)**  
 kNumModes = 8,
 
 ## Comments

@@ -17,7 +17,7 @@ Returns the size in RUs of the ships spawned or built by a player during a game 
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

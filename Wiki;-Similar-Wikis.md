@@ -21,7 +21,7 @@ I've contributed quite a bit to both Fandom site's myself, but eventually search
 
 The original Karos Graveyard website had these features except for #6 and tragically #8. After looking into many options, I landed on GitHub's wiki, which meats all of the criteria above. It doesn't have as many advanced wiki features as say paying to host Wiki.js or DokuWiki, but its great for a free solution.  
 
-In May 2020 I fully reconstructed all 1,088 pages of the Karos Graveyard on GitHub [details](GitHubReconstruction). The wiki is now fully functional and dedicated to Homeworld Remastered modding. The content will need to be updated from HW2C to HWRM as needed, but most of the content still applies. Additionally all admins of the other sites are onboard, and their sites have been depreciated to be consolidated into the [Homeworld Remastered Karos Graveyard](https://github.com/HWRM/KarosGraveyard/wiki) wiki on GitHub.  
+In May 2020 I fully reconstructed all 1,088 pages of the Karos Graveyard on GitHub [details](Wiki;-GitHub-Reconstruction). The wiki is now fully functional and dedicated to Homeworld Remastered modding. The content will need to be updated from HW2C to HWRM as needed, but most of the content still applies. Additionally all admins of the other sites are onboard, and their sites have been depreciated to be consolidated into the [Homeworld Remastered Karos Graveyard](https://github.com/HWRM/KarosGraveyard/wiki) wiki on GitHub.  
 
 
 ## Similar Wikis

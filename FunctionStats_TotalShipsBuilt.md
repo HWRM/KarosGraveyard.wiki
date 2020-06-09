@@ -17,7 +17,7 @@ Returns the total number of squadrons spawned or built by a player during a game
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

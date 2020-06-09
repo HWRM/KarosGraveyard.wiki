@@ -17,7 +17,7 @@ Returns the size in RUs of the ships lost by a player during a game (SP or skirm
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

@@ -461,9 +461,9 @@ A. Evillejedi and Rob's tutorials can both be found on [RelicNews](RelicNews). B
 
 [Tutorials](Tutorials)
 
-[General HW2 FAQ](FAQGeneral)
+[General HW2 FAQ](FAQ;-General)
 
-[Newbie Guide](FAQNewbie)
+[Newbie Guide](FAQ;-Newbie)
 
 ## Comments
 

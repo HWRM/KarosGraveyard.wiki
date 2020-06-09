@@ -10,8 +10,8 @@ Create a series of directories in your "Homeworld2\Data\" folder, called "Data\L
 **2. Creating a ".level" File**  
   
 
-Open up [WordPad](WordPad). Save a new file as "**\<xxx\>.level**" where **\<xxx\>** is whatever you like.  
-Tip: have Windows always open .level files in [WordPad](WordPad).  
+Open up WordPad. Save a new file as "**\<xxx\>.level**" where **\<xxx\>** is whatever you like.  
+Tip: have Windows always open .level files in WordPad.  
 Tip: don't name it "Test.level". HW2 does not like this for some reason.
 
   

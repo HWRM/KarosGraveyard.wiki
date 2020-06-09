@@ -4,7 +4,7 @@ _LuaConfigName = "bin:autoexec.lua",
 _tagTable = {wchar_t = 6,},  
 _VERSION = "Lua 4.0",  
   
-**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
+**Namespaces (UI, GameType, Autoexec, AI)**  
 _LIBReg_debugrender = 1,  
 _LIBReg_luaappmainui = 1,  
 _LIBReg_luaappmisc = 1,  
@@ -19,7 +19,7 @@ _LIBReg_luarender = 1,
 _LIBReg_luauniverse = 1,  
 _LIBReg_luauserinterface = 1,  
   
-**Input IDs (UI, [GameType](GameType), Autoexec)**  
+**Input IDs (UI, GameType, Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -132,7 +132,7 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType), Autoexec)**  
+**Event IDs (UI, GameType, Autoexec)**  
 eBuildManager = 19,  
 eCameraDump = 75,  
 eCancel = 1,  
@@ -211,15 +211,15 @@ eWeaponsFire = 64,
 eWeaponUp = 63,  
 eZoom = 29,  
   
-**LUA Constants (UI, [GameType](GameType), Autoexec, AI)**  
+**LUA Constants (UI, GameType, Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Tactic IDs ([GameType](GameType), Autoexec)**  
+**Tactic IDs (GameType, Autoexec)**  
 AggressiveTactics = 0,  
 DefensiveTactics = 1,  
 PassiveTactics = 2,  
   
-**[GameType](GameType) Information ([GameType](GameType), Autoexec)**  
+**GameType Information (GameType, Autoexec)**  
 gr_skirmish = 1,  
 gr_campaign = 2,  
 gr_multiplayer = 4,  
@@ -228,7 +228,7 @@ GR_CAMPAIGN = 1,
 GR_SKIRMISH = 2,  
 GR_MULTIPLAYER = 3,  
   
-**MainUI Command IDs ([GameType](GameType), Autoexec)**  
+**MainUI Command IDs (GameType, Autoexec)**  
 MUI_AttackCommand = 7,  
 MUI_CancelCommand = 0,  
 MUI_CaptureCommand = 37,  
@@ -272,7 +272,7 @@ MUI_WaypointCommand = 1,
 MUI_WaypointModeCommand = 2,  
 MUI_ZoomCommand = 21,  
   
-**Race IDs ([GameType](GameType), Autoexec, AI)**  
+**Race IDs (GameType, Autoexec, AI)**  
 Race_Hiigaran = 1,  
 Race_Vaygr = 2,  
   

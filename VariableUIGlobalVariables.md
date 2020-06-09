@@ -4,7 +4,7 @@ _LuaConfigName = "data:scripts\thoughtdump.lua",
 _tagTable = {},  
 _VERSION = "Lua 4.0",  
   
-**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
+**Namespaces (UI, GameType, Autoexec, AI)**  
 _LIBReg_debugrender = 1,  
 _LIBReg_luaappmainui = 1,  
 _LIBReg_luaappmisc = 1,  
@@ -12,7 +12,7 @@ _LIBReg_luagameio = 1,
 _LIBReg_LuaMenuSupport = 1,  
 _LIBReg_luauserinterface = 1,  
   
-**Input IDs (UI, [GameType](GameType), Autoexec)**  
+**Input IDs (UI, GameType, Autoexec)**  
 AKEY = 65,  
 ALTKEY = 18,  
 APOSTROPHEKEY = 222,  
@@ -125,7 +125,7 @@ YKEY = 89,
 ZEROKEY = 48,  
 ZKEY = 90,  
   
-**Event IDs (UI, [GameType](GameType), Autoexec)**  
+**Event IDs (UI, GameType, Autoexec)**  
 eBuildManager = 19,  
 eCameraDump = 75,  
 eCancel = 1,  
@@ -204,7 +204,7 @@ eWeaponsFire = 64,
 eWeaponUp = 63,  
 eZoom = 29,  
   
-**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
+**LUA Keywords (UI, [GameType](ScopeGameType), Autoexec, AI)**  
 PI = 3.141592653589793,
 
 ## Comments

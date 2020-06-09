@@ -1,6 +1,6 @@
 **Reference Material/Documentation**  
 
-[Modding FAQ](FAQModding) This is a compiled list of Frequently Asked Questions from the [RelicNews](RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
+[Modding FAQ](FAQ;-Modding) This is a compiled list of Frequently Asked Questions from the [RelicNews](RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
 
 [Command-line Parameters](CommandLineParameters)
 

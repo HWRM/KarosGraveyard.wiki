@@ -1,18 +1,18 @@
 **Globals dumps generated using "ThoughtDump.lua".**  
 
-- [UI Dump](DumpUI)
-- [Gametype Dump](DumpGamerule)
-- [AI Dump](DumpAI)
-- [Autoexec Dump](DumpAutoexec)
+- [UI Dump](Dump;-UI)
+- [Gametype Dump](Dump;-Gamerule)
+- [AI Dump](Dump;-AI)
+- [Autoexec Dump](Dump;-Autoexec)
 - [Matvec Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72812)
 - [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309)
 
   
 **Other stuff.**  
 
-[Dump/Scope Log](DumpsLog) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").
+[Dump/Scope Log](Dump;-;-Log) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").
 
-[First global heap from Homerworld2.exe](DumpHeap) For finding functions - [Veltro](Veltro01)
+[First global heap from Homerworld2.exe](Dump;-Heap) For finding functions - [Veltro](Veltro01)
 
 ## Comments
 

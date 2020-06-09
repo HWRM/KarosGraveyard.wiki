@@ -18,7 +18,7 @@ Returns the maximum number of squadrons of type \<iShipTypeNumber\> ever owned b
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

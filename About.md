@@ -6,9 +6,9 @@ The Karos Graveyard was founded by ThoughtProcess in 2003 as a modding wiki for 
 
 Around 2007 the site was experiencing technical difficulties and contributions largely halted. Several several static mirrors were created, but the ability to update the wiki was gone.  
 
-In 2015 Homeworld Remastered was released on an updated version of the Homeworld 2 game engine. Hence a large majority of the wiki was still relevant to Homeworld Remastered. However there was not an editable version of the wiki available. Other [similar wikis](SimilarWikis) were started, but they lacked the vast content of the original.  
+In 2015 Homeworld Remastered was released on an updated version of the Homeworld 2 game engine. Hence a large majority of the wiki was still relevant to Homeworld Remastered. However there was not an editable version of the wiki available. Other [similar wikis](Wiki;-Similar-Wikis) were started, but they lacked the vast content of the original.  
 
-In May 2020 the Karos Graveyard was fully reconstructed on GitHub [details](GitHubReconstruction). The wiki is now functional and dedicated to Homeworld Remastered modding. The content will need to be updated from HW2C to HWRM as needed, but most of the content still applies.  
+In May 2020 the Karos Graveyard was fully reconstructed on GitHub [details](Wiki;-GitHub-Reconstruction). The wiki is now functional and dedicated to Homeworld Remastered modding. The content will need to be updated from HW2C to HWRM as needed, but most of the content still applies.  
 
 ### URL History
 - 2020: https://github.com/HWRM/KarosGraveyard/wiki  

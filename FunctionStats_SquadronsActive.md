@@ -18,7 +18,7 @@ Returns the number of squadrons of type \<iShipTypeNumber\> currently owned by p
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

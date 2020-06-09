@@ -1,7 +1,7 @@
 An outline of the initiatives for the wiki are below. These initiatives can run in parallel, and are not sequential.
 
 ### Reconstruction
-Reconstruct the original Karos Graveyard on GitHub ([details](GitHubReconstruction)).
+Reconstruct the original Karos Graveyard on GitHub ([details](Wiki;-GitHub-Reconstruction)).
 - Status: Completed
 
 ### Preparations
@@ -11,9 +11,9 @@ Get the wiki ready for other contributors.
 - Status: Completed
 
 ### Consolidation
-Consilidate other [similar wikis](SimilarWikis) into the Karos Graveyard on GitHub.
+Consilidate other [similar wikis](Wiki;-Similar-Wikis) into the Karos Graveyard on GitHub.
 - Export Fandom pages using Special:Export like so: https://karosgraveyard.fandom.com/wiki/Special:Export
-- The pages can then be converted with Pandoc from MediaWiki to GitHub's Markdown, similar to the [GitHubReconstruction](GitHubReconstruction).
+- The pages can then be converted with Pandoc from MediaWiki to GitHub's Markdown, similar to the [GitHubReconstruction](Wiki;-GitHub-Reconstruction).
 - This will atleast get all the Fandom pages in the right format, and then they can be incorporated as needed.
 - Status: In-Progress, 5% complete
 

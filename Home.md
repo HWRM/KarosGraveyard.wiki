@@ -21,7 +21,7 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 
 ### Scripting
 - [Translated (Decompiled) Scripts](TranslatedScripts2)
-- [Globals Dumps](GlobalsDumps)
+- [Globals Dumps](Dump-Reference)
 - [Function Reference](FunctionReference) List of functions regardless of scope ("environment").
 - [User-Created Functions](UserFunctionReference)
 - [Scope Reference](ScopeReference) List of functions specific to scope.
@@ -29,7 +29,7 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 
 ### Wiki
 - [About](About)
-- [User Help](UserHelp)
-- [Contributor Help](ContributorHelp)
-- [Road Map](RoadMap)
+- [User Help](Wiki;-User-Help)
+- [Contributor Help](Wiki;-Contributor-Help)
+- [Road Map](Wiki;-Road-Map)
 

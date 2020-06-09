@@ -14,13 +14,13 @@ g_LOD = 2,
 InvalidResearch = -1,  
 squadclass = {},  
   
-**Namespaces (UI, [GameType](GameType), Autoexec, AI)**  
+**Namespaces (UI, GameType, Autoexec, AI)**  
 _LIBReg_statlogging = 1,  
   
-**LUA Keywords (UI, [GameType](GameType), Autoexec, AI)**  
+**LUA Keywords (UI, GameType, Autoexec, AI)**  
 PI = 3.141592653589793,  
   
-**Race IDs ([GameType](GameType), Autoexec, AI)**  
+**Race IDs (GameType, Autoexec, AI)**  
 Race_Hiigaran = 1,  
 Race_Vaygr = 2,  
   

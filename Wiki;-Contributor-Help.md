@@ -80,8 +80,9 @@ To automatically generate a table of contents at the top of a long page, use one
 
 ## Page Content
 ### Pages Names
-- New pages should be named like similar existing pages. Underlines should be used rather than spaces, and they should avoid other special characters.  
-- Renaming a page will break all links to that page.  
+- New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
+- Use dashes rather than spaces, and the dashes will be displayed as spaces on GitHub. For example name a page "Function;-addSphere" and it will display as "Function; addSphere" on GitHub.
+- Renaming a page will break all links to that page.
 
 ### Function Pages
 - Format new [Function Reference](FunctionReference) pages like this page: [FunctionaddSphere](FunctionaddSphere).

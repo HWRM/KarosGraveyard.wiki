@@ -20,7 +20,7 @@ It's used in Mission 1 to determine when you've built Fighter Module and Interce
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages

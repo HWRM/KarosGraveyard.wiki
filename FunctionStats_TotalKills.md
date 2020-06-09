@@ -17,7 +17,7 @@ Returns the number of ships destroyed by a player during a game (SP or skirmish)
   
 #### Scope
 
-[GameType](GameType)
+[GameType](ScopeGameType)
 
   
 #### Related Pages
