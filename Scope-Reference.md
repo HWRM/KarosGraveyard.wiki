@@ -1,3 +1,5 @@
+List of functions specific to scope.
+
 **A**  
 [AI](Scope;-AI)  
 [Autoexec](Scope;-Autoexec)  

@@ -2,7 +2,7 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 
 
 ## History
-The Karos Graveyard was founded by ThoughtProcess in 2003 as a modding wiki for Homeworld 2. From 2003 to 2007 modders from the community contributed to the wiki, most notably Mikali and many others as credited further down this page. The wiki grew to a whopping 1,088 pages and became an invaluable resource.  
+The Karos Graveyard was founded by ThoughtProcess in 2003 as a modding wiki for Homeworld 2. From 2003 to 2007 modders from the community contributed to the wiki, most notably Mikali and many others as credited further down this page. The wiki grew to over a thousand pages and became an invaluable resource.  
 
 Around 2007 the site was experiencing technical difficulties and contributions largely halted. Several several static mirrors were created, but the ability to update the wiki was gone.  
 

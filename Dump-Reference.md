@@ -10,7 +10,7 @@ Generated using "ThoughtDump.lua".
   
 **Other stuff.**  
 
-[Dump/Scope Log](Dump;-;-Log) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").
+[Dump/Scope Log](Dump;-Log) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").
 
 [First global heap from Homerworld2.exe](Dump;-Heap) For finding functions - [Veltro](Veltro01)
 

@@ -1,8 +1,8 @@
 
-In May 2020 all 1,088 pages of the original Karos Graveyard were fully reconstructed on GitHub. The process is documented below:
+In May 2020 all one thousand plus pages of the original Karos Graveyard were fully reconstructed on GitHub. The process is documented below:
 
 1. Downloaded the Karos Graveyard [Offline CHM](https://www.moddb.com/games/homeworld-2/downloads/karosgraveyardchm), with content from September 2007.
-2. Opened the KarosGraveyard.CHM file with 7zip, and extracted all 1,088 HTML files.
+2. Opened the KarosGraveyard.CHM file with 7zip, and extracted all the HTML files.
 3. 18 HTML files had odd encoding and had to be resaved in UTF-8. Some punchuation characters turned into question marks, and were later manually fixed.
 4. Used [Pandoc](https://pandoc.org/index.html) v2.9.2.1, to convert the HTML pages to GitHub's Markdown format.
 5. Ran the following command in PowerShell to test convert one page:

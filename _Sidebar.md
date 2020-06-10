@@ -1,6 +1,6 @@
 ### Karos Graveyard
 - **[Home](Home)**
-- **[Search](https://github.com/HWRM/KarosGraveyard/search?q=&type=Wikis)**
+- **[Search](https://github.com/HWRM/KarosGraveyard/search?q=Help&type=Wikis)**
 
 ### Reference
 - **[Wiki](Wiki-Reference)**
@@ -13,8 +13,8 @@
 - **[Links](Links)**
 
 ### Scripting
-- **[Dumps](Dump-Reference)**
 - **[Functions](Function-Reference)**
 - **[User Functions](UserFunction-Reference)**
 - **[Scopes](Scope-Reference)**
 - **[Variables](Variable-Reference)**
+- **[Dumps](Dump-Reference)**

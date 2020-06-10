@@ -17,8 +17,8 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 - [Links](Links)
 
 ### Scripting
-- [Dumps](Dump-Reference)
-- [Functions](Function-Reference) List of functions regardless of scope ("environment").
+- [Functions](Function-Reference)
 - [User Functions](UserFunction-Reference)
-- [Scopes](Scope-Reference) List of functions specific to scope.
+- [Scopes](Scope-Reference)
 - [Variables](Variable-Reference)
+- [Dumps](Dump-Reference)

@@ -1,3 +1,5 @@
+List of functions regardless of scope (the environment).
+
 **A**  
 [abs](Function;-abs)  
 [acos](Function;-acos)  

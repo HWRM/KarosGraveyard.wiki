@@ -15,13 +15,12 @@ URL: github.com/HWRM/KarosGraveyard/wiki.atom
 
 ## Viewing Changes
 ### On the Website
-Use the [Recent Changes](https://github.com/HWRM/KarosGraveyard/search?o=desc&q=Homeworld&s=updated&type=Wikis) link to view a list of recently changed pages. Open the desired page and then click the "# revisions" link to view and compare the page's version history.  
+Use the [Recent Changes](https://github.com/HWRM/KarosGraveyard/search?o=desc&q=&s=updated&type=Wikis) link to view a list of recently changed pages. Open the desired page and then click the "# revisions" link to view and compare the page's version history.  
 
 ### In GitHub Desktop
 Download the [GitHub Desktop](https://desktop.github.com/) application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
 URL: https://github.com/HWRM/KarosGraveyard.wiki.git  
-Now click the History tab to view a list of commited changes, pages affected, and page contents changed.
-Periodically click Fetch origin to download the latest updates.  
+Now click the History tab to view a list of commited changes, pages affected, and page contents changed. Periodically click Fetch origin to download the latest updates.  
 
 ## Comments
 
