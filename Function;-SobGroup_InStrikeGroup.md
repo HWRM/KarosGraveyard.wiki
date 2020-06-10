@@ -1,0 +1,26 @@
+**SobGroup_InStrikeGroup(\<sSobGroupName\>)**  
+  
+#### Description
+
+Returns true if \<sSobGroupName\> is in a strikegroup.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+****:
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

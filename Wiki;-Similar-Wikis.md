@@ -1,4 +1,4 @@
-Similar wikis to the Karos Graveyard are discussed below. For information on Karos Graveyard, see the ([About](About)) page.
+Similar wikis to the Karos Graveyard are discussed below. For information on Karos Graveyard, see the ([About](Wiki;-About)) page.
 
 
 ## Consolidation

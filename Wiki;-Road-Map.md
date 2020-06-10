@@ -20,7 +20,7 @@ Consilidate other [similar wikis](Wiki;-Similar-Wikis) into the Karos Graveyard 
 ### Formatting
 Review existing pages, update and improve the formatting as needed.
 - During the reconstruction and conversion to Markdown, HTML indent formatting was lost. Hence pages may need to be manually formatted with Markdown bullet trees.
-- Update function pages to match the formatting used on the [addSphere](FunctionaddSphere) page.
+- Update function pages to match the formatting used on the [addSphere](Function;-addSphere) page.
 - Status: In-Progress, 5% complete
   - Progress is noted at the bottom of each page in the "Page Status" section:
     - Updated Formatting? (Initial, No, Partially, Yes, N/A)

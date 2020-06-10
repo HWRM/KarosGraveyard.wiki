@@ -1,0 +1,27 @@
+**SobGroup_AreAnySquadronsInsideDustCloud(\<sSobGroupName\>, \<sDustCloudName\>)**  
+  
+#### Description
+
+Returns true if any squadron from \<sSobGroupName\> is inside \<sDustCloudName\>.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<sSobGroupName\>:** the name of the sobgroup.  
+**\<sDustCloudName\>:** the name of the dustcloud.
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

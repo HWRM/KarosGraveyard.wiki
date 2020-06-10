@@ -1,5 +1,5 @@
-**Globals dumps generated using "ThoughtDump.lua".**  
-
+**Globals Dumps**
+Generated using "ThoughtDump.lua".  
 - [UI Dump](Dump;-UI)
 - [Gametype Dump](Dump;-Gamerule)
 - [AI Dump](Dump;-AI)

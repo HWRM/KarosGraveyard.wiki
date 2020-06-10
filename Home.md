@@ -1,35 +1,23 @@
 ### Homeworld Remastered Karos Graveyard
 
-Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date. This site was reconstructed in May 2020 and is currently under heavy construction. So hold off on making edits until an announcement is made that the site is ready.  
+Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date. Everyone is encouraged to create new pages and update existing pages. See our [Contributor Help](ContributorHelp) page to get started.
 
 ### News
-- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](About)). Huge thanks to all the original contributors! --Cloaked
-- See [Old News](OldNews) for older news.  
+- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](Wiki;-About)). Huge thanks to all the original contributors! --Cloaked
 
-### Resources
-- [Reference Material/Documentation](ResourcesReference)
-- [Tutorials](Tutorials)
-- [Usable Code & Files](ResourcesCode)
-- [Speculation/Ideas](ResourcesIdeas)
-- [Tools & Utilities](ResourcesTools)
-- [Links](ResourcesLinks)
-- [The Original Homeworld](ResourcesHomeworld)
-
-### Programming
-- [Homeworld 2 File-types/Formats](ReferenceExtensions)
-- [Homeworld 2 Source-code Speculation](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92883)
+### Reference
+- [Wiki](Wiki-Reference)
+- [Tutorials](Tutorial-Reference)
+- [Documentation](Documentation-Reference)
+- [Dictionary](Dictionary-Reference)
+- [Resources](Resource-Reference)
+- [Tools](Tool-Reference)
+- [Ideas](Ideas-and-Speculation)
+- [Links](Links)
 
 ### Scripting
-- [Translated (Decompiled) Scripts](TranslatedScripts2)
-- [Globals Dumps](Dump-Reference)
-- [Function Reference](FunctionReference) List of functions regardless of scope ("environment").
-- [User-Created Functions](UserFunctionReference)
-- [Scope Reference](ScopeReference) List of functions specific to scope.
-- [Variable Reference](VariableReference)
-
-### Wiki
-- [About](About)
-- [User Help](Wiki;-User-Help)
-- [Contributor Help](Wiki;-Contributor-Help)
-- [Road Map](Wiki;-Road-Map)
-
+- [Dumps](Dump-Reference)
+- [Functions](Function-Reference) List of functions regardless of scope ("environment").
+- [User Functions](UserFunction-Reference)
+- [Scopes](Scope-Reference) List of functions specific to scope.
+- [Variables](Variable-Reference)

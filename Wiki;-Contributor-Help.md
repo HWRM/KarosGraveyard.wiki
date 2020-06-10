@@ -17,8 +17,8 @@ Git Command: $ git clone https://github.com/HWRM/KarosGraveyard.wiki.git
 This wiki uses GitHub's Markdown syntax, which is very simple and easy to use.
 - [Markdown Basics](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 - [Markdown Details](https://guides.github.com/features/mastering-markdown/)
-- [Markdown Examples](MarkdownExamples)
-- [Testing Sandbox](Sandbox)
+- [Markdown Examples](Wiki;-Markdown-Examples)
+- [Testing Sandbox](Wiki;-Sandbox)
 
 ### Markdown Guidelines
 To ensure a consistent format accross the wiki, please follow these practices:
@@ -82,31 +82,38 @@ To automatically generate a table of contents at the top of a long page, use one
 ### Pages Names
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
 - Use dashes rather than spaces, and the dashes will be displayed as spaces on GitHub. For example name a page "Function;-addSphere" and it will display as "Function; addSphere" on GitHub.
-- Renaming a page will break all links to that page.
+- Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Runn a mass find a replace like so: ](OldPageName) to ](NewPageName)
+  - Note: This will create a fresh page with no prior revision history.
+
+### Page Categories
+- Page categories include: Dictionary, Documentation, Dump, Function, Resource, Scope, Tool, Tutorial, UserFunction, Variable, and Wiki.
+- Most new pages should fall under one of these categories. For the Documentation category, "Documentation;" does not need to be included in the file name.
+- After creating a page in one of these categories:
+  - Add a Related Pages section and include a link to the category's reference page.
+  - On the category's reference page, include a link to your new page.
 
 ### Function Pages
-- Format new [Function Reference](FunctionReference) pages like this page: [FunctionaddSphere](FunctionaddSphere).
+- Format new [Function](Function-Reference) pages like the [addSphere](Function;-addSphere) page.
 - List all scopes that include the function at the bottom of the page.
-- Add a link to the function in each applicable [Scope Reference](ScopeReference) page.
-- Add a link to the function in the [Function Reference](FunctionReference) page.
+- Add a link to the function in the [Function Reference](Function-Reference) page.
+- Add a link to the function in each applicable [Scope Reference](Scope-Reference) page.
 
 ### Variable Pages
-The [Variable Reference](VariableReference) pages use two main styles of formatting:  
-- The first style is similar the [Function Reference](FunctionReference) pages, and is composed of sections describing things like syntax, usage, and a bulletted list of variables.  
-- The second style is similar to the source files, themselves. Variable keys are listed by themsleves, followed by a description. Unindexed sub-tables are denoted using the "[" and "]" characters. Unindexed table entries are denoted using "[n]", where **n** is the position of the entry within the table.
+- Format new [Variable](Variable-Reference) pages using one of two styles of formatting:
+  - Like the [Build](Variable;-Build) page.
+  - Or like the [Effects](Variable;-Effects) page. This is similar to the source files themselves. Variable keys are listed by themsleves, followed by a description. Unindexed sub-tables are denoted using the "[" and "]" characters. Unindexed table entries are denoted using "[n]", where **n** is the position of the entry within the table.
 
 ### Placeholders
-Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders begin with a lower-case letter indicating the type of variable. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:  
-- **ThingToBuild = \<sUnitName\>**  
-- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn_IonTurret" or "Hgn_Intercepter".  
-
-Variable types examples:  
-- \<sString\>  
-- \<iInteger\>  
-- \<fFloat\>  
-- \<bBoolean\>  
-- \<tTable\>  
-- \<oFunction\>
+Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders begin with a lower-case letter indicating the type of variable. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:
+- **ThingToBuild = \<sUnitName\>**
+- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn_IonTurret" or "Hgn_Intercepter".
+- Variable types examples:
+  - \<sString\>
+  - \<iInteger\>
+  - \<fFloat\>
+  - \<bBoolean\>
+  - \<tTable\>
+  - \<oFunction\>
 
 ### General Guidelines
 - Notes and tips should be preceded by "Note:" or "Tip:".

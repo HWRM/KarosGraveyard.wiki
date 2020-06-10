@@ -1,0 +1,32 @@
+**Player_GetRace(\<iPlayerIndex\>)**  
+  
+#### Description
+
+Returns the index number of the race of the player.  
+Note: Player_GetRace returns 1 for Hiigaran, whereas Hiigaran is the second entry in the races table in "race.lua".
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<iPlayerIndex\>:** the index number of the player.
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

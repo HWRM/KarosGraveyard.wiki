@@ -1,0 +1,26 @@
+**UI_HideScreen(\<sScreenName\>)**  
+  
+#### Description
+
+Hides (closes) the named screen.
+
+  
+#### Example
+
+`UI_HideScreen("GenericScreen")`
+
+  
+#### Arguments
+
+**\<sScreenName\>:** the name of the screen.
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

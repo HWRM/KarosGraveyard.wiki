@@ -5,9 +5,9 @@ Quote from "HW2_SCAR.pdf":
   
 #### Related Pages
 
-function: [Rule_Add](FunctionRule_Add)
+function: [Rule_Add](Function;-Rule_Add)
 
-function: [Rule_AddInterval](FunctionRule_AddInterval)
+function: [Rule_AddInterval](Function;-Rule_AddInterval)
 
 ## Comments
 

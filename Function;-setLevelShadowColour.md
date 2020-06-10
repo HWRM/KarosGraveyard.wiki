@@ -1,0 +1,32 @@
+**setLevelShadowColour(?, ?, ?, ?)**  
+  
+#### Description
+  
+#### Example
+
+`setLevelShadowColour(0, 0, 0, 1)`
+
+  
+#### Arguments
+
+- **?**: dunno.
+- **?**: dunno.
+- **?**: dunno.
+- **?**: dunno.
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[Scope: Level](Scope;-Level)
+
+## Comments
+
+I assume the missing variables are RGBA color components.
+
+--Mikali (2006-07-03 01:18:07)
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

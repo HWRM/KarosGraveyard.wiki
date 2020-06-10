@@ -1,0 +1,33 @@
+**Player_Research(\<iPlayerIndex\>, \<sResearch\>)**  
+  
+#### Description
+
+Start the named research item for the player.  
+Note: will not work if the item is not available for research (e.g. it is restricted, already being researched, or done).
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<iPlayerIndex\>:** the index number of the player.  
+**\<sResearch\>:** the name of the research item.
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

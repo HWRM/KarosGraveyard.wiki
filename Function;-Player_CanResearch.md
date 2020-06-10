@@ -1,0 +1,32 @@
+**Player_CanResearch(\<iPlayerIndex\>, \<sResearch\>)**  
+  
+#### Description
+
+Returns true if the reseach item is currently available to the player.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<iPlayerIndex\>:** the index number of the player.  
+**\<sResearch\>:** the name of the research to check.
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

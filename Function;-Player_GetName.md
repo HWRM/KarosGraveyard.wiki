@@ -1,0 +1,32 @@
+**Player_GetName(\<iPlayerIndex\>)**  
+  
+#### Description
+
+Returns the name of the player in wide string (userdata??) format.  
+Note: this appears to be unusable for anything except ATI_AddWString().
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<iPlayerIndex\>:** the index number of the player.
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

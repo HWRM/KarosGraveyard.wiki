@@ -1,0 +1,33 @@
+**Sensors_EnableToggle(\<bTurnOn\>)**  
+  
+#### Description
+
+Enables/Disables the player to toggle on and off the sensors manager.
+
+  
+#### Example
+
+`Sensors_EnableToggle(0)`
+
+  
+#### Arguments
+
+**\<bTurnOn\>**: boolean (1 enables toggle, 0 disables it)
+
+  
+#### Scope
+
+- [Event](Scope;-Event)
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

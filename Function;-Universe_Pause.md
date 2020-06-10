@@ -1,0 +1,33 @@
+**Universe_Pause(\<bPause\>, \<fNumSeconds\>)**  
+  
+#### Description
+
+Pauses the universe for \<fNumSeconds\>, and then unpauses it.  
+Note: not sure why the first argument is necessary, unless the function works in the reverse manner, as well. -Mikali
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<bPause\>:** 0 = disable, 1 = enable.  
+**\<fNumSeconds\>:** the duration in seconds of the pause.
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

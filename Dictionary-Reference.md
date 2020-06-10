@@ -1,9 +1,5 @@
-**HW2 Dictionary**  
-  
+Definitions and light documentation for terminology used in Homeworld Remastered and on this wiki.
 
------
-
-  
 **A**  
 [alias](Dictionary;-Alias)  
   
@@ -13,6 +9,7 @@
 **D**  
 [decompile](Dictionary;-Undump)  
 [deterministic](Dictionary;-Deterministic)  
+[DisplayFamily](DisplayFamily)  
   
 **G**  
 [game rule](Dictionary;-GameRule)  
@@ -21,28 +18,36 @@
 [handedness](Dictionary;-Handedness)  
   
 **I**  
-[Immelmann turn](ImmelMann)  
+[Immelmann turn](Dictionary;-ImmelMann)  
   
 **L**  
 [localization ID](Dictionary;-Localization-ID)  
   
 **N**  
-[NewShipType](NewShipType)  
+[NewShipType](Dictionary;-NewShipType)  
   
 **P**  
 [Player_Ships](Dictionary;-Player_Ships)  
+[PlayerStartPoint](Dictionary;-PlayerStartPoint)  
   
 **R**  
-[reference fleets](ReferenceFleets)  
-[RU](Dictionary;-RU)
+[RDN]](Dictionary;-RDN)  
+[Relic News](Dictionary;-RelicNews)  
+[RU](Dictionary;-RU)  
 [rule](Dictionary;-GameRule)  
   
 **S**  
 [SOB](Dictionary;-SOB)  
-[sobgroup](SobGroup)  
+[sobgroup](Dictionary;-SobGroup)  
+[SphereBurst](Dictionary;-SphereBurst)  
   
+**T**  
+[TargetRandom](Dictionary;-TargetRandom)  
+
 **U**  
-[undump](Dictionary;-Undump)
+[undump](Dictionary;-Undump)  
+[UnitCapsFamily](Dictionary;-UnitCapsFamily)  
+[UnitCapsShipType](Dictionary;-UnitCapsShipType)  
 
 ## Comments
 

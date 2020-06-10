@@ -1,0 +1,29 @@
+**SobGroup_FillCompare(\<sSobGroupOutName\>, \<sSobGroupName1\>, \<sSobGroupName2\>)**  
+  
+#### Description
+
+Fills \<sSobGroupOutName\> with all squadrons that \<sSobGroupName1\> and \<sSobGroupName2\> share in common.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+  
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

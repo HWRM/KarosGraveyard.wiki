@@ -1,0 +1,31 @@
+**SobGroup_ForceStayDockedIfDocking(\<sSobGroupName\>)**  
+  
+#### Description
+
+Makes ships in \<sSobGroupName\> stay docked if they are docking.
+
+  
+#### Example
+
+`SobGroup_ForceStayDockedIfDocking("Dreadnaught")`
+
+  
+#### Arguments
+
+**\<sSobGroupName\>**: name of the sobGroup (quoted string)
+
+  
+#### Scope
+  
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

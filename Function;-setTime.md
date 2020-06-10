@@ -1,0 +1,36 @@
+**setTime(\<sShipName\>, \<sAnimName\>, \<fTime\>)**  
+  
+#### Description
+
+Sets the current time in an animation (FF or Rew)  
+Returns nothing
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<sShipName\>**: Sob\* Passed from game  
+**\<sAnimName\>**: string Name of mesh animation from ".mad" file.  
+**\<fTime\>**: float Time (seconds) in animation to jump to. Will be clamped to animation bounds.
+
+  
+#### Scope
+
+- [Madstate](Scope;-Madstate)
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

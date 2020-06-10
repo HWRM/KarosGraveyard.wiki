@@ -1,0 +1,28 @@
+**Universe_AllowSelect(\<bEnable\>)**  
+  
+#### Description
+
+Disables/enables whether a player is allowed to issue a select/deselect command.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<bEnable\>:** 0 = disable, 1 = enable.
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[SCAR (SCripting at Relic) Reference](SCAR)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  

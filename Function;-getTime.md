@@ -1,0 +1,35 @@
+**getTime(\<sShipName\>, \<sAnimName\>)**  
+  
+#### Description
+
+Queries the current time within the animation.  
+Returns float Time (seconds) in animation to jump to.
+
+  
+#### Example
+
+`  `
+
+  
+#### Arguments
+
+**\<sShipName\>**: Sob\* Passed from game  
+**\<sAnimName\>**: string Name of mesh animation from ".mad" file.
+
+  
+#### Scope
+
+- [Madstate](Scope;-Madstate)
+
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+[HW2_MadState.pdf](http://web.archive.org/*/hw2_madstate.pdf/)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  
