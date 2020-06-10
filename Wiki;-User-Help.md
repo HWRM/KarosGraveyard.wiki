@@ -26,5 +26,5 @@ Periodically click Fetch origin to download the latest updates.
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

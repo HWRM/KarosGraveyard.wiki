@@ -1,7 +1,5 @@
 [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
 
-[Ship Class Abbreviations](Abbreviations) by Alpha_1. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17986)
-
 [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 [Command-line Parameters](Command-Line-Parameters)
@@ -25,6 +23,8 @@
 [SCAR (SCripting At Relic) Reference](SCAR)
 
 [List of non-functional ships](Non-Working-Ships)
+
+[Multiplayer Terminology Abbreviations](https://www.balcora-gate.com/#/guide/mp_terminology)
 
 [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
 

@@ -45,5 +45,5 @@ Add new pages and content for new features added in Homeworld Remastered.
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

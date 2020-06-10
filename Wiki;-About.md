@@ -18,9 +18,9 @@ In May 2020 the Karos Graveyard was fully reconstructed on GitHub [details](Wiki
 ### Mirrors
 The wiki mirrors below have a static copy of the information as of September 2007.  
 - [Offline CHM](https://www.moddb.com/games/homeworld-2/downloads/karosgraveyardchm) Microsoft HTML Help format, that can be used locally offline.  
-- [hw2wiki.net](http://hw2wiki.net/wiki.hw2.info/KarosGraveyard.html) Site is down  
-- [hw2bsg.org](http://hw2bsg.org/wiki.hw2.info/KarosGraveyard.html) Site is down  
 - [hw2bsg.sourceforge.net](http://hw2bsg.sourceforge.net/wiki.hw2.info/KarosGraveyard.html) Site is live, but search doesn't work  
+- [hw2bsg.org](http://hw2bsg.org/wiki.hw2.info/KarosGraveyard.html) Site is down  
+- [hw2wiki.net](http://hw2wiki.net/wiki.hw2.info/KarosGraveyard.html) Site is down  
 
 
 ## Credits
@@ -30,12 +30,12 @@ If you've contributed to this wiki on GitHub, please add your name below:
 
 ### Original Contributors
 Huge thanks to all the original Karos Graveyard contributors from 2003-2007!  
-ThoughtProcess, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, FilippelliChris, GreyGhost, IcePirate, InquisitiveIdiot, LiangDy, MiKali, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, ScauturaCLC, SunTzu, TamerLane, TheBlind, thesamonthemoon, TmPhoenix, ToxicFrog, TryanZhu, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.  
+ThoughtProcess, MiKali, Apollyon470, CeeJayOz, DoGgets, Evaders99, EvilleJedi, FilippelliChris, GreyGhost, IcePirate, InquisitiveIdiot, LiangDy, Mostly_harmless, MultiPlicity, NickersonM, PaulTWang, RangerHW, ScauturaCLC, SunTzu, TamerLane, TheBlind, thesamonthemoon, TmPhoenix, ToxicFrog, TryanZhu, VarisWiki, Veltro01, YyangPpeng, ZaTcH, etc.  
 
 
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

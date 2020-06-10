@@ -62,5 +62,5 @@ In May 2020 I fully reconstructed all 1,088 pages of the Karos Graveyard on GitH
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

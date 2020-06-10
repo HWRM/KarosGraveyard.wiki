@@ -1,5 +1,6 @@
 ### Collections
-- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) by Mikali. This is evillejedi's data directory zip after having been run through a pretty-printer.
+- [Homeworld 2 Clean Data Resource Project](https://www.moddb.com/games/homeworld-2/downloads/decompiled-data-folder)
+- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) by Mikali. [Deprecated] evillejedi's data directory ran through a pretty-printer.
 - [Decompiled 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) by evillejedi. [Deprecated]
 - [LeftHandBlack's "data.zip"](Resource;-ArchiveDataZip) [Depreciated]
 - [RDN Tools](Tool;-RDN-Tools) There's a bunch of them in the "data" directory.

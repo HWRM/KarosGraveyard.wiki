@@ -4,9 +4,9 @@
 First Sign up for a GitHub account. Then you can click Edit in the top right of any page.
 
 ### In GitHub Desktop
-First download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
+Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
 URL: https://github.com/HWRM/KarosGraveyard.wiki.git  
-All the pages will be downloaded to your hard drive. You can open them up in any text editor such as VS Code or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. First click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
+All the wiki pages will be downloaded to your hard drive. You can open them up in any text editor such as VS Code or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. Click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
 
 ### In Another Git Tool
 The wiki itself is a git repository. So you can clone it with any git application, edit the text files locally/offline, and push it back to the website.  
@@ -81,16 +81,14 @@ To automatically generate a table of contents at the top of a long page, use one
 ## Page Content
 ### Pages Names
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
-- Use dashes rather than spaces, and the dashes will be displayed as spaces on GitHub. For example name a page "Function;-addSphere" and it will display as "Function; addSphere" on GitHub.
-- Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Runn a mass find a replace like so: ](OldPageName) to ](NewPageName)
+- Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addSphere" and it will display as "Function; addSphere" on GitHub.
+- Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Run a mass find a replace like so: ](OldPageName) to ](NewPageName)
   - Note: This will create a fresh page with no prior revision history.
 
 ### Page Categories
-- Page categories include: Dictionary, Documentation, Dump, Function, Resource, Scope, Tool, Tutorial, UserFunction, Variable, and Wiki.
-- Most new pages should fall under one of these categories. For the Documentation category, "Documentation;" does not need to be included in the file name.
-- After creating a page in one of these categories:
-  - Add a Related Pages section and include a link to the category's reference page.
-  - On the category's reference page, include a link to your new page.
+- Page categories include: [Wiki](Wiki-Reference), [Tutorials](Tutorial-Reference), [Documentation](Documentation-Reference), [Dictionary](Dictionary-Reference), [Resources](Resource-Reference), [Tools](Tool-Reference), [Dumps](Dump-Reference), [Functions](Function-Reference), [User Functions](UserFunction-Reference), [Scopes](Scope-Reference), and [Variables](Variable-Reference).
+- Most all new pages should fall under one of these categories. Documentation is basically the catch all category, so "Documentation;" should not be included in the page name.
+- After creating a page in one of these categories, add a link to it on the category's reference page to ensure its easy to find.
 
 ### Function Pages
 - Format new [Function](Function-Reference) pages like the [addSphere](Function;-addSphere) page.
@@ -127,5 +125,5 @@ Placeholders are used when a variable or value can take many names or values. A 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

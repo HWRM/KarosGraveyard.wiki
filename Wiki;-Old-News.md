@@ -12,7 +12,7 @@
 
 2005-07-03: The pages for the undocumented gamerules still need to be removed. And, I'd like a copy of the wiki source so that I can make an HTML Help file. --Mikali
 
-2004-12-22: **Moved to new server.**
+2004-12-22: Moved to new server. --Thought
 
 2004-04-27: I've created a list of functions and their error messages, here. It could be used to determine the missing function definitions. --Mikali
 
@@ -32,5 +32,5 @@ It has no comments.
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
