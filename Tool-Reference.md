@@ -4,6 +4,8 @@
 - [HW2 Modding Tools Archive](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85037) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
 - [List of Open Source Modding Tools](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=25158)
+- **General**
+     - [DAEnerys](Tool;-DAEnerys) General purpose editor used for creating HWR HODs.
 - **Archiving/Compiling**
       - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
       - [Automation](Tool;-AutoBig) Automation for big file compression - [Veltro](Veltro01)
