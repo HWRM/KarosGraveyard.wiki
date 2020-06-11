@@ -417,7 +417,7 @@ List of functions regardless of scope (the environment).
 [Player_ShareVision](Function;-Player_ShareVision)  
 [Player_UnrestrictBuildOption](Function;-Player_UnrestrictBuildOption)  
 [Player_UnrestrictResearchOption](Function;-Player_UnrestrictResearchOption)
-[PlayerRace_DoesHaveTag](Function;-PlayerRace_DoesHaveTag)  
+[PlayerRace_DoesHaveTag](Function;-PlayerRace_DoesHaveTag)
 [playNIS](Function;-playNIS)  
 [playPatch](Function;-playPatch)  
 [playSpeechActor](Function;-playSpeechActor)  
