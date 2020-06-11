@@ -79,27 +79,27 @@
       - [GUILayout](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=93581) by Relic. A thread describing how to get the tool, GUILayout, from the Incredible Creatures toolkit to work with HW2.
       - [POV-Ray Solar System Generator](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/povsolarsys.htm) by Mikali. Useful for generating level backgrounds.
 - **Sound**
-      - [HW2 Music Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67517) by ZaTcH. For importing custom music/sounds into HW2.
-      - [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip)
-      - [Winamp .AIF Plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll)
-      - [Homesong](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/Homesong.exe) Extracts Homeworld 1 music.[Dead link.]
-      - [Penesound](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/penesound.zip) Extracts all HW and HW:C sound files.[Dead link.]
-      - [AIF-R Manipulator](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=137649) by 4E534B. Allows you to manipulate AIF-R files.
+  - [HW2 Music Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67517) by ZaTcH. For importing custom music/sounds into HW2.
+  - [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip)
+  - [Winamp .AIF Plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll)
+  - [Homesong](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/Homesong.exe) Extracts Homeworld 1 music.[Dead link.]
+  - [Penesound](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/penesound.zip) Extracts all HW and HW:C sound files.[Dead link.]
+  - [AIF-R Manipulator](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=137649) by 4E534B. Allows you to manipulate AIF-R files.
 - **Publishing**
-      - [Clickteam Installer](http://web.archive.org/*/www.clickteam.com/)
-      - [Clickteam Patch Maker](http://web.archive.org/*/www.clickteam.com/)
-      - [Nullsoft Scriptable Install System](http://web.archive.org/*/nsis.sourceforge.net/)
-      - [Automated HW2 WinRar Setup script with correct shortcut -mod syntax](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=60985)
+  - [Clickteam Installer](http://web.archive.org/*/www.clickteam.com/)
+  - [Clickteam Patch Maker](http://web.archive.org/*/www.clickteam.com/)
+  - [Nullsoft Scriptable Install System](http://web.archive.org/*/nsis.sourceforge.net/)
+  - [Automated HW2 WinRar Setup script with correct shortcut -mod syntax](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=60985)
 - **Other**
-      - [Homeworld 2 Game Script for mIRC](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18505) by Reki. Launch and automatically create a hosted Direct Connect game in IRC chat.
-      - [Unit Viewer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20447) by AntaresSITH.
-      - [RDN Tools Maya Plugins Converted to Work With Maya 5](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22764) by yafn.
-      - [Game Stats Reader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22899) by momoguru-x. [Deprecated. Use Chiken Multiplayer Stats Browser instead.]
-      - [Chiken Multiplayer Stats Browser](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27349) by NemesisChiken.
-      - [Mod Manager](http://web.archive.org/*/homeworld2.petroglif.ru/) [Deprecated. Use ModManager by unfunf instead.]
-      - [HW2 Manager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57235) by Mikali. A frontend program for HW2.
-      - [ModManager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65454) by unfunf. Start a game with the selected mod.
-      - [RDN Tools Maya Plugins Converted to Work With Maya 4](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67207) by yafn.
+  - [Homeworld 2 Game Script for mIRC](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18505) by Reki. Launch and automatically create a hosted Direct Connect game in IRC chat.
+  - [Unit Viewer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20447) by AntaresSITH.
+  - [RDN Tools Maya Plugins Converted to Work With Maya 5](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22764) by yafn.
+  - [Game Stats Reader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22899) by momoguru-x. [Deprecated. Use Chiken Multiplayer Stats Browser instead.]
+  - [Chiken Multiplayer Stats Browser](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27349) by NemesisChiken.
+  - [Mod Manager](http://web.archive.org/*/homeworld2.petroglif.ru/) [Deprecated. Use ModManager by unfunf instead.]
+  - [HW2 Manager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57235) by Mikali. A frontend program for HW2.
+  - [ModManager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65454) by unfunf. Start a game with the selected mod.
+  - [RDN Tools Maya Plugins Converted to Work With Maya 4](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67207) by yafn.
    - [RDN Tools Maya Plugins Converted to Work With Maya 6.5](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=69308) by yafn.
    - [Maya File Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73258)
    - [Free Excel File Viewer](http://web.archive.org/*/www.microsoft.com/downloads/details.aspx?FamilyId=C8378BF4-996C-4569-B547-75EDBD03AAF0&displaylang=en) You can use this program to view some of the RDN docs if you don't have MS Office.
