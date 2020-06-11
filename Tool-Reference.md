@@ -23,19 +23,19 @@
 - **Scripting**
   - [List of LUA-supporting text editors](http://web.archive.org/*/lua-users.org/wiki/LuaEditorSupport)
   - [SciTE](http://web.archive.org/*/www.scintilla.org/SciTE) A text editor with support for Lua syntax highlighting, as well as running scripts via a console.
-     - [Vm Merge](http://web.archive.org/*/lua-users.org/wiki/VmMerge) A very helpful utility!
-     - [thoughtdump.lua](http://web.archive.org/*/archives.hw2.info/data/leveldata/multiplayer/thoughtdump.lua) by Thought. A gametype for creating script dumps.
-      - [ThoughtDump 1.x](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An updated version of Thought's script.
-     - [PrintNamespaces](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. Checks for known namespaces. To be used in case "ThoughtDump.lua" doesn't work. [Not really that useful. -Mikali]
-     - [Quick Edit](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21497) by jpaugh78.
-     - [HW2 Starting Fleets Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=31388) by ZaTcH
-     - [HW2 Weapon-Script Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=52901) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
-     - [HW2 Ship-Script Editor](http://web.archive.org/*/hw2ss.no-ip.org/) A \*.ship file creation utility by ZaTcH.
-     - [Updated RDN Tuning Spreadsheets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=75811) by Mikali. Cleaned up versions of the spreadsheets included with the RDN toolkit.
-     - [New ship importing/exporting spreadsheet](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=83302) by evillejedi.
-      - [HW2 Reference Investigator](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90102) by ZaTcH. Verifies the existence of .wepn, .wf, and .miss files referenced by .ship and .wepn files.
-      - [NIS Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=141891) by 4E534B. A tool to create and edit Non-Interactive Sequences.
-      - [HW2 Modding Tools for Textpad](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=151864) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
+  - [Vm Merge](http://web.archive.org/*/lua-users.org/wiki/VmMerge) A very helpful utility!
+  - [thoughtdump.lua](http://web.archive.org/*/archives.hw2.info/data/leveldata/multiplayer/thoughtdump.lua) by Thought. A gametype for creating script dumps.
+  - [ThoughtDump 1.x](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An updated version of Thought's script.
+  - [PrintNamespaces](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. Checks for known namespaces. To be used in case "ThoughtDump.lua" doesn't work. [Not really that useful. -Mikali]
+  - [Quick Edit](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21497) by jpaugh78.
+  - [HW2 Starting Fleets Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=31388) by ZaTcH
+  - [HW2 Weapon-Script Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=52901) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
+  - [HW2 Ship-Script Editor](http://web.archive.org/*/hw2ss.no-ip.org/) A \*.ship file creation utility by ZaTcH.
+  - [Updated RDN Tuning Spreadsheets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=75811) by Mikali. Cleaned up versions of the spreadsheets included with the RDN toolkit.
+  - [New ship importing/exporting spreadsheet](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=83302) by evillejedi.
+  - [HW2 Reference Investigator](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90102) by ZaTcH. Verifies the existence of .wepn, .wf, and .miss files referenced by .ship and .wepn files.
+  - [NIS Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=141891) by 4E534B. A tool to create and edit Non-Interactive Sequences.
+  - [HW2 Modding Tools for Textpad](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=151864) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
 - **Mapping**
   - [HW1 to HW2 Maps Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18219) by ZuiljiN.[Deprecated. Use HW1 to HW2 Map Converter by Mikali instead.]
   - [Mission Boy](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19844) by IWAssassin. [Deprecated. Use MissionBoySE instead.]
