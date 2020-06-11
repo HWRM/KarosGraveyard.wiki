@@ -5,11 +5,11 @@
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
 - [List of Open Source Modding Tools](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=25158)
 - **General**
-     - [DAEnerys](Tool;-DAEnerys) General purpose editor used for creating HWR HODs.
+     - [DAEnerys](https://bitbucket.org/PayDay_/daenerys/downloads/) General purpose editor used for creating HWR HODs.
 - **Archiving/Compiling**
-      - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files. 
-      - [Automation](Tool;-AutoBig) Automation for big file compression - [Veltro](Veltro01) 
-      - [Balcora Gate](Tool;-BalcoraGate) by Thought. Automatic translation of scripts. [Deprecated. Use CFLuaDC instead. -Mikali] 
+      - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
+      - [Automation](Tool;-AutoBig) Automation for big file compression - [Veltro](Veltro01)
+      - [Balcora Gate](Tool;-BalcoraGate) by Thought. Automatic translation of scripts. [Deprecated. Use CFLuaDC instead. -Mikali]
       - [LuaC4](http://web.archive.org/*/luaforge.net/frs/?group_id=110) Used to compile Lua scripts. It's part of the Lua 4.0.1 Win32 binary.
       - [Modified LuaC](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17581) by Thought. Used to compile (or decompile?) scripts.
       - [Lua Decompiler (LuaDC)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23183) by Age2uN. Used to decompile compiled Lua scripts. [Deprecated. Use CFLuaDC instead. -Mikali]
