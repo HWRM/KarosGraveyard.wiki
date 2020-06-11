@@ -62,7 +62,7 @@
   - [HOD Read/Write Class Library](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=289656#post289656) by pipakin. [Dead link. -Mikali]
   - [Wings 3d](http://web.archive.org/*/www.wings3d.com/) An open-source modeling program.
   - [Blender](http://web.archive.org/*/www.blender.org/) Another open-source modeling program.
-  - [hullgen](http://web.archive.org/*/www.aqpm75.dsl.pipex.com/hullgen) by strangelet. A random hull-texture generator.
+  - [hullgen](https://www.deviantart.com/strangelet/art/HullGen-V1-0-23233727) by strangelet. A random hull-texture generator.
   - [TexRD](http://web.archive.org/*/www.texrd.com/) A random seamless texture generator.
   - [HOD Manager FE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92791) by Mikali. This is a graphical frontend for the text-based (i.e., command-line) harpoint/dockpath/marker-point editor, by pipakin.
   - [unfHODEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94631) by unfunf. A replacement for HODEd, by pipakin.
