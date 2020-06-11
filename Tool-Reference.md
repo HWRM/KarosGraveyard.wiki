@@ -35,49 +35,49 @@
       - [NIS Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=141891) by 4E534B. A tool to create and edit Non-Interactive Sequences.
       - [HW2 Modding Tools for Textpad](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=151864) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
 - **Mapping**
-      - [HW1 to HW2 Maps Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18219) by ZuiljiN.[Deprecated. Use HW1 to HW2 Map Converter by Mikali instead.]
-      - [Mission Boy](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19844) by IWAssassin. [Deprecated. Use MissionBoySE instead.]
-      - [Lathe of Sajuuk](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21442) by Vapidfire.
-      - [HW2RandMap](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22271) by Age2uN.
-      - [HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22748) by Luke "B1FF" Moloney. This utility is included with the Homeworld Classic Mod.[Deprecated. Use HW1 to HW2 Map Converter by Mikali instead.]
-      - [HW2 Map Exporter for 3dsMax](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24652) by KaMe.
-      - [MissionBoySE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27472) by Delphy.
-      - [Flashworld II](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27819) by Tann San.
-      - [HW2 Map Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=51805) by _skunk_
-      - [HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533) by Mikali.
-      - [Camera Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84506) by Le Sun Tzu. This is a gamerule that lets you save camera coordinates.
-      - [Internal Level Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90262) by EhraniNavy. A gamerule that lets you position ships and save the coordinates. Based on Le Sun Tzu's camera script, above.
-      - [HW2 Thumbnail Text Template](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/hw2_thumbnail_template.htm) by Mikali. A template for adding text to level thumbnails.
-      - [HW2 Proofreader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=95360) by EhraniNavy. This tool double-checks your level files for errors.
-      - [MissionDude](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=120414) by Mikali. A level-editor. Has advanced features for easy creation of complex shapes.
+  - [HW1 to HW2 Maps Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18219) by ZuiljiN.[Deprecated. Use HW1 to HW2 Map Converter by Mikali instead.]
+  - [Mission Boy](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19844) by IWAssassin. [Deprecated. Use MissionBoySE instead.]
+  - [Lathe of Sajuuk](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21442) by Vapidfire.
+  - [HW2RandMap](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22271) by Age2uN.
+  - [HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22748) by Luke "B1FF" Moloney. This utility is included with the Homeworld Classic Mod.[Deprecated. Use HW1 to HW2 Map Converter by Mikali instead.]
+  - [HW2 Map Exporter for 3dsMax](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24652) by KaMe.
+  - [MissionBoySE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27472) by Delphy.
+  - [Flashworld II](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27819) by Tann San.
+  - [HW2 Map Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=51805) by _skunk_
+  - [HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533) by Mikali.
+  - [Camera Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84506) by Le Sun Tzu. This is a gamerule that lets you save camera coordinates.
+  - [Internal Level Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90262) by EhraniNavy. A gamerule that lets you position ships and save the coordinates. Based on Le Sun Tzu's camera script, above.
+  - [HW2 Thumbnail Text Template](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/hw2_thumbnail_template.htm) by Mikali. A template for adding text to level thumbnails.
+  - [HW2 Proofreader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=95360) by EhraniNavy. This tool double-checks your level files for errors.
+  - [MissionDude](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=120414) by Mikali. A level-editor. Has advanced features for easy creation of complex shapes.
 - **Modeling**
-      - [.HOD Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17134) by Spooky. This tool is used to view/export HW2 models & textures. [Deprecated. Use CFHodEdit by 4E534B, instead.]
-      - [HOD Manager (Hardpoint/Dockpath/Marker-point Editor)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777) by Philip "Pip" Kin. [Download link is dead. Download the program [here](http://web.archive.org/*/hw2.home.comcast.net/tools/DOCK.zip). Download the (outdated) source code [here](http://web.archive.org/*/www.brambletyefarm.com/p/main.cpp). -Mikali] [Deprecated. Use CFHodEdit by 4E534B, instead.]
-      - [Hardpoint Editor with GUI](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19788) by Philip "Pip" Kin. [Deprecated. Use CFHodEdit by 4E534B, instead.]
-      - [HW2 HOD reporter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19913) by Pesmontis. [Deprecated. Use CFHodEdit by 4E534B, instead.]
-      - [.OBJ to .HOD Importer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20048) by Philip "Pip" Kin. [Deprecated. Use CFHodEdit by 4E534B, instead.]
-      - [HODEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20855) by pipakin. [Dead link. -Mikali]
-      - [HOD Read/Write Class Library](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=289656#post289656) by pipakin. [Dead link. -Mikali]
-      - [Wings 3d](http://web.archive.org/*/www.wings3d.com/) An open-source modeling program.
-      - [Blender](http://web.archive.org/*/www.blender.org/) Another open-source modeling program.
-      - [hullgen](http://web.archive.org/*/www.aqpm75.dsl.pipex.com/hullgen) by strangelet. A random hull-texture generator.
-      - [TexRD](http://web.archive.org/*/www.texrd.com/) A random seamless texture generator.
-      - [HOD Manager FE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92791) by Mikali. This is a graphical frontend for the text-based (i.e., command-line) harpoint/dockpath/marker-point editor, by pipakin.
-      - [unfHODEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94631) by unfunf. A replacement for HODEd, by pipakin.
-      - [Team Colors Chooser](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=98186) by EhraniNavy.
-      - [CFHodEdit](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=101507) by 4E534B. A HOD file editor.
-      - [MADEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=109294) by 4E534B. An animations file editor.
+  - [.HOD Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17134) by Spooky. This tool is used to view/export HW2 models & textures. [Deprecated. Use CFHodEdit by 4E534B, instead.]
+  - [HOD Manager (Hardpoint/Dockpath/Marker-point Editor)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777) by Philip "Pip" Kin. [Download link is dead. Download the program [here](http://web.archive.org/*/hw2.home.comcast.net/tools/DOCK.zip). Download the (outdated) source code [here](http://web.archive.org/*/www.brambletyefarm.com/p/main.cpp). -Mikali] [Deprecated. Use CFHodEdit by 4E534B, instead.]
+  - [Hardpoint Editor with GUI](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19788) by Philip "Pip" Kin. [Deprecated. Use CFHodEdit by 4E534B, instead.]
+  - [HW2 HOD reporter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19913) by Pesmontis. [Deprecated. Use CFHodEdit by 4E534B, instead.]
+  - [.OBJ to .HOD Importer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20048) by Philip "Pip" Kin. [Deprecated. Use CFHodEdit by 4E534B, instead.]
+  - [HODEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20855) by pipakin. [Dead link. -Mikali]
+  - [HOD Read/Write Class Library](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=289656#post289656) by pipakin. [Dead link. -Mikali]
+  - [Wings 3d](http://web.archive.org/*/www.wings3d.com/) An open-source modeling program.
+  - [Blender](http://web.archive.org/*/www.blender.org/) Another open-source modeling program.
+  - [hullgen](http://web.archive.org/*/www.aqpm75.dsl.pipex.com/hullgen) by strangelet. A random hull-texture generator.
+  - [TexRD](http://web.archive.org/*/www.texrd.com/) A random seamless texture generator.
+  - [HOD Manager FE](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92791) by Mikali. This is a graphical frontend for the text-based (i.e., command-line) harpoint/dockpath/marker-point editor, by pipakin.
+  - [unfHODEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94631) by unfunf. A replacement for HODEd, by pipakin.
+  - [Team Colors Chooser](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=98186) by EhraniNavy.
+  - [CFHodEdit](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=101507) by 4E534B. A HOD file editor.
+  - [MADEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=109294) by 4E534B. An animations file editor.
 - **Graphics**
-      - [.rot to .bmp and .bmp to .rot converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19629) by KennyMcCormick. [Dead link. -Mikali]
-      - [.ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20162) by Spooky. Allows you to create .ROT images, as well as extract the source images from them.
-      - [Font Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19545) by Crook.
-      - [NVIDIA Texture Tools](http://web.archive.org/*/developer.nvidia.com/object/nv_texture_tools) DDS Plugin/Converter by nVidia.
-      - [.DDS Converter](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236) by Yannick 'Bluehair' Leon. Converts various image formats to .DDS.
-      - [Background Creation Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64661) No, it's not finished, yet; but, Crook has released his source code.
-      - [.AVI Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34133) by Jaen-ni-rin. Converts .AVIs to HW2's special DivX format.
-      - [DXGM Patcher](http://web.archive.org/*/members.lycos.co.uk/jaennirin/DXGM/DXGMpatcher.zip) by Jaen-ni-rin. Makes HW2 divX files openable by normal DivX players.
-      - [GUILayout](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=93581) by Relic. A thread describing how to get the tool, GUILayout, from the Incredible Creatures toolkit to work with HW2.
-      - [POV-Ray Solar System Generator](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/povsolarsys.htm) by Mikali. Useful for generating level backgrounds.
+  - [.rot to .bmp and .bmp to .rot converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19629) by KennyMcCormick. [Dead link. -Mikali]
+  - [.ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20162) by Spooky. Allows you to create .ROT images, as well as extract the source images from them.
+  - [Font Editor](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19545) by Crook.
+  - [NVIDIA Texture Tools](http://web.archive.org/*/developer.nvidia.com/object/nv_texture_tools) DDS Plugin/Converter by nVidia.
+  - [.DDS Converter](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236) by Yannick 'Bluehair' Leon. Converts various image formats to .DDS.
+  - [Background Creation Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64661) No, it's not finished, yet; but, Crook has released his source code.
+  - [.AVI Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34133) by Jaen-ni-rin. Converts .AVIs to HW2's special DivX format.
+  - [DXGM Patcher](http://web.archive.org/*/members.lycos.co.uk/jaennirin/DXGM/DXGMpatcher.zip) by Jaen-ni-rin. Makes HW2 divX files openable by normal DivX players.
+  - [GUILayout](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=93581) by Relic. A thread describing how to get the tool, GUILayout, from the Incredible Creatures toolkit to work with HW2.
+  - [POV-Ray Solar System Generator](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/povsolarsys.htm) by Mikali. Useful for generating level backgrounds.
 - **Sound**
   - [HW2 Music Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67517) by ZaTcH. For importing custom music/sounds into HW2.
   - [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip)
