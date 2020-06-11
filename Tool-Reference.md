@@ -4,7 +4,7 @@
 - [HW2 Modding Tools Archive](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85037) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
 - [List of Open Source Modding Tools](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=25158)
-- **General**
+- **Import/Export**
      - [DAEnerys](https://bitbucket.org/PayDay_/daenerys/downloads/) General purpose editor used for creating HWR HODs.
 - **Archiving/Compiling**
      - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
@@ -100,15 +100,15 @@
       - [HW2 Manager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57235) by Mikali. A frontend program for HW2.
       - [ModManager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65454) by unfunf. Start a game with the selected mod.
       - [RDN Tools Maya Plugins Converted to Work With Maya 4](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67207) by yafn.
-      - [RDN Tools Maya Plugins Converted to Work With Maya 6.5](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=69308) by yafn.
-      - [Maya File Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73258)
-      - [Free Excel File Viewer](http://web.archive.org/*/www.microsoft.com/downloads/details.aspx?FamilyId=C8378BF4-996C-4569-B547-75EDBD03AAF0&displaylang=en) You can use this program to view some of the RDN docs if you don't have MS Office.
-      - [HW2 Mod Loader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=88837) by Fido.
-      - [HomeWorld 2 Trainer +6](http://web.archive.org/*/www.gamershell.com/download_3594.shtml) by Outcast.
+   - [RDN Tools Maya Plugins Converted to Work With Maya 6.5](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=69308) by yafn.
+   - [Maya File Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73258)
+   - [Free Excel File Viewer](http://web.archive.org/*/www.microsoft.com/downloads/details.aspx?FamilyId=C8378BF4-996C-4569-B547-75EDBD03AAF0&displaylang=en) You can use this program to view some of the RDN docs if you don't have MS Office.
+   - [HW2 Mod Loader](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=88837) by Fido.
+   - [HomeWorld 2 Trainer +6](http://web.archive.org/*/www.gamershell.com/download_3594.shtml) by Outcast.
 - **Vaporware?**
-      - [HWSE2](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65131) by Delphy and Pesmontis. [Download a beta version [here](http://web.archive.org/*/tatooinebase.star-fleet.org/Tools.download.htm). -Mikali]
-      - [HODEd HWSE2 plugin](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20885) by pipakin.
-      - [.HOD Plugin for Milkshape](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20960) by pipakin.
+   - [HWSE2](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65131) by Delphy and Pesmontis. [Download a beta version [here](http://web.archive.org/*/tatooinebase.star-fleet.org/Tools.download.htm). -Mikali]
+   - [HODEd HWSE2 plugin](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20885) by pipakin.
+   - [.HOD Plugin for Milkshape](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20960) by pipakin.
 
   
 #### Related Pages
