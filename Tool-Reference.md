@@ -6,6 +6,8 @@
 - [List of Open Source Modding Tools](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=25158)
 - **Import/Export**
      - [DAEnerys](https://bitbucket.org/PayDay_/daenerys/downloads/) General purpose editor used for creating HWR HODs.
+  - [Blender DAE Importer](https://github.com/Dom222/hwrm-dae-importer) DAE importer for Blender.
+  - [Blender HWRM Toolkit](https://github.com/DKesserich/Homeworld-Remastered-Toolkit) DAE exporter for Blender.
 - **Archiving/Compiling**
      - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
      - [Automation](Tool;-AutoBig) Automation for big file compression - [Veltro](Veltro01)
