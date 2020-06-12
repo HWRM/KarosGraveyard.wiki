@@ -1,12 +1,9 @@
 **\<sShipName\>_\<sState\>_\<sEvent\>** *(Information taken from HW2_Madstate.pdf)*  
   
-**ShipNames**  
-
+#### ShipNames
 - These must be the same as the names of the .ship files, but in all-caps.
 
-  
-**States**  
-
+#### States
 - Normal Called when a ship is created.
 - Open Called when a ship is in its open or "deployed" state.
 - Closed Called when ships are no longer open or "deployed".
@@ -35,39 +32,35 @@
 - NIS01 Called by the NIS.
 - NIS02 Called by the NIS.
 
-  
-**Events** (Information taken from HW2_Madstate.pdf)  
-
+#### Events
+(Information taken from HW2_Madstate.pdf)  
 - OnSet Called when the specific state is set by the game code.
 - OnPause Called when the animation associated with the state pauses.
 - OnEnd Called when the animation associated with the state ends.
 
-  
-
 -----
 
-  
-[dofilepath](Function;-dofilepath)  
-[getAnimLength](Function;-getAnimLength)  
-[getLoopCount](Function;-getLoopCount)  
-[getPauseTime](Function;-getPauseTime)  
-[getState](Function;-getState)  
-[getTime](Function;-getTime)  
-[isAnimRunning](Function;-isAnimRunning)  
-[pauseAnim](Function;-pauseAnim)  
-[print](Function;-print)  
-[setPauseTime](Function;-setPauseTime)  
-[setLoopCount](Function;-setLoopCount)  
-[setState](Function;-setState)  
-[setTime](Function;-setTime)  
-[startAnim](Function;-startAnim)  
-[startEffect](Function;-startEffect)  
-[startParamAnim](Function;-startParamAnim)  
-[stopAnim](Function;-stopAnim)  
-[unpauseAnim](Function;-unpauseAnim)
+- [dofilepath](Function;-dofilepath)  
+- [getAnimLength](Function;-getAnimLength)  
+- [getLoopCount](Function;-getLoopCount)  
+- [getPauseTime](Function;-getPauseTime)  
+- [getState](Function;-getState)  
+- [getTime](Function;-getTime)  
+- [isAnimRunning](Function;-isAnimRunning)  
+- [pauseAnim](Function;-pauseAnim)  
+- [print](Function;-print)  
+- [setPauseTime](Function;-setPauseTime)  
+- [setLoopCount](Function;-setLoopCount)  
+- [setState](Function;-setState)  
+- [setTime](Function;-setTime)  
+- [startAnim](Function;-startAnim)  
+- [startEffect](Function;-startEffect)  
+- [startParamAnim](Function;-startParamAnim)  
+- [stopAnim](Function;-stopAnim)  
+- [unpauseAnim](Function;-unpauseAnim)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

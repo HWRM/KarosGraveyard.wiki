@@ -1,44 +1,44 @@
 List of functions specific to scope.
 
-**A**  
-[AI](Scope;-AI)  
-[Autoexec](Scope;-Autoexec)  
-  
-**C**  
-[Campaign](Scope;-Campaign)  
-  
-**D**  
-[DriverConfig](Scope;-DriverConfig)  
-  
-**E**  
-[Event](Scope;-Event)  
-  
-**F**  
-[Formation](Scope;-Formation)  
-  
-**G**  
-[GameType](Scope;-GameType)  
-[GlobalLUA](Scope;-GlobalLUA)  
-  
-**L**  
-[Level](Scope;-Level)  
-  
-**M**  
-[Macro](Scope;-Macro)  
-[Madstate](Scope;-Madstate)  
-[Matvec](Scope;-Matvec)  
-  
-**O**  
-[Object](Scope;-Object)  
-  
-**S**  
-[SpeechLogic](Scope;-SpeechLogic)  
-[Subtitle](Scope;-Subtitle)  
-  
-**U**  
-[UI](Scope;-UI)  
-[UnitCaps](Scope;-UnitCaps)  
-[Unknown](Scope;-Unknown)
+#### A
+- [AI](Scope;-AI)
+- [Autoexec](Scope;-Autoexec)
+
+#### C
+- [Campaign](Scope;-Campaign)
+
+#### D
+- [DriverConfig](Scope;-DriverConfig)
+
+#### E
+- [Event](Scope;-Event)
+
+#### F
+- [Formation](Scope;-Formation)
+
+#### G
+- [GameType](Scope;-GameType)
+- [GlobalLUA](Scope;-GlobalLUA)
+
+#### L
+- [Level](Scope;-Level)
+
+#### M
+- [Macro](Scope;-Macro)
+- [Madstate](Scope;-Madstate)
+- [Matvec](Scope;-Matvec)
+
+#### O
+- [Object](Scope;-Object)
+
+#### S
+- [SpeechLogic](Scope;-SpeechLogic)
+- [Subtitle](Scope;-Subtitle)
+
+#### U
+- [UI](Scope;-UI)
+- [UnitCaps](Scope;-UnitCaps)
+- [Unknown](Scope;-Unknown)
 
 ## Comments
 
@@ -91,5 +91,5 @@ OK, I screwed this whole scope business up. Check out [Error Messages](Error-Mes
 --Mikali (2004-11-07 12:29:13)
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

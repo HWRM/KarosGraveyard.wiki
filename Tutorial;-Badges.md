@@ -136,7 +136,7 @@ The next time you fire up HW2 and use the profile maker, you should see a new ba
 **Addendum**  
   
 
-For additional assistance, view this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](Dictionary;-RelicNews).
+For additional assistance, view this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](Dictionary;-Relic-News).
 
   
 #### Related Pages

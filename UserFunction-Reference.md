@@ -1,23 +1,17 @@
-**User-Created Functions**  
-  
+#### User-Created Functions
 If you've created any functions that you feel are useful, and would like to share them, please list them here.  
-[Search for UserFunction](https://github.com/HWRM/KarosGraveyard/search?q=UserFunction&type=Wikis)  
+[Search for UserFunctions](https://github.com/HWRM/KarosGraveyard/search?q=UserFunction&type=Wikis)  
 
 -----
 
-  
-**AI Functions**  
-
+#### AI Functions
 - None.
 
-  
-**Autoexec Functions** These functions go into "Homeworld2\Bin\Autoexec.lua".  
-
+#### Autoexec Functions
+These functions go into "Homeworld2\Bin\Autoexec.lua".
 - [updateTimer](UserFunction;-updateTimer) by Eiden & Mecha. Displays an in-game timer.
 
-  
-**Gametype (Singleplayer & Multiplayer) Functions**  
-
+#### Gametype (Singleplayer & Multiplayer) Functions
 - [PickRandomMusicTrackRule](UserFunction;-PickRandomMusicTrackRule) by EvilleJedi. Starting point for music player with playlist.
 - [SobGroup_SplitGroup](UserFunction;-SobGroup_SplitGroup) by Apollyon470. Splits sobgroups.
 - [SobGroup_SplitGroupReference](UserFunction;-SobGroup_SplitGroupReference) by Apollyon470.
@@ -38,61 +32,38 @@ If you've created any functions that you feel are useful, and would like to shar
 - [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 - [SobGroup_ExitHyperSpaceDirection](UserFunction;-SobGroup_ExitHyperSpaceDirection) by Mostly_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
 
-  
-**Level Functions**  
-
+#### Level Functions
 - [asteroidAdd](UserFunction;-asteroidAdd) by Mikali. Uses the HW1 method of populating volumes with resources, instead of placing each asteroid individually.
 - [Map Functions](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A collection of custom map functions. Includes a library of vector functions.
 - [addSOBGroup](UserFunction;-addSOBGroup) by Mikali. A shortcut for creating a new sobgroup. Works like the [addPath](Function;-addPath) function.
 
-  
-**Madstate Functions**  
-
+#### Madstate Functions
 - None.
 
-  
-**UI Functions**  
-
+#### UI Functions
 - None.
-
-  
 
 -----
 
-  
-**Mathematical Functions**  
-
+#### Mathematical Functions
 - [round](UserFunction;-round) rounds a number to the nearest integer.
 - [Random Number Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85101) by Mikali.
 - [Trigonometric Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72808) by Mikali. Some extra trig functions not found by default in Lua.
 - [Vector Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84993) by Mikali. Some vector manipulation functions.
 - [Shape Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=119499) by Mikali. Some 2D and 3D curve and surface functions.
 
-  
-**String Manipulation**  
-
+#### String Manipulation
 - None.
 
-  
-**Table Manipulation**  
-
+#### Table Manipulation
 - [Table Manipulation Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85103) by Mikali.
 
-  
-**System Facilities**  
-
+#### System Facilities
 [HW2Path](UserFunction;-HW2Path) by TamerLane. Finds and returns the full HW2 path
+
 
 ## Comments
 
-Could use one of those auto-create-page thingies here.
-
---Mikali (2004-02-20 05:12:38)
-
-I'll do it later.
-
---Thought (2004-02-20 17:14:49)
-
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

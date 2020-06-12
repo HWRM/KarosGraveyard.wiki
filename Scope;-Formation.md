@@ -1,7 +1,7 @@
-[formationSlot](Function;-formationSlot)
+- [formationSlot](Function;-formationSlot)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

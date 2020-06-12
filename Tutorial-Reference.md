@@ -1,6 +1,4 @@
-  
 #### General
-
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
 - [Tutorial Wishlist](Tutorial;-Wishlist)
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php)
@@ -14,26 +12,20 @@
 - [PDS on the Mac - Installation tips](http://web.archive.org/*/www.pds.hwaccess.net/forum/viewthread.php?forum_id=13&thread_id=28) Some tips on getting mods (specifically, the PDS mod) to work on the Macintosh.
 - [Mod Data Precedence](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=91088) Discussion regarding the order in which mod data is overridden when using the "-overrideBigFile" command-line switch.
 
-  
-**AI Related**  
-
+#### AI Related
 - <http://forums.relicnews.com/showthread.php?t=22029>
 - [How to Get the AI to Use/Build/Research a Newly Created Ship](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=71334)
 - [How do i get ai to build new ships???](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85182)
 - [How to get AI to behave in singleplayer the way it does in multiplayer](http://web.archive.org/*/forums.relicnews.com/showpost.php?p=1132908&postcount=68)
 - [Making the Keeper Build Ships Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=95007)
 
-  
-**Campaign and Gametype Scripting Related**  
-
+#### Campaign and Gametype Scripting Related
 - [How to Create a Singleplayer Campaign](Tutorial;-Campaign) by Wyvern. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21997)
 - [How to Add Reference and Reactive Fleets in Singleplayer](Tutorial;-ReferenceFleets)
 - [Scripting Movement Using Waypoints](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=54833)
 - [How to make other races' ships capturable in singleplayer](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90901)
 
-  
-**Mapping Related**  
-
+#### Mapping Related
 - [How to Make Maps for Homeworld 2](Tutorial;-Mapping) by Malignus. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19221)
 - [How to Create Multiplayer Level Thumbnails](Tutorial;-LevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
 - [How to Add Reference and Reactive Fleets in Singleplayer](Tutorial;-ReferenceFleets)
@@ -43,9 +35,7 @@
 - [Homeworld 2 Background Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=67383)
 - [HW1 to HW2 Map Conversion](Tutorial;-HW1Resources) by Mikali.
 
-  
-**Ship/SubSystem/Weapon Related**  
-
+#### Ship/SubSystem/Weapon Related
 - [How to Create a New Missile Type](Tutorial;-NewMissileType) by [Ranger](RangerHW). [Discussion](Discussion)
 - [How to Create a New Research Item](Tutorial;-NewResearchItem) by [Ranger](RangerHW). [Discussion](Discussion)
 - [How to Create a New Weapon Subsystem (kinetic, ion, etc)](Tutorial;-NewIonTurretSS) by MultiPlicity. [Discussion](Discussion)
@@ -72,9 +62,7 @@
 - [How to make your weapons fire at the enemy missiles?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94584)
 - [How to edit ships - the quick and dirty guide](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=76627) by Moe.
 
-  
-**User Interface, Dialogue, and Audio/Video Related**  
-
+#### User Interface, Dialogue, and Audio/Video Related
 - [How to Add Language Localizations to HW2](Tutorial;-Localization) by IcePirate. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
 - [How to Create Custom Badges](Tutorial;-Badges) by Starfisher, Malignus, Wolf359, and Mikali. These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15092)
 - [How to Import Sound Into Homeworld 2](Tutorial;-ImportSound) by Slamoid, Age2uN, and Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=295798)
@@ -102,9 +90,7 @@
 - [How to add custom voice acting to singleplayer missions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=106545)
 - [Ingame radio interferance during voice acting. How is this effect produced?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=135517)
 
-  
-**Modeling & Texturing Related**  
-
+#### Modeling & Texturing Related
 - [How to Create New Ship Models](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20726) by pipakin.
 - [Modeling 101!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22514) by FluxX.
 - [Kitbashing with MS3D](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22990) by Slamoid.
@@ -123,33 +109,22 @@
 - [A Simple Texturing Tutorial](http://web.archive.org/*/www.hard-light.net/forums/index.php/topic,43189.0)
 - [How to convert HW and HW:Cata models to HW2 format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=132006)
 
-  
-**General Scripting Related**  
-
+#### General Scripting Related
 - [How to Retrieve Values from within Different Files](Tutorial;-TraverseTables) by Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=24344)
 - [Lua 5 Tutorial](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HW2 uses Lua version 4; but, this tutorial may still be useful.]
 - [Reading and Writing to Files](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29676) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=54872)
 - [How to Compile LUAs](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65785)
 
-  
-**Tool Related**  
-
-[How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23651)
-
-[How to Create a ".big" File Using "archive.exe"](Tutorial;-BigFileCreator) by jpaugh78, FrankDark, and Mikali. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
-
-[How to Create a ".big" File Using ModPackager](Tutorial;-ModPackager) by UberJumper and Mikali. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](Tool;-RDN-Tools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
-
-[How to Use the AIFR Encoder](Tool;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
-
-[Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
-
-[How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22850) by ZeroSF.
-
-[Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
-
-[Maya Plugs and getting shaders to work right.](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26790)
+#### Tool Related
+- [How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23651)
+- [How to Create a ".big" File Using "archive.exe"](Tutorial;-BigFileCreator) by jpaugh78, FrankDark, and Mikali. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
+- [How to Create a ".big" File Using ModPackager](Tutorial;-ModPackager) by UberJumper and Mikali. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](Tool;-RDN-Tools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
+- [How to Use the AIFR Encoder](Tool;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
+- [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
+- [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22850) by ZeroSF.
+- [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
+- [Maya Plugs and getting shaders to work right.](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26790)
 
 ### IMPORTANT NOTE
 Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22508).  
@@ -182,5 +157,5 @@ I'll add the mapping tutorial in its entirety (not just a URL) if I can create a
 --Mikali (2003-11-18 05:32:42)
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

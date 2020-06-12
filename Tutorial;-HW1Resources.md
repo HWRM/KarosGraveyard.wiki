@@ -9,7 +9,7 @@ There are still some issues, however, related to the map conversion process, tha
 
 The scale is a bit different in the two games; maps sizes need to be adjusted.  
 In B1FF's map converter, a value equal to the speed of an HW2 frigate divided by the speed of an HW1 frigate (e.g., 161 / 325, or roughly 0.5) is used to scale the maps. This value is also used by my converter.  
-Note: recent investigations over at [RelicNews](Dictionary;-RelicNews) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
+Note: recent investigations over at [RelicNews](Dictionary;-Relic-News) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
 
   
 **2. RU Conversion**  

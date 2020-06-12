@@ -210,7 +210,7 @@ A. There are a number of things that could be wrong:
 1.  Check and make sure that your new ship has the following in it's directory: a ".ship" file, ".event" file, and ".hod" file with the exact same name as the folder, unless you are using a shared file.
 2.  Run the game with the "-luaTrace" command line switch (without quotes) and check your "hw2.log" file. You can find it in the "homeworld2\bin\release\" directory. When Homeworld 2 crashes, check and see what error messege the file lists. It might help you out a great deal.
 3.  Check and make sure that everything you have in your ".ship" and ".event" file really exists. Make sure that nothing is pointing to an object that does not exist. Also, double-check for spelling errors.
-4.  If all else fails, and you still cannot work out what is going on, ask over at [RelicNews](Dictionary;-RelicNews).
+4.  If all else fails, and you still cannot work out what is going on, ask over at [RelicNews](Dictionary;-Relic-News).
 
   
   
@@ -436,7 +436,9 @@ And, yes, the "-overrideBigFile" switch will work for that, too. - [ZuiljiN](Zui
 **Question #36**  
 
 *Q. Where can I find new maps and mods to download and play?*  
-A. For starters, you can check out [this page](Mods).
+A. Check out these links:
+- [Steam Workshop](https://steamcommunity.com/app/244160/workshop/)
+- [Mod DB](https://www.moddb.com/games/homeworld-remastered/mods)
 
   
 **Question #37**  
@@ -448,7 +450,7 @@ A. See [this page](Tutorial;-Music2MP3).
 **Question #38**  
 
 *Q. Where can I find a few tutorials on how to use maya to get ships into HW2?*  
-A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-RelicNews). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
+A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-Relic-News). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
 [Rob's tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=28285)  
 [evillejedi's tutorial #1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
 [evillejedi's tutorial #2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  

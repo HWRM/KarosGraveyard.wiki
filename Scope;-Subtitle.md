@@ -1,14 +1,9 @@
-data\ui\subtitle.lua  
-  
-
------
-
-  
-[addTheme](Function;-addTheme)  
-[addRegion](Function;-addRegion)
+**data\ui\subtitle.lua**
+- [addTheme](Function;-addTheme)
+- [addRegion](Function;-addRegion)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

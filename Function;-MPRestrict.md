@@ -1,5 +1,5 @@
 This is a declared function.  
-We could create a special section for them, or put them in (or merge them with) the [UserFunction](UserFunction;-) section.
+We could create a special section for them.
 
 ## Comments
 

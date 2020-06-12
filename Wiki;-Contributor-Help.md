@@ -6,7 +6,8 @@ First Sign up for a GitHub account. Then you can click Edit in the top right of 
 ### In GitHub Desktop
 Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
 URL: https://github.com/HWRM/KarosGraveyard.wiki.git  
-All the wiki pages will be downloaded to your hard drive. You can open them up in any text editor such as VS Code or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. Click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
+All the wiki pages will be downloaded to your hard drive. You can open them up in any text editor such as [VS Code](https://code.visualstudio.com/) or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. Click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
+Note: [VS Code](https://code.visualstudio.com/) allows you to click internal page links to open them in the text editor. If you haven't tried it, its a big upgrade from older text editors like Notepad++.
 
 ### In Another Git Tool
 The wiki itself is a git repository. So you can clone it with any git application, edit the text files locally/offline, and push it back to the website.  

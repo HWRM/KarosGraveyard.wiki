@@ -1,47 +1,44 @@
-#### General
-
+#### Community
 - [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
-- [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums
+- [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/57) Developer forums
+- [Steam Forums](https://steamcommunity.com/app/244160/discussions/0/)
+- [GOG Forums](https://www.gog.com/forum/homeworld_remastered_collection#1591887394)
+
+#### Stores
+- [Steam Store](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/)
+- [GOG Store](https://www.gog.com/game/homeworld_remastered_collection)
+- [Brick Formation](https://brickformation.com/themes-all/1521) Official lego sets
+
+#### General
 - [Encyclopedia Hiigara](https://homeworld.fandom.com/wiki/Main_Page) Wiki site on Homeworld series Ships, Missions, and Lore.
-- [RelicNews](http://web.archive.org/*/www.relicnews.com/) Homeworld 2 news and discussion.
-- [RelicNews Forums](http://web.archive.org/*/forums.relicnews.com/)
-- [RelicNews Lo-Fi Forums](http://web.archive.org/*/forums.relicnews.com/archive/index.php/) Archival, low-bandwidth version of the [RelicNews](Dictionary;-RelicNews) forums.
-- [Official Homeworld 2 Site](http://web.archive.org/*/www.homeworld2.com/)
-- [Official Homeworld 2 Forums](http://web.archive.org/*/forums.vugames.com/forum.jspa?forumID=65)
-- [Homeworld Shipyards](http://web.archive.org/*/well-of-souls.com/homeworld/hws/)
-- [Homeworld Ladder](http://web.archive.org/*/www.homeworldladder.com/hwladder.php) A Competition Ladder for Homeworld 2. HWLadder is now defunct.
-- [RTSC Homeworld2](http://web.archive.org/*/www.rakrent.com/rtsc/rtsc_homeworld2.htm) Probably the best site to start learning about HW2.
-- [Homeworld Archives](http://web.archive.org/*/www.homeworldarchives.com/) [Site no longer works. -Mikali]
-- [Homeworld IRC Chat](irc://irc.hwcommunity.com/homeworld)
-- [JST Online](http://web.archive.org/*/jstonline.homeworldarchives.com/)
-- [Homeworld Community](http://web.archive.org/*/www.hwcommunity.com/)
-- [Homeworld Access](http://web.archive.org/*/www.hwaccess.net/)
-- [A Competition Ladder for Homeworld 2](http://web.archive.org/*/www.myleague.com/homeworld2/)
-- [Kali.net](http://web.archive.org/*/www.kali.net/) Online multiplayer game matchmaking service.
-- [Hamachi](http://web.archive.org/*/www.hamachi.cc/) Simulate a LAN over the internet.
-- [Homeworld Top Fan/Mod Sites - Post Your Suggestions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=71692)
-- [Relic Universe](http://web.archive.org/*/relicuniverse.com/) [Dead link. -Mikali]
-- [Vesta Fleetyards](http://web.archive.org/*/homeworld.star-fleet.org/)
+- [Homeworld Remastered Manual](https://homeworld.fandom.com/wiki/Homeworld_Remastered_Manual)
+- [Official Site](https://www.homeworldremastered.com/)
+- [Gearbox Site](https://www.gearboxsoftware.com/game/homeworld-remastered-collection/) Developer site
 
-#### Development
+#### Multiplayer
+- [Balcora Gate](https://www.balcora-gate.com/)
 
-[Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) - Developers of Homeworld and Homeworld 2.
+#### Mods
+- [Steam Workshop](https://steamcommunity.com/app/244160/workshop/)
+- [Mod DB](https://www.moddb.com/games/homeworld-remastered/mods)
 
-[Modding Whitepages](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65561) at [RelicNews](Dictionary;-RelicNews).
+#### Modding
+- [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel
+- [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum
+- [About: Relic News Forums](Dictionary;-Relic-News) Note: Updated tips as of 2020 --Cloaked
+- [Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) Developers of Homeworld 2.
+- [Lua Website](https://www.lua.org/) the programming language
+- [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
+- [Lua 5.0 Tutorial Directory](lua-users.org/wiki/TutorialDirectory) this is for a different version, but is still helpful.
+- [Lua Users' Group](http://lua-users.org/)
+- [LuaForge](http://luabinaries.sourceforge.net/) Download site for Lua binaries.
 
-[Tanis Shipyards](http://web.archive.org/*/forums.relicnews.com/forumdisplay.php?forumid=72) Homeworld 2 Modding Forum at [RelicNews](Dictionary;-RelicNews).
+## Other Homeworld Games
+- [Blackbird Interactive](https://blackbirdinteractive.com/) Developers of Homeworld: Deserts of Karak and Homeworld 3
+- [Homeworld Shipyards](https://well-of-souls.com/homeworld/) Informational site on Ships from Homeworld 1, Cataclsym, and Homeworld 2.
+- [Demon Clan - Homeworld 2 Resources](https://demonclan.org/hw2/) Homeworld 2 information site.
+- [Homeworld 1 Info](Homeworld-1) Page on this wiki covering some key modding info on Homeworld 1.
 
-[HW2 Modding IRC Channel](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=97789)
-
-#### [Lua](http://web.archive.org/*/www.lua.org/) The scripting language!
-
-[Users' Group](http://web.archive.org/*/lua-users.org/)
-
-[Reference Manual for 4.0](http://web.archive.org/*/www.lua.org/manual/4.0/) this is for the version used in Homeworld 2.
-
-[Tutorial Directory for 5.0](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) this is for a different version, but is still helpful.
-
-[LuaForge](http://web.archive.org/*/luabinaries.luaforge.net/) Download site for Lua binaries.
 
 ## Comments
 
