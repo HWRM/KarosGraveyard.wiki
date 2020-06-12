@@ -491,6 +491,7 @@ List of functions regardless of scope (the environment).
 - [SetAlliance](Function;-SetAlliance)  
 - [setAngles](Function;-setAngles)  
 - [setBattleMusic](Function;-setBattleMusic)  
+- [setBallistics](Function;-setBallistics)  
 - [setConcurrentBuildLimit](Function;-setConcurrentBuildLimit)   
 - [setDefaultMusic](Function;-setDefaultMusic)  
 - [setDetailLevel](Function;-setDetailLevel)  
