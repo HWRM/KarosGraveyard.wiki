@@ -514,6 +514,7 @@ List of functions regardless of scope (the environment).
 - [setlocale](Function;-setlocale)  
 - [setLoopCount](Function;-setLoopCount)  
 - [setMiscValues](Function;-setMiscValues)  
+- [setMissileKiller](Function;-setMissileKiller)
 - [setMissionComplete](Function;-setMissionComplete)  
 - [setMusicPath](Function;-setMusicPath)  
 - [setNebulaAmbient](Function;-setNebulaAmbient)  
