@@ -1,7 +1,7 @@
 **PlayerRace_DoesHaveTag(\<index>, \<tags_here>)**
 
 #### Description 
-- This function return true if the index have "tags_here" in the xxx.lua on the folder races. 
+- This function returns true if the index have "tags_here" in the xxx.lua on the folder races. 
 
 #### Example 
 ```lua
