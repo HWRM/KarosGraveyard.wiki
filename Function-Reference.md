@@ -524,6 +524,7 @@ List of functions regardless of scope (the environment).
 - [setPenetration](Function;-setPenetration)  
 - [setSensorsManagerCameraDistances](Function;-setSensorsManagerCameraDistances)  
 - [SetSpeechFolder](Function;-SetSpeechFolder)  
+- [setSpeedvsAccuracyAgainst](Function;-setSpeedvsAccuracyAgainst)  
 - [SetStartFleetSuffix](Function;-SetStartFleetSuffix)  
 - [setState](Function;-setState)
 - [setSupplyValue](Function;-setSupplyValue)    
