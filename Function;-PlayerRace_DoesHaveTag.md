@@ -12,6 +12,11 @@ PlayerRace_DoesHaveTag(playerID, "race_goa")
 - **\<index>**: It's the PlayerID 
 - **\<tags_here>**: The tags present in your race file lua in the races folder. The tags defined with Tags value on this .lua . You can use only one tags check in one time ... [Ex : this function return false at any time > PlayerRace_DoesHaveTag(playerID, "race_goa,race_something,...") < ].So use this for restricting option, for example... 
 
+#### Scope
+
+#### Related Pages
+- [Function Reference](Function-Reference)
+
 ## Comments
 
 ## Page Status
