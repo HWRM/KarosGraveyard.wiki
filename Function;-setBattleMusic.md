@@ -1,6 +1,6 @@
 **setBattleMusic(\<sScriptName>)**
 
-#### Description 
+#### Description  
 - Sets the music to the named track for the level. It's for battle part. 
 
 #### Example 
@@ -8,8 +8,8 @@
 setBattleMusic("Data:sound/music/BATTLE/Battle_1") 
 ```
 
-####Arguments 
-- **<sScriptName>**: the pathname of the audio track as a quoted string. 
+#### Arguments 
+- **\<sScriptName>**: the pathname of the audio track as a quoted string. 
 
 #### Scope
 
