@@ -24,8 +24,8 @@ This wiki uses GitHub's Markdown syntax, which is very simple and easy to use.
 ### Markdown Guidelines
 To ensure a consistent format accross the wiki, please follow these practices:
 - Leave 2 blank lines before each H1/H2 heading. This makes the source easier to view in a text editor.  
-- For emphasis use asterics rather than underlines.
-- For bullets use dashes rather than asterics.
+- For emphasis use asterisks rather than underlines.
+- For bullets use dashes rather than asterisks.
 - Use lua code highlighting like so:  
 \`\`\`lua  
 addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)  
