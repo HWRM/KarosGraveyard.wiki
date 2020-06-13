@@ -1,4 +1,4 @@
-**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21997)  
+**How to Create a Singleplayer Campaign** by Wyvern. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21997.html)  
   
 I've had a couple of people ask me how to create a single player game. I'm still learning, myself, so everything I'm going to add here just comes from my personal experience. Feel free to correct me or add stuff that I've missed, etc. As I learn more and confirm/disprove theories about what is going on, I'll update it.  
   
@@ -449,7 +449,7 @@ I hope this is of help to people thinking about starting a single player campaig
   
 #### Related Pages
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21997)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21997.html)
 
 [Tutorials](Tutorial-Reference)
 

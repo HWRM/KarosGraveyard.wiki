@@ -1,7 +1,7 @@
-Relic News was a fan site for games created by Relic. It featured very popular forums, including the Tanis Shipyards which were the central modding forums for Homeworld 2. The information on these forums still mostly applies to Homeworld Remastered. The site went offline in early 2016, however the Tanis Shipyards were ~99% backed up on web.archive.org.
+RelicNews was the definitive community site for games created by Relic. It featured very popular forums, including the Tanis Shipyards which were the central modding forums for Homeworld 2. The information on these forums still mostly applies to Homeworld Remastered. The site went offline in early 2016, however the Tanis Shipyards were ~99% backed up on web.archive.org.
 
-### Relic News Forums Links
-- [Forum Index](http://web.archive.org/web/20140930165607/http://forums.relicnews.com:80/archive/index.php) List of all forums on Relic News.
+### RelicNews Forums Links
+- [Forum Index](http://web.archive.org/web/20140930165607/http://forums.relicnews.com:80/archive/index.php) List of all forums on RelicNews.
 - [Homeworld Series](http://web.archive.org/web/20140915065548/http://forums.relicnews.com/archive/index.php?f-12.html) HW1 and HW2 general non-modding forum.
 - [Tanis Shipyards](http://web.archive.org/web/20140915061525/http://forums.relicnews.com/archive/index.php?f-72.html) HW2 modding forum
   - [Completed Mods](http://web.archive.org/web/20140915012256/http://forums.relicnews.com/archive/index.php?f-85.html)
@@ -10,24 +10,24 @@ Relic News was a fan site for games created by Relic. It featured very popular f
   - [Archive Dump (locked threads)](http://web.archive.org/web/20140915044040/http://forums.relicnews.com/archive/index.php?f-87.html)
 
 ### Tips
-For using web.archive.org to view backups of the Relic News Forums.
+For using web.archive.org to view backups of the RelicNews Forums.
 
 #### Full Site vs Archive
-There's two versions of the Relic News Forums, most of the time you want to use the Lo-Fi version.
-1. Relic News Forums (Hi-Fi)
+There's two versions of the RelicNews Forums, most of the time you want to use the Lo-Fi version.
+1. RelicNews Forums (Hi-Fi)
   - URL: http://web.archive.org/*/forums.relicnews.com
   - Description: Full HTML site. The first page of most threads are backed up on web.archive.org
-2. Relic News Forums (Lo-Fi)
+2. RelicNews Forums (Lo-Fi)
   - URL: http://web.archive.org/*/forums.relicnews.com/archive/index.php/
   - Description: Simple HTML archival site. As of 2014, all pages of all threads appear to be backed up on web.archive.org.
 
 #### Link Format
 Links in these "bad" formats have less than complete information:
-- http://web.archive.org/*/http://forums.relicnews.com/showthread.php?t=74824 (Hi-Fi with ? )
-- http://web.archive.org/*/http://forums.relicnews.com/showthread.php/t=74824 (Hi-Fi with / )
-- http://web.archive.org/*/http://forums.relicnews.com/archive/index.php/t-74824.html (Lo-Fi with / )
+- http://web.archive.org/web/http://forums.relicnews.com/showthread.php?t=74824 (Hi-Fi with ? )
+- http://web.archive.org/web/http://forums.relicnews.com/showthread.php/t=74824 (Hi-Fi with / )
+- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php/t-74824.html (Lo-Fi with / )
 Links in this "good" format have ~99% complete information:
-- http://web.archive.org/*/http://forums.relicnews.com/archive/index.php?t-74824.html (Lo-Fi with ? )
+- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-74824.html (Lo-Fi with ? )
 If you have a link in the bad format, just take the thread id (like t-74824), and plop it into the good format.
 
 #### Reliable Dates
@@ -38,7 +38,7 @@ If you have a link in the bad format, just take the thread id (like t-74824), an
 
 #### Common errors
 "The Wayback Machine has not archived that URL."
-- Be sure to use the "good" link format above, and try remove extra unnecessary text from the links like this: "&s=1e2d59dd61f9094c151c23c1c9ded7da"
+- Be sure to use the "good" link format above, and try remove extra unnecessary text from the links like this: "&highlight=text", "&s=text", "&perpage=num", "&pagenumber=num".
 "Got an HTTP 301 response at crawl time"
 - Be sure to use the "good" link format above, and Try checking an older backup of the page from an earlier date.
 

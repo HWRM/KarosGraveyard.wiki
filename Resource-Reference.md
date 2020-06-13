@@ -13,7 +13,7 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 
 
 ### File Resources
-- [Homeworld Font (Download)](http://web.archive.org/*/www.selfreplicatingvirus.terminators.co.uk/old_site/microgbe.zip) [Dead link. -Mikali] [Note: The font type is called MicrogrammaDBolExt --Cloaked]
+- [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
 - [Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.
 - [Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)
 - [Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.

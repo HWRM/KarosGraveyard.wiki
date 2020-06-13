@@ -19,7 +19,7 @@ Modding tutorials for Homeworld Remastered.
 - [Custom Race AI Woes and AI Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22029.html)
 - [How to Get the AI to Use/Build/Research a Newly Created Ship](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-71334.html)
 - [How do i get ai to build new ships???](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85182.html)
-- [How to get AI to behave in singleplayer the way it does in multiplayer](http://web.archive.org/*/forums.relicnews.com/showpost.php?p=1132908&postcount=68)
+- [How to get AI to behave in singleplayer the way it does in multiplayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21997.html) - See the "11th Sep 05" post
 - [Making the Keeper Build Ships Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-95007.html)
 
 #### Campaign and Gametype Scripting Related
@@ -126,11 +126,11 @@ Modding tutorials for Homeworld Remastered.
 - [How to Use the AIFR Encoder](Tool;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-1032.html)
 - [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html) by ZeroSF.
-- [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
+- [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 - [Maya Plugs and getting shaders to work right.](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26790.html)
 
 ### IMPORTANT NOTE
-Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22508).  
+Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22508.html).  
 
 
 ## Comments

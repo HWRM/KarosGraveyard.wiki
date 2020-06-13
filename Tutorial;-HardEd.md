@@ -1,8 +1,8 @@
-**How to Use HardEd** by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23651)  
+**How to Use HardEd** by fluffypuppy. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23651.html)  
   
 NOTE: as far as I know, you cannot create new HODs from scratch. You need to open an existing one and then save it as something else.  
   
-HardEd is available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19788).  
+HardEd is available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19788.html).  
   
 
 1\. Run the program.  
@@ -31,7 +31,7 @@ When inputting a number, always place a space before the number. See [this threa
 
 [Tutorials](Tutorial-Reference)
 
-[HardEd](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19788)
+[HardEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19788.html)
 
 ## Comments
 

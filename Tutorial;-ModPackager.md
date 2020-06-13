@@ -81,7 +81,7 @@ Hopefully you'll find this tutorial useful. If you have any questions or concern
 
 [Definition: alias](Dictionary;-Alias)
 
-[Tutorial: Using Mod Packager](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23071)
+[Tutorial: Using Mod Packager](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23071.html)
 
 ## Comments
 

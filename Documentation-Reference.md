@@ -1,7 +1,7 @@
 Documentation and analysis for Homeworld Remastered.
 
 ### Modding
-- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-Relic-News) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65993.html)
+- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-RelicNews) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65993.html)
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
 - [Useful Functions](Function;-Useful-Functions) Handy HWRM functions grouped by type.
 - [Homeworld 2 File-Types/Formats](File-Extensions)
@@ -22,7 +22,7 @@ Documentation and analysis for Homeworld Remastered.
 #### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
 - [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum. Contains lots of documentation on modding HWRM.
-- [Relic News Forums - About](Dictionary;-Relic-News) The modding forum contains lots of documentation on modding Homeworld 2, that still applies to HWRM. Note: Updated tips as of 2020 --Cloaked
+- [RelicNews Forums - About](Dictionary;-RelicNews) The modding forum contains lots of documentation on modding Homeworld 2, that still applies to HWRM. Note: Updated tips as of 2020 --Cloaked
 
 #### Audio
 - [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.

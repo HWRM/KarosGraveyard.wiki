@@ -1,4 +1,4 @@
-**AIFR Encoder Documentation** from a post made to [RelicNews](Dictionary;-Relic-News) by TheMamboMan. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-1032.html)  
+**AIFR Encoder Documentation** from a post made to [RelicNews](Dictionary;-RelicNews) by TheMamboMan. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-1032.html)  
   
 The AIFR encoder is the one that Relic put out. I guess that they didn't need to worry about optimization during development. Some things can take a long time.  
   

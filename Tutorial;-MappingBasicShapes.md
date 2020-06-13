@@ -55,7 +55,7 @@ Read about it [here](UserFunction;-asteroidAdd).
   
 **Discussion:**  
 
-- [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20865&highlight=basic+shapes)
+- [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20865.html)
 
   
 #### Related Pages

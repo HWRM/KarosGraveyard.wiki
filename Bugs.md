@@ -12,7 +12,7 @@ For Homeworld Remastered see the link above. Legacy Homeworld 2 bugs are listed 
 - **Campaigns**
   - Custom campaigns cannot be selected from within the default UI. They can only be loaded via the command-line switch.
   - Campaign descriptions and level thumbnails should be listed in "\*.campaign" files, IMO.
-  - Cannot load levels/maps from outside the (largely) hardcoded level-selection screen. Workaround suggested in [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=1558601#post1558601).
+  - Cannot load levels/maps from outside the (largely) hardcoded level-selection screen. Workaround suggested [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-96294.html), see Mikali's post.
   - Race is set to 1 (Hiigaran) by default in singleplayer campaigns; and, there does not seem to be any way around except by reversing the order of races in "races.lua". See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-87287.html).
 - **Game Rules**
   - It would be better if the entrance of the MS out of hyperspace at the beginning of play were done via scripting, since the workaround for delaying/modifying this is ugly.

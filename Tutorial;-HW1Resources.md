@@ -1,7 +1,7 @@
 **HW1 to HW2 Map Conversion** by Mikali.  
 You can discuss this page [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-66611.html).  
   
-Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65911.html)). Recently, I created my own map converter (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73533.html)), and used it to create my own archive of converted maps.  
+Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22748.html). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65911.html)). Recently, I created my own map converter (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73533.html)), and used it to create my own archive of converted maps.  
   
 There are still some issues, however, related to the map conversion process, that may or may not have been addressed properly in any of the efforts, so far:  
   
@@ -9,7 +9,7 @@ There are still some issues, however, related to the map conversion process, tha
 
 The scale is a bit different in the two games; maps sizes need to be adjusted.  
 In B1FF's map converter, a value equal to the speed of an HW2 frigate divided by the speed of an HW1 frigate (e.g., 161 / 325, or roughly 0.5) is used to scale the maps. This value is also used by my converter.  
-Note: recent investigations over at [RelicNews](Dictionary;-Relic-News) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
+Note: recent investigations over at [RelicNews](Dictionary;-RelicNews) have uncovered that HW may use feet for its units of measurement, whereas HW2 uses meters. If this is true, the correct conversion ratio should be 1 meter / 3.280839895 feet.
 
   
 **2. RU Conversion**  
@@ -279,7 +279,7 @@ Though not directly related to the conversion of maps, another difference that a
 
 [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-66611.html)
 
-[Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
+[Homeworld Classic mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22748.html)
 
 [Homeworld Legacy Map Pack](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65911.html)
 

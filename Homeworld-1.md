@@ -15,7 +15,7 @@
 
 **Source Code**
 
-[HW Source Discussion](http://web.archive.org/*/homesource.nekomimi.us/) Additional discussion related to the HW source-code. Dead link.
+[HW Source Discussion](http://web.archive.org/*/homesource.nekomimi.us/) Additional discussion related to the HW source-code.
 
 [Homeworld SDL](http://web.archive.org/*/www.thereisnospork.com/projects/homeworld/) An SDL port running under Linux.
 

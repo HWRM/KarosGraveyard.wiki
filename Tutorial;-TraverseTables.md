@@ -55,7 +55,7 @@ You could then compare the returned values against, for instance, the makeup of 
   
 **Discussion:**  
 
-- [Tutorial: Retrieving Values from within Different Files](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=24344)
+- [Tutorial: Retrieving Values from within Different Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html)
 
   
 #### Related Pages

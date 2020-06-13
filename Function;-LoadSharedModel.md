@@ -7,7 +7,7 @@ Indicates the object-model this object will reuse.
 For example, the "Hgn_AssaultCorvetteElite" may reuse the model from the "Hgn_AssaultCorvette". In this case, clear the blank argument in the *Model Loading* section and set the \<sObjectToShareModelWith\> argument to "Hgn_AssaultCorvette".  
 Note: only objects of the same type may share models (e.g., ships can only share models with other ships, and asteroids can only share models with other asteroids).  
 Note: this doesn't seem to work with subsystems.  
-Note: according to [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=2164843#post2164843), this function needs to appear near the end of the .ship file or else docking paths get screwed up.
+Note: according to the "27th Feb 07" post [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-138719.html), this function needs to appear near the end of the .ship file or else docking paths get screwed up.
 
   
 #### Example

@@ -56,7 +56,7 @@ Same as above.
   
 **Discussion:**  
 
-- [Discuss](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20726&highlight=instructions)
+- [Discuss](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20726.html)
 
   
 #### Related Pages

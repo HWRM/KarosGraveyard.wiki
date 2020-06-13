@@ -28,7 +28,7 @@ The string "Autosave_" will be always be appended to the beginning of the descri
   
 **Discussion:**  
 
-- [function help](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=24533)
+- [function help](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24533.html)
 
   
 #### Related Pages

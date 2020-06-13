@@ -123,7 +123,7 @@ Anyway, I do hope this helps anyone needing to create a badge in the GIMP, good 
 **Multiplayer Map Thumbnails**  
   
 
-If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=20162). For further details, see Section 11 of Malignus's [Mapping Tutorial](Tutorial;-Mapping).
+If you are creating multiplayer map thumbnails, follow the steps above, but make the image 512x512 pixels. Only fill the top left 360x266 pixels. Leave the rest blank. You can then convert the ".tga" to a ".rot" using Spooky's [ROT Viewer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20162.html). For further details, see Section 11 of Malignus's [Mapping Tutorial](Tutorial;-Mapping).
 
   
 **Conclusion**  
@@ -136,16 +136,16 @@ The next time you fire up HW2 and use the profile maker, you should see a new ba
 **Addendum**  
   
 
-For additional assistance, view this [thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962) over at [RelicNews](Dictionary;-Relic-News).
+For additional assistance, view this [thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21962.html) over at [RelicNews](Dictionary;-RelicNews).
 
   
 #### Related Pages
 
 [Tutorials](Tutorial-Reference)
 
-[The Badge Tutorial (Pics) Updated: 9/14](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15092&perpage=15&pagenumber=1)
+[The Badge Tutorial (Pics) Updated: 9/14](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15092.html)
 
-[Additional Help](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21962)
+[Additional Help](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21962.html)
 
 ## Comments
 

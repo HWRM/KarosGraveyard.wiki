@@ -26,7 +26,7 @@ Links to other useful websites.
 #### Modding
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel
 - [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum
-- [Relic News Forums - About](Dictionary;-Relic-News) Note: Updated tips as of 2020 --Cloaked
+- [RelicNews Forums - About](Dictionary;-RelicNews) Note: Updated tips as of 2020 --Cloaked
 - [Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) Developers of Homeworld 2.
 - [Lua Website](https://www.lua.org/) the programming language
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.

@@ -32,7 +32,7 @@ Definitions and information on Homeworld Remastered modding terminology.
 
 #### R
 - [RDN]](Dictionary;-RDN)
-- [Relic News](Dictionary;-Relic-News)
+- [RelicNews](Dictionary;-RelicNews)
 - [RU](Dictionary;-RU)
 - [rule](Dictionary;-GameRule)
 

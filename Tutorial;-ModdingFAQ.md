@@ -9,7 +9,7 @@ Please direct any comments or questions regarding this FAQ [here](http://web.arc
 4.  *Where can I find scripting information or tutorials?*
 5.  *How do I add new models to the game?*
 6.  *How do I make new thumbnails for maps?*
-7.  *When I try to run Pipakin's [HardPoint Editor with GUI](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=19777) or his [OBJ-\>HOD Importer](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=20048), I get the following error: "The application failed to initialize properly (0xc0000135). Click on OK to terminate the application." What's wrong?*
+7.  *When I try to run Pipakin's [HardPoint Editor with GUI](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19777.html) or his [OBJ-\>HOD Importer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20048.html), I get the following error: "The application failed to initialize properly (0xc0000135). Click on OK to terminate the application." What's wrong?*
 8.  *How do you take a buildable subsystem (specifically, let's say the hyperspace module) and make it so that a ship (specifically, let's say the carrier) has one when you build it (or, for that matter, when it hypers in at the beginning of the game)?*
 9.  *Where do I find all these tools I keep hearing about?*
 10. *What denotes a comment in the script (lua) files [lua, ship, wepn, events, etc.]?*
@@ -49,7 +49,7 @@ Please direct any comments or questions regarding this FAQ [here](http://web.arc
 **Question 1**  
 
 *Q. Where is the best place to go for somebody that has never modded before?*  
-A. Go to the thread, titled [The Newbie Guide to HW2 Modding](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18633), at the top of the page in Tanis Shipyards.
+A. Go to the thread, titled [The Newbie Guide to HW2 Modding](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18633.html), at the top of the page in Tanis Shipyards.
 
   
   
@@ -63,7 +63,7 @@ A. See the above answer.
 **Question 3**  
 
 *Q. How do I add/edit hardpoints using HManager?*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19777) (page 3).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19777.html) (page 3).
 
   
   
@@ -84,7 +84,7 @@ A. Wait for Relic, Delphy, Pesimontis, Spooky, Thought, or others to release a t
 **Question #6**  
 
 *Q. How do I make new thumbnails for maps?*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19412). Also read the last section of Malignus's [Mapping Tutorial](Tutorial;-Mapping).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19412.html). Also read the last section of Malignus's [Mapping Tutorial](Tutorial;-Mapping).
 
   
   
@@ -210,7 +210,7 @@ A. There are a number of things that could be wrong:
 1.  Check and make sure that your new ship has the following in it's directory: a ".ship" file, ".event" file, and ".hod" file with the exact same name as the folder, unless you are using a shared file.
 2.  Run the game with the "-luaTrace" command line switch (without quotes) and check your "hw2.log" file. You can find it in the "homeworld2\bin\release\" directory. When Homeworld 2 crashes, check and see what error messege the file lists. It might help you out a great deal.
 3.  Check and make sure that everything you have in your ".ship" and ".event" file really exists. Make sure that nothing is pointing to an object that does not exist. Also, double-check for spelling errors.
-4.  If all else fails, and you still cannot work out what is going on, ask over at [RelicNews](Dictionary;-Relic-News).
+4.  If all else fails, and you still cannot work out what is going on, ask over at [RelicNews](Dictionary;-RelicNews).
 
   
   
@@ -332,7 +332,7 @@ Now, simply start Homeworld 2 with the new shortcut. The changes should have tak
 **If the mod *is* packed into a single ".big" file:**  
 
 A. Copy the ".big" file into your "homeworld2\Data\" folder. You should not use the "-overrideBigFile" (without quotes) switch, but rather, just use the "-mod \<modname\>.big" (without quotes) switch. Replace \<modname\> with the name of the ".big" file.  
-For further details, see [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21462).
+For further details, see [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21462.html).
 
   
 
@@ -377,28 +377,28 @@ Then there's [Angelfire](http://web.archive.org/*/www.angelfire.lycos.com/). Thi
 **Question #28**  
 
 *Q. How do you add the %HW2_ROOT% environmental parameter, required by the [RDN Tools](Tool;-RDN-Tools) and other modding tools, to your OS?*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html).
 
   
   
 **Question #29**  
 
 *Q. Is There Any Modeling Tools For Freeee!*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22744).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22744.html).
 
   
   
 **Question #30**  
 
 *Q. dam where can i get maya 3*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22547).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22547.html).
 
   
   
 **Question #31**  
 
 *Q. Has anyone put any HW1 ships into HW2??*  
-A. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20745).
+A. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20745.html).
 
   
   
@@ -450,7 +450,7 @@ A. See [this page](Tutorial;-Music2MP3).
 **Question #38**  
 
 *Q. Where can I find a few tutorials on how to use maya to get ships into HW2?*  
-A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-Relic-News). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
+A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-RelicNews). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
 [Rob's tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-28285.html)  
 [evillejedi's tutorial #1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
 [evillejedi's tutorial #2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
@@ -459,7 +459,7 @@ A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-R
   
 **Question #**  
 
-[Newbie Guide](http://web.archive.org/*/forums.relicnews.com/showthread.php?threadid=18633)
+[Newbie Guide](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18633.html)
 
 
 #### Related Pages

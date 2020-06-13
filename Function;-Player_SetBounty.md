@@ -21,7 +21,7 @@ Note: this function only applies within the Homeworld Classic mod by B1FF.
 
 [Function Reference](Function-Reference)
 
-[Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
+[Homeworld Classic mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22748.html)
 
 ## Comments
 

@@ -42,7 +42,7 @@ Save it.
 
 [Tutorials](Tutorial-Reference)
 
-[SOUND IMPORT HACKED!!! Step-by-step info inside](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&postid=295798#post295798)
+[SOUND IMPORT HACKED!!! Step-by-step info inside](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21263.html)
 
 [AIFR Encoder Documentation](Tool;-AIFREncoder)
 

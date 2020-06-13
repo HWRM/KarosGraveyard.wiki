@@ -1,4 +1,4 @@
-**How to Create MP Level Thumbnails** by UberJumper. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23057)  
+**How to Create MP Level Thumbnails** by UberJumper. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23057.html)  
   
 The following tutorial explains how to create image thumbnails for your level files using Photoshop Elements (much cheaper than Real Photoshop). I've done this tutorial because none of the image software I have appears to save TGA files correctly for use as level thumbnails. I'll be looking into trying to get TGA files to work with Photoshop Elements as well (can't use it to create badges either).  
 Note: This is the method I had to use to do this, and the resulting dds and rot files are substantially smaller than the new TGA file method used in the HW Classic Game Rules modification.  
@@ -9,7 +9,7 @@ If anyone's got any official Relic methods for creating these ROT files, that'd 
 **Required Software:**  
 
 - Relic [RDN tools](Tool;-RDN-Tools) (specifically the DDS Plugin)
-- [Spooky's ROT Tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20162)
+- [Spooky's ROT Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20162.html)
 - [Photoshop Elements](http://web.archive.org/*/www.adobe.com/products/tryadobe/download.jsp?ftpID=1915) (comes with some Wacom Tablets)
 - The "[defaultmapthumbnail.DDS](http://web.archive.org/*/www.relicnews.com/images/homeworld2/modding/defaultmapthumbnail.DDS)" file (can also be extracted from the "homeworld2.big" file)
 

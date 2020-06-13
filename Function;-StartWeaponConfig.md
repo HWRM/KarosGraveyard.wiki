@@ -29,7 +29,7 @@ This function is called within a ".wepn" file, and defines the characteristics o
 15. **\<fFireTime\>:** Delay between shots, in seconds.
 16. **\<fBurstFireTime\>:** Duration of a burst, in seconds. Divide this value by **\<iFireTime\>** to determine how many shots are fired per burst.
 17. **\<fBurstWaitTime\>:** Delay between bursts, in seconds.
-18. **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. ([Band Box/Drag Attack](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=247193&highlight=ShootAtSecondaries#post247193))
+18. **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. See mecha's "30th Sep 03" post [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17737.html) on Band Box/Drag Attack.
 19. **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW!**).
 20. **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
 21. **\<fMaxDeclinationSpeed\>:** Vertical tracking speed of the weapon.
@@ -54,7 +54,7 @@ This function is called within a ".wepn" file, and defines the characteristics o
 
 ## Comments
 
-Updated with mecha's descriptions (slightly modified) from [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=17988).
+Updated with mecha's descriptions (slightly modified) from [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17988.html).
 
 --Thought (2003-09-30 17:36:37)
 

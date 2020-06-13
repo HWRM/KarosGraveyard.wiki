@@ -689,7 +689,7 @@ No additional arguments.
 
 [addShipAbility()](Function;-AddShipAbility)
 
-[Information Provided by mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18156)
+[Information Provided by mecha](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18156.html)
 
 [Function Reference](Function-Reference)
 

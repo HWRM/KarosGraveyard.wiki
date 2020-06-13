@@ -143,7 +143,7 @@ The below info needs to be updated for HWRM:
 
   
 #### Discussion:
-- [Full Listing of Keyboard Controls](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15289)
+- [Full Listing of Keyboard Controls](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15289.html)
 - [Print & Cut HW2 Keyboard Diagram (Large Images)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21881.html)
 
 ## Comments

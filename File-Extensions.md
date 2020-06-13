@@ -37,7 +37,7 @@ Files with these extensions are not valid Lua files:
 - .ucs, .dat localized text strings (acronym = unicode strings?)
 - .lpr
 - .aep
-- .st shader textures. See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=1696249#post1696249).
+- .st shader textures. See the first post on "2nd Sep 06" [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-101507.html).
 - .vp
 - .fp
 - .ma Maya scene file

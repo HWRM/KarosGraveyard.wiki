@@ -44,7 +44,7 @@ Lastly, there's no point in changing the following items, as you cannot build th
 
 [Tutorials](Tutorial-Reference)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=19600)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19600.html)
 
 ## Comments
 

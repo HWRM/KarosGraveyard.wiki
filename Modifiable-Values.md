@@ -1,4 +1,4 @@
-([Information provided by mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=18844))  
+([Information provided by mecha](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18844.html))  
   
 
 #### These can be used in Research or in Multipliers

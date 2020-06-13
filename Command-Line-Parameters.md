@@ -1,17 +1,11 @@
 **Homeworld2.exe Command-Line Parameters**  
   
 #### Instructions
-(from the [HW2 Modding FAQ](Tutorial;-ModdingFAQ))  
-
 Go to the directory where you installed Homeworld 2 and go to the "\bin\release\" folder and find the file called "homeworld2.exe"
-
-  
 
 Example:  
 
 `"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"`
-
-  
 
 Right-click on this file and select **Create Shortcut** from the drop-down menu.  
 After you do this there should be a new icon at the end of the list called "homeworld2.exe". Right-click on that icon and select **Cut** from the menu.  
@@ -20,17 +14,11 @@ Right-click on this icon again and click on **Properties** from the drop down me
 
 `"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"`
 
-  
-
 At the end of this line add a space and then "-overrideBigFile" (without quotes). So, in the end your target line will look like this:  
 
 `"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe" -overrideBigFile`
 
-  
-
 Finally, click on the **Ok** button.
-
-  
 
 -----
 

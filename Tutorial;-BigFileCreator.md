@@ -1,4 +1,4 @@
-**How to Create a ".big" File Using "archive.exe"** by jpaugh78, FrankDark, and Mikali. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336&highlight=tutorial+wiki)  
+**How to Create a ".big" File Using "archive.exe"** by jpaugh78, FrankDark, and Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20336.html)  
   
 
 Note: at the moment, this tutorial will only work if you have Homeworld 2 installed in a directory that has no spaces in its name (e.g., "Program Files"). You can manually fix this by replacing "Program Files" with "Progra\~1". This also means you'll have trouble adding the "build and research" directory to you mod. You'll have to open up the ".list" file and surround any paths with this directory in them with quotes. Don't change any directory names to their short path names if the directories are anywhere in the "Homeworld2" directory.
@@ -8,7 +8,7 @@ With some help from other people in the Relic Community, I have put together a s
   
 
 Note: if you did not install Homeworld 2 into "C:\Program Files\Sierra\Homeworld2", then you will need to change all references to it so that they reflect the correct installation directory.  
-Note: if you've set up your HW2 Root, you can replace all references to the HW2 installation directory with %HW2_ROOT%. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850) for more detailed instructions.
+Note: if you've set up your HW2 Root, you can replace all references to the HW2 installation directory with %HW2_ROOT%. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html) for more detailed instructions.
 
   
 Okay, before you do this tutorial, make sure you have copied the "archive.exe" tool into your "\Homeworld2" directory. You can find it in "C:\Program Files\Relic Developer's Network\tools\bin".  
@@ -126,8 +126,8 @@ Thanks goes to FinalCat for actually figuring this out...but I helped him....kin
   
 **Discussion:**  
 
-- [Big File Creator Tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20336)
-- [.bat file for .big creation](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=20409&highlight=batch+files)
+- [Big File Creator Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20336.html)
+- [.bat file for .big creation](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20409.html)
 
   
 #### Related Pages
@@ -135,7 +135,7 @@ Thanks goes to FinalCat for actually figuring this out...but I helped him....kin
 - [Tutorials](Tutorial-Reference)
 - [RDN Tools](Tool;-RDN-Tools)
 - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc)
-- [How to Add the HW2_ROOT Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
+- [How to Add the HW2_ROOT Parameter to Windows 9X](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html)
 
 ## Comments
 

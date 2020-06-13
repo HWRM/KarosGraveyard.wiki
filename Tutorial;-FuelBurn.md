@@ -139,7 +139,7 @@ All parameters are the same as for **FuelBurn_Initialize()**.
 
 [Tutorials](Tutorial-Reference)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21258&highlight=instructions)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21258.html)
 
 ## Comments
 
