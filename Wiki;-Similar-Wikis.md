@@ -41,7 +41,7 @@ In May 2020 I fully reconstructed the original Karos Graveyard on GitHub ([detai
 - Contributors: ~[6](https://hwmod.fandom.com/wiki/Special:ListUsers)  
 - Admins: Sastrei  
 - History: On March 17, 2015 Sastrei founded the Fandom Homeworld Modding Wiki. The site was inspired by the original Karos Graveyard, and aimed to be the home for modding information on all the Homeworld series games. The Homeworld Remastered section was started from scratch, and manually copied some information from the orginal Karos Graveyard and Gearbox Forums. The site grew to over 80 pages, however as of March 2020 its still missing most of the information from the original Karos Graveyard.
-- Cons: Missing most of the content from the original Karos Graveyard. Many people do not like the Fandom platform, and its cluttered with ads. The scope may be too large (for example if a user is searching for HWRM modding info, they may see results from say DOK cluttering the search results). Can't edit pages locally with Git.
+- Cons: Missing most of the content from the original Karos Graveyard. Many people do not like the Fandom platform, and its cluttered with ads. The scope of the site may be too large (for example if a user is searching for HWRM modding info, they may see HW1/C/2/DOK info cluttering the search results). Can't edit pages locally with Git.
 
 ### BitBucket Homeworld Remastered Mod Feature Resource
 - Link: https://bitbucket.org/EatThePath/homeworld-remastered-mod-feature-resource/wiki/Index  
