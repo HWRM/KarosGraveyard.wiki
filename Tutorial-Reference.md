@@ -1,8 +1,9 @@
 Modding tutorials for Homeworld Remastered.
 
 #### General
-- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
 - [Tutorial Wishlist](Tutorial;-Wishlist)
+- [First Steps](Tutorial;-First-Steps) to start modding
+- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php)
 - [Tutorials by FleetCommand](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83788.html)
 - [Maya Tutorials](http://web.archive.org/*/www.cgtalk.com/showthread.php?t=6360)
