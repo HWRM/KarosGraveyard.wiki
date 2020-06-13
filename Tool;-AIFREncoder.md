@@ -14,6 +14,8 @@ Another note about sound effects:
 
 These are corner cases that we wouldn't have to deal with if the source for HW goes open source (hopefully!)  
 The underwater sound can either be an incorrect header or just too low of a bitrate. Delphy's AIFR editor allows direct manipulation of the codecbitrate if you want to try to.  
+
+Note: Change "**.fda**" extensions to "**.aifr**", the formats are the same.  
   
 **Discussion:**  
 

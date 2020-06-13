@@ -7,6 +7,7 @@
 4.  Download the [Relic Sound Tools](http://web.archive.org/*/www.kgcooper.com/jg/resources/rlc_sound_tools.exe) and open the ".aifr" file that resulted from the last step with this. Change to the proper settings and save. [Make sure and read the [AIFR Encoder Documentation](Tool;-AIFREncoder). It gives some explanantion as to what the proper settings should be. --Mikali]
 5.  Copy to the proper directory, rename to ".fda", and change scripts [see next section] if necessary!
 
+Note: The "**.fda**" and "**.aifr**" formats are the same.  
   
 Rock on.  
   

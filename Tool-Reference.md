@@ -1,6 +1,7 @@
-Modding tools for Homeworld Remastered.
+Modding tools and utilities for Homeworld Remastered.
 
 ### Tools & Utilities
+- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools.
 - [List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-Relic-News).
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
@@ -89,8 +90,8 @@ Modding tools for Homeworld Remastered.
 - [POV-Ray Solar System Generator](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/povsolarsys.htm) by Mikali. Useful for generating level backgrounds.
 
 #### Sound
-- [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2.
-- [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip)
+- [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2. (hw2mt Musicconvertor)
+- [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip) Used for .AIFR and .FDA files
 - [Winamp .AIF Plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll)
 - [Homesong](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/Homesong.exe) Extracts Homeworld 1 music.[Dead link.]
 - [Penesound](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/penesound.zip) Extracts all HW and HW:C sound files.[Dead link.]

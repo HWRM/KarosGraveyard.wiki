@@ -1,5 +1,8 @@
 List of dumps.
 
+#### Exe Strings
+- [Executable Strings](Dump;-Exe-Strings) All strings from the HWRM executable.
+
 #### Globals Dumps
 Generated using "ThoughtDump.lua".
 - [UI Dump](Dump;-UI)

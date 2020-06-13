@@ -20,7 +20,8 @@ Example:
 ```bash
 Archive.exe -a HW2Ships.big -e my_mod
 ```
-Repeat this step as necessary to add more data to your mod folder.  
+Repeat this step as necessary to add more data to your mod folder.
+
 4. At this point we should delete any files we're not interested in modifying. If I only cared about making ion frigates twice as fast, I could delete every other file except `my_mod\ship\hgn_ioncannonfrigate\hgn_ioncannonfrigate.ship` as this is the file I'll need to change.
 
 ### Start Modding
@@ -49,7 +50,8 @@ To run a mod locally in HWRM without needed to publish it for the public, we can
 ```
  -moddatapath GBXTools\WorkshopTool\my_mod
 ```
-You can move your mod around, but keep in mind the game begins its search from the root directory `Homeworld` folder.  
+You can move your mod around, but keep in mind the game begins its search from the root directory `Homeworld` folder.
+
 3. **Launch the game to see your changes!**
 
 When you're happy with your mod and want others to be able to subscribe to it on Workshop so they can play it too, you'll need to publish it. See the [Workshop Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527) to do so.

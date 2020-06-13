@@ -3,6 +3,7 @@ Documentation and analysis for Homeworld Remastered.
 ### Modding
 - [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-Relic-News) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65993.html)
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
+- [Useful Functions](Function;-Useful-Functions) Handy HWRM functions grouped by type.
 - [Homeworld 2 File-Types/Formats](File-Extensions)
 - [Big List of Error Messages](Error-Messages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikali]
 - [Logfiles Explained](Logfiles)
@@ -15,6 +16,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Function Reference in HTML Help Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70162.html) by Mikali.
 - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
 - [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
+- [Patch Preview](Patch-Preview)
 - [Ideas and Speculation](Ideas-and-Speculation)
 
 #### Modding Discussion
