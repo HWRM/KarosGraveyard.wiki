@@ -30,7 +30,7 @@ Links to forum threads discussing modding ideas and speculation for Homeworld Re
 #### Game Recordings
 - [The Skinny on Game Recordings](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=49648) What we currently know about game recordings. [Out of date (see below). -Mikali]
 - [Recorded Games](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=74824) by [SnakeChiken](SnakeChiken). Working (somewhat) code re-enabling recorded games in HW2.
-- [Recorded Games in the Homeworld 2 Demo](http://web.archive.org/*/forums.relicnews.com/archive/index.php?t-15147.html) In the demo recordings worked for skirmish games but not multiplayer. I think similar is true for v1.0, however I'm not sure if anything works in HW2 v1.1.
+- [Recorded Games in the Homeworld 2 Demo](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15147) In the demo recordings worked for skirmish games but not multiplayer. I think similar is true for v1.0, however I'm not sure if anything works in HW2 v1.1.
 
 
 ## Comments

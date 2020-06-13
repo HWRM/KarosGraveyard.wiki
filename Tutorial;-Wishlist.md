@@ -1,7 +1,6 @@
 **Tutorial Wishlist**  
   
-
-<http://forums.relicnews.com/showthread.php?t=69544>
+[Build Column](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=69544)
 
 ATI tutorial
 

@@ -15,7 +15,7 @@ Modding tutorials for Homeworld Remastered.
 - [Mod Data Precedence](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=91088) Discussion regarding the order in which mod data is overridden when using the "-overrideBigFile" command-line switch.
 
 #### AI Related
-- <http://forums.relicnews.com/showthread.php?t=22029>
+- [Custom Race AI Woes and AI Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22029)
 - [How to Get the AI to Use/Build/Research a Newly Created Ship](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=71334)
 - [How do i get ai to build new ships???](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85182)
 - [How to get AI to behave in singleplayer the way it does in multiplayer](http://web.archive.org/*/forums.relicnews.com/showpost.php?p=1132908&postcount=68)
@@ -122,7 +122,7 @@ Modding tutorials for Homeworld Remastered.
 - [How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23651)
 - [How to Create a ".big" File Using "archive.exe"](Tutorial;-BigFileCreator) by jpaugh78, FrankDark, and Mikali. "archive.exe" is a command-line utility that is part of the RDN Tools package. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20336)
 - [How to Create a ".big" File Using ModPackager](Tutorial;-ModPackager) by UberJumper and Mikali. ModPackager is a simplified, GUI utility that comes with the [RDN Tools](Tool;-RDN-Tools) December 2003 Update. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23071)
-- [How to Use the AIFR Encoder](Tool;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/archive/index.php/t-1032)
+- [How to Use the AIFR Encoder](Tool;-AIFREncoder) from a post made by TheMamboMan. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=1032)
 - [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=22850) by ZeroSF.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/*/forums.relicnews.com/showthread.php?p=639350) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
