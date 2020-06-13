@@ -1,3 +1,5 @@
+Documentation and analysis for Homeworld Remastered.
+
 ### Modding
 - [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-Relic-News) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
 - [Homeworld 2 File-Types/Formats](File-Extensions)
@@ -6,6 +8,7 @@
 - [Modifiable Values](Modifiable-Values)
 - [List of ship hardpoints](Ship-Hardpoints) [Needs work. -Mikali]
 - [List of non-functional ships](Non-Working-Ships)
+- [List of Mission Objectives](Mission-Objectives) by Mikali.
 - [Map File Spec (BIG)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18856)
 - [SCAR (SCripting At Relic) Reference](SCAR)
 - [Function Reference in HTML Help Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) by Mikali.

@@ -1,3 +1,5 @@
+List of variables.
+
 #### A
 - [AIGlobalVariables](Variable;-AIGlobalVariables)  
 - [ArmourAndShields](Variable;-ArmourAndShields)  

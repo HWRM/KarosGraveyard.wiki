@@ -1,3 +1,6 @@
+Links to forum threads discussing modding ideas and speculation for Homeworld Remastered.
+
+- [Mod Ideas Mega Thread](https://forums.gearboxsoftware.com/t/mod-ideas-mega-thread/636800/1)
 - [Homeworld 2 Source-code Speculation](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=92883)
 - [Elite Modding Taskforce (EMT)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=28728)
 - [Relic Forums - Elite modding taskforce: what needs to be figured out?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29009) Modding issues that the community should tackle.
@@ -22,7 +25,6 @@
 - [Weapons with a minimum range](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94923)
 - [Launching, reloadable missiles](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=95782)
 - [modular single player scripts](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=97055)
-- [Mission Objective Brainstorming](Mission-Ideas) by Mikali.
 - [New campaign idea: Homeworld - Crusade](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=118110)
 
 #### Game Recordings
@@ -34,5 +36,5 @@
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
+Updated Formatting? Yes  
 Updated for HWRM? Initial  

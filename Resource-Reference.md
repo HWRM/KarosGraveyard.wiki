@@ -1,4 +1,4 @@
-Useful script and file resources.
+Useful file resources for Homeworld Remastered, including scripts and mod features.
 
 ### Scripts
 - [Decompiled Scripts](Resource;-DecompiledScripts)

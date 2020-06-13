@@ -1,3 +1,5 @@
+Links to other useful websites.
+
 #### Community
 - [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
 - [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/57) Developer forums
@@ -10,7 +12,7 @@
 - [Brick Formation](https://brickformation.com/themes-all/1521) Official lego sets
 
 #### General
-- [Encyclopedia Hiigara](https://homeworld.fandom.com/wiki/Main_Page) Wiki site on Homeworld series Ships, Missions, and Lore.
+- [Encyclopedia Hiigara](https://homeworld.fandom.com) Wiki site on Homeworld series Ships, Missions, and Lore.
 - [Homeworld Remastered Manual](https://homeworld.fandom.com/wiki/Homeworld_Remastered_Manual)
 - [Official Site](https://www.homeworldremastered.com/)
 - [Gearbox Site](https://www.gearboxsoftware.com/game/homeworld-remastered-collection/) Developer site
@@ -42,14 +44,7 @@
 
 ## Comments
 
-The link to 'Homeworld IRC Chat' no longer seems to work.
-
---Mikali (2006-04-24 00:20:46)
-
-Fixed.
-
---Thought (2006-04-24 03:33:25)
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  

@@ -1,7 +1,4 @@
-**Mission Ideas**  
-  
-The purpose of this page is to compile a list of mission ideas that can then later be assembled into working missions, possibly using automation. The ideas are in subject/verb/object/modifier format (e.g., player must engage and defeat the enemy unit docked to the enemy station, while remaining undetected).  
-  
+This is a list of potential mission objectives that can be used in missions, possibly using automation. The objectives are in subject/verb/object/modifier format (e.g., player must engage and defeat the enemy unit docked to the enemy station, while remaining undetected).  
 
     SUBJECT        VERB        SBJ-MODIFIER    OBJECT      OBJ-MODIFIER
         

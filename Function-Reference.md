@@ -971,4 +971,4 @@ The page-creation form is missing on the main page.
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

@@ -1,5 +1,4 @@
-#### User-Created Functions
-If you've created any functions that you feel are useful, and would like to share them, please list them here.  
+List of user-created functions. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
 [Search for UserFunctions](https://github.com/HWRM/KarosGraveyard/search?q=UserFunction&type=Wikis)  
 
 -----

@@ -1,3 +1,5 @@
+List of dumps.
+
 #### Globals Dumps
 Generated using "ThoughtDump.lua".
 - [UI Dump](Dump;-UI)

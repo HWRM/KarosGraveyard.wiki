@@ -1,4 +1,4 @@
-Definitions and light documentation for terminology used in Homeworld Remastered and on this wiki.
+Definitions and information on Homeworld Remastered modding terminology.
 
 #### A
 - [alias](Dictionary;-Alias)
