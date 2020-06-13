@@ -6,8 +6,8 @@ Generated using "ThoughtDump.lua".
 - [Gametype Dump](Dump;-Gamerule)
 - [AI Dump](Dump;-AI)
 - [Autoexec Dump](Dump;-Autoexec)
-- [Matvec Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72812)
-- [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309)
+- [Matvec Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-72812.html)
+- [Objects Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26309.html)
 
 #### Other Stuff
 - [Dump/Scope Log](Dump;-Log) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").

@@ -89,18 +89,18 @@ TF_LUMINANCEALPHA"
   
 **Useful Threads:**  
 
-- [DOCK info dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19853)
-- [MRKR Info Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19891)
-- [VB.NET HOD Definition (Long Post)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20327)
-- [.HOD file format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=15510)
-- [.big file format described in detail](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=87631)
-- [Complete .wepn file info](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20820)
-- [Delving the secrets of MADSTATE!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=29077)
-- [Homeworld 2 File Format Specs Request](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20959)
-- [HOD File Format (Regardless of type)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=99226)
-- [MAD File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=106665)
-- [LuaC undump - what does it all mean?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=136785)
-- [NIS File Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=142370)
+- [DOCK info dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19853.html)
+- [MRKR Info Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19891.html)
+- [VB.NET HOD Definition (Long Post)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20327.html)
+- [.HOD file format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15510.html)
+- [.big file format described in detail](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-87631.html)
+- [Complete .wepn file info](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20820.html)
+- [Delving the secrets of MADSTATE!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29077.html)
+- [Homeworld 2 File Format Specs Request](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20959.html)
+- [HOD File Format (Regardless of type)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-99226.html)
+- [MAD File Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-106665.html)
+- [LuaC undump - what does it all mean?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-136785.html)
+- [NIS File Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-142370.html)
 
   
 #### Related Pages

@@ -5,7 +5,7 @@
 Defines a hardpoint that can contain a subsystem such as a production facility, a subsystems module (eg. platform control, research module), a sensor system or a buildable weapon.  
 Note: it is recommended that the hardpoint is one that exists on the HOD file.  
 Note: See this [discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=23059) on invisible hardpoints.  
-Note: See this [discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57202) on innate and indestructible hardpoints.
+Note: See this [discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57202.html) on innate and indestructible hardpoints.
 
   
 #### Example
@@ -28,9 +28,9 @@ Note: the above example defines a hardpoint on a Vaygr carrier, able to build on
   
 #### Related Pages
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23059)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23059.html)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=57202)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57202.html)
 
 [Function Reference](Function-Reference)
 

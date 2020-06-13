@@ -1,6 +1,6 @@
 **HW2 Keyboard Shortcuts**  
 
-Visit [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21881) for a printable graphical chart.
+Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21881.html) for a printable graphical chart.
 
   
 **Selection**  

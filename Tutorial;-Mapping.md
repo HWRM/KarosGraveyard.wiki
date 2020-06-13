@@ -33,7 +33,7 @@ Note: this tutorial deals primarily with making maps for multiplayer and CPU mat
 
 [Tutorials](Tutorial-Reference)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19221)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19221.html)
 
 [Download in MS Word format](http://web.archive.org/*/www.craiggie.net/How%20to%20Map%20for%20Homeworld%202.doc)
 

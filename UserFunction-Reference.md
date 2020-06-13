@@ -26,8 +26,8 @@ These functions go into "Homeworld2\Bin\Autoexec.lua".
 - [SobGroup_GetDistanceToSobGroup](UserFunction;-SobGroup_GetDistanceToSobGroup) by SunTzu.
 - [Player_IsLocal](UserFunction;-Player_IsLocal) by Mikali. Returns true if the player is the local player.
 - [Universe_RandomPlayerList](UserFunction;-Universe_RandomPlayerList) by Mikali. Returns a randomized list of player indices as the contents of a table.
-- [Player_LaunchAllFromSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
-- [Player_ActivateGravwellOnSelected](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=61049) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
+- [Player_LaunchAllFromSelected](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
+- [Player_ActivateGravwellOnSelected](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
 - [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 - [SobGroup_ExitHyperSpaceDirection](UserFunction;-SobGroup_ExitHyperSpaceDirection) by Mostly_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
 
@@ -46,16 +46,16 @@ These functions go into "Homeworld2\Bin\Autoexec.lua".
 
 #### Mathematical Functions
 - [round](UserFunction;-round) rounds a number to the nearest integer.
-- [Random Number Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85101) by Mikali.
-- [Trigonometric Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=72808) by Mikali. Some extra trig functions not found by default in Lua.
-- [Vector Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84993) by Mikali. Some vector manipulation functions.
-- [Shape Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=119499) by Mikali. Some 2D and 3D curve and surface functions.
+- [Random Number Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85101.html) by Mikali.
+- [Trigonometric Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-72808.html) by Mikali. Some extra trig functions not found by default in Lua.
+- [Vector Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-84993.html) by Mikali. Some vector manipulation functions.
+- [Shape Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-119499.html) by Mikali. Some 2D and 3D curve and surface functions.
 
 #### String Manipulation
 - None.
 
 #### Table Manipulation
-- [Table Manipulation Functions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=85103) by Mikali.
+- [Table Manipulation Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85103.html) by Mikali.
 
 #### System Facilities
 [HW2Path](UserFunction;-HW2Path) by TamerLane. Finds and returns the full HW2 path

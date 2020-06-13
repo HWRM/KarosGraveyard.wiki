@@ -165,7 +165,7 @@ Note: for further details regarding the setup and usage of the HW2_ROOT environm
 - [Download Mirror](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/homeworld2_rdn.exe)
 - [Download Mirror (for the December 2003 update)](http://web.archive.org/*/www.relicnews.com/files/homeworld2/modding/hw2_rdn_update.exe)
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22850)
-- [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181)
+- [RDN Lua scripts - versions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-90181.html)
 
 ## Comments
 

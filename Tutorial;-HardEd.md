@@ -23,7 +23,7 @@ b. Click on any of the values once, then click again so that the text is editabl
   
 #### Notes
 
-When inputting a number, always place a space before the number. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=88720) for more information.
+When inputting a number, always place a space before the number. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88720.html) for more information.
 
   
   

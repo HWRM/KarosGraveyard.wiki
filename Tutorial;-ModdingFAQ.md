@@ -1,11 +1,11 @@
 **HW2 Modding FAQ**  
   
-Please direct any comments or questions regarding this FAQ [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20011) or [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993).  
+Please direct any comments or questions regarding this FAQ [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20011.html) or [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65993.html).  
   
 
 1.  *Where is the best place to go for somebody that has never modded before?*
 2.  *I just changed some things but nothing happens when I start my game. Where are the changes I made?*
-3.  *How do I add/edit hardpoints using [HManager](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19777)?*
+3.  *How do I add/edit hardpoints using [HManager](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19777.html)?*
 4.  *Where can I find scripting information or tutorials?*
 5.  *How do I add new models to the game?*
 6.  *How do I make new thumbnails for maps?*
@@ -350,7 +350,7 @@ Things you can do to bring it back:
   
 
 - Undo changes to the files you edited. If it still sucks, or you don't remember the lines, delete the files.
-- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\data\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) into the folder (bad thing). [Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.]
+- If you still could not find the error (sometimes you could see no forest because of all the trees), delete the folders under "homeworld2\data\" (except the "Animatics" folder) and re-extract [evillejedi's Fully Decompiled 1.1 Data.zip](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27089.html) into the folder (bad thing). [Note: this is actually not a good idea, as evillejedi's archive is buggy. Just try extracting the individual files you need, one at a time.]
 - Remove the "-overrideBigfile" (without quotes) from the Shortcut (extremly bad!).
 - Use the "-luatrace" (without quotes) command-line switch. It enables an error log, called "hw2.log", that describes the errors that occured in detail. Post this log on the forums when asking for help with your mod.
 
@@ -451,7 +451,7 @@ A. See [this page](Tutorial;-Music2MP3).
 
 *Q. Where can I find a few tutorials on how to use maya to get ships into HW2?*  
 A. Evillejedi and Rob's tutorials can both be found on [RelicNews](Dictionary;-Relic-News). Both cover a lot of information on how to mod in ships using maya. Rob covers Maya 3.0 exclusivly with full video. Evillejedi covers Maya 5.0 and will work generally in Maya 3.0.  
-[Rob's tutorial](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=28285)  
+[Rob's tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-28285.html)  
 [evillejedi's tutorial #1](http://web.archive.org/*/warlords.swrebellion.com/tut.php)  
 [evillejedi's tutorial #2](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_MAYA_INSTALL/TUTORIAL_MAYA_INSTALL.php)  
 [evillejedi's tutorial #3](http://web.archive.org/*/warlords.swrebellion.com/tutorials/TUTORIAL_SHIP_IMPORT/TUTORIAL_SHIP_IMPORT.php)

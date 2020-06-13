@@ -36,9 +36,9 @@ Also: if the files are extracted as "**.fda**" instead of "**.aifr**" you can ju
 
 [Tutorials](Tutorial-Reference)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21181)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21181.html)
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=17565)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17565.html)
 
 ## Comments
 

@@ -1,7 +1,7 @@
 ### Collections
 - [Homeworld 2 Clean Data Resource Project](https://www.moddb.com/games/homeworld-2/downloads/decompiled-data-folder)
-- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=84201) by Mikali. [Deprecated] evillejedi's data directory ran through a pretty-printer.
-- [Decompiled 1.1 Data Directory](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27089) by evillejedi. [Deprecated]
+- [Decompiled & Pretty-Printed 1.1 Data Directory](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-84201.html) by Mikali. [Deprecated] evillejedi's data directory ran through a pretty-printer.
+- [Decompiled 1.1 Data Directory](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27089.html) by evillejedi. [Deprecated]
 - [LeftHandBlack's "data.zip"](Resource;-ArchiveDataZip) [Depreciated]
 - [RDN Tools](Tool;-RDN-Tools) There's a bunch of them in the "data" directory.
 
@@ -10,8 +10,8 @@
 - [Data\leveldata\multiplayer\Deathmatch.lua](Resource;-Deathmatch) by Mikali. A working, decompiled "Deathmatch.lua".
 - [Data\leveldata\campaign\ascension\m01_tanis\m01_tanis.lua](Resource;-SampleCampaignLUA) by Mikali. A tidied-up version of Mission 1's ".lua" file.
 - [Data\ui\newui\ingamemenu.lua](Resource;-Ingamemenu) by Mikali. A working, decompiled "ingamemenu.lua".
-- [Data\ai\Default.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=20678)
-- [Data\ai\ClassDef.lua](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=19578)
+- [Data\ai\Default.lua](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20678.html)
+- [Data\ai\ClassDef.lua](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19578.html)
 
 
 #### Files Translated by Thought
@@ -33,8 +33,8 @@ See [data/](http://web.archive.org/*/archives.hw2.info/data/) for a more complet
 
 
 #### Related Pages
-- [List of Files That Don't Decompile Properly](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66843) [Closed thread. See **RDN Lua scripts - versions**, below, instead.]
-- [RDN Lua scripts - versions](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=90181) Comparison of the script sources included in the RDN Toolkit with their translated counterparts. Includes a short list of files that weren't decompiled properly.
+- [List of Files That Don't Decompile Properly](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-66843.html) [Closed thread. See **RDN Lua scripts - versions**, below, instead.]
+- [RDN Lua scripts - versions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-90181.html) Comparison of the script sources included in the RDN Toolkit with their translated counterparts. Includes a short list of files that weren't decompiled properly.
 
 
 ## Comments

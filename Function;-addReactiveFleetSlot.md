@@ -3,7 +3,7 @@
 #### Description
 
 Adds a reactive fleet slot in singleplayer.  
-See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763) by Mecha.
+See [this post](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27763.html) by Mecha.
 
   
 #### Example
@@ -25,7 +25,7 @@ See [this post](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=2
 
 [Function Reference](Function-Reference)
 
-[Post by Mecha](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=27763)
+[Post by Mecha](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27763.html)
 
 ## Comments
 

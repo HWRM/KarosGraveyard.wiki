@@ -4,8 +4,8 @@
 
 - [HW1 Dialogue](http://web.archive.org/*/pages.infinit.net/zuiljin/list.csv)
 - [Modding Tools](http://web.archive.org/*/jstonline.tgu.org.uk/downloads9.htm)
-- [Homeworld Music Track Names](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=80903)
-- [Homeworld performance tweaks](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=118703)
+- [Homeworld Music Track Names](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-80903.html)
+- [Homeworld performance tweaks](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-118703.html)
 
 **Modding**
 

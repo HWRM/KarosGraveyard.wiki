@@ -6,7 +6,7 @@
 
 2006-01-19: The [Variable Reference](Variable-Reference) has been greatly expanded; and, there are 3 new [Scope](Scope-Reference) pages. --Mikali
 
-2006-01-16: Some progress has been made filling in gaps in the [Function Reference](Function-Reference). Sometime soon, I might make a new release of the downloadable, [HTML Help version](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) (to include the entirety of the Scripting Reference, as well). --Mikali
+2006-01-16: Some progress has been made filling in gaps in the [Function Reference](Function-Reference). Sometime soon, I might make a new release of the downloadable, [HTML Help version](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70162.html) (to include the entirety of the Scripting Reference, as well). --Mikali
 
 2005-06-30: I overhauled the front page, as well as the function/scope reference. The scope pages now list *all* the functions that are accessible within a scope. --Mikali
 

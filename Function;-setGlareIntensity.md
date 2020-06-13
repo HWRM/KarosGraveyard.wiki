@@ -3,7 +3,7 @@
 #### Description
 
 Changes the global value of the glare.  
-Note: setting glare above 0 doesn't work with all graphics chipsets/drivers. See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94053).
+Note: setting glare above 0 doesn't work with all graphics chipsets/drivers. See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-94053.html).
 
   
 #### Example

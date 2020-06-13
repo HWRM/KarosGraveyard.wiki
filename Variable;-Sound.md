@@ -1,5 +1,5 @@
 Found in "\*.lua" files in "data\sound\" and its subdirectories.  
-See [this thread](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=94756) for additional info on sound file formats and bit counting.  
+See [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-94756.html) for additional info on sound file formats and bit counting.  
   
 
 -----

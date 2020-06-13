@@ -1,7 +1,7 @@
 Documentation and analysis for Homeworld Remastered.
 
 ### Modding
-- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-Relic-News) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65993)
+- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions from the [RelicNews](Dictionary;-Relic-News) forums. It answers your more basic modding questions. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65993.html)
 - [Homeworld 2 File-Types/Formats](File-Extensions)
 - [Big List of Error Messages](Error-Messages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikali]
 - [Logfiles Explained](Logfiles)
@@ -9,15 +9,14 @@ Documentation and analysis for Homeworld Remastered.
 - [List of ship hardpoints](Ship-Hardpoints) [Needs work. -Mikali]
 - [List of non-functional ships](Non-Working-Ships)
 - [List of Mission Objectives](Mission-Objectives) by Mikali.
-- [Map File Spec (BIG)](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=18856)
+- [Map File Spec (BIG)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18856.html)
 - [SCAR (SCripting At Relic) Reference](SCAR)
-- [Function Reference in HTML Help Format](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70162) by Mikali.
+- [Function Reference in HTML Help Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70162.html) by Mikali.
 - [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
-- [RDN IP Guidelines](http://web.archive.org/*/forums.relicnews.com/announcement.php?s=&forumid=72)
-- [Giving Credit](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=23624)
+- [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
 
 #### Audio
-- [Definitive List of Character Dialogue](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=21721) by NovaBurn.
+- [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.
 - [Unused Dialogue](Unused-Dialogue)
 
 
@@ -29,16 +28,16 @@ Documentation and analysis for Homeworld Remastered.
 - [Mods](Mods) Links to mod indexes that have been created by the community.
 
 #### Ship Stats
-- [Updated RDN Tuning Spreadsheets](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=75811) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
+- [Updated RDN Tuning Spreadsheets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
 - [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
-- [HW2 Ship vs. Ship Odds](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=112308)
+- [HW2 Ship vs. Ship Odds](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-112308.html)
 
 #### Lore
-- [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=83943)
-- [Map of the Homeworld universe](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=134776)
-- [HW Universe Timeline Project](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=70267)
-- [Dustwars info released](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=34254)
-- [Aborted Homeworld Novel script by Peter Watts!](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=81850)
+- [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83943.html)
+- [Map of the Homeworld universe](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-134776.html)
+- [HW Universe Timeline Project](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70267.html)
+- [Dustwars info released](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34254.html)
+- [Aborted Homeworld Novel script by Peter Watts!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-81850.html)
 
 #### Related Pages
 - [Links](Links) See the modding section for other useful sites.

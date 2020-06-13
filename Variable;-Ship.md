@@ -26,7 +26,7 @@ See below...
   
 The following list needs a lot of work. If anyone with information about any of these values, please help fill in the details. Thanks!  
 Much of this information can also be found in "ShipTuning.xls", or Mikali's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
-A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=26309) (in the "ShipStatic" table).  
+A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26309.html) (in the "ShipStatic" table).  
   
 #### Variables
 

@@ -1,7 +1,7 @@
 **HW1 to HW2 Map Conversion** by Mikali.  
-You can discuss this page [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611).  
+You can discuss this page [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-66611.html).  
   
-Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)). Recently, I created my own map converter (available [here](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533)), and used it to create my own archive of converted maps.  
+Luke 'B1FF' Moloney created a perl script to convert HW1 maps for HW2, which he included with his [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748). Tefeari then used this script to convert over 140 HW1 maps (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65911.html)). Recently, I created my own map converter (available [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73533.html)), and used it to create my own archive of converted maps.  
   
 There are still some issues, however, related to the map conversion process, that may or may not have been addressed properly in any of the efforts, so far:  
   
@@ -204,7 +204,7 @@ I think B1FF's converter ignores ships & derelicts.
 **6. Map Backgrounds**  
 
 The HW1 map backgrounds are missing.  
-Except for the stars, Crook's [background tool](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=64661) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
+Except for the stars, Crook's [background tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-64661.html) can be used to port HW1 backgrounds to HW2. I haven't tried this myself, though.
 
   
 **7. Slipgates, Meteor Storms & Crystals**  
@@ -277,13 +277,13 @@ Though not directly related to the conversion of maps, another difference that a
   
 #### Related Pages
 
-[Discussion](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=66611)
+[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-66611.html)
 
 [Homeworld Classic mod](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=22748)
 
-[Homeworld Legacy Map Pack](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=65911)
+[Homeworld Legacy Map Pack](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65911.html)
 
-[HW1 to HW2 Map Converter](http://web.archive.org/*/forums.relicnews.com/showthread.php?t=73533)
+[HW1 to HW2 Map Converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73533.html)
 
 [Homeworld Map Makers Primer](http://web.archive.org/*/www.strategyplanet.com/homeworld/mma/primer/hwprimer/000%20Cover.htm)
 
