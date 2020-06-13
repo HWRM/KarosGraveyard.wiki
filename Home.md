@@ -13,7 +13,6 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have cr
 - [Dictionary](Dictionary-Reference)
 - [Resources](Resource-Reference)
 - [Tools](Tool-Reference)
-- [Ideas](Ideas-and-Speculation)
 - [Links](Links)
 
 ### Scripting

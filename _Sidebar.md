@@ -9,7 +9,6 @@
 - **[Dictionary](Dictionary-Reference)**
 - **[Resources](Resource-Reference)**
 - **[Tools](Tool-Reference)**
-- **[Ideas](Ideas-and-Speculation)**
 - **[Links](Links)**
 
 ### Scripting
