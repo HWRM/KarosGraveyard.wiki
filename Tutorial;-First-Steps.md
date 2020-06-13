@@ -41,6 +41,7 @@ NewShipType.thrusterMaxSpeed=330
 NewShipType.mainEngineMaxSpeed=330
 ```
 FYI: The difference between `thruster` and `main`, is that `truster` is the *strafing* speed of the ship, whereas `main` is the *forwards* speed of the ship! Since these values were identical before, let's keep them that way.  
+
 3. Save the file. **This is a working mod!** Now we have to run it.
 
 ### Test Your Mod

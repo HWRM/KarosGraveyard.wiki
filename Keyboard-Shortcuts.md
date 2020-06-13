@@ -1,18 +1,16 @@
-**HW2 Keyboard Shortcuts**  
+HWRM Keyboard Diagram by Mikali:
+![image](https://user-images.githubusercontent.com/18016573/84575668-d340a300-ad7c-11ea-82f6-7baee477bb4d.png)
 
-Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21881.html) for a printable graphical chart.
+The below info needs to be updated for HWRM:
 
-  
-**Selection**  
-
+#### Selection
 - Select All Ships Caps Lock
 - Select Idle Harvester .
 - Military Selection A
 - Cancel Esc
 
   
-**Orders**  
-
+#### Orders
 - Scuttle Ctrl+Shift+S
 - Special Attack Z
 - Move M
@@ -36,8 +34,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Ping X
 
   
-**Control Groups**  
-
+#### Control Groups
 - Assign Group 1 Ctrl+1
 - Assign Group 2 Ctrl+2
 - Assign Group 3 Ctrl+3
@@ -62,8 +59,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Clear all Control Groups Ctrl+Shift+-
 
   
-**Taskbar**  
-
+#### Taskbar
 - Tactical Overlay Settings Tab
 - Research Manager R
 - Build Manager B
@@ -82,8 +78,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Chat Enter
 
   
-**Tactics & Formations**  
-
+#### Tactics & Formations
 - Previous Tactic [
 - Next Tactic ]
 - Passive Tactics F2
@@ -95,8 +90,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Cancel strike group F8
 
   
-**Camera**  
-
+#### Camera
 - Focus on Flagship Home
 - Focus on Selected F
 - Focus on Last Event End
@@ -112,8 +106,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Pan Down Delete
 
   
-**Build & Research**  
-
+#### Build & Research
 - Cancel Top Queue Item Alt+X
 - Pause Ship Queue Alt+E
 - Cancel Top Queue Item Alt+V
@@ -139,8 +132,7 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Build Item 10 Alt+10
 
   
-**System**  
-
+#### System
 - Exit to Windows Alt+F4
 - Menu F10
 - Pause Pause
@@ -150,14 +142,12 @@ Visit [this thread](http://web.archive.org/web/http://forums.relicnews.com/archi
 - Screen Shot Scroll Lock
 
   
-**Discussion:**  
-
-[Full Listing of Keyboard Controls](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15289)
-
-[Print & Cut HW2 Keyboard Diagram (Large Images)](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=21881)
+#### Discussion:
+- [Full Listing of Keyboard Controls](http://web.archive.org/*/forums.relicnews.com/showthread.php?s=&threadid=15289)
+- [Print & Cut HW2 Keyboard Diagram (Large Images)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21881.html)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Partially  

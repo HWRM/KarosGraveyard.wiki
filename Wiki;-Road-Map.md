@@ -12,7 +12,7 @@ Get the wiki ready for other contributors.
 
 ### Consolidation
 Consilidate other [similar wikis](Wiki;-Similar-Wikis) into the Karos Graveyard on GitHub.
-- Export Fandom pages using Special:Export like so: https://karosgraveyard.fandom.com/wiki/Special:Export
+- Export Fandom pages using Special:Export like so: https://hwmod.fandom.com/wiki/Special:Export
 - The pages can then be converted with Pandoc from MediaWiki to GitHub's Markdown, similar to the [GitHubReconstruction](Wiki;-GitHub-Reconstruction).
 - This will atleast get all the Fandom pages in the right format, and then they can be incorporated as needed.
 - Status: In-Progress, 5% complete

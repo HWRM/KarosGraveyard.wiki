@@ -13,7 +13,6 @@ Links to other useful websites.
 
 #### General
 - [Encyclopedia Hiigara](https://homeworld.fandom.com) Wiki site on Homeworld series Ships, Missions, and Lore.
-- [Homeworld Remastered Manual](https://homeworld.fandom.com/wiki/Homeworld_Remastered_Manual)
 - [Official Site](https://www.homeworldremastered.com/)
 - [Gearbox Site](https://www.gearboxsoftware.com/game/homeworld-remastered-collection/) Developer site
 

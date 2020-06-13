@@ -19,11 +19,10 @@ Documentation and analysis for Homeworld Remastered.
 - [Patch Preview](Patch-Preview)
 - [Ideas and Speculation](Ideas-and-Speculation)
 
-#### Modding Discussion
+#### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
 - [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum. Contains lots of documentation on modding HWRM.
 - [Relic News Forums - About](Dictionary;-Relic-News) The modding forum contains lots of documentation on modding Homeworld 2, that still applies to HWRM. Note: Updated tips as of 2020 --Cloaked
-
 
 #### Audio
 - [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.
@@ -31,8 +30,12 @@ Documentation and analysis for Homeworld Remastered.
 
 
 ### General
+- [Homeworld Remastered Manual](https://homeworld.fandom.com/wiki/Homeworld_Remastered_Manual)
+- [Troubleshooting](Troubleshooting)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Command-line Parameters](Command-Line-Parameters)
+- [Follow Camera](Follow-Camera)
+- [Game Speed Adjuster](Game-Speed-Adjuster)
 - [Multiplayer Terminology Abbreviations](https://www.balcora-gate.com/#/guide/mp_terminology)
 - [HW2 Bugs, Issues, and Workarounds](Bugs)
 - [Mods](Mods) Links to mod indexes that have been created by the community.
