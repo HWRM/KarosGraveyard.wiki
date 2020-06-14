@@ -77,6 +77,10 @@ Modding tools and utilities for Homeworld Remastered.
 - [CFHodEdit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-101507.html) by 4E534B. A HOD file editor.
 - [MADEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-109294.html) by 4E534B. An animations file editor.
 
+#### Multiplayer and Balance
+- [Multi-Player Stats Browser](https://forums.gearboxsoftware.com/t/multi-player-stats-browser/407700/1)
+- [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from Homeworld Remastered.
+
 #### Graphics
 - [.rot to .bmp and .bmp to .rot converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19629.html) by KennyMcCormick.
 - [.ROT Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20162.html) by Spooky. Allows you to create .ROT images, as well as extract the source images from them.
@@ -107,8 +111,6 @@ Modding tools and utilities for Homeworld Remastered.
 - [Homeworld 2 Game Script for mIRC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18505.html) by Reki. Launch and automatically create a hosted Direct Connect game in IRC chat.
 - [Unit Viewer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20447.html) by AntaresSITH.
 - [RDN Tools Maya Plugins Converted to Work With Maya 5](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22764.html) by yafn.
-- [Game Stats Reader](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22899.html) by momoguru-x. [Deprecated. Use Chiken Multiplayer Stats Browser instead.]
-- [Chiken Multiplayer Stats Browser](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27349.html) by NemesisChiken.
 - [Mod Manager](http://web.archive.org/*/homeworld2.petroglif.ru/) [Deprecated. Use ModManager by unfunf instead.]
 - [HW2 Manager](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57235.html) by Mikali. A frontend program for HW2.
 - [ModManager](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-65454.html) by unfunf. Start a game with the selected mod.

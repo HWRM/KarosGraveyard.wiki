@@ -1,3 +1,7 @@
+See this HWRM guide: [How to use custom badges](https://steamcommunity.com/sharedfiles/filedetails/?id=398872671).
+
+The Homeworld 2 information below is depreciated, but may still be helpful. These tips can be applied to the creation of other game images, as well. 
+
 **How to Create Custom Badges** by Starfisher, Malignus, Wolf359, and Mikali  
   
 Welcome to the badge tutorial for HW2. Making a badge is a very simple process. Having done it once, you will be able to churn them out like some similie I can't even imagine.  

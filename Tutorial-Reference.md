@@ -67,7 +67,7 @@ Modding tutorials for Homeworld Remastered.
 
 #### User Interface, Dialogue, and Audio/Video Related
 - [How to Add Language Localizations to HW2](Tutorial;-Localization) by IcePirate. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20336.html)
-- [How to Create Custom Badges](Tutorial;-Badges) by Starfisher, Malignus, Wolf359, and Mikali. These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15092.html)
+- [How to Create Custom Badges](Tutorial;-Badges) These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15092.html)
 - [How to Import Sound Into Homeworld 2](Tutorial;-ImportSound) by Slamoid, Age2uN, and Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-295798.html)
 - [How to Convert Homeworld 2 Music to MP3](Tutorial;-Music2MP3) by gorillaman [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21181.html)
 - [How to Create a New UI Screen and Main Menu Item](Tutorial;-NewUIScreen) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24345.html)

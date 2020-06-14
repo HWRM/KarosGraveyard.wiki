@@ -70,7 +70,9 @@ To automatically generate a table of contents at the top of a long page, use one
 - Sublime Text: https://packagecontrol.io/packages/MarkdownTOC
 - Atom: https://atom.io/packages/markdown-toc
 
+
 ## Image Uploading
+Upload images directly to github. This ensures images don't break when third party hosting sites go down.
 1. Go to [this](https://github.com/HW-PlayersPatch/Balance_Screen/issues) page. Or visit any GitHub repository's issues page.
 2. Click the **New issue** button.
 3. Drag-and-drop an image onto the description field. This will start the uploading process and an image URL will appear in the editor. Alternatively copy the image itself to your clipboard (not the file), then paste the image into the description field.

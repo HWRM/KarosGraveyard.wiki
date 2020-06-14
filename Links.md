@@ -17,7 +17,7 @@ Links to other useful websites.
 - [Gearbox Site](https://www.gearboxsoftware.com/game/homeworld-remastered-collection/) Developer site
 
 #### Multiplayer
-- [Balcora Gate](https://www.balcora-gate.com/)
+- [Balcora Gate](https://www.balcora-gate.com/) Multiplayer guides and information.
 
 #### Mods
 - [Steam Workshop](https://steamcommunity.com/app/244160/workshop/)

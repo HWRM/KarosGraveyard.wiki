@@ -41,6 +41,8 @@ Documentation and analysis for Homeworld Remastered.
 - [Mods](Mods) Links to mod indexes that have been created by the community.
 
 #### Ship Stats
+- [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from Homeworld Remastered.
+- [Balcora Gate](https://www.balcora-gate.com/) See the Data Lookup feature.
 - [Updated RDN Tuning Spreadsheets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
 - [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
 - [HW2 Ship vs. Ship Odds](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-112308.html)
