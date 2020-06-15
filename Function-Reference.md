@@ -503,6 +503,7 @@ List of functions regardless of scope (the environment).
 - [setEngineBurn](Function;-setEngineBurn)  
 - [setEngineGlow](Function;-setEngineGlow)  
 - [setEngineTrail](Function;-setEngineTrail)  
+- [setFireMultFactor](Function;-setFireMultFactor)  
 - [setForceLOD](Function;-setForceLOD)  
 - [setFrustratedTimers](Function;-setFrustratedTimers)
 - [setGameOver](Function;-setGameOver)  
