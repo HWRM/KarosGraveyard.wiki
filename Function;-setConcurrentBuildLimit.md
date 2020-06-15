@@ -9,8 +9,8 @@ setConcurrentBuildLimit(NewShipType,0,2);
 ```
 
 #### Arguments
-**\<rShipTable\>**: Reference to the ship; this should be `NewShipType`. 
-**\<bBuildType\>**: Ship can build multiple ships; `1` for no and `0` for yes.
+**\<rShipTable\>**: Reference to the ship; this should be `NewShipType`.  
+**\<bBuildType\>**: Ship can build multiple ships; `1` for no and `0` for yes.  
 **\<iBuildMode\>**: Number of possible concurrent build queues.
 
 #### Scope
