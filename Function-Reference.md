@@ -490,6 +490,7 @@ List of functions regardless of scope (the environment).
 - [Sensors_Switch](Function;-Sensors_Switch)  
 - [Sensors_Toggle](Function;-Sensors_Toggle)  
 - [setAccuracy](Function;-setAccuracy)  
+- [setAccuracyFalloff](Function;-setAccuracyFalloff)
 - [SetAlliance](Function;-SetAlliance)  
 - [setAngles](Function;-setAngles)  
 - [setBattleMusic](Function;-setBattleMusic)  
