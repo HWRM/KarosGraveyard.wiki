@@ -521,6 +521,7 @@ List of functions regardless of scope (the environment).
 - [setMiscValues](Function;-setMiscValues)  
 - [setMissileKiller](Function;-setMissileKiller)
 - [setMissionComplete](Function;-setMissionComplete)  
+- [setMissProperties](Function;-setMissProperties)
 - [setMusicPath](Function;-setMusicPath)  
 - [setNebulaAmbient](Function;-setNebulaAmbient)  
 - [setOutOfSync](Function;-setOutOfSync)  
