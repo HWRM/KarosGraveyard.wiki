@@ -12,6 +12,7 @@ List of functions regardless of scope (the environment).
 - [addAsteroid](Function;-addAsteroid)  
 - [addCamera](Function;-addCamera)  
 - [addCloud](Function;-addCloud)  
+- [addCustomCode](Function;-addCustomCode)  
 - [addDustCloud](Function;-addDustCloud)  
 - [AddLocalizedText](Function;-AddLocalizedText)  
 - [addMagneticField](Function;-AddMagneticField)  
