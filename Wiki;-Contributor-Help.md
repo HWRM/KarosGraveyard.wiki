@@ -28,10 +28,10 @@ To ensure a consistent format accross the wiki, please follow these practices:
 - For bullets use dashes rather than asterisks.
 - Use lua code highlighting like so:  
 \`\`\`lua  
-addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)  
+addCamera("camera2", { -5347.623, 0, -5815.865, } , { -3735.116, 2199.638, -3459.261, })  
 \`\`\`  
 ```lua
-addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
+addCamera("camera2", { -5347.623, 0, -5815.865, } , { -3735.116, 2199.638, -3459.261, })
 ```
 
 ### Line Breaks
@@ -84,7 +84,7 @@ Upload images directly to github. This ensures images don't break when third par
 ## Page Content
 ### Pages Names
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
-- Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addSphere" and it will display as "Function; addSphere" on GitHub.
+- Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addCamera" and it will display as "Function; addCamera" on GitHub.
 - Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Run a mass find a replace like so: ](OldPageName) to ](NewPageName)
   - Note: This will create a fresh page with no prior revision history.
 
@@ -94,7 +94,7 @@ Upload images directly to github. This ensures images don't break when third par
 - After creating a page in one of these categories, add a link to it on the category's reference page to ensure its easy to find.
 
 ### Function Pages
-- Format new [Function](Function-Reference) pages like the [addSphere](Function;-addSphere) page.
+- Format new [Function](Function-Reference) pages like the [addCamera](Function;-addCamera) page.
 - List all scopes that include the function at the bottom of the page.
 - Add a link to the function in the [Function Reference](Function-Reference) page.
 - Add a link to the function in each applicable [Scope Reference](Scope-Reference) page.
