@@ -502,6 +502,7 @@ List of functions regardless of scope (the environment).
 - [setEngineGlow](Function;-setEngineGlow)  
 - [setEngineTrail](Function;-setEngineTrail)  
 - [setForceLOD](Function;-setForceLOD)  
+- [setFrustratedTimers](Function;-setFrustratedTimers)
 - [setGameOver](Function;-setGameOver)  
 - [setGlareIntensity](Function;-setGlareIntensity)  
 - [setglobal](Function;-setglobal)  
