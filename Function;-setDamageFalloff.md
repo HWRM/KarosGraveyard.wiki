@@ -8,7 +8,6 @@ setDamageFalloff(NewWeaponType, 0.15/2000.0, 0.1);
 ```
   
 #### Arguments
-
 **\<rWeaponTable\>:** Reference to the weapon; this should be `NewWeaponType`.  
 **\<fMin\>:**   
 **\<fMax\>:** 
