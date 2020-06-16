@@ -62,15 +62,14 @@ Data =
 - **verticalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
 
 #### Actions Variables
-**Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
-**Weighting = \<iAmount\>**: Contributes to likelihood of event happening. 
-**FlightManeuverName = \<sDescription\>**: Name of FlightManuever to play. Corresponds to manuevers listed in flightmanuevers.lua 
-**heatCost = \<iValue\>**: cooldown time before event can play again.
-**heatThresh = \<iValue\>**: cooldown time before event can play again.
-**stance = \<sDescription>**: observed valid values are Ev, Ag, and Pa.
-**minParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
-**maxParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
-
+- **Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
+- **Weighting = \<iAmount\>**: Contributes to likelihood of event happening. 
+- **FlightManeuverName = \<sDescription\>**: Name of FlightManuever to play. Corresponds to manuevers listed in flightmanuevers.lua 
+- **heatCost = \<iValue\>**: cooldown time before event can play again.
+- **heatThresh = \<iValue\>**: cooldown time before event can play again.
+- **stance = \<sDescription>**: observed valid values are Ev, Ag, and Pa.
+- **minParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
+- **maxParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
 
 #### Related Pages
 [Variable Reference](Variable-Reference)
