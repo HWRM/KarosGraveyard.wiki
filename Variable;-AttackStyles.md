@@ -61,15 +61,22 @@ Data =
 - **verticalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
 - **verticalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
 
+#### Actions Variables
+**Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
+**Weighting = \<iAmount\>**: Contributes to likelihood of event happening. 
+**FlightManeuverName = \<sDescription\>**: Name of FlightManuever to play. Corresponds to manuevers listed in flightmanuevers.lua 
+**heatCost = \<iValue\>**: cooldown time before event can play again.
+**heatThresh = \<iValue\>**: cooldown time before event can play again.
+**stance = \<sDescription>**: observed valid values are Ev, Ag, and Pa.
+**minParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
+**maxParam = \<iAmount\>**: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
 
-Description 
-The following are placed inside the Data table after the variables listed above. They determine what the ship does at the end of each cycle. 
-Random Actions = {} 
-BeingAttackedActions = {} 
-FiringActions = {} 
-Variables 
-Type = <sDescription>: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
-Weighting = <iAmount> 
-minParam = <iAmount>: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
-maxParam = <iAmount>: used for InterpolateTarget, MoveRoundTarget, StrafeReRange, StrafeReHeight, StrafeReSpin 
-FlightManeuverName = <sDescription>: corresponds to manuevers listed in flightmanuevers.lua 
+
+#### Related Pages
+[Variable Reference](Variable-Reference)
+
+## Comments
+
+## Page Status
+Updated Formatting? Yes  
+Updated for HWRM? Initial  
