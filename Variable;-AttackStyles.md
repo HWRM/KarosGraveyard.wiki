@@ -30,9 +30,9 @@ Data =
 - **flyToTargetBecauseItsFarOutOfRangeDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
 - **flyToTargetBecauseItsMovingAwayDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
 - **happilySameHeight = \<fAmount\>**: We want to be less than this many metres different in height from our target. (MoveToTargetAndShoot) 
-- **horizontalFlip = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
-- **horizontalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
-- **horizontalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
+- **horizontalFlip = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
+- **horizontalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun)
+- **horizontalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun)
 - **howToBreakFormation = \<sDescription\>**: valid observed values are StraightAndScatter, BreakImmediately, ClimbAndPeelOff 
 - **inRangeFactor = \<fAmount\>**: Once past (this amount * the weapon range) the ship will stop and turn it's side to the target. (FaceTarget) 
 - **inRangeMultiplier = \<fAmount\>**: Multiply (weapons?) range by this to work out when we are in range and can stop moving. (CircleStrafe) 
@@ -57,9 +57,9 @@ Data =
 - **tryToGetAboveTarget= \<bValue\>** Valid values are 0 or 1. (FaceTarget) 
 - **tryToMatchHeight = \<bValue\>** Valid values are 0 or 1. (FaceTarget) 
 - **useTargetUp = \<bValue\>**: Valid values are 0 or 1. (AttackRun) 
-- **verticalFlip = \<iAmount\>**: Data for picking the position in space to fly to when we break off the attack run. Possibly a boolean. (AttackRun) 
-- **verticalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
-- **verticalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. (AttackRun) 
+- **verticalFlip = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
+- **verticalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
+- **verticalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
 
 #### Actions Variables
 - **Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
