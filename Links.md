@@ -15,9 +15,11 @@ Links to other useful websites.
 - [Encyclopedia Hiigara](https://homeworld.fandom.com) Wiki site on Homeworld series Ships, Missions, and Lore.
 - [Official Site](https://www.homeworldremastered.com/)
 - [Gearbox Site](https://www.gearboxsoftware.com/game/homeworld-remastered-collection/) Developer site
+- [Blackbird Interactive](https://blackbirdinteractive.com/)
 
 #### Multiplayer
 - [Balcora Gate](https://www.balcora-gate.com/) Multiplayer guides and information.
+- [Demon Clan](https://demonclan.org) Homeworld 2 multiplayer site, thats still useful for HWRM.
 
 #### Mods
 - [Steam Workshop](https://steamcommunity.com/app/244160/workshop/)
@@ -33,12 +35,6 @@ Links to other useful websites.
 - [Lua 5.0 Tutorial Directory](lua-users.org/wiki/TutorialDirectory) this is for a different version, but is still helpful.
 - [LuaForge](http://luabinaries.sourceforge.net/) Download site for Lua binaries.
 - [Lua Users' Group](http://lua-users.org/)
-
-## Other Homeworld Games
-- [Blackbird Interactive](https://blackbirdinteractive.com/) Developers of Homeworld: Deserts of Karak and Homeworld 3
-- [Homeworld Shipyards](https://well-of-souls.com/homeworld/) Informational site on Ships from Homeworld 1, Cataclsym, and Homeworld 2.
-- [Demon Clan - Homeworld 2 Resources](https://demonclan.org/hw2/) Homeworld 2 information site.
-- [Homeworld 1 Info](Homeworld-1) Page on this wiki covering some key modding info on Homeworld 1.
 
 
 ## Comments
