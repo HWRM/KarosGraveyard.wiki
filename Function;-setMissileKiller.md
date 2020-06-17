@@ -1,13 +1,16 @@
-**setMissileKiller(NewWeaponType,BOOL)**
+**setMissileKiller(\<rWeaponTable\>,\<bCanKill\>)**
 
 #### Description
 - Determines if a weapon can shoot down a missile.
 
 #### Example
 ```lua
+setMissileKiller(NewWeaponType,1);
 ```
 
 #### Arguments
+**\<rWeaponTable\>**: Reference to the ship; this should be `NewWeaponType`.  
+**\<bCanKill\>**: Weapon can kill missiles; `1` for yes and `0` for no.
 
 #### Scope
 
@@ -17,5 +20,5 @@
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes
