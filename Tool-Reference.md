@@ -127,6 +127,7 @@ Modding tools and utilities for Homeworld Remastered.
  - [.HOD Plugin for Milkshape](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20960.html) by pipakin.
 
 ### Related Pages
+- [Tool Directory](https://github.com/HWRM/KarosGraveyard/wiki/Tool;-Directory) A directory to upload and share old tools.
 - [Tutorials](Tutorial-Reference) See the section, labeled "Tool Related".
 
 

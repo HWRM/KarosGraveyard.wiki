@@ -1,7 +1,6 @@
 Modding tutorials for Homeworld Remastered.
 
 #### General
-- [Tutorial Wishlist](Tutorial;-Wishlist)
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php)
@@ -128,6 +127,9 @@ Modding tutorials for Homeworld Remastered.
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html) by ZeroSF.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 - [Maya Plugs and getting shaders to work right.](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26790.html)
+
+#### Wishlist
+- [Tutorial Wishlist](Tutorial;-Wishlist)
 
 ### IMPORTANT NOTE
 Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22508.html).  

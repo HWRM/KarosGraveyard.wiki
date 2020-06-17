@@ -43,6 +43,9 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 - [Original HW music for download](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25010.html)
 - [New Bentusi Voices!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-64002.html) by nemesis11f.
 
+### Related Pages
+- [Resource Directory](https://github.com/HWRM/KarosGraveyard/wiki/Resource;-Directory) A directory to upload and share resources.
+
 
 ## Comments
 
