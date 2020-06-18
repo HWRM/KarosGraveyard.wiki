@@ -557,6 +557,9 @@ List of functions regardless of scope (the environment).
 - [ShowUnitCaps](Function;-ShowUnitCaps)  
 - [ShowWeaponDebug](Function;-ShowWeaponDebug)  
 - [sin](Function;-sin)  
+- Sob_DoesHaveTag
+- Sob_GetStaticString
+- Sob_GetStaticNumber
 - [SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)  
 - [SobGroup_AllowPassiveActionsAlways](Function;-SobGroup_AllowPassiveActionsAlways)  
 - [SobGroup_AreAllInHyperspace](Function;-SobGroup_AreAllInHyperspace)  
