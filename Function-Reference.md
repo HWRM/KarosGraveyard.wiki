@@ -467,6 +467,11 @@ List of functions regardless of scope (the environment).
 - [Rule_AddInterval](Function;-Rule_AddInterval)  
 - [Rule_Exists](Function;-Rule_Exists)  
 - [Rule_Remove](Function;-Rule_Remove)  
+- Rules_DoesHaveTag
+- Rules_GetSettingString
+- Rules_GetSettingNumber
+- Rules_GetString
+- Rules_GetNumber
 
 #### S
 - [SaveDetGame](Function;-SaveDetGame)  
