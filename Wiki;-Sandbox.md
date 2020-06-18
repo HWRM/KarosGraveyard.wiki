@@ -1,5 +1,13 @@
 Testing
 
+theoretical
+ - data\ship\kus_interceptor\kus_interceptor.ship
+   - data\weapon\kus_peashooter.wepn
+     - data\scripts\weaponfire
+ - data\ship\kus_interceptor\kus_interceptor.events
+ - data\ship\kus_interceptor\kus_interceptor.hod
+
+
 - data\ship\kus_assaultfrigate.ship
   - data\weapon\kus_assaultbomb.wepn
     - data\scripts\weaponfire\dread_bomb\dread_bomb.wf
