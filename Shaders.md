@@ -18,6 +18,11 @@ most common shaders
 - thruster: allows engine on/engine off textures 
 - matte: used for many background/static map objects. does not interact with hyperspace effects 
 
+important shader related files  
+- SHADERS.MAP - used by HODOR during HOD creation. defines what shaders as declared in the DAE use what textures, and how they combine in the final HOD.
+- HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above).
+- MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here.
+
 Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
 DIFF = standard diffuse map. No alpha channel. 
 DIFX = diffuse, thruster shader "off" status 
@@ -44,11 +49,7 @@ See SHADERS.MAP file for listing of all texture output formats.
 
 
 
-important shader related files: 
-SHADERS.MAP - used by HODOR during HOD creation. defines what shaders as declared in the DAE use what textures, and how they combine in the final HOD. 
-HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above). 
-MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here. 
-Note: following is a list of most commonly used default shaders. Refer to above listed files for a complete listing of stock shaders. 
+
 
 
 http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10
