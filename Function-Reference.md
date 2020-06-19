@@ -313,6 +313,7 @@ List of functions regardless of scope (the environment).
 ### K
 - [KAS_AllowToPurchase](Function;-KAS_AllowToPurchase)
 - [KAS_Attack](Function;-KAS_Attack)
+- [KAS_AttackFlank](Function;-KAS_AttackFlank)
 - [KAS_BuildControl]
 - [KAS_CampaignAutoSave 
 - [KAS_CPUPlayerInit 
