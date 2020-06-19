@@ -33,7 +33,7 @@ SPEC = RGB channels (grayscale) | black = not shiny, white = very shiny
 GLOW = RGB channels (grayscale) | black = no self-illumination, white = fully self-illuminated  
 PAIN = alpha channel (grayscale) | black = metal, white = paint (?)  
 STRP = alpha channel (grayscale) | black = no stripe color, white = stripe color  
-TEAM = alpha channel (grayscale) | black = no team color, white = team color 
+TEAM = alpha channel (grayscale) | black = no team color, white = team color  
 GLOX = self-illumination, thruster shader "off" status  
 STRX = stripe color, thruster shader "off" status  
 TEAX = team color, thruster shader "off" status  
