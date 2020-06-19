@@ -329,6 +329,7 @@ List of functions regardless of scope (the environment).
 - [KAS_ClosestGatePoint](Function;-KAS_ClosestGatePoint)
 - [KAS_CountShipsByType](Function;-KAS_CountShipsByType)
 - [KAS_CPUPlayerInit](Function;-KAS_CPUPlayerInit)
+- [KAS_DerelicHasBeenRendered](Function;-KAS_DerelicHasBeenRendered)
 - [KAS_EnableTradeGUI 
 - [KAS_FillShipsByCapital 
 - [KAS_FillShipsByClass_Normal 
