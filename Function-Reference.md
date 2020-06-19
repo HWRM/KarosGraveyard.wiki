@@ -327,6 +327,7 @@ List of functions regardless of scope (the environment).
 - [KAS_CampaignAutoSave](Function;-KAS_CampaignAutoSave)
 - [KAS_CampaignComplete](Function;-KAS_CampaignComplete)
 - [KAS_ClosestGatePoint](Function;-KAS_ClosestGatePoint)
+- [KAS_CountShipsByType](Function;-KAS_CountShipsByType)
 - [KAS_CPUPlayerInit 
 - [KAS_EnableTradeGUI 
 - [KAS_FillShipsByCapital 
