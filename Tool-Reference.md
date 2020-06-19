@@ -11,7 +11,7 @@ Modding tools and utilities for Homeworld Remastered.
 - [DAEnerys](https://bitbucket.org/PayDay_/daenerys/downloads/) General purpose editor used for creating HWR HODs.
 - [Blender DAE Importer](https://github.com/Dom222/hwrm-dae-importer) DAE importer for Blender.
 - [Blender HWRM Toolkit](https://github.com/DKesserich/Homeworld-Remastered-Toolkit) DAE exporter for Blender.
-- [(https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files.
+- [CFHodEd](https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files.
 
 #### Archiving/Compiling
 - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
