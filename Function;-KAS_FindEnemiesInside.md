@@ -1,4 +1,4 @@
-**KAS_FindEnemiesInside(\<sVolume\>, \<sName\>) 
+**KAS_FindEnemiesInside(\<sVolume\>, \<sName\>)**
 
 #### Description 
 Finds enemies inside a certain radius. 
