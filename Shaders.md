@@ -1,0 +1,69 @@
+consolidating all HWRM shader info
+
+Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
+DIFF = standard diffuse map. No alpha channel. 
+DIFX = diffuse, thruster shader "off" status 
+REFL = RGB channels (grayscale) 
+black = non-reflective, white = fully reflective 
+SPEC = RGB channels (grayscale) 
+black = not shiny, white = very shiny 
+GLOW = RGB channels (grayscale) 
+black = no self-illumination, white = fully self-illuminated 
+PAIN = alpha channel (grayscale) 
+black = metal, white = paint (?) 
+STRP = alpha channel (grayscale) 
+black = no stripe color, white = stripe color 
+TEAM = alpha channel (grayscale) 
+black = no team color, white = team color 
+GLOX = self-illumination, thruster shader "off" status 
+STRX = stripe color, thruster shader "off" status 
+TEAX = team color, thruster shader "off" status 
+SPEX = specular, thruster shader "off" status 
+REFX = glossiness, thruster shader "off" status 
+NORM = Standard normal map. No alpha. 
+Output files: 
+See SHADERS.MAP file for listing of all texture output formats. 
+
+HWR uses a psuedo PBR rendering system. 
+https://www.marmoset.co/toolbag/learn/pbr-theory 
+http://www.marmoset.co/toolbag/learn/pbr-practice 
+https://www.allegorithmic.com/pbr-guide
+
+important shader related files: 
+SHADERS.MAP - used by HODOR during HOD creation. defines what shaders as declared in the DAE use what textures, and how they combine in the final HOD. 
+HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above). 
+MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here. 
+Note: following is a list of most commonly used default shaders. Refer to above listed files for a complete listing of stock shaders. 
+ship 
+pretty much all regular ships 
+badge 
+applied to polygons where the user selectable badge texture will show up 
+thruster 
+allows engine on/engine off textures 
+matte 
+used for many background/static map objects - does not interact with hyperspace effects 
+
+http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10
+
+Texture and Memory Considerations
+from Bitvenom (http://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/394) 
+>Yes and Yes, I think. I mean, not all content is loaded, certainly. And if you can only have 2 players, well, you can only have 2 players :slightly_smiling: But make sure you take into account stuff like your backgrounds, and FX... 
+Our backgrounds are typically 40MB without any planets or extra stuff, up to 120MB with all of the fun stuff - a 'plain' background over 50MB is probably just an example of poor material/texture use... For example a raw Cube instead of much, much more optimal Sphere. In addition, consider the sorts of detail your background has/needs... You can use stars or even cut-out overlays to provide details on top of a MUCH lower-res base background. It is very easy to add new stars for hero items like small nebula or constellations - as opposed to pushing your background res high enough to make those sorts of things sharp. 
+For us, our most complicated backgrounds are in Campaign maps - we know exactly what will be in that level. For MP, often the most basic maps are best - leave the performance for other things. I've seen a fair amount of 'Cube' constructed maps - but those are insane: We use a single 4kx2k texture for our basic backgrounds - they often look amazing. As noted before, the stars and smaller details can be sharp as just extras not actually pixels in the background texture itself. A 'Cube' is going to be 2kx2k or more, per side - So that's 3x more RAM used, where often the top/bottom aren't seen. It's not only way slower to draw/render, it's wasteful - plus, the pixels for any given texture vary in screen-space size because they're smaller farther towards the edges of the cube. 
+For FX, the balance is similar - use low-res textures when you can for things that aren't sharp, stick to only a size that you require - bigger is NOT better. 
+And lastly, consider UI - here's another case where being conservative is king. That's because UI is ALWAYS loaded. Sure some of the ship-specific stuff only comes along with loaded ships (ShipIcons, etc) - but in general, super HQ UI art is burning your budget. Ship Icons are a great spot to screw up as well. Some authors insist on using big 'view' graphics - when often the on-screen size doesn't justify it. Or, they use non power-of-2 textures and choose shapes/aspects that waste RAM, often the same mistake over and over for each ship loaded - compounding the waste. A 512x256 preview icon is probably more than enough for most uses, and as a DDS ends up being tiny. You can scale it to 1024x512 easily - which is a substantial portion of even a 4k screen. 
+Sorry to harp - but I get really cranky when I see artists burning budget without any regard for a balance of end-result vs performance. 
+>The budget in this case is just raw RAM - so if your LODs have unique textures, they're making the pressure for memory as a resource worse. Enough to matter? Probably not. As for LODs - the old advice was to not bother. However, the next patch doesn't support Goblins any longer - they're not an engine feature at all. We use our first LOD as the ship+goblins, and our 2nd LOD as the ship - then lower as required. So we're using LODs a bit. Not a ton, but some. 
+>I want to say we're at 1.7GB (last time I checked) - with 4 races in MP. There's not a ton of RAM left after that. If you double that (8 races) - and use races that are (aggregate) 50% bigger - that's like loading 12 races (8*1.5) - where in theory you had room for... 5? 
+>Nah, there's TONS of room - but games have budgets. We delivered a game in our resource budget at the highest level possible. If you double the content (pixels, polygons, etc) - and not the budget, bad things will happen. The budget is largely a limit of the type of engine/exe (32bit) that we are. So Mod authors can add more, but it can come at the cost of having to use lower-res textures, etc. You can't clone the races the game shipped with and then make them '50% bigger' just because you want more pixels without having to account for that somewhere. 
+
+Shaders Edit
+New codeside tool for setting shader properties on ships and subsystems, and changing them via LUA (possible uses include call signs, kill tallies, etc) 
+Shader values can be connected to navlights, allowing the ability to alter navlight visibility via LUA 
+You can also use Material PARAM[] nodes in the DAE to change the shader values from outside - something I see almost nobody using... And that can be very, very powerful in this context. I think that is used in a few example assets? 
+Look at Asteroid_3 for an example. You need a HOLD_PARAMS node under your ROOT_LOD[0] node. It acts as the parent for the parameter tweaks. 
+MAT[Asteroid3]_PARAM[fadeWindow]_Type[RGBA]_Data[.25,0,.75,0] This sets the fadeWindow (it's linked to the asteroid resourcing progress effect) uniform of the material Asteroid3 to the new values. (I don't think it's actually a color like RGBA, it's just 4 float values (Vector4)). 
+I don't know about other available types. 
+Any property exposed in the .surf file for your material can be overloaded at the material level from within the DAE. You can make glows darker, affect the spec curve, etc. Anything the .surf has made 'public' - in effect. And if you find one you want public, but isn't - do it local to your mod, that's very easy too. 
+HOD
+HODs will now automatically share textures with the same name to reduce memory load. 
