@@ -14,6 +14,8 @@ https://forums.gearboxsoftware.com/t/hwrm-2-0-per-ship-shader-controls-system/15
 
 http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10  
 
+HODs automatically share textures with the same name to reduce memory load.  
+
 most common shaders  
 - ship: pretty much all regular ships 
 - badge: applied to polygons where the user selectable badge texture will show up 
@@ -62,4 +64,3 @@ MAT[Asteroid3]_PARAM[fadeWindow]_Type[RGBA]_Data[.25,0,.75,0] This sets the fade
 I don't know about other available types. 
 Any property exposed in the .surf file for your material can be overloaded at the material level from within the DAE. You can make glows darker, affect the spec curve, etc. Anything the .surf has made 'public' - in effect. And if you find one you want public, but isn't - do it local to your mod, that's very easy too. 
 HOD
-HODs will now automatically share textures with the same name to reduce memory load. 
