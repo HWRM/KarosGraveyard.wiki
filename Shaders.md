@@ -12,6 +12,8 @@ https://forums.gearboxsoftware.com/t/textures-what-is-each-specific-shader-is-us
 https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295  
 https://forums.gearboxsoftware.com/t/hwrm-2-0-per-ship-shader-controls-system/1521655  
 
+http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10  
+
 most common shaders  
 - ship: pretty much all regular ships 
 - badge: applied to polygons where the user selectable badge texture will show up 
@@ -23,36 +25,21 @@ important shader related files
 - HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above).
 - MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here.
 
-Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
-DIFF = standard diffuse map. No alpha channel. 
-DIFX = diffuse, thruster shader "off" status 
-REFL = RGB channels (grayscale) 
-black = non-reflective, white = fully reflective 
-SPEC = RGB channels (grayscale) 
-black = not shiny, white = very shiny 
-GLOW = RGB channels (grayscale) 
-black = no self-illumination, white = fully self-illuminated 
-PAIN = alpha channel (grayscale) 
-black = metal, white = paint (?) 
-STRP = alpha channel (grayscale) 
-black = no stripe color, white = stripe color 
-TEAM = alpha channel (grayscale) 
-black = no team color, white = team color 
-GLOX = self-illumination, thruster shader "off" status 
-STRX = stripe color, thruster shader "off" status 
-TEAX = team color, thruster shader "off" status 
-SPEX = specular, thruster shader "off" status 
-REFX = glossiness, thruster shader "off" status 
-NORM = Standard normal map. No alpha. 
-Output files: 
-See SHADERS.MAP file for listing of all texture output formats. 
-
-
-
-
-
-
-http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10
+Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing.   
+DIFF = standard diffuse map. No alpha channel.  
+DIFX = diffuse, thruster shader "off" status  
+REFL = RGB channels (grayscale) | black = non-reflective, white = fully reflective  
+SPEC = RGB channels (grayscale) | black = not shiny, white = very shiny  
+GLOW = RGB channels (grayscale) | black = no self-illumination, white = fully self-illuminated  
+PAIN = alpha channel (grayscale) | black = metal, white = paint (?)  
+STRP = alpha channel (grayscale) | black = no stripe color, white = stripe color  
+TEAM = alpha channel (grayscale) | black = no team color, white = team color 
+GLOX = self-illumination, thruster shader "off" status  
+STRX = stripe color, thruster shader "off" status  
+TEAX = team color, thruster shader "off" status  
+SPEX = specular, thruster shader "off" status  
+REFX = glossiness, thruster shader "off" status  
+NORM = Standard normal map. No alpha.  
 
 Texture and Memory Considerations
 from Bitvenom (http://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/394) 
