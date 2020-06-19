@@ -325,6 +325,7 @@ List of functions regardless of scope (the environment).
 - [KAS_CanPurchase](Function;-KAS_CanPurchase)
 - [KAS_CanSpendRU](Function;-KAS_CanSpendRU)
 - [KAS_CampaignAutoSave](Function;-KAS_CampaignAutoSave)
+- [KAS_CampaignComplete](Function;-KAS_CampaignComplete)
 - [KAS_CPUPlayerInit 
 - [KAS_EnableTradeGUI 
 - [KAS_FillShipsByCapital 
