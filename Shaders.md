@@ -12,6 +12,12 @@ https://forums.gearboxsoftware.com/t/textures-what-is-each-specific-shader-is-us
 https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295  
 https://forums.gearboxsoftware.com/t/hwrm-2-0-per-ship-shader-controls-system/1521655  
 
+most common shaders  
+- ship: pretty much all regular ships 
+- badge: applied to polygons where the user selectable badge texture will show up 
+- thruster: allows engine on/engine off textures 
+- matte: used for many background/static map objects. does not interact with hyperspace effects 
+
 Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
 DIFF = standard diffuse map. No alpha channel. 
 DIFX = diffuse, thruster shader "off" status 
@@ -43,14 +49,7 @@ SHADERS.MAP - used by HODOR during HOD creation. defines what shaders as declare
 HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above). 
 MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here. 
 Note: following is a list of most commonly used default shaders. Refer to above listed files for a complete listing of stock shaders. 
-ship 
-pretty much all regular ships 
-badge 
-applied to polygons where the user selectable badge texture will show up 
-thruster 
-allows engine on/engine off textures 
-matte 
-used for many background/static map objects - does not interact with hyperspace effects 
+
 
 http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10
 
