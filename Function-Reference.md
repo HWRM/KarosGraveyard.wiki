@@ -816,6 +816,8 @@ List of functions regardless of scope (the environment).
 - [Subtitle_IsDone](Function;-Subtitle_IsDone)  
 - [Subtitle_IsMessageDone](Function;-Subtitle_IsMessageDone)  
 - [Subtitle_Message](Function;-Subtitle_Message)  
+- [Subtitle_Message_Handler](Function;-Subtitle_Message_Handler)  
+- [Subtitle_Message_Handlerw](Function;-Subtitle_Message_Handlerw)  
 - [Subtitle_TimeCounter](Function;-Subtitle_TimeCounter)  
 - [Subtitle_TimeCounterEnd](Function;-Subtitle_TimeCounterEnd)  
 
