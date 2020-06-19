@@ -319,6 +319,7 @@ List of functions regardless of scope (the environment).
 - [KAS_AttackSpecial](Function;-KAS_AttackSpecial)
 - [KAS_BentusiExchangeWatch](Function;-KAS_BentusiExchangeWatch)
 - [KAS_BentusiTradeAcceptPressed](Function;-KAS_BentusiTradeAcceptPressed)
+- [KAS_BentusiTradeDeclinePressed](Function;-KAS_BentusiTradeDeclinePressed)
 - [KAS_BuildControl]
 - [KAS_CampaignAutoSave 
 - [KAS_CPUPlayerInit 
