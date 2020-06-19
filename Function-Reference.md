@@ -323,6 +323,7 @@ List of functions regardless of scope (the environment).
 - [KAS_BuildControl](Function;-KAS_BuildControl)
 - [KAS_BulgeAttack](Function;-KAS_BulgeAttack)
 - [KAS_CanPurchase](Function;-KAS_CanPurchase)
+- [KAS_CanSpendRU](Function;-KAS_CanSpendRU)
 - [KAS_CampaignAutoSave 
 - [KAS_CPUPlayerInit 
 - [KAS_EnableTradeGUI 
