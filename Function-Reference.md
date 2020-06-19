@@ -731,7 +731,8 @@ List of functions regardless of scope (the environment).
 - [SobGroup_SetInvulnerability](Function;-SobGroup_SetInvulnerability)  
 - [SobGroup_SetInvulnerabilityOfHardPoint](Function;-SobGroup_SetInvulnerabilityOfHardPoint)  
 - [SobGroup_SetMadState](Function;-SobGroup_SetMadState)  
-- [SobGroup_SetMaxSpeedMultiplier](Function;-SobGroup_SetMaxSpeedMultiplier)  
+- [SobGroup_SetMaxSpeedMultiplier](Function;-SobGroup_SetMaxSpeedMultiplier) 
+- SobGroup_SetROE 
 - [SobGroup_SetSpeed](Function;-SobGroup_SetSpeed)  
 - [SobGroup_SetSwitchOwnerFlag](Function;-SobGroup_SetSwitchOwnerFlag)  
 - [SobGroup_SetTactics](Function;-SobGroup_SetTactics)  
