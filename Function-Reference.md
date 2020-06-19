@@ -344,6 +344,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FindDistance](Function;-KAS_FindDistance)
 - [KAS_FindEnemiesInside](Function;-KAS_FindEnemiesInside)
 - [KAS_FindEnemiesNearby](Function;-KAS_FindEnemiesNearby)
+- [KAS_FindEnemiesNearTeam](Function;-KAS_FindEnemiesNearTeam)
 - [KAS_FocusDerelict 
 - [KAS_GameMessageReceived 
 - [KAS_HW1CPUDisableAllAIFeatures 
