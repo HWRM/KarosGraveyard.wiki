@@ -335,7 +335,7 @@ List of functions regardless of scope (the environment).
 - [KAS_EnableAllAIFeatures](Function;-KAS_EnableAllAIFeatures)
 - [KAS_EnableTradeGUI](Function;-KAS_EnableTradeGUI)
 - [KAS_EndStartingLetterbox](Function;-KAS_EndStartingLetterbox)
-- [KAS_FillShipsByCapital 
+- [KAS_FillShipsByCapital](Function;-KAS_FillShipsByCapital)
 - [KAS_FillShipsByClass_Normal 
 - [KAS_FillShipsByClass_Normal 
 - [KAS_FindEnemiesInside 
