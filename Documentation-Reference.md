@@ -19,6 +19,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Patch Preview](Patch-Preview)
 - [Ideas and Speculation](Ideas-and-Speculation)
 - [Shaders](Shaders)
+- [UI](UI)
 
 #### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
