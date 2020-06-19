@@ -341,6 +341,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FillShipsByNonCapital](Function;-KAS_FillShipsByNonCapital)
 - [KAS_FillShipsByType_Normal](Function;-KAS_FillShipsByType_Normal)
 - [KAS_FillShipsByTypeWithRaces](Function;-KAS_FillShipsByTypeWithRaces)
+- [KAS_FindDistance](Function;-KAS_FindDistance)
 - [KAS_FindEnemiesInside 
 - [KAS_FocusDerelict 
 - [KAS_GameMessageReceived 
