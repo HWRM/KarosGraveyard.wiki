@@ -317,6 +317,7 @@ List of functions regardless of scope (the environment).
 - [KAS_AttackHarrass](Function;-KAS_AttackHarrass)
 - [KAS_AttackPlayerMothership](Function;-KAS_AttackPlayerMothership)
 - [KAS_AttackSpecial](Function;-KAS_AttackSpecial)
+- [KAS_BentusiExchangeWatch](Function;-KAS_BentusiExchangeWatch)
 - [KAS_BuildControl]
 - [KAS_CampaignAutoSave 
 - [KAS_CPUPlayerInit 
