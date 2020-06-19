@@ -1,4 +1,4 @@
-**KAS_AllowToPurchase(<sName>)**
+**KAS_AllowToPurchase(\<sName\>)**
 
 #### Description
 Allows a Research to be purchaseable. 
