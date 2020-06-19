@@ -1,11 +1,21 @@
 Testing
 
-theoretical
+.obj -> .dae -> .hod
+
+proposed sample
  - data\ship\kus_interceptor\kus_interceptor.ship
-   - data\weapon\kus_peashooter.wepn
-     - data\scripts\weaponfire
+   - data\sound\sfx\ship\hiigaran\carrier\engines\hdestroyereng.lua
+   - data\subsystem\kus_interceptorengine\kus_interceptorengine.subs
+   - data\weapon\kus_missilelauncher.wepn
+     - data\missile\kus_missile\kus_missile.miss
+       - data\sound\sfx\ship\hiigaran\nonmilitary\engines\htorpedoeng.lua
+   - data\weapon\hw1_interceptor.wepn
+     - data\scripts\weaponfire\kinetic_mass.wf
+       - data\art\fx\kinetic_mass_bullet.lua
  - data\ship\kus_interceptor\kus_interceptor.events
+   - data\art\fx\death_generic_fighter.lua
  - data\ship\kus_interceptor\kus_interceptor.hod
+- data\ship\kus_interceptor\kus_interceptor.lua
 
 
 - data\ship\kus_assaultfrigate.ship
