@@ -9,6 +9,8 @@ Useful shader threads on GBX forums
 https://forums.gearboxsoftware.com/t/shaders-custom-shaders-awesome-shaders/127309  
 https://forums.gearboxsoftware.com/t/background-usage-of-cosmic-bg-and-cosmic-bg-a-shaders/1585904  
 https://forums.gearboxsoftware.com/t/textures-what-is-each-specific-shader-is-used-for-more-specifically-when-should-it-be-used/1776957  
+https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295  
+https://forums.gearboxsoftware.com/t/hwrm-2-0-per-ship-shader-controls-system/1521655  
 
 Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
 DIFF = standard diffuse map. No alpha channel. 
