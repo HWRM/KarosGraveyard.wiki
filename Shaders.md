@@ -1,6 +1,6 @@
 consolidating all HWRM shader info
 
-HWRM uses a psuedo PBR rendering system. 
+HWRM uses a psuedo PBR rendering system.  
 https://www.marmoset.co/toolbag/learn/pbr-theory  
 http://www.marmoset.co/toolbag/learn/pbr-practice  
 https://www.allegorithmic.com/pbr-guide 
