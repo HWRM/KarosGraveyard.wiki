@@ -332,6 +332,7 @@ List of functions regardless of scope (the environment).
 - [KAS_DerelicHasBeenRendered](Function;-KAS_DerelicHasBeenRendered)
 - [KAS_DisablePlayerHyperspace](Function;-KAS_DisablePlayerHyperspace)
 - [KAS_DropSalvageTarget](Function;-KAS_DropSalvageTarget)
+- [KAS_EnableAllAIFeatures](Function;-KAS_EnableAllAIFeatures)
 - [KAS_EnableTradeGUI 
 - [KAS_FillShipsByCapital 
 - [KAS_FillShipsByClass_Normal 
