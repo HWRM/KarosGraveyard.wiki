@@ -339,6 +339,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FillShipsByClass_HW2ProxyShips](Function;-KAS_FillShipsByClass_HW2ProxyShips)
 - [KAS_FillShipsByClass_Normal](Function;-KAS_FillShipsByClass_Normal)
 - [KAS_FillShipsByNonCapital](Function;-KAS_FillShipsByNonCapital)
+- [KAS_FillShipsByType_Normal](Function;-KAS_FillShipsByType_Normal)
 - [KAS_FindEnemiesInside 
 - [KAS_FocusDerelict 
 - [KAS_GameMessageReceived 
