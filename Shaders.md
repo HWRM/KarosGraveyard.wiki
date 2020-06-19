@@ -1,5 +1,15 @@
 consolidating all HWRM shader info
 
+HWRM uses a psuedo PBR rendering system. 
+https://www.marmoset.co/toolbag/learn/pbr-theory  
+http://www.marmoset.co/toolbag/learn/pbr-practice  
+https://www.allegorithmic.com/pbr-guide 
+
+Useful shader threads on GBX forums  
+https://forums.gearboxsoftware.com/t/shaders-custom-shaders-awesome-shaders/127309  
+https://forums.gearboxsoftware.com/t/background-usage-of-cosmic-bg-and-cosmic-bg-a-shaders/1585904  
+https://forums.gearboxsoftware.com/t/textures-what-is-each-specific-shader-is-used-for-more-specifically-when-should-it-be-used/1776957  
+
 Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. 
 DIFF = standard diffuse map. No alpha channel. 
 DIFX = diffuse, thruster shader "off" status 
@@ -24,10 +34,7 @@ NORM = Standard normal map. No alpha.
 Output files: 
 See SHADERS.MAP file for listing of all texture output formats. 
 
-HWR uses a psuedo PBR rendering system. 
-https://www.marmoset.co/toolbag/learn/pbr-theory 
-http://www.marmoset.co/toolbag/learn/pbr-practice 
-https://www.allegorithmic.com/pbr-guide
+
 
 important shader related files: 
 SHADERS.MAP - used by HODOR during HOD creation. defines what shaders as declared in the DAE use what textures, and how they combine in the final HOD. 
