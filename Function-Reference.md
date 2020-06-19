@@ -321,6 +321,7 @@ List of functions regardless of scope (the environment).
 - [KAS_BentusiTradeAcceptPressed](Function;-KAS_BentusiTradeAcceptPressed)
 - [KAS_BentusiTradeDeclinePressed](Function;-KAS_BentusiTradeDeclinePressed)
 - [KAS_BuildControl](Function;-KAS_BuildControl)
+- [KAS_BulgeAttack](Function;-KAS_BulgeAttack)
 - [KAS_CampaignAutoSave 
 - [KAS_CPUPlayerInit 
 - [KAS_EnableTradeGUI 
