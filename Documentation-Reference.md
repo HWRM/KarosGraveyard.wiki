@@ -18,6 +18,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
 - [Patch Preview](Patch-Preview)
 - [Ideas and Speculation](Ideas-and-Speculation)
+- [Shaders](Shaders)
 
 #### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
