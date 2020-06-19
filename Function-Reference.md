@@ -699,6 +699,7 @@ List of functions regardless of scope (the environment).
 - [SobGroup_IsShipNearPoint](Function;-SobGroup_IsShipNearPoint)  
 - [SobGroup_Kamikaze](Function;-SobGroup_Kamikaze)  
 - [SobGroup_Launch](Function;-SobGroup_Launch)  
+- SobGroup_LeaveStrikeGroup
 - [SobGroup_LoadPersistantData](Function;-SobGroup_LoadPersistantData)  
 - [SobGroup_MakeSelectable](Function;-SobGroup_MakeSelectable)  
 - [SobGroup_MakeUntargeted](Function;-SobGroup_MakeUntargeted)  
