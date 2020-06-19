@@ -668,7 +668,8 @@ List of functions regardless of scope (the environment).
 - [SobGroup_GetActualSpeed](Function;-SobGroup_GetActualSpeed)  
 - [SobGroup_GetAttackers](Function;-SobGroup_GetAttackers)  
 - [SobGroup_GetHardPointHealth](Function;-SobGroup_GetHardPointHealth)  
-- [SobGroup_GetPosition](Function;-SobGroup_GetPosition)  
+- [SobGroup_GetPosition](Function;-SobGroup_GetPosition)
+- SobGroup_GetROE  
 - [SobGroup_GetSobGroupBeingCapturedGroup](Function;-SobGroup_GetSobGroupBeingCapturedGroup)  
 - [SobGroup_GetSobGroupCapturingGroup](Function;-SobGroup_GetSobGroupCapturingGroup)  
 - [SobGroup_GetSobGroupDockedWithGroup](Function;-SobGroup_GetSobGroupDockedWithGroup)  
