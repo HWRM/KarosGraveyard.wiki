@@ -14,7 +14,7 @@ Modding tools and utilities for Homeworld Remastered.
 - [CFHodEd](https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files.
 
 #### Archiving/Compiling
-- [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre-2.0" `.big` files.
+- [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre-2.0" .big files.
 - [BIG Utilities](Tool;-Big-Utilities) Utilities for creating and/or extracting files from ".big" files.
 - [Automation](Tool;-AutoBig) Automation for big file compression - [Veltro](Veltro01)
 - [Balcora Gate](Tool;-BalcoraGate) by Thought. Automatic translation of scripts. [Deprecated. Use CFLuaDC instead. -Mikali]
