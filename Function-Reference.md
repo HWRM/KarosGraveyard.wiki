@@ -362,33 +362,97 @@ List of functions regardless of scope (the environment).
 - [KAS_GetCurrentOrder](Function;-KAS_GetCurrentOrder)
 - [KAS_GiveToCPUPlayer](Function;-KAS_GiveToCPUPlayer)
 - [KAS_GrantResearchOption](Function;-KAS_GrantResearchOption)
+KAS_GrantResearchWatch
+KAS_GuardMothership
+KAS_Harvest
+KAS_HW1CPUDisableAIFeature
 - KAS_HW1CPUDisableAllAIFeatures 
-- KAS_HW1CPUEnableAIFeature 
-- KAS_Launch 
-- KAS_MessageSendToAll 
+- KAS_HW1CPUEnableAIFeature
+KAS_Intercept
+KAS_IsTradeGUIActive
+KAS_IsTypeNoRace
+KAS_Kamikaze
+KAS_KamikazeEveryone
+KAS_KillerAsteroidsMove
+- KAS_Launch
+KAS_MessageReceived
+KAS_MessageSend
+KAS_MessageSender
+- KAS_MessageSendToAll
+KAS_MissionFailed
+KAS_MoveAttack 
 - KAS_MusicPlayType 
-- KAS_MusicStop 
-- KAS_PingAddPoint 
-- KAS_PingRemove 
-- KAS_PlayerMothership 
-- KAS_RememberStartingRUs 
-- KAS_ResetGameMessageQueue 
-- KAS_SensorsToggle 
+- KAS_MusicStop
+KAS_NamedCentrePosition
+KAS_NumberNewShipsAdded
+- KAS_PingAddPoint
+KAS_PingAddShips
+- KAS_PingRemove
+KAS_PlayerHasResearch
+- KAS_PlayerMothership
+KAS_RandomStandoffPoint
+KAS_GatheredRUs
+KAS_RememberPlayerMotherships
+- KAS_RememberStartingRUs
+KAS_RemoveFromTeams
+KAS_RequestShips
+KAS_RequestShipsOriginal
+KAS_RequestWait
+KAS_ResetDerelicRenderedFlags
+- KAS_ResetGameMessageQueue
+KAS_ResetShipRenderedFlags
+KAS_SavedMusicRestore
+- KAS_SensorsToggle
+KAS_SensorsWeirdness
 - KAS_SetColourScheme 
 - KAS_SetColourSchemeColours 
 - KAS_SetFormation 
 - KAS_SetHidden 
 - KAS_SetLetterboxStart 
-- KAS_SetLetterboxState 
+- KAS_SetLetterboxState
+KAS_SetMuteActor
+KAS_SetSwarmerTargets
 - KAS_SetTradeCost 
 - KAS_SetTraderDisabled 
 - KAS_SetTradeString 
-- KAS_ShipsAdd 
-- KAS_SubtitleAddOnce 
-- KAS_TeamHyperspaceIn 
-- KAS_TeamNamesEqual 
+- KAS_ShipsAdd
+KAS_ShipsAtrributesBitSet
+KAS_ShipHasBeenRendered
+KAS_ShipLaunchedCB
+KAS_ShipsSelectByPlayer
+KAS_ShipsSelectSpecial
+KAS_ShipsSetRetaliation
+KAS_ShipsSwitchPlayerOwner
+KAS_SpecialToggle
+KAS_SpendRU
+KAS_SubtitleAddAndRemember
+KAS_SubtitleExpiredCheck
+KAS_SubtitleExpiredCheckActor
+- KAS_SubtitleAddOnce
+KAS_SwarmMoveTo
+KAS_TeamAttributesSet
+KAS_TeamCentrePoint
+KAS_TeamCountOriginal
+KAS_TeamCountRegister
+KAS_TeamFinishedLaunching
+KAS_TeamFuelAverage
+KAS_TeamFuelLowest
+KAS_TeamHealth
+KAS_TeamHealthLowest
+- KAS_TeamHyperspaceIn
+KAS_TeamHyperspaceInNear
+KAS_TeamHyperspaceOut
+KAS_TeamIsDocking
+KAS_TeamLaunchCallback
+- KAS_TeamNamesEqual
+KAS_TeamMakeCrazy
+KAS_TumbleDerelict
+KAS_TumbleSobGroup
+KAS_UnderAttack
 - KAS_UniversePause 
-- KAS_UnrestrictResearchOption 
+- KAS_UnrestrictResearchOption
+KAS_VisibilityTimeout
+KASMessageQueueCreate
 - KASObjective_Add 
 - KASObjective_SetState 
 - KASPointer_RemoveAll 
