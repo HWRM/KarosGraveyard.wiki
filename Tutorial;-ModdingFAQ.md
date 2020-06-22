@@ -77,7 +77,8 @@ A. Visit the [Home](Home) page.
 **Question #5**  
 
 *Q. How do I add new models to the game?*  
-A. Wait for Relic, Delphy, Pesimontis, Spooky, Thought, or others to release a tool to do so.
+~~A. Wait for Relic, Delphy, Pesimontis, Spooky, Thought, or others to release a tool to do so.~~
+A. Use HODOR to convert an appropriately structured .dae file into a game-ready .hod file.
 
   
   
