@@ -359,6 +359,7 @@ List of functions regardless of scope (the environment).
 - [KAS_GateShipsIn](Function;-KAS_GateShipsIn)
 - [KAS_GateMoveToNearest](Function;-KAS_GateMoveToNearest)
 - [KAS_GateShipsOutNearest](Function;-KAS_GateShipsOutNearest)
+- [KAS_GetCurrentOrder](Function;-KAS_GetCurrentOrder)
 - [KAS_HW1CPUDisableAllAIFeatures 
 - [KAS_HW1CPUEnableAIFeature 
 - [KAS_Launch 
