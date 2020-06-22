@@ -361,10 +361,11 @@ List of functions regardless of scope (the environment).
 - [KAS_GateShipsOutNearest](Function;-KAS_GateShipsOutNearest)
 - [KAS_GetCurrentOrder](Function;-KAS_GetCurrentOrder)
 - [KAS_GiveToCPUPlayer](Function;-KAS_GiveToCPUPlayer)
-- [KAS_HW1CPUDisableAllAIFeatures 
-- [KAS_HW1CPUEnableAIFeature 
-- [KAS_Launch 
-- [KAS_MessageSendToAll 
+- [KAS_GrantResearchOption](Function;-KAS_GrantResearchOption)
+- KAS_HW1CPUDisableAllAIFeatures 
+- KAS_HW1CPUEnableAIFeature 
+- KAS_Launch 
+- KAS_MessageSendToAll 
 - KAS_MusicPlayType 
 - KAS_MusicStop 
 - KAS_PingAddPoint 
