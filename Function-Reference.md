@@ -355,7 +355,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FocussedOnShipType](Function;-KAS_FocussedOnShipType)
 - [KAS_FocusShips](Function;-KAS_FocusShips)
 - [KAS_FocusShipsRemember](Function;-KAS_FocusShipsRemember)
-- [KAS_GameMessageReceived 
+- [KAS_GameMessageReceived](Function;-KAS_GameMessageReceived)
 - [KAS_HW1CPUDisableAllAIFeatures 
 - [KAS_HW1CPUEnableAIFeature 
 - [KAS_Launch 
