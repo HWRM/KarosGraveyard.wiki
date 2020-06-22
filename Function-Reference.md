@@ -352,6 +352,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FindShipsNearPoint](Function;-KAS_FindShipsNearPoint)
 - [KAS_FocusCancel](Function;-KAS_FocusCancel)
 - [KAS_FocusDerelict](Function;-KAS_FocusDerelict)
+- [KAS_FocussedOnShipType](Function;-KAS_FocussedOnShipType)
 - [KAS_GameMessageReceived 
 - [KAS_HW1CPUDisableAllAIFeatures 
 - [KAS_HW1CPUEnableAIFeature 
