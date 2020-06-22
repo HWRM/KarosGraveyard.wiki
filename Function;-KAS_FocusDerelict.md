@@ -1,4 +1,4 @@
-**KAS_FocusDerelict(<sName>)**
+**KAS_FocusDerelict(\<sName\>)**
 
 #### Description 
 Sets the focus on a named derelict object. 
