@@ -7,8 +7,8 @@ Focusses the camera on a certain ship type.
 KAS_FocussedOnShipType({"AdvancedSwarmer"}, 1)
 
 #### Arguments 
-- **\<sName\>: the name of the ships. 
-- **\<iNumber\>: the number for the length of the list.
+- **\<sName\>**: the name of the ships. 
+- **\<iNumber\>**: the number for the length of the list.
 
 #### Scope
 - [GameType](Scope;-GameType)
