@@ -474,8 +474,8 @@ List of functions regardless of scope (the environment).
 - KASRules_PauseExceptRules
 - KASRules_UnpauseOthers
 - KASShipTacticsGet
-- KASSobGroup_Create 
-- KASSobGroup_CreateIfNotExist 
+- [KASSobGroup_Create](Function;-KASSobGroup_Create)
+- [KASSobGroup_CreateIfNotExist](Function;-KASSobGroup_CreateIfNotExist)
 - KASTimer_Add
 - KASTimer_Display
 - KASTimer_End
