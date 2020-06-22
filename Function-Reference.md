@@ -348,6 +348,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FindPlayerShipsOfClass](Function;-KAS_FindPlayerShipsOfClass)
 - [KAS_FindPlayerShipsOfType](Function;-KAS_FindPlayerShipsOfType)
 - [KAS_FindPlayerShipsByTypeWithRaces](Function;-KAS_FindPlayerShipsByTypeWithRaces)
+- [KAS_FindShipsInside](Function;-KAS_FindShipsInside)
 - [KAS_FocusDerelict 
 - [KAS_GameMessageReceived 
 - [KAS_HW1CPUDisableAllAIFeatures 
