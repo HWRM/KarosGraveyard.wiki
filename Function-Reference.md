@@ -450,7 +450,7 @@ List of functions regardless of scope (the environment).
 - KAS_TumbleSobGroup
 - KAS_UnderAttack
 - KAS_UniversePause 
-- KAS_UnrestrictResearchOption
+- [KAS_UnrestrictResearchOption](Function;-KAS_UnrestrictResearchOption)
 - KAS_VisibilityTimeout
 - KASMessageQueueCreate
 - KASObjective_Add 
