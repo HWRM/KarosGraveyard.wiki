@@ -345,6 +345,7 @@ List of functions regardless of scope (the environment).
 - [KAS_FindEnemiesInside](Function;-KAS_FindEnemiesInside)
 - [KAS_FindEnemiesNearby](Function;-KAS_FindEnemiesNearby)
 - [KAS_FindEnemiesNearTeam](Function;-KAS_FindEnemiesNearTeam)
+- [KAS_FindPlayerShipsOfClass](Function;-KAS_FindPlayerShipsOfClass)
 - [KAS_FocusDerelict 
 - [KAS_GameMessageReceived 
 - [KAS_HW1CPUDisableAllAIFeatures 
