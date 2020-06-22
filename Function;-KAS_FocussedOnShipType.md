@@ -3,8 +3,10 @@
 #### Description 
 Focusses the camera on a certain ship type.
 
-#### Example 
+#### Example
+```lua
 KAS_FocussedOnShipType({"AdvancedSwarmer"}, 1)
+```
 
 #### Arguments 
 - **\<sName\>**: the name of the ships. 
