@@ -467,7 +467,7 @@ List of functions regardless of scope (the environment).
 - KASPointer_Remove
 - KASPointer_RemoveAll
 - KASPointer_Remember
-- KASRule_Add
+- [KASRule_Add](Function;-KASRule_Add)
 - KASRule_AddFSM 
 - KASRule_Remove 
 - KASRules_PauseExceptFSM
