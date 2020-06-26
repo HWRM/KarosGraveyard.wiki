@@ -1,5 +1,17 @@
 Modding tutorials for Homeworld Remastered.
 
+#### HWRM General
+- [Modding: First Steps](https://www.balcora-gate.com/#/guide/fear-modding)
+- [How to extract .big file contents](https://forums.gearboxsoftware.com/t/mod-ideas-mega-thread/636800/148)
+- [How to upload to Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527)
+- [Basic ship creation. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235)
+- [Blender Toolkit Ship Creation Crash Course](https://www.youtube.com/watch?v=M9eMJQn9biA&list=PLE5tU80MR3_3DqwVrHXZVXjWIVS4YrDbF)
+- [Gearbox HW2C to HWR texturing discussion. Note: images missing.](http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80)
+- [How to make a turret. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-turrets/338095)
+- [How to create Dock and Latch paths](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853)
+- [Making of the REARM Vaygr Cruiser](http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292)
+- [How to create maps for HWRM](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751)
+
 #### General
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
@@ -127,27 +139,6 @@ Modding tutorials for Homeworld Remastered.
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html) by ZeroSF.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 - [Maya Plugs and getting shaders to work right.](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26790.html)
-
-#### Temporary from HWMOD Wiki
-[https://www.balcora-gate.com/#/guide/fear-modding Modding: first baby steps 2019]
-
-[https://forums.gearboxsoftware.com/t/mod-ideas-mega-thread/636800/148 How to extract big file contents and make a very basic mod]
-
-[http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527 How to upload a steam workshop item]
-
-[http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235 Simple HWR ship creation tutorial]
-
-[https://www.youtube.com/watch?v=M9eMJQn9biA Blender Ship Export for HWR Crash Course]
-
-[http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80 Gearbox HW2C to HWR texturing discussion]
-
-[http://forums.gearboxsoftware.com/t/tutorial-turrets/338095 Turret tutorial]
-
-[http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853 Dock and Latch path tutorial]
-
-[http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292 Making of the REARM Vaygr Cruiser]
-
-[http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751 Multiplayer map creation]
 
 #### Wishlist
 - [Tutorial Wishlist](Tutorial;-Wishlist)
