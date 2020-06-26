@@ -10,9 +10,9 @@ Modding tutorials for Homeworld Remastered.
 - [How to make a turret. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-turrets/338095)
 - [How to create Dock and Latch paths](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853)
 - [Making of the REARM Vaygr Cruiser](http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292)
-- [How to create maps for HWRM](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751)
-- [How to make tactical icons](https://www.youtube.com/watch?v=yanI4sPYMdk)
-- [How to make backgrounds](https://www.youtube.com/watch?v=LDsZ1dfGlp8)
+- [How to create maps.](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751)
+- [How to make tactical icons.](https://www.youtube.com/watch?v=yanI4sPYMdk)
+- [How to make backgrounds.](https://www.youtube.com/watch?v=LDsZ1dfGlp8)
 
 #### General
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
