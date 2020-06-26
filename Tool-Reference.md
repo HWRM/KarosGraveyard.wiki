@@ -70,8 +70,8 @@ Modding tools and utilities for Homeworld Remastered.
 - [.OBJ to .HOD Importer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20048.html) by Philip "Pip" Kin. [Deprecated. Use CFHodEdit by 4E534B, instead.]
 - [HODEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20855.html) by pipakin.
 - [HOD Read/Write Class Library](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20949.html) by pipakin (see the fourth post).
-- [Wings 3d](http://web.archive.org/*/www.wings3d.com/) An open-source modeling program.
-- [Blender](http://web.archive.org/*/www.blender.org/) Another open-source modeling program.
+- [Blender](https://www.blender.org/) An open-source modeling program.
+- [Wings 3D](http://www.wings3d.com/) An open-source modeling program.
 - [hullgen](https://www.deviantart.com/strangelet/art/HullGen-V1-0-23233727) by strangelet. A random hull-texture generator.
 - [TexRD](http://web.archive.org/*/www.texrd.com/) A random seamless texture generator.
 - [HOD Manager FE](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-92791.html) by Mikali. This is a graphical frontend for the text-based (i.e., command-line) harpoint/dockpath/marker-point editor, by pipakin.
