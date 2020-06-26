@@ -1,4 +1,4 @@
-Some players run into problems trying to get Homeworld Remastered to launch and run properly. They may experience crashing, graphic issues, audio issues, and multiplayer syncing. Players are encouraged to review the [Master Troubleshooting Guide](https://steamcommunity.com/app/244160/discussions/1/368542844489248718/) to resolve these problems.
+Some players run into problems trying to get Homeworld Remastered to launch and run properly. They may experience crashing, graphic issues, audio issues, and multiplayer syncing. Players are encouraged to review the [Master Troubleshooting Guide](https://steamcommunity.com/app/244160/discussions/1/368542844489248718/) to resolve these problems. Additional information is below.
 
 #### Crash Logs
 - The HwRM.log file is the most useful crash log. However it is over-written each time the game is started. So its important to grab this file before starting the game again. This log becomes even more useful when the -luatrace command line parameter is used.

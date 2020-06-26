@@ -1,4 +1,4 @@
-List of variables.
+List of variables for Homeworld Remastered.
 
 #### A
 - [AIGlobalVariables](Variable;-AIGlobalVariables)  

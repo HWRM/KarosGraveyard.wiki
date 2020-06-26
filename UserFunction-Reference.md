@@ -1,4 +1,4 @@
-List of user-created functions. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
+List of user created functions for Homeworld Remastered. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
 
 #### AI Functions
 - None.
@@ -55,7 +55,7 @@ These functions go into "HomeworldRM\Bin\Release\autoexec.lua".
 - [Table Manipulation Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85103.html) by Mikali.
 
 #### System Facilities
-[HW2Path](UserFunction;-HW2Path) by TamerLane. Finds and returns the full HW2 path
+- [HW2Path](UserFunction;-HW2Path) by TamerLane. Finds and returns the full HW2 path
 
 
 ## Comments

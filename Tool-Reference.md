@@ -1,6 +1,7 @@
 Modding tools and utilities for Homeworld Remastered.
 
 ### Tools & Utilities
+- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
 - [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools.
 - [List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
@@ -137,4 +138,4 @@ Modding tools and utilities for Homeworld Remastered.
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

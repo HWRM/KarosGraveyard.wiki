@@ -1,4 +1,4 @@
-List of functions specific to scope.
+List of functions specific to scope for Homeworld Remastered.
 
 #### A
 - [AI](Scope;-AI)

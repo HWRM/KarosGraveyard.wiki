@@ -1,15 +1,10 @@
-Links to other useful websites.
+Links to other useful websites for Homeworld Remastered.
 
 #### Community
 - [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
 - [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/57) Developer forums
 - [Steam Forums](https://steamcommunity.com/app/244160/discussions/0/)
 - [GOG Forums](https://www.gog.com/forum/homeworld_remastered_collection#1591887394)
-
-#### Stores
-- [Steam Store](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/)
-- [GOG Store](https://www.gog.com/game/homeworld_remastered_collection)
-- [Brick Formation](https://brickformation.com/themes-all/1521) Official lego sets
 
 #### General
 - [Encyclopedia Hiigara](https://homeworld.fandom.com) Wiki site on Homeworld series Ships, Missions, and Lore.
@@ -35,6 +30,11 @@ Links to other useful websites.
 - [Lua 5.0 Tutorial Directory](lua-users.org/wiki/TutorialDirectory) this is for a different version, but is still helpful.
 - [LuaForge](http://luabinaries.sourceforge.net/) Download site for Lua binaries.
 - [Lua Users' Group](http://lua-users.org/)
+
+#### Stores
+- [Steam Store](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/)
+- [GOG Store](https://www.gog.com/game/homeworld_remastered_collection)
+- [Brick Formation](https://brickformation.com/themes-all/1521) Official lego sets
 
 
 ## Comments

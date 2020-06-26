@@ -1,3 +1,5 @@
+Core wiki pages for the Homeworld Remastered Karos Graveyard.
+
 - [Home](Home)
 - [Search](https://github.com/HWRM/KarosGraveyard/search?q=Help&type=Wikis)
 - [Recent Changes](https://github.com/HWRM/KarosGraveyard/search?o=desc&q=&s=updated&type=Wikis)

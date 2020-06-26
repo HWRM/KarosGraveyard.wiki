@@ -1,4 +1,4 @@
-List of functions regardless of scope (the environment).
+List of functions regardless of scope (the environment) for Homeworld Remastered.
 
 #### \#
 - [_ALERT](Function;-_ALERT)  

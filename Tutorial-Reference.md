@@ -1,7 +1,7 @@
 Modding tutorials for Homeworld Remastered.
 
 #### HWRM General
-- [Modding: First Steps](https://www.balcora-gate.com/#/guide/fear-modding)
+- [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
 - [How to extract .big file contents](https://forums.gearboxsoftware.com/t/mod-ideas-mega-thread/636800/148)
 - [How to upload to Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527)
 - [Basic ship creation. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235)
@@ -17,7 +17,7 @@ Modding tutorials for Homeworld Remastered.
 
 #### General
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
-- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1)
+- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tutorials. Need to copy these links to Karos Graveyard.
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php)
 - [Tutorials by FleetCommand](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83788.html)
 - [Maya Tutorials](http://web.archive.org/*/www.cgtalk.com/showthread.php?t=6360)
@@ -146,36 +146,12 @@ Modding tutorials for Homeworld Remastered.
 #### Wishlist
 - [Tutorial Wishlist](Tutorial;-Wishlist)
 
-### IMPORTANT NOTE
-Some older tutorials were written before the 1.1 patch was released. Keep in mind that they may no longer work with post-patch data. For more information on this subject, see [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22508.html).  
+### Note
+A few tutorials from 2003 were written before the Homeworld 2 v1.1 patch was released in December 2003. Minor differences may arrise, for more information on this subject see [this thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22508.html).  
 
 
 ## Comments
 
-I moved Ranger's tutorial to it's own page. :)
-
---Thought (2003-10-12 15:52:17)
-
-Added link to the Newbie Guide to HW2 Editing thread on the Relic Forums. Thought: If there's a better way to get that tutorial here, feel free to change it.
-
---RangerHW (2003-10-20 12:04:25)
-
-Maybe the newbie stuff should be moved to its own section, e.g. Newbie Guide to the Universe or something. I stumbled across this purely by accident. Don't assume newbies will too!
-
---Mikali (2003-11-17 01:52:14)
-
-Also, I think the campaign, mapping ship/subsystem/etc. headings should be given their own subsection under Homeworld 2 Lua Scripting. Each of these sections should then (maybe) have a seperate tutorial section, if deemed necessary. These are my suggestions...
-
---Mikali (2003-11-17 02:03:44)
-
-Above, I meant "Don't assume other newbies will too!" ;)
-
---Mikali (2003-11-17 02:04:39)
-
-I'll add the mapping tutorial in its entirety (not just a URL) if I can create a page.
-
---Mikali (2003-11-18 05:32:42)
-
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

@@ -1,4 +1,4 @@
-Definitions and information on Homeworld Remastered modding terminology.
+Definitions and information on modding terminology for Homeworld Remastered.
 
 #### A
 - [alias](Dictionary;-Alias)
@@ -31,7 +31,7 @@ Definitions and information on Homeworld Remastered modding terminology.
 - [PlayerStartPoint](Dictionary;-PlayerStartPoint)
 
 #### R
-- [RDN]](Dictionary;-RDN)
+- [RDN](Dictionary;-RDN)
 - [RelicNews](Dictionary;-RelicNews)
 - [RU](Dictionary;-RU)
 - [rule](Dictionary;-GameRule)
@@ -53,4 +53,4 @@ Definitions and information on Homeworld Remastered modding terminology.
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

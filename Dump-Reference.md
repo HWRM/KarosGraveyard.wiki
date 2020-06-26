@@ -1,4 +1,4 @@
-List of dumps. These are the foundation of creating the function, scope, and variable lists. 
+List of dumps for Homeworld Remastered. These are the foundation for the function, scope, and variable lists.  
 
 #### Exe Strings
 - [Executable Strings](Dump;-Exe-Strings) All strings from the HWRM executable.
@@ -15,7 +15,7 @@ The following were generated using "ThoughtDump.lua" in Homeworld 2:
 
 #### Other Stuff
 - [Dump/Scope Log](Dump;-Log) A record of successful/unsuccessful dumps using "ThoughtDump.lua" (and also "PrintNamespaces.lua").
-- [First global heap from Homerworld2.exe](Dump;-Heap) For finding functions - [Veltro](Veltro01)
+- [First global heap from Homerworld2.exe](Dump;-Heap) For finding functions --Veltro
 
 ## Comments
 
