@@ -13,6 +13,7 @@ Modding tutorials for Homeworld Remastered.
 - [How to create maps.](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751)
 - [How to make tactical icons.](https://www.youtube.com/watch?v=yanI4sPYMdk)
 - [How to make backgrounds.](https://www.youtube.com/watch?v=LDsZ1dfGlp8)
+- [How to make the Progenitor a playable race](https://forums.gearboxsoftware.com/t/tutorial-making-the-progenitor-a-playable-race/1558522)
 
 #### General
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
