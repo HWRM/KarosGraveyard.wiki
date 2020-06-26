@@ -82,7 +82,7 @@ Upload images directly to github. This ensures images don't break when third par
 
 
 ## Deleting Pages
-Currently GitHub search has a bug. When you delete a page or rename a page, a ghost of the page will still appear in search results ([Issue Post]{https://github.community/t/bug-wiki-search-results-showing-deleted-pages/120001}). As a workaround:
+Currently GitHub search has a bug. When you delete a page or rename a page, a ghost of the page will still appear in search results ([Issue Post](https://github.community/t/bug-wiki-search-results-showing-deleted-pages/120001)). As a workaround:
 - Prior to deleting or renaming a page, change the page contents to simply "deleted" and save/commit your changes. This way its obvious in the search results, that the page has been deleted.
 
 
