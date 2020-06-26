@@ -1,15 +1,10 @@
 Documentation and analysis for Homeworld Remastered.
 
+Note: The modding section needs more HWRM content. The general section has lots of HWRM content.
 
-### Modding Forums
-- [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
-- [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum. Contains lots of documentation on modding HWRM.
-- [RelicNews Forums - About](Dictionary;-RelicNews) The modding forum contains lots of documentation on modding Homeworld 2, that still applies to HWRM. Note: Updated tips as of 2020 --Cloaked
-
-
-### Modding
-- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions. It answers your more basic modding questions.
+## Modding
 - [Patch Preview](Patch-Preview)
+- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions. It answers your more basic modding questions.
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
 - [SCAR (SCripting At Relic) Reference](SCAR) This information is all included in Karos Graveyard
 - [Useful Functions](Function;-Useful-Functions) Handy HWRM functions grouped by type.
@@ -31,8 +26,14 @@ Documentation and analysis for Homeworld Remastered.
 - [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.
 - [Unused Dialogue](Unused-Dialogue)
 
+#### Modding Forums
+- [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
+- [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum. Contains lots of documentation on modding HWRM.
+- [RelicNews Forums - About](Dictionary;-RelicNews) The modding forum contains lots of documentation on modding Homeworld 2, that still applies to HWRM. Note: Updated tips as of 2020 --Cloaked
 
-### General
+
+## General
+General documentation thats not necessarily modding related, but may be too technical to include on [Encyclopedia Hiigara](https://homeworld.fandom.com).
 - [Homeworld Remastered Manual](https://homeworld.fandom.com/wiki/Homeworld_Remastered_Manual)
 - [Troubleshooting](Troubleshooting)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
@@ -50,7 +51,11 @@ Documentation and analysis for Homeworld Remastered.
 - [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
 - [Ship vs. Ship Odds](https://forums.gearboxsoftware.com/t/guide-hwrm-ship-vs-ship-stats-v1-3-0/1543317/1) for HWRM.
 
+#### Balance
+- [Balance Testing](Balance-Testing) List of methods to balance test HWRM.
+
 #### Lore
+This information should all be moved to [Encyclopedia Hiigara](https://homeworld.fandom.com).
 - [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83943.html)
 - [Map of the Homeworld universe](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-134776.html)
 - [HW Universe Timeline Project](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70267.html)

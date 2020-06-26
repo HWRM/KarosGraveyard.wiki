@@ -1,290 +1,265 @@
-**Homeworld2.exe Command-Line Parameters**  
-  
-#### Instructions
-Go to the directory where you installed Homeworld 2 and go to the "\bin\release\" folder and find the file called "homeworld2.exe"
+Command line parameters are also known as options/switches/flags. Below is a long list of parameters, some of them are older and may not work with the latest version of Homeworld Remastered.
 
-Example:  
+### Steam Auto Load Instructions
+1. Go to your Steam Library
+2. Right click on Homeworld Remastered Collection
+3. Click Properties, and click Set Launch Options
+4. Type in the desired parameters. For example: -nomovies -luatrace
+5. Note that capitalization does matter for some parameters.
 
-`"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"`
+### Desktop Shortcuts Instructions
+1. Create a shortcut to this location: “C:\Program Files (x86)\Steam\steamapps\common\Homeworld\HomeworldRM\Bin\Release\HomeworldRM.exe”
+2. Add the desired parameters to the end of the target location. For example: -nomovies -luatrace
+3. Note that capitalization does matter for some parameters.
 
-Right-click on this file and select **Create Shortcut** from the drop-down menu.  
-After you do this there should be a new icon at the end of the list called "homeworld2.exe". Right-click on that icon and select **Cut** from the menu.  
-Now, close all the windows you opened and right-click on any open space on your desktop. Select **Paste** from the drop-down menu. Now, you should have an icon on your desktop that says "Homeworld2.exe".  
-Right-click on this icon again and click on **Properties** from the drop down menu. Find the target line, which should look something like this (with quotes):  
+### General
+- -params <path\params.txt> - Loads a text file containing a list of parameters, with each parameter on a separate line. This is useful to go beyond the character limit in Windows shortcuts. If the path contains spaces, you will need to surround the path with double quotes (Example: -params “c:\users\<user name>\Desktop\params.txt”).
+**Note, this command does not work with the steam auto load instructions and must be called from a desktop shortcut. Other commands may be affected as well, but most seem to work with the steam auto load method.
 
-`"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"`
+### Languages
+- -locale <language> Loads the specified language .big instead of your default language
 
-At the end of this line add a space and then "-overrideBigFile" (without quotes). So, in the end your target line will look like this:  
+### Controls
+- -CameraDragX mouse speed multiplier
+- -CameraDragY mouse speed multiplier
+- -freeMouse Free the mouse from being constrained by the window boundaries. Press Ctrl+F11 once or twice to toggle edge-of-screen pan
+- -noMouseCap The game won't capture the mouse into on the first frame
+- -hardwareCursor enable hardware cursor. Likely no longer works.
+- -smCentreCamera Focuses the camera at the center of the map when Home is pressed
+- -noMinimise Overrides Alt+Tab command when process is running
+- -noPause The game will not be auto-paused when Alt+Tab or the WinKey is pressed.
 
-`"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe" -overrideBigFile`
+### Graphics
+- -windowed Windowed mode
+- -window Starts the game in a window
+- -freeWindow or -freeWindow=1 Don't apply any rules to the cmd-line’s window properties. Things like ‘dont go off screen’ or ‘don’t be wider than all screens’, etc.
+- -noborder Disables window borders
+- -fullscreen Full screen mode
+- -fakeFullscreen Fullscreen without any border, doesn't respond to window focus changes the same way either. Handy for using fullscreen on a multi-monitor system.
+- -forceResolution -w 1910 -h 1010 Custom resolution
+- -w <width> Screen resolution width. Has to be used in conjunction with correct height.
+- -h <height> Screen resolution height. Has to be used in conjunction with correct width.
+- -x <horizontal pos> Horizontal screen position in pixels. Has to be used in conjunction with vertical position.
+- -y <vertical pos> Vertical screen position in pixels. Has to be used in conjunction with horizontal position.
+- -800 800x600 Resolution
+- -640 640x480 Resolution
+- -1024 1024x768 Resolution
+- -1280 1280x980 Resolution
+- -1600 1600x1200 Resolution
+- -refresh <refresh rate> Changes the refresh rate. Set it to your desktop resolution and refresh rate for quick alt-tabbing.
+- -facetCount 24 Draws screen in vertical slices to prevent distortion, ‘bends’ the view. Can allow for 360 degree rendering, etc.
+**For 3 screens, use multiples of 3 up to 24. Using 3 will make each screen a unique view side by side.
+**Ideal formula: width_in_pixels_for_360_degrees = [ tan(180/number_of_facets) / tan(default_FOV/2) ] * height_in_pixels * number_of_facets
+**More information is [here](https://forums.gearboxsoftware.com/t/triple-screen-setup-with-new-2-0-patch/1501999/76).
+- -BACK_FOV=70 Changes the background FOV. The foreground FOV stays the same, and so wraps around. Use with facecount to prevent the background/foreground from being visually separate. Can use lower numbers.
+- -facetAutoFOV=180 Use with facetcount to limit total horizontal FOV. Can use any number like 90, 120, 180, 360 etc.
+**This pulls down your vertical FOV to whatever is required for the width of your views to be that many degrees. If you know, sitting at your desk, that relative to where your head usually is the ‘arc’ of your monitors is a specific amount (usually something like 120-140), setting this near that will result in your screens suddenly looking like a port in to actual space. It’s a bit creepy. At least with facetCount=24. This can also be used to limit those cases where the ultra-wide view (5:1 and up) are seeing more than 360 (where ships repeat on the edges). Now they can be exactly 360, by having the vertical FOV pulled down a small bit.
+- -uiLeft=0.34 UI left border position (useful for triple monitor setups)
+- -uiRight=0.66 UI right border position
+- -uiTop=0.0 UI top border position
+- -uiBottom=1.0 UI bottom border position
 
-Finally, click on the **Ok** button.
-
------
-
-  
-**Verified**  
-
-- -overrideBigFile Enables the data folder on the disk to be loaded over any data in the .big files.
-- -locale \<language\> Loads the specified \<language\>.big instead of English.big (or whatever language version you have.)
-- -mod \<modification.big\> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
-- -luatrace Lua debugging will be outputted to hw2.log.
-- -w \<width\> Screen resolution width, has to be used in conjunction with correct height.
-- -h \<height\> Screen resolution height, has to be used in conjunction with correct width.
-- -d \<int\> Unknown, likely BPP.-depth?
-- -refresh \<refresh rate\> Changes the refresh rate. Set it to your desktop resolution and refresh rate for quick alt-tabbing.
-- -fullscreen Enables fullscreen view.
-- -windowed Enables windowed view. (-- seems to also display debug errors as popups - Tamerlane)
-- -debug Unknown. but confirmed disabled by relic
-- --useRandomSeed Used to eliminate MP sync errors. probably deprecated with 1.1 patch
-- -dumpPlayBalanceStats Unknown, something to do with multiplayer.
-    Outputs a CSV file containing additional end-of-game stats to the "\Bin\LOGFILES\" directory. -Mikali  
-    Causes the game to lock up when entering Gamespy. -Mikali  
-- -quickLoad Appears to load HW2 without alot of graphical 'perks', textures being one of them -Tamerlane
-- -port \<port number\> Force Homeworld 2 to use the given port.
-- -freeMouse In windowed mode free the mouse from being constrained by the window boundaries.
-- -noInt3 turns off debug code which exits the game with an error.-What? Use proper grammar please.
+### Advanced Graphics
+- -noVideoErrors Disables error messages caused by incompatible graphics cards, video settings, etc.
+- -nopbuffer Disables pixel buffer. effectively disables shadows
+- -quickLoad Loads the game without a lot of graphical 'perks', textures being one of them
+- -truecolour Uses 24-bit colour with sharper rendering
+- -d <int> Unknown, likely bits per pixel depth?
+- -d8 8-bit Colors
+- -d16 16-bit Colors
+- -d24 24-bit Colors
+- -d36 36-bit Colors
 - -lowTex Unknown.
-- -datapath \<path\> Sets the data path, where data will be loaded from. (Internally, by default, it is ..\..\Data\ )
-- -filelog Unknown.
-- -logfiles \<path?\> Unknown.
-- --produceHODMemoryInfo Unknown.
-- -ssBW Take black & white screenshots.
-- -ssBoth Take black & white, and colour screenshots.
-- -ssTGA Take screenshots in TGA format.
-- -ssJPG Take screenshots in JPG format.
-- -ssNoLogo Take screenshots without logo.
-- -startFleet \<int\> The files in the scripts\startingfleets directory are Hiigaran00.lua and Vaygr00.lua. Create new ones with different contents called Hiigaran01.lua and Vaygr01.lua. Now you can use the -startFleet 0 or -startFleet 1 to switch between the starting lineups.
-- -superTurbo Makes the in-game timer go **very** fast. (Eg, the Hiigaran Mothership moves about the same speed as a Hiigaran Fighter in normal speed.)
-- --bgSim Unknown.
 - -noS3TC Disables S3 Texture Compression.
 - -noDisplayLists Disables display lists.
-- -nopbuffer Disables pixel buffer. effectivly disables shadows
 - -noRenderToTexture Unknown.
 - -noRenderToDepthTexture Unknown. crashes during load?
-- -noSoundData Unknown.
-- -nosound Runs the game without sound. Useful if trying to rule out sound problems.
 - -noRender Disables display rendering.
 - -texLoadNoROT Sets preference of 2D DDS and TGA resources over ROTs
 - -texLoadPreferROT Sets preference of 2D ROT resources over DDS and TGA resources
 - -texLoadMostRecent Sets preference of 2D resources via file date?
 - -texLoadAlwaysROT Forces loading of ROT files
-- -noMipMap Disables mip-mapping. does not seem to work -EJ
-- -hardwareCursor enable hardware cursor.
-- -fragment_program \<int\> Seems to disable scar and utility scripts in some cases
-- -nv_reg_combiners2 \<int\> Unknown. Nvidea shader spec for old cards -SC
-- -nv_reg_combiners_up \<int\> Unknown. Nvidea Shader spec only -SC
-- -nv_reg_combiners \<int\> Unknown. Nvidea shader all of above Nvidea cards
-- -env_combine_up \<int\> Unknown. ATI range cards -SC
-- -ATI_combine3 \<int\> Unknown. ATI range cards -SC
-- -env_combine4 \<int\> Unknown. ATI range cards -SC
-- -env_combine3 \<int\> Unknown. ATI Range Cards -SC
-- -env_crossbar2 \<int\> Unknown.
-- -env_combine2 \<int\> Unknown. ATI range cards -SC
-- -GameRules \<str\> Brings the requested gamerule to the top of the list, in skirmishes and MP (handy if you're doing alot of editing). Requires the gamerule filename, without the extension.
-- -gameendexec \<str\> Unknown.
-- -scriptFile \<file?\> Unknown.
-- -syncCheckingLevel \<int\> Unknown.
-- -unitCapsMode \<str\> Unknown. Probably the name of a DATA:scripts/unitcaps .lua to load?
-- -noVideoErrors Disables error messages caused by incompatible graphics cards, video settings, etc.
-- -noMovies (or --noMovies?) Skips ALL movies, including story-related ones.
-- -NoATITOSetting Turn off all ATI and TO (the graphics that appear over units in game). does not seem to work -EJ
-- -noVBO Disables support for Vertex Buffer Objects. crashes during load ? - EJ
-- -noHSClip Unknown.
-- -noHSRender Unknown. May turn off Hyperspace effect rendering?
-- -noBattleScar Unknown. May disable battle scar effects (scorch marks etc.)?
-- -battleScar_noHealthCap Unknown.
-- -battleScar_noTriCap Unknown.
-- -syncCheckingLevel \<int\> Unknown.
-- -noWinLose \<bool\> Unknown.
-- -outOfSync \<int\> Unknown.
-- -exec \<str\> Unknown.
-    Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. --Mikali  
-- -notForPublic Displays the not for public display ui in game, from mission 3 onwards in the campain.
-    There's a disabled UI screen called **NotForPublicDisplay**. Maybe they're related? --Mikali  
-    Possibly, perhaps something related to Beta versions of Homeworld2? --Thought  
-- -silentErrors Disables popup debug windows.
-- -campaign \<campaign name\> Select a 'custom' campaign to be used (best used in combination with -startinglevel)
-- -startinglevel \<level name\> Select a 'custom' level to load at start up (best used in combination with -campaign)
-
-  
-**Unverified**  
-
-- -bunny
-    As in, Easter Bunny? I thought I remembered a Relic developer mentioning something about this on the Relic forums soon after the game was released. -Mikali  
-- -noShadowBatch
-- -persist
-- -Init \<?\>
-- -load \<?\>
-- -debugName \<?\>
-- -movieRecord \<?\>
-- -absCoord \<bool\>
-- -movieFPS \<float\>
-
-  
-
------
-
-  
-**More** (thanks to [SnakeChiken](SnakeChiken))  
-  
-**Graphics**  
-
-- -800 800x600 Resolution
-- -640 640x480 Resolution
-- -1024 1024x768 Resolution
-- -1280 1280x1024 Resolution It is really 1280 x 980, if you want 1280x1024 (LCD) go to -w 1280 -h 1024
-- -1600 1600x1200 Resolution
-- -d8 8-bit Colours
-- -d16 16-bit Colours
-- -d24 24-bit Colours
-- -d36 36-bit Colours
-- -fullscreen Starts the game in a full screen - is on by default
-- -window -w #1 -h #2 Starts the game in a window, resolution #1x#2
-- -truecolour Uses 24-bit colour with sharper rendering
+- -noMipMap Disables mip-mapping. does not seem to work
+- -nv_reg_combiners2 <int> Unknown. Nvidea shader spec for old cards -SC
+- -nv_reg_combiners_up <int> Unknown. Nvidea Shader spec only -SC
+- -nv_reg_combiners <int> Unknown. Nvidea shader all of above Nvidea cards
+- -env_combine_up <int> Unknown. ATI range cards -SC
+- -ATI_combine3 <int> Unknown. ATI range cards -SC
+- -env_combine4 <int> Unknown. ATI range cards -SC
+- -env_combine3 <int> Unknown. ATI Range Cards -SC
+- -env_combine2 <int> Unknown. ATI range cards -SC
+- -noVBO Disables support for Vertex Buffer Objects. crashes during load ?
 - -d3d Uses direct 3D
-- -gl Forces [OpenGL](OpenGL)
-- -device \<sw|fx|d3d\> Uses RGL device
-- -boxes All ships become boxier
-- -noBG No backgrounds are shown
+- -gl Forces OpenGL
+- -device <sw|fx|d3d> Uses RGL device
 - -sw Resets renderers to default settings
 - -noFilter Disables bi-linear Filters
 - -noSmooth Disables polygon smoothing - may improve game performace
 - -disablePacking Disables the packed textures
-- -niltextures Disables wallpapers
-- -noborder Disables window borders
-- -[NoFETextures](NoFETextures) Disables front-end textures
-- -noshowdamage Ships will not show damage effects
+- -NoFETextures Disables front-end textures
 - -stipple Stipples renderer alpha
+
+### Movies/Effects
+- -nomovies Skip intro movies. May also skip story related movies.
+- -disableAVI Auto-skips all cutscenes
+- -noBG No backgrounds are shown
+- -niltextures Disables wallpapers
+- -CFG_LensFlare_Power=0.0 - use values between 1.0 and 0.0
+- -BACK_SwapTimer=XX - Every XX seconds, cycles through the backgrounds from M01 through M16
+- -BACK_List=M01,EZ01,MyAmazingBackground,WetPonyGrotto - Define a list of backgrounds to cycle through.
+- -BACK_Fixed=Background_Name - Likely use with BACK_SwapTimer to reload one background over and over. Used for tweaking lighting and tuning.
+- -BACK_EyeTest=1 -Cycles the background between solid colors. Allows a paused scene to be screen-capped, so you can use an image editing tool to change the solid background to anything you like.
+- -CFG_Shadow_Size=X (0 = 512, 1 = 1024, 2 = 2048, 3 = 4096, 4 = 8192)
 - -docklines Shows docking lines - is on by default
 - -gunlines Shows the target line - is on by default
+- -boxes All ships become boxier
+- -NoATITOSetting Turn off all ATI and TO (the graphics that appear over units in game). does not seem to work
+- -nohint Disables the hints from the sensors manager
+- -slowblits Enables slow screen blips
+- -noshowdamage Ships will not show damage effects
+- -noBattleScar Unknown. May disable battle scar effects (scorch marks etc.)?
+- -battleScar_noHealthCap Unknown.
+- -battleScar_noTriCap Unknown.
+- -noHSClip Unknown.
+- -noHSRender Unknown. May turn off Hyperspace effect rendering?
 
-  
-**Sound**  
+### Camera
+- -screenshotcam
+- -superZoom
+- -ssBW Take black & white screenshots.
+- -ssBoth Take black & white, and colour screenshots.
+- -ssJPG Take screenshots in JPG format.
+- -ssTGA Take screenshots in TGA format.
+- -ssNoLogo Take screenshots without logo.
+- -ssSetSuperSample
+- -ssSetCompression
 
+### Audio
 - -closeCaptioned Subtitled Cutscenes
 - -dsound Uses direct sound driver
+- -nosound Runs the game without sound. Useful if trying to rule out sound problems.
+- -noSoundData Unknown.
 - -noSpeech Disables all voices
-- -reversestereo Reverses stereo - Left becomes Right and vice versa
 - -waveout Output converted to WAV
+- -reversestereo Reverses stereo - Left becomes Right and vice versa
 
-  
-**Debug**  
+### Campaign
+- -campaign <campaign name> Select a campaign to be used.
+- -startinglevel <level name> Select a level to load at start up like M05_Gehenna
+- -persist Persist uses default persist files
 
-- -debug Debug mode - useful after a crash
-- -nodebugInt Disables 3rd Mode Error
-- -intonsync Makes an integer 3 when a sync. error occurs
-- -gatherstats Gathers statistics
-- -heap (x) Global memory size heap setter - set (x) to a number - in MB
-- -lightlines Light lines are shown in debug mode
-- -textfeedback All feedback you recieve is stored in a text file in the main HW2 directory
-- -luatrace Logs scripting errors to ..\Homeworld 2\Bin\Release\Hw2.log
-
-  
-**Multiplayer & Logging**  
-
+### Multiplayer
+- -mpbeta no longer needed, used to launch multiplayer
+- -startFleet <int> Default scripts\startingfleets\Hiigaran00.lua. Create new starting fleets with different contents like Hiigaran01.lua. Now you can use the -startFleet 1 for skirmishes.
+- -port <port number> Force the game to use the given port.
+- -useRandomSeed Used to eliminate MP sync errors, probably deprecated with hw2c 1.1 patch
+- -unitCapsMode <str> Unknown. Probably the name of a DATA:scripts/unitcaps .lua to load?
+- -noWinLose <bool> Unknown.
 - -forceLAN Allows you to play a LAN game with other versions
-- -logOn Enables the text files after a multiplayer match
-- -logOff Disables Multiplayer Logs
-- -logonverbose Enables verbose logging files
-- -logfileloads Logs data files loaded
-- -aiplayerlog Logs AI player data in text files
-- -captaincyLogOff Disables end-of-match text reports
-- -captaincyLogOn Enables the text files after a battle
-- -statlogon Enables the Stats text files - use in conjunction with the above cheat.
+- -maxplayers < >
 
-  
-**Demos**  
+### Gamerules
+- -GameRules=BalanceMod Use a specific gamerule
+- -GameRules <str> Brings the requested gamerule to the top of the list, in skirmishes and MP (handy if you're doing alot of editing). Requires the gamerule filename, without the extension.
 
-- -demorecord Records a demo - used in conjunction with the above cheat
+### Maps
+- -lvlPassTags=balance Include specific map level tags
+- -testmaps Enables testing maps
+
+### Demos
+*Note, demo's do not work. These are legacy parameters:
+- -demorecord Records a demo
 - -demoplay Plays a demo
-- -packetrecord Records packets during multiplayes skirmishes - used in conjunction with the above cheat
+- -packetrecord Records packets during multiplayes skirmishes. Possibly use in conjunction with demorecord
 - -packetplay Plays packet recordings
 - -debugsync Records packets and auto-saves frequently
 
-  
-**AI**  
+### Game Speed
+- -superTurbo Makes the in-game speed go extremely fast
 
-- -determcompplayer Computer players are more determined - makes for harder matches
-- -noretreat Disables AI retreat tactics
-- -noCompPlayers Eliminates all CPU players
+### Logging
+- -logfilename=C:\Test\test.log - Custom log file name and path
+- -filelog Unknown.
+- -logfiles <path?> Unknown
+- -logfileloads Logs data files loaded
+- -logonverbose Enables verbose logging files
+- -saveOutputFile
+- -textfeedback All feedback you receive is stored in a text file in the main game directory
+- -aiplayerlog Logs AI player data in text files
+- -logOn Enables the text files after a multiplayer match
+- -logOff Disables Multiplayer Logs
+- -captaincyLogOff Disables end-of-match text reports
+- -captaincyLogOn Enables the text files after a battle
+- -statlogon Enables the Stats text files. Possibly use in conjunction with captaincyLogOn?
+- -gatherstats Gathers statistics
+- -dumpPlayBalanceStats Outputs a CSV file containing additional end-of-game stats to the "\Bin\LOGFILES\" directory. May cause the game to lock up when entering multiplayer.
 
-  
-**Miscellany**  
-
-- -locale \<language\> Loads \<language\>.big instead of the default language (e.g. English.big)
-- -mod \<modfile.big\> Loads \<modfile.big\> as an additional \*.big file.
-- -disableAVI Auto-skips all cutscenes
-- -disableKatmai Disables KNI
-- -forcekatmai Use KNI
-- -nohint Disables the hints from the SM
-- -slowblits Enables slow screen blips
-- -smCentreCamera Focuses the camera at the center of the map when Home is pressed
+### Debugging
+- -luatrace Adds lua trace debugging information to the HwRM.log file to debug scripts and issues
+- -traceHODs Adds HOD trace information to the HwRM.log file, useful for debugging .HOD files
+- -fullMiniDump Full dump crash file, useful for Gearbox
+- -ignorebigfiles
+- -allowProgramReloads
+- -produceHODMemoryInfo Unknown.
+- -silentErrors Disables popup debug windows.
+- -fragment_program <int> Seems to disable scar and utility scripts in some cases
+- -debug Debug mode, useful after a crash. Possibly disabled.
+- -debugName <?>
+- -r2DDebug
+- -noInt3 Turns off debug code. May cause game to crash.
+- -nodebugInt Disables 3rd Mode Error
+- -outOfSync <int> Unknown.
+- -intonsync Makes an integer 3 when a sync. error occurs
+- -syncCheckingLevel <int> Unknown.
+- -notForPublic Displays the not for public display ui in game, from mission 3 onwards in the campaign. There's a disabled UI screen called NotForPublicDisplay that could be related. Perhaps something related to Beta versions.
+- -heap (x) Global memory size heap setter - set (x) to a number - in MB
+- -lightlines Light lines are shown in debug mode
 - -testNIS NIS testing
 - -testnisscript NIS testing using the SCRIPT files
-- -noMinimise Overrides Alt+Tab command when process is running
-- -noPause The game will not be auto-paused when Alt+Tab or the [WinKey](WinKey) is pressed.
-- -freemouse Use F11 to toggle edge-of-screen pan (overrides all Function commands)
-- -overridebigfile Overrides BIG files - for mods
-- -ignorebigfiles Same as above
-- -cdpath x: path Sets path to CD - x is name of CD drive
-- -prepath x:path Sets path to open files - x is name of drive
-
-  
-**Unverified**  
-
-- -r2DDebug
-
-- -ssSetSuperSample
-
-- -ssSetCompression
-
+- -luaplayer_console
 - -skeletonShip
 
-- -dp8sim
+### Testing ===
+* -load <mapname> - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
 
+
+### Mods/Moddinghere
+- -workshopmod <path\mod.big> - Loads a mod .big file from HomeworldRM\Workshop\<path\mod.big>. You can load multiple files like this: <path1\mod1.big>,<path2\mod2.big>
+- -mod <mod.big> - Loads a mod .big file from HomeworldRM\Data\<mod.big>.
+- -moddatapath <path> - Loads uncompressed files from HomeworldRM\<path> to override all other .big files.
+- -overridebigfile - Loads uncompressed files from HomeworldRM\Data\ to override all other .big files and moddatapath.
+- -datapath <path> - Sets the data path, where data will be loaded from. By default, it is the HomeworldRM\Data\ folder.
+- -scriptFile <file?> - Unknown.
+- -exec <str> - Unknown. Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function.
+- -gameendexec <str> - Unknown. Perhaps execute a script at game end.
+
+### Miscellaneous/Unknown
+- -Init <?>
+- -prepath x:path Sets path to open files - x is name of drive
+- -cdpath x: path Sets path to CD - x is name of CD drive. Likely obsolete in HWR.
+- -movieRecord <?>
+- -movieFPS <float>
+- -dp8sim Possibly for network testing?
 - -dpsim
-
+- -todo load defaults from teamcolours.lua
+- -bunny Unknown, may not exist. Turns out there's an actual Easter egg in the game files though, unrelated to this command.
 - -conin
-
-- -maxplayers \< \>
-
-- -saveOutputFile
-
-- -bgSim
-
-- -todo (load defaults from teamcolours.lua)
-
 - -starfield
+- -absCoord <bool>
+- -disableKatmai Disables KNI
+- -forcekatmai Use KNI
+- -noShadowBatch
+- -bgSim Unknown.
 
-- -luaplayer_console
+### Developer
+*These features are available only on the developer/internal beta versions of HWR:
+- -developer: enables developer menus in game
+- -balance: Enables the in game balance screen. Be sure to set player 1 and player 2 to the races you want to test, and enable "Complete Research". If player 1 is vaygr, and you spawn Hiigaran units, the proper research will not be applied. An improved balance screen is being worked on [here](https://github.com/HW-PlayersPatch/balance-screen).
+
 
 ## Comments
 
-Updated -nosound 10-05-03
-
---NickersonM (2003-10-05 04:19:04)
-
-Updated -noS3TC and -noMipMap 2003-09-10
-
---ScauturaCLC (2003-10-09 09:06:09)
-
-Added -dumpPlayBalanceStats and --useRandomSeed, moved -gameendexec to verified list.
-
---Thought (2003-10-17 20:41:22)
-
-Moved a lot more stuff from Unverified to Verified. =O
-
---Thought (2003-10-17 20:50:38)
-
-Added campaign and starting level
-
---asn-npk-57d7.adsl.wanadoo.nl (2004-03-02 17:07:02)
-
-Added definations for ATI_combine and nv command lines
-
---belf-cache-3.server.ntli.net (2006-02-25 03:18:12)
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Partially  

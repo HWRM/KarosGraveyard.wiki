@@ -2,7 +2,7 @@ Modding tools and utilities for Homeworld Remastered.
 
 ### Tools & Utilities
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
-- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools.
+- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB.
 - [List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
@@ -83,6 +83,8 @@ Modding tools and utilities for Homeworld Remastered.
 #### Multiplayer and Balance
 - [Multi-Player Stats Browser](https://forums.gearboxsoftware.com/t/multi-player-stats-browser/407700/1)
 - [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from Homeworld Remastered.
+- [Balance Screen](https://github.com/HW-PlayersPatch/Balance_Screen) Used to spawn units and test them in combat.
+- [Balance Testing](Balance-Testing) A list of methods/tools to balance test units.
 
 #### Graphics
 - [.rot to .bmp and .bmp to .rot converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19629.html) by KennyMcCormick.
