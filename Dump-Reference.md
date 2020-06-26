@@ -20,4 +20,4 @@ Generated using "ThoughtDump.lua".
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  
