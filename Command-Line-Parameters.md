@@ -167,7 +167,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -testmaps Enables testing maps
 
 ### Demos
-*Note, demo's do not work. These are legacy parameters:
+Note, demo's do not work. These are legacy parameters:
 - -demorecord Records a demo
 - -demoplay Plays a demo
 - -packetrecord Records packets during multiplayes skirmishes. Possibly use in conjunction with demorecord
@@ -219,11 +219,11 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -luaplayer_console
 - -skeletonShip
 
-### Testing ===
-* -load \<mapname\> - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
+### Testing
+- -load \<mapname\> - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
 
 
-### Mods/Moddinghere
+### Mods/Modding
 - -workshopmod \<path\mod.big\> - Loads a mod .big file from HomeworldRM\Workshop\\<path\mod.big\>. You can load multiple files like this: \<path1\mod1.big\>,\<path2\mod2.big\>
 - -mod \<mod.big\> - Loads a mod .big file from HomeworldRM\Data\\<mod.big\>.
 - -moddatapath \<path\> - Loads uncompressed files from HomeworldRM\\<path\> to override all other .big files.
@@ -252,7 +252,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -bgSim Unknown.
 
 ### Developer
-*These features are available only on the developer/internal beta versions of HWR:
+These features are available only on the developer/internal beta versions of HWR:
 - -developer: enables developer menus in game
 - -balance: Enables the in game balance screen. Be sure to set player 1 and player 2 to the races you want to test, and enable "Complete Research". If player 1 is vaygr, and you spawn Hiigaran units, the proper research will not be applied. An improved balance screen is being worked on [here](https://github.com/HW-PlayersPatch/balance-screen).
 
