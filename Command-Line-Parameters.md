@@ -30,7 +30,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -noPause The game will not be auto-paused when Alt+Tab or the WinKey is pressed.
 
 ### Graphics
-- -windowed Windowed mode
+- -windowed Windowed mode. May need to specify a w and h resolution.
 - -window Starts the game in a window
 - -freeWindow or -freeWindow=1 Don't apply any rules to the cmd-line’s window properties. Things like ‘dont go off screen’ or ‘don’t be wider than all screens’, etc.
 - -noborder Disables window borders
@@ -61,7 +61,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 
 ### Advanced Graphics
 - -noVideoErrors Disables error messages caused by incompatible graphics cards, video settings, etc.
-- -nopbuffer Disables pixel buffer. effectively disables shadows
+- -nopbuffer Disables pixel buffer. Effectively disables render to texture effects (shadows, the high quality hyperspace effect, you'll be able to see into your ship like HW1). [More info](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15698.html).
 - -quickLoad Loads the game without a lot of graphical 'perks', textures being one of them
 - -truecolour Uses 24-bit colour with sharper rendering
 - -d \<int\> Unknown, likely bits per pixel depth?
@@ -71,7 +71,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -d36 36-bit Colors
 - -lowTex Unknown.
 - -noS3TC Disables S3 Texture Compression.
-- -noDisplayLists Disables display lists.
+- -noDisplayLists Disables display lists. Useful for troubleshooting geometry related glitches, [more info](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15698.html).
 - -noRenderToTexture Unknown.
 - -noRenderToDepthTexture Unknown. crashes during load?
 - -noRender Disables display rendering.
@@ -88,7 +88,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -env_combine4 \<int\> Unknown. ATI range cards -SC
 - -env_combine3 \<int\> Unknown. ATI Range Cards -SC
 - -env_combine2 \<int\> Unknown. ATI range cards -SC
-- -noVBO Disables support for Vertex Buffer Objects. crashes during load ?
+- -noVBO Disables support for Vertex Buffer Objects. Useful for troubleshooting geometry related glitches, [more info](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15698.html).
 - -d3d Uses direct 3D
 - -gl Forces OpenGL
 - -device \<sw|fx|d3d\> Uses RGL device
@@ -100,7 +100,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 - -stipple Stipples renderer alpha
 
 ### Movies/Effects
-- -nomovies Skip intro movies. May also skip story related movies.
+- -nomovies Skips intro movies at game start. Likely to also skip campaign related movies.
 - -disableAVI Auto-skips all cutscenes
 - -noBG No backgrounds are shown
 - -niltextures Disables wallpapers

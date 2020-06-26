@@ -1,6 +1,6 @@
 Modding tools and utilities for Homeworld Remastered.
 
-### Tools & Utilities
+#### Tool Collections
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
 - [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB.
 - [List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
@@ -131,7 +131,7 @@ Modding tools and utilities for Homeworld Remastered.
  - [HODEd HWSE2 plugin](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20885.html) by pipakin.
  - [.HOD Plugin for Milkshape](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20960.html) by pipakin.
 
-### Related Pages
+#### Related Pages
 - [Tool Directory](https://github.com/HWRM/KarosGraveyard/wiki/Tool;-Directory) A directory to upload and share old tools.
 - [Tutorials](Tutorial-Reference) See the section, labeled "Tool Related".
 
