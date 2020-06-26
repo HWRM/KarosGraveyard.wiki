@@ -1,6 +1,6 @@
 List of functions regardless of scope (the environment).
 
-#### #
+#### \#
 - [_ALERT](Function;-_ALERT)  
 - [_ERRORMESSAGE](Function;-_ERRORMESSAGE)
 
@@ -1112,61 +1112,13 @@ List of functions regardless of scope (the environment).
 
 ## Comments
 
-Added a bunch of functions.
-
---NickersonM (2003-10-23 01:27:29)
-
-Guys why did you create dummy pages for the unknown functions? It means now that no one knows what has and hasn't been done!  
-  
-Any chance of removing the dummy pages?  
-  
-:)
-
---[CnlPepper](CnlPepper) (2003-11-06 05:45:02)
-
-Because it gives a chance to whomever researching the functions a list to work off of.
-
---Thought (2003-11-06 09:16:16)
-
-Yes but an empty page for a function would just result in a ? being placed next to the function name instead wouldn't it? It would then be easy to distinguish betwenn functions complete with description and those without.
-
---[CnlPepper](CnlPepper) (2003-11-07 05:14:24)
-
-No, because all the [WikiPages](WikiPages) have names beginning with "Function". You'd have to have a bit of text consisting of the function name, as well the word "Function" in front of it, for the question mark to appear. Because of this, all links to the function pages must be created manually (I would prefer it the way you assumed it actually was).
-
---Mikali (2003-12-21 21:23:53)
-
-why dosn't someone go and knock on relic's door and ask them to stop the #&#@ and GIVE US ALL THE DAMNED INFO!!!!!!!!!!!!!
-
---dialup3591.wnskvtao.sover.net (2004-01-03 15:21:33)
-
-Most of these functions are defined in the [SCAR Reference](SCAR) or the [Lua 4.0 Reference Manual](http://web.archive.org/*/www.lua.org/manual/4.0/).
-
---Mikali (2004-02-09 09:15:41)
-
-The Create Page form is busted.
-
---Mikali (2004-02-20 01:33:55)
-
-Should be fixed.
-
---Thought (2004-02-20 03:06:46)
-
 If you open up "Homeworld2.exe" in a text-editor, you'll find all the functions listed, along with their error messages. You could use this information to determine what arguments the remaining functions take. Note, that some arguments return the same error message.
 
 --Mikali (2004-04-05 16:45:08)
 
-Also, if you call a function with an incorrect number of arguments, an error message will be returned informing ou of this. Just keep calling the function with a different number of arguments (starting at 0), until this error message is not returned. As far as I know, only global some LUA functions can be called with a variable number of arguments. Therefore, you don't have to worry about functions that could be called with, for instance, two *or* three arguments.
-
---Mikali (2004-04-05 16:49:04)
-
-Also, I think the error messages are listed in the correct order.
+Also, if you call a function with an incorrect number of arguments, an error message will be returned informing ou of this. Just keep calling the function with a different number of arguments (starting at 0), until this error message is not returned. As far as I know, only global some LUA functions can be called with a variable number of arguments. Therefore, you don't have to worry about functions that could be called with, for instance, two *or* three arguments. Also, I think the error messages are listed in the correct order.
 
 --Mikali (2004-04-05 16:51:04)
-
-The page-creation form is missing on the main page.
-
---Mikali (2005-06-11 20:11:11)
 
 ## Page Status
 Updated Formatting? Yes  

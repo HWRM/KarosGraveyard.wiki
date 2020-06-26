@@ -1,10 +1,11 @@
-List of dumps.
+List of dumps. These are the foundation of creating the function, scope, and variable lists. 
 
 #### Exe Strings
 - [Executable Strings](Dump;-Exe-Strings) All strings from the HWRM executable.
 
 #### Globals Dumps
-Generated using "ThoughtDump.lua".
+Create new Dump pages by running [ThoughDump.lua v1.3.0](http://isometricland.net/homeworld/homeworld.php) in each scope, using HWRM v2.1 public.  
+The following were generated using "ThoughtDump.lua" in Homeworld 2:
 - [UI Dump](Dump;-UI)
 - [Gametype Dump](Dump;-Gamerule)
 - [AI Dump](Dump;-AI)
@@ -20,4 +21,4 @@ Generated using "ThoughtDump.lua".
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

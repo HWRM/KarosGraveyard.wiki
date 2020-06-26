@@ -1,13 +1,10 @@
 List of user-created functions. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
-[Search for UserFunctions](https://github.com/HWRM/KarosGraveyard/search?q=UserFunction&type=Wikis)  
-
------
 
 #### AI Functions
 - None.
 
 #### Autoexec Functions
-These functions go into "Homeworld2\Bin\Autoexec.lua".
+These functions go into "HomeworldRM\Bin\Release\autoexec.lua".
 - [updateTimer](UserFunction;-updateTimer) by Eiden & Mecha. Displays an in-game timer.
 
 #### Gametype (Singleplayer & Multiplayer) Functions
@@ -65,4 +62,4 @@ These functions go into "Homeworld2\Bin\Autoexec.lua".
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Partially  

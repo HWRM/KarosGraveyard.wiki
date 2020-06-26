@@ -89,15 +89,8 @@ List of variables.
 - [WeaponFire](Variable;-WeaponFire)  
 - [WeaponTestingKeys](Variable;-WeaponTestingKeys)
 
+
 ## Comments
-
-The 'ID Codes' link on this page is no longer working.
-
---Mikali (2006-04-24 23:18:31)
-
-That's because it has a space in the name. Best bet would be to rename the page itself to maybe "[VariableIDCodes](Variable;-IDCodes)" instead of "[VariableID](Variable;-ID) Codes".
-
---Thought (2006-04-25 04:58:36)
 
 ## Page Status
 Updated Formatting? Yes  
