@@ -81,11 +81,6 @@ Upload images directly to github. This ensures images don't break when third par
 <img src="https://user-images.githubusercontent.com/499192/57450172-1a955f80-725e-11e9-9fed-267179bdab15.gif" alt="Example of uploading image to GitHub's CDN" width="500px">
 
 
-## Deleting Pages
-Currently GitHub search has a bug. When you delete a page or rename a page, a ghost of the page will still appear in search results ([Issue Post](https://github.community/t/bug-wiki-search-results-showing-deleted-pages/120001)). As a workaround:
-- Prior to deleting or renaming a page, change the page contents to simply "deleted" and save/commit your changes. This way its obvious in the search results, that the page has been deleted.
-
-
 ## Page Content
 ### Pages Names
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
