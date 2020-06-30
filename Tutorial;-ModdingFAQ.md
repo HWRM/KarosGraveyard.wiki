@@ -284,7 +284,7 @@ Finally, click on the **OK** button.
 **Question #23**  
 
 *Q. HOW THE HELL DO I UNPACK THE BIG FILES?*  
-A. Use one of these [Big Utilities](Tool;-Big-Utilities).
+A. Use one of these [Big Utilities](Tool-Reference).
 
   
   
@@ -360,7 +360,7 @@ Things you can do to bring it back:
 **Question #26**  
 
 *Q. How do you decompile files extracted from "homeworld2.big"?*  
-A. Spooky's Big Extractor ([link](Tool;-Big-Utilities)) can do this automatically. Otherwise, use [LuaDC](Tool;-Big-Utilities).
+A. Spooky's Big Extractor ([link](Tool-Reference)) can do this automatically. Otherwise, use [LuaDC](Tool-Reference).
 
   
   

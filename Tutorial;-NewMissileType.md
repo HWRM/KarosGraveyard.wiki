@@ -6,7 +6,7 @@ This tutorial also assumes that you have the [undumped](Dictionary;-Undump) Lua 
 From this point on the template missile will be referred to as **\<template_missile\>**, and the new missile will be referred to as **\<new_missile\>**. Replace these names with the appropriate missile names (e.g., `hgn_longrangetorpedo` for the template missile, and `rng_phoenix2missile` for the new missile).  
   
 
-1.  Using Spooky's [Relic Archive Tool](Tool;-Big-Utilities), extract the ".hod" file for **\<template_missile\>** from the "homeworld2.big" file. The ".hod" file will automatically be placed in the game's "Data\missile\**\<template_missile\>**" directory.
+1.  Using Spooky's [Relic Archive Tool](Tool-Reference), extract the ".hod" file for **\<template_missile\>** from the "homeworld2.big" file. The ".hod" file will automatically be placed in the game's "Data\missile\**\<template_missile\>**" directory.
 2.  Go to the game's "Data\missile" directory.
 3.  Copy and paste the "**\<template_missile\>**" directory to your desktop. Rename the copy to "**\<new_missile\>**".
 4.  Go to the "**\<new_missile\>**" directory.

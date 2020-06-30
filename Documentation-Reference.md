@@ -5,22 +5,32 @@ Note: The modding section needs more HWRM content. The general section has lots 
 ## Modding
 - [Patch Preview](Patch-Preview)
 - [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions. It answers your more basic modding questions.
+- [Homeworld 2 File-Types/Formats](File-Extensions)
+- [Logfiles Explained](Logfiles)
+- [List of non-functional ships](Non-Working-Ships)
+- [List of Mission Objectives](Mission-Objectives) by Mikali.
+- [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
+- [Ideas and Speculation](Ideas-and-Speculation)
+
+#### Big Archive
+- [Map File Spec (BIG)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18856.html)
+- [.big file format described in detail](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-87631.html)
+- [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
+- [Mod Data Precedence](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-91088.html)
+
+#### Scripting
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
 - [SCAR (SCripting At Relic) Reference](SCAR) This information is all included in Karos Graveyard
 - [Useful Functions](Function;-Useful-Functions) Handy HWRM functions grouped by type.
-- [Homeworld 2 File-Types/Formats](File-Extensions)
 - [Big List of Error Messages](Error-Messages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikali]
-- [Logfiles Explained](Logfiles)
 - [Modifiable Values](Modifiable-Values)
-- [List of ship hardpoints](Ship-Hardpoints) [Needs work. -Mikali]
-- [List of non-functional ships](Non-Working-Ships)
-- [List of Mission Objectives](Mission-Objectives) by Mikali.
-- [Map File Spec (BIG)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18856.html)
-- [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
-- [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
-- [Ideas and Speculation](Ideas-and-Speculation)
-- [Shaders](Shaders)
+
+#### Graphics
 - [UI](UI)
+
+#### Modeling
+- [List of ship hardpoints](Ship-Hardpoints) [Needs work. -Mikali]
+- [Shaders](Shaders)
 
 #### Audio
 - [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.
