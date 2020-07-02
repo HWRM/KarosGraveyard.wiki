@@ -70,89 +70,52 @@ addAbility(NewShipType, "ShipHold", 1, 40, 10, "rallypoint", "Fighter, Corvette,
 
 
 ### **ParadeCommand**
-**addAbility(\<rShip\>, "ParadeCommand", \<bIsActive\>)**
+- **addAbility(\<rShip\>, "ParadeCommand", \<bIsActive\>)**
 
 #### Example
-
-  
-
-`addAbility(NewShipType, "ParadeCommand", 1)`
-
-  
+```lua
+addAbility(NewShipType, "ParadeCommand", 1)`
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
-  
-  
-
-- **WaypointMove**
-
-  
-
-**addAbility(\<rShip\>, "WaypointMove")**
-
-  
+### **WaypointMove**
+- **addAbility(\<rShip\>, "WaypointMove")**
 
 #### Example
-
-  
-
-`addAbility(NewShipType, "WaypointMove")`
-
-  
+```lua
+addAbility(NewShipType, "WaypointMove")
+```  
 
 #### Arguments
+- No additional arguments.
 
-No additional arguments.
 
-  
-  
-
-- **CaptureCommand**
-
-  
-
-**addAbility(\<rShip\>, "CaptureCommand", \<bIsActive\>, \<fLatchOffset\>)**
-
-  
+### **CaptureCommand**
+- **addAbility(\<rShip\>, "CaptureCommand", \<bIsActive\>, \<fLatchOffset\>)**
 
 #### Example
-
-  
-
-`addAbility(NewShipType, "CaptureCommand", 1, -50)`
-
-  
+```lua
+addAbility(NewShipType, "CaptureCommand", 1, -50)
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<fLatchOffset\>**: offset from target's latch point.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<fLatchOffset\>**: offset from target's latch point.
 
-  
-  
-
-- **SalvageCommand**
-
-  
-
+### **SalvageCommand**
 **addAbility(\<rShip\>, "SalvageCommand", \<bIsActive\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "SalvageCommand", 1)`
-
-  
+```lua
+addAbility(NewShipType, "SalvageCommand", 1)
+```
 
 #### Arguments
-
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
   
   
