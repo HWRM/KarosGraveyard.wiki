@@ -376,185 +376,107 @@ No additional arguments.
   
   
 
-- **SensorPing**
-
-  
-
+### **SensorPing**
 **addAbility(\<rShip\>, "SensorPing", \<bIsActive\>, \<bInfinitePing\>, \<fPingDuration\>, \<fDetectionStrength\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "SensorPing", 0, 1, 10, 2.5)`
-
-  
+```lua
+addAbility(NewShipType, "SensorPing", 0, 1, 10, 2.5)
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.  
+- **\<fPingDuration\>**: the amount of time the ping lasts (in seconds).  
+- **\<fDetectionStrength\>**: the anti-cloak detection strength.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.  
-**\<fPingDuration\>**: the amount of time the ping lasts (in seconds).  
-**\<fDetectionStrength\>**: the anti-cloak detection strength.
 
-  
-  
-
-- **CanBeRepaired**
-
-  
-
+### **CanBeRepaired**
 **addAbility(\<rShip\>, "CanBeRepaired")**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "CanBeRepaired")`
-
-  
+```lua
+addAbility(NewShipType, "CanBeRepaired")
+```
 
 #### Arguments
+- No additional arguments.
 
-No additional arguments.
 
-  
-  
-
-- **RepairCommand**
-
-  
-
+### **RepairCommand**
 **addAbility(\<rShip\>, "RepairCommand", \<bIsActive\>, \<fHoverDistance\>, \<fRepairRate\>, \<tRepairException1\>, ..., \<tRepairExceptionN\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "RepairCommand", 0, 500, 9, {SuperCap = "18",}, {Flagship = "18",})`
-
-  
+```lua
+addAbility(NewShipType, "RepairCommand", 0, 500, 9, {SuperCap = "18",}, {Flagship = "18",})
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.  
+- **\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).  
+- **\<tRepairException1\>** thru **\<tRepairExceptionN\>**: overrides \<fRepairRate\> for the named dock family.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.  
-**\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).  
-**\<tRepairException1\>** thru **\<tRepairExceptionN\>**: overrides \<fRepairRate\> for the named dock family.
-
-  
-  
-
-- **CloakAbility**
-
-  
-
+### **CloakAbility**
 **addAbility(\<rShip\>, "CloakAbility", \<bIsActive\>, \<iCloakNumber\>, \<fCloakRadius\>, \<fEnergyCutoff\>, \<fEnergyUsage\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>)**
 
-  
-
 #### Example
-
-`addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)`  
-
+```lua
+addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)
+```
   
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikali In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
+- **\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
+- **\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
+- **\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
+- **\<fEnergyCost\>**: amount of energy used to initiate cloak.  
+- **\<fEnergyRegen\>**: amount of energy recharged per second.  
+- **\<fEnergyMinimum\>**: minimum amount of energy required for the ship to cloak.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikali In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
-**\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
-**\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
-**\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
-**\<fEnergyCost\>**: amount of energy used to initiate cloak.  
-**\<fEnergyRegen\>**: amount of energy recharged per second.  
-**\<fEnergyMinimum\>**: minimum amount of energy required for the ship to cloak.
 
-  
-  
-
-- **SpecialAttack**
-
-  
-
+### **SpecialAttack**
 **addAbility(\<rShip\>, "SpecialAttack", \<bIsActive\>, \<sAttackName\>)**
 
-  
-
 #### Example
-
-`addAbility(NewShipType, "SpecialAttack", 0, "EMP")`  
-
+```lua
+addAbility(NewShipType, "SpecialAttack", 0, "EMP")
+```
   
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<sAttackName\>**: the name of the special attack.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<sAttackName\>**: the name of the special attack.
-
-  
-  
-
-- **RetireAbility**
-
-  
-
+### **RetireAbility**
 **addAbility(\<rShip\>, "RetireAbility", \<bIsActive\>, \<bDisabledByRace\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "RetireAbility", 1, 1)`
-
-  
+```lua
+addAbility(NewShipType, "RetireAbility", 1, 1)
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
 
-  
-  
-
-- **MinelayerAbility**
-
-  
-
+### **MinelayerAbility**
 **addAbility(\<rShip\>, "MinelayerAbility", \<bIsActive\>, \<bTimeToLay\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "MinelayerAbility", 1, 3.5)`
-
-  
+```lua
+addAbility(NewShipType, "MinelayerAbility", 1, 3.5)
+```
 
 #### Arguments
-
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
 ~`  ` Note: this ability must be enable if you want the ship able to shoot attackable missile~
 
-  
-  
 
-- **DefenseFieldAbility**
-
-  
-
+### **DefenseFieldAbility**
 **addAbility(\<rShip\>, "DefenseFieldAbility", \<bIsActive\>, \<bIsEngaged\>, \<fFieldRadius\>, \<fEnergyUsage\>, \<fEnergyCutoff\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>, \<sEffectName\>)**
-
-  
 
 #### Example
 ```lua
