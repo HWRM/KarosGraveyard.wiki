@@ -1,139 +1,76 @@
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
   
 #### Description
-
-Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
-Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](Function;-AddShipAbility) function).
-
+- Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
+- Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](Function;-AddShipAbility) function).
   
 #### Example
-
-Depends on the ability. See below...
-
+- Depends on the ability. See below...
   
 #### Arguments
-
-**\<rShipTable\>:** this will generally be a reference **NewShipType**.  
-**\<sAbilityName\>:** the name of the ability.  
-**... :** Depends on the ability. See below...
-
-  
+- **\<rShipTable\>:** this will generally be a reference **NewShipType**.  
+- **\<sAbilityName\>:** the name of the ability.  
+- **... :** Depends on the ability. See below...
 
 -----
 
-  
-
-### Abilities
-
-  
-
-- **MoveCommand**
-
-  
-
+## Abilities
+### **MoveCommand**  
 **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "MoveCommand", 1, 0)`
-
-  
+```lua
+addAbility(NewShipType, "MoveCommand", 1, 0)
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
-
-  
-  
-
-- **CanDock**
-
-  
-
+### **CanDock**
 **addAbility(\<rShip\>, "CanDock", \<bIsActive\>, \<bByPlayer\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "CanDock", 1, 0)`
-
-  
+```lua
+addAbility(NewShipType, "CanDock", 1, 0)`
+```  
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
 
-  
-  
-
-- **CanLaunch**
-
-  
-
+### **CanLaunch**
 **addAbility(\<rShip\>, "CanLaunch")**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "CanLaunch")`
-
-  
+```lua
+addAbility(NewShipType, "CanLaunch")
+```
 
 #### Arguments
+- No additional arguments.
 
-No additional arguments.
-
-  
-  
-
-- **ShipHold**
-
-  
-
+### **ShipHold**
 **addAbility(\<rShip\>, "ShipHold", \<bIsActive\>, \<fDropoffRate\>, \<iShipholdSize\>, \<sUnknown\>, \<sDockFamilyList\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "ShipHold", 1, 40, 10, "rallypoint", "Fighter, Corvette, Utility", 35, {Fighter = "12"}, {Corvette = "75"})`
-
-  
+```lua
+addAbility(NewShipType, "ShipHold", 1, 40, 10, "rallypoint", "Fighter, Corvette, Utility", 35, {Fighter = "12"}, {Corvette = "75"})
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.  
+- **\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn_carrier/Vgr_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
+- **\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
+- **\<sEffectName\>**: the name of the effect to use for the rally point.  
+- **\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
+- **\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).  
+- **\<tRepairException1\>** thru **\<tRepairException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.  
-**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn_carrier/Vgr_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
-**\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
-**\<sEffectName\>**: the name of the effect to use for the rally point.  
-**\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
-**\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).  
-**\<tRepairException1\>** thru **\<tRepairException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
 
-  
-  
-
-- **ParadeCommand**
-
-  
-
+### **ParadeCommand**
 **addAbility(\<rShip\>, "ParadeCommand", \<bIsActive\>)**
-
-  
 
 #### Example
 
@@ -606,7 +543,7 @@ No additional arguments.
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
-`  ` Note: this ability must be enable if you want the ship able to shoot attackable missile
+~`  ` Note: this ability must be enable if you want the ship able to shoot attackable missile~
 
   
   
