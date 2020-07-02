@@ -557,70 +557,49 @@ No additional arguments.
   
 
 #### Example
-
-`addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")`  
-
+```lua
+addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")  
+```
   
 #### Arguments
-
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
-**\<fFieldRadius\>**: the radius within which other ships will be defended.  
-**\<fEnergyUsage\>**: amount of energy.  
-**\<fEnergyCutoff\>**: if the remaining energy is \<=[maximum - this] , you can disengage manually the ability.  
-**\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).  
-**\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)  
-**\<fEnergyMinimum\>**: if the remaining energy is \>=[maximum - this] , you can engage the ability.  
-**\<sEffectName\>**: the name of the effect that determines the appearance of the field.
-
-  
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
+- **\<fFieldRadius\>**: the radius within which other ships will be defended.  
+- **\<fEnergyUsage\>**: amount of energy.  
+- **\<fEnergyCutoff\>**: if the remaining energy is \<=[maximum - this] , you can disengage manually the ability.  
+- **\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).  
+- **\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)  
+- **\<fEnergyMinimum\>**: if the remaining energy is \>=[maximum - this] , you can engage the ability.  
+- **\<sEffectName\>**: the name of the effect that determines the appearance of the field.
   
 
-- **DefenseFieldShieldAbility**
-
-  
-
+### **DefenseFieldShieldAbility**
 **addAbility(\<rShip\>, "DefenseFieldShieldAbility", \<bIsActive\>, \<fShieldRadius\>, \<fFieldMultiplier\>, \<fNebulaMultiplier\>)**
 
-  
-
 #### Example
+```lua
+addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)
+```
 
-`addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)`  
-
-  
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.  
+- **\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.  
+- **\<fNebulaMultiplier\>**: the amount of damage the ship receives from nebulae is factored by this amount.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.  
-**\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.  
-**\<fNebulaMultiplier\>**: the amount of damage the ship receives from nebulae is factored by this amount.
 
-  
-  
-
-- **HyperspaceInhibitorAbility**
-
-  
-
+### **HyperspaceInhibitorAbility**
 **addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
 
-  
-
 #### Example
-
-  
-
-`addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)`
-
-  
+```lua
+addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)
+```
 
 #### Arguments
+- **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+- **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
-
-  
   
 #### Related Pages
 
