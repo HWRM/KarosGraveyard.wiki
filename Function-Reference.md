@@ -10,7 +10,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [addAbility](Function;-addAbility)  
 - [addAmbientSound](Function;-addAmbientSound)  
 - [addAsteroid](Function;-addAsteroid)  
-- [addCamera](Function;-addCamera)  
+- [addCamera](Function;-addCamera)
+- [AddClassName](Function;-AddClassName) 
 - [addCloud](Function;-addCloud)  
 - [addCustomCode](Function;-addCustomCode)  
 - [addDustCloud](Function;-addDustCloud)  
@@ -34,7 +35,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [AddSubSystemAbility](Function;-AddSubSystemAbility)  
 - [AddSubSystemMultiplier](Function;-AddSubSystemMultiplier)  
 - [AddSubtitleEvent](Function;-AddSubtitleEvent)  
-- [addTheme](Function;-addTheme)  
+- [addTheme](Function;-addTheme)
+- [AddToClass](Function;-AddToClass)
 - [addToSOBGroup](Function;-addToSOBGroup)  
 - [AddWeaponResult](Function;-AddWeaponResult)  
 - [AdjustForBadDrivers](Function;-AdjustForBadDrivers)  
@@ -196,6 +198,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [exp](Function;-exp)  
 
 #### F
+- [FastAddToClass](Function;-FastAddToClass)
 - [FE_ExitToMainMenu](Function;-FE_ExitToMainMenu)  
 - [FE_ExitToWindows](Function;-FE_ExitToWindows)  
 - [FE_FocusOnLastEvent](Function;-FE_FocusOnLastEvent)  
