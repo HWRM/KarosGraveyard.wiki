@@ -94,10 +94,10 @@ Upload images directly to github. This ensures images don't break when third par
 - After creating a page in one of these categories, add a link to it on the category's reference page to ensure its easy to find.
 
 ### Function Pages
-- Format new [Function](Function-Reference) pages like the [addCamera](Function;-addCamera) page.
-- List all scopes that include the function at the bottom of the page.
 - Add a link to the function in the [Function Reference](Function-Reference) page.
-- Add a link to the function in each applicable [Scope Reference](Scope-Reference) page.
+- Format function pages like the [addCamera](Function;-addCamera) page.
+  - At the bottom of the page, list all scopes that include the function.
+- Add a link to the function in each applicable [Scope](Scope-Reference) page.
 
 ### Variable Pages
 - Format new [Variable](Variable-Reference) pages using one of two styles of formatting:
