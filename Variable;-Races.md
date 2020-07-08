@@ -8,7 +8,7 @@ Prefix =
 ExtFilter =  
 SG_Pass_Tags =  
 
-`data\scripts\races\<racename>\props`
+`data\scripts\races\<racename>\props\default.lua`
 
 ### Number_Properties
 cfg_race_is_playable = 1.0  
