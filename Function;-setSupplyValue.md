@@ -1,7 +1,7 @@
 **setSupplyValue(NewShipType, "Resource", 1.0)**
 
 #### Description 
-- Replacement unitcaps system. 
+- Ship cost towards unit cap.
 
 #### Example 
 ```lua
@@ -9,14 +9,17 @@ setSupplyValue(NewShipType, "Resource", 1.0)
 ```
 
 #### Arguments
+- **\<rShipTable\>:** this will generally be a reference **NewShipType**. 
+- **\<sSupplyClass\>:** Supply class or category.
+- **\<iValue\>:** Supply value.
 
 #### Scope
+- [Object](Scope;-Object)
 
 #### Related Pages
-- [Function Reference](Function-Reference)
+- [Function Reference](Function;-Reference)
 
 ## Comments
-- Needs clarification
 
 ## Page Status
 Updated Formatting? Yes  
