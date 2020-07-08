@@ -4,10 +4,10 @@ Unitcaps files can be found in the "data\scripts\unitcaps\" directory.
 - [UC_ShipType](Function;-UC_ShipType)  
 - [UC_ShipTypeOverride](Function;-UC_ShipTypeOverride)
 
-`data\scripts\rules\deathmatch\unitcaps\default.lua`
+`data\scripts\rules\deathmatch\unitcaps\default.lua`  
 Default multiplayer unitcaps data
 
-`data\scripts\rules\singleplayer\unitcaps\default.lua`
+`data\scripts\rules\singleplayer\unitcaps\default.lua`  
 Default singleplayer unitcaps data
 
 `data\scripts\races\<racename>\deathmatch\unitcaps\normal.lua`
