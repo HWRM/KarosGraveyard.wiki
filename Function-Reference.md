@@ -1028,6 +1028,10 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [Subtitle_Message_Handlerw](Function;-Subtitle_Message_Handlerw)  
 - [Subtitle_TimeCounter](Function;-Subtitle_TimeCounter)  
 - [Subtitle_TimeCounterEnd](Function;-Subtitle_TimeCounterEnd)  
+- [supplyDesc](Function;-supplyDesc)
+- [supplyIndent](Function;-supplyIndent)
+- [supplyLimit](Function;-supplyLimit)
+- [supplyShow](Function;-supplyShow)
 
 #### T
 - [tag](Function;-tag)  
