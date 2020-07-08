@@ -61,7 +61,9 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [ATI_CreateParameters](Function;-ATI_CreateParameters)  
 - [ATI_Display2D](Function;-ATI_Display2D)  
 - [ATI_Display3D](Function;-ATI_Display3D)  
-- [ATI_LoadTemplates](Function;-ATI_LoadTemplates)  
+- [ATI_LoadTemplates](Function;-ATI_LoadTemplates) 
+- [attack_now_timer](Function;-attack_now_timer)
+- [AttackNow](Function;-AttackNow)
 
 #### B
 - [BattleChatMisc](Function;-BattleChatMisc)  
