@@ -1,3 +1,13 @@
+`data\scripts\races\<racename>.lua`
+
+### Properties
+Path_Name =  
+Symbolic_Name =  
+Display_Name =  
+Prefix =  
+ExtFilter =  
+SG_Pass_Tags =  
+
 `data\scripts\races\<racename>\props`
 
 ### Number_Properties
