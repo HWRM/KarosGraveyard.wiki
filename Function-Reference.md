@@ -323,6 +323,9 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [instantParadeOnSkip](Function;-instantParadeOnSkip)  
 - [isAnimRunning](Function;-isAnimRunning)  
 - [isCapital](Function;-isCapital)  
+- [IsResearchAvailable](Function;-IsResearchAvailable)
+- [IsResearchBusy](Function;-IsResearchBusy)
+- [IsResearchDone](Function;-IsResearchDone)
 
 ### K
 - [KAS_AllowToPurchase](Function;-KAS_AllowToPurchase)
