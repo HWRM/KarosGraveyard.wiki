@@ -1,9 +1,3 @@
-Unitcaps files can be found in the "data\scripts\unitcaps\" directory.  
-- [UC_Family](Function;-UC_Family)  
-- [UC_FamilyOverride](Function;-UC_FamilyOverride)  
-- [UC_ShipType](Function;-UC_ShipType)  
-- [UC_ShipTypeOverride](Function;-UC_ShipTypeOverride)
-
 `data\scripts\rules\deathmatch\unitcaps\default.lua`  
 Default multiplayer unitcaps data
 
@@ -22,4 +16,4 @@ Default singleplayer unitcaps data
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
