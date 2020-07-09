@@ -379,7 +379,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [KAS_GetCurrentOrder](Function;-KAS_GetCurrentOrder)
 - [KAS_GiveToCPUPlayer](Function;-KAS_GiveToCPUPlayer)
 - [KAS_GrantResearchOption](Function;-KAS_GrantResearchOption)
-- KAS_GrantResearchWatch
+- [KAS_GrantResearchWatch](Function;-KAS_GrantResearchWatch)
 - KAS_GuardMothership
 - KAS_Harvest
 - KAS_HW1CPUDisableAIFeature
