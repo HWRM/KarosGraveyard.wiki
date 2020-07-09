@@ -425,7 +425,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [KAS_SetColourSchemeColours](Function;-KAS_SetColourSchemeColours)
 - [KAS_SetFormation](Function;-KAS_SetFormation)
 - [KAS_SetHidden](Function;-KAS_SetHidden)
-- [KAS_SetLetterboxStart](Function;-KAS_SetLetterboxStart
+- [KAS_SetLetterboxStart](Function;-KAS_SetLetterboxStart)
 - [KAS_SetLetterboxState](Function;-KAS_SetLetterboxState)
 - [KAS_SetMuteActor](Function;-KAS_SetMuteActor)
 - [KAS_SetSwarmerTargets](Function;-KAS_SetSwarmerTargets)
