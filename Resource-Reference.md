@@ -11,7 +11,7 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 - ~[Random Music Script](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52251.html) by Mikali and evillejedi. Randomly plays music tracks from a playlist.~ script download link dead
 - [Collection](Resource;-InquisitiveIdiot) of mods by InquisitiveIdiot.
 - ~[Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.~ see collection link above
-
+- [No-Micro](Resource;-No-Micro) by InquisitiveIdiot.
 
 ### File Resources
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
