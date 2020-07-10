@@ -1,4 +1,5 @@
-Useful file resources for Homeworld Remastered, including scripts and mod features. If you've created any that you feel are useful, and would like to share them, please list them here.  
+Useful file resources for Homeworld Remastered; including scripts, graphics, audio, and mod features that could help out other moders. If you've created any that you feel are useful, and would like to share them, please list them here.  
+
 
 ### Scripts
 - [Decompiled Scripts](Resource;-DecompiledScripts)
