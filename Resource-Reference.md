@@ -9,8 +9,7 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 - ~[Map Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-40779.html) by Mikali.~ script download link dead
 - ~[RandomSeed Generator Code](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22896.html) by BlueTech. Not really necessary since the 1.1 patch, but listed anyway. -Mikali~ bluetech states it doesn't work in the archived forum post
 - ~[Random Music Script](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52251.html) by Mikali and evillejedi. Randomly plays music tracks from a playlist.~ script download link dead
-- [Collection](Resource;-InquisitiveIdiot) of mods by InquisitiveIdiot.
-- ~[Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.~ see collection link above
+- ~[Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.~ relocated to local resource folder
 - [No-Micro](Resource;-No-Micro) by InquisitiveIdiot.
 - [Gravwell Demo](Resource;-Gravwell-Demo) by InquisitiveIdiot.
 - [Hive Carrier Mod](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-Hive-Carrier-Mod/Hive_Carrier_Mod.zip) by InquisitiveIdiot.
