@@ -58,7 +58,7 @@ General documentation thats not necessarily modding related, but may be too tech
 - [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from HWRM.
 - [Balcora Gate](https://www.balcora-gate.com/) See the Data Lookup feature.
 - [Updated RDN Tuning Spreadsheets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
-- [Homeworld2 Unit Stats](http://web.archive.org/*/www.silentthunder.de/SITH/units.php)
+- [Homeworld2 Unit Stats](http://web.archive.org/web/20040415132736/http://www.silentthunder.de/SITH/units.php)
 - [Ship vs. Ship Odds](https://forums.gearboxsoftware.com/t/guide-hwrm-ship-vs-ship-stats-v1-3-0/1543317/1) for HWRM.
 
 #### Balance
