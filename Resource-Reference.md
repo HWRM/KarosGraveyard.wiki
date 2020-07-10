@@ -20,7 +20,7 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 ### File Resources
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
 - ~[Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.~ download link is dead
-- [Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)
+- ~[Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)~ download link on sub-page appears to be dead.
 - ~[Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.~ all listed download links are dead
 - ~[The EMP Minelayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70931.html) by ZaTcH.~ download link is dead
 - ~[Simple, working point-buy system](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88025.html) by Le Sun Tzu.~ download link is dead
