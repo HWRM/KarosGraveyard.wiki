@@ -14,6 +14,7 @@ Modding tutorials for Homeworld Remastered.
 - [How to make tactical icons.](https://www.youtube.com/watch?v=yanI4sPYMdk)
 - [How to make backgrounds.](https://www.youtube.com/watch?v=LDsZ1dfGlp8)
 - [How to make the Progenitor a playable race](https://forums.gearboxsoftware.com/t/tutorial-making-the-progenitor-a-playable-race/1558522)
+- [Download pre-2.0 .big files.](Tutorial;-Download-Old-Big)
 
 #### General
 - [First Steps](Tutorial;-First-Steps) to start modding. Read this first.
