@@ -22,7 +22,7 @@ Files with these extensions are valid Lua files:
 - .mres
 - .flare
 - .stats end-of-game stats
-- .joints ???
+- .joints possibly one-to-many naming of markers for effects
 - .campaign campaign config
 - .mc macros
 - .navs navstyles
