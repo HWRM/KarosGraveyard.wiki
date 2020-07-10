@@ -16,23 +16,23 @@ Files with these extensions are valid Lua files:
 - .events animation/effects data
 - .wf weapon-fire data
 - .madstate model animation script
-- .anim
-- .mtga
-- .lod level-of detail
-- .mres
-- .flare
+- .anim sprite sheet data for effects
+- .mtga level-of-detail effect texture data
+- .lod level-of-detail effect file
+- .mres multiple resolution icon data
+- .flare lensflare effect
 - .stats end-of-game stats
 - .joints possibly one-to-many naming of markers for effects
 - .campaign campaign config
 - .mc macros
-- .navs navstyles
+- .navs navlight styles
 
   
 Files with these extensions are not valid Lua files:  
 
 - .exe executable
 - .dll dynamic-link library
-- .ini
+- .ini config file
 - .big, .grm\<n\> compressed data archive
 - .ucs, .dat localized text strings (acronym = unicode strings?)
 - .lpr
