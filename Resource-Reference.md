@@ -3,12 +3,12 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 ### Scripts
 - [Decompiled Scripts](Resource;-DecompiledScripts)
 - [Modified "hiigaran00.lua"](Resource;-Modhiigaran00) for your reference, a heavily modified "hiigaran00.lua" (starting fleet file for the singleplayer campaign).
-- ['template' SP mission script file](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-84130.html) by Le Sun Tzu.
+- ~['template' SP mission script file](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-84130.html) by Le Sun Tzu.~ script download link dead
 - [modular single player scripts](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-97055.html) by evillejedi.
 - ~[Autodock Script](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85451.html) by Le Sun Tzu. Fixes docking behavior of ships.~ script download link dead
-- [Map Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-40779.html) by Mikali.
-- [RandomSeed Generator Code](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22896.html) by BlueTech. Not really necessary since the 1.1 patch, but listed anyway. -Mikali
-- [Random Music Script](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52251.html) by Mikali and evillejedi. Randomly plays music tracks from a playlist.
+- ~[Map Functions](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-40779.html) by Mikali.~ script download link dead
+- ~[RandomSeed Generator Code](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22896.html) by BlueTech. Not really necessary since the 1.1 patch, but listed anyway. -Mikali~ bluetech states it doesn't work in the archived forum post
+- ~[Random Music Script](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52251.html) by Mikali and evillejedi. Randomly plays music tracks from a playlist.~ script download link dead
 - [Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
 
 
