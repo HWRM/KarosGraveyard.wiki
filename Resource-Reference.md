@@ -13,7 +13,9 @@ Useful file resources for Homeworld Remastered, including scripts and mod featur
 - ~[Kadeshi Fuel Pod Management Script](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.~ see collection link above
 - [No-Micro](Resource;-No-Micro) by InquisitiveIdiot.
 - [Gravwell Demo](Resource;-Gravwell-Demo) by InquisitiveIdiot.
-- Hive Carrier Mod by InquisitiveIdiot.
+- [Hive Carrier Mod](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-Hive-Carrier-Mod/Hive_Carrier_Mod.zip) by InquisitiveIdiot.
+- [Fuel Management Script](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-Fuel-Mgmt/Kadeshi_Swarmer.zip) by InquisitiveIdiot.
+- [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library/SobGroup_Library.zip)
 
 ### File Resources
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
