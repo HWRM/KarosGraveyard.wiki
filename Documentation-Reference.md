@@ -33,7 +33,7 @@ Note: The modding section needs more HWRM content. The general section has lots 
 - [Shaders](Shaders)
 
 #### Audio
-- [Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.
+- ~[Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.~ download link is dead
 - [Unused Dialogue](Unused-Dialogue)
 
 #### Modding Forums
