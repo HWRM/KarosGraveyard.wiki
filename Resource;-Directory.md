@@ -1,11 +1,12 @@
-The Resource Directory is a repository for useful file resources for modding Homeworld Remastered, including scripts and mod features.
+The Resource Directory is a repository for useful file resources for modding Homeworld Remastered; including scripts, graphics, audio, and mod features that could help out other moders.
 
 Link: https://github.com/HWRM/KarosGraveyard/tree/master/resource
 
 
 ### Contributing
 #### Format
-Resource\Category\Author;-Resource-Name\Resource-Files
+Resource\Category\Author;-Resource-Name\...
+See the [Resource Reference](Resource-Reference) for a list of categories, that can be expanded.
 
 #### In GitHub Desktop
 Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
