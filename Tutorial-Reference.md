@@ -50,7 +50,7 @@ Modding tutorials for Homeworld Remastered.
 - [Making Maps Programmatically -- Part 2](Tutorial;-MappingProgrammatic2)
 - [Making maps programatically](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19265.html) Some tips on using Lua scripting to your advantage when making maps.
 - [Do-it-your-self RandomMap code here! -Copy & Paste-](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19454.html) Directions on how to use random functions in your maps.
-- [Homeworld 2 Background Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67383.html)
+- ~[Homeworld 2 Background Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67383.html)~ obsolete for HWRM
 - [HW1 to HW2 Map Conversion](Tutorial;-HW1Resources) by Mikali.
 
 #### Ship/SubSystem/Weapon Related
