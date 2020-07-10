@@ -19,34 +19,34 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 
 ### File Resources
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
-- [Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.
+- ~[Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.~ download link is dead
 - [Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)
-- [Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.
-- [The EMP Minelayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70931.html) by ZaTcH.
-- [Simple, working point-buy system](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88025.html) by Le Sun Tzu.
+- ~[Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.~ all listed download links are dead
+- ~[The EMP Minelayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70931.html) by ZaTcH.~ download link is dead
+- ~[Simple, working point-buy system](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88025.html) by Le Sun Tzu.~ download link is dead
 
 #### UI
-- [Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A "Credits" menu item for the main menu, so that you can display a list of contributers.
-- [Campaign Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An unfinished "Campaign" menu item for the main menu. Includes an example singleplayer campaign with 15 missions called "Postmortem".
+- ~[Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A "Credits" menu item for the main menu, so that you can display a list of contributers.~ download link is dead
+- ~[Campaign Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An unfinished "Campaign" menu item for the main menu. Includes an example singleplayer campaign with 15 missions called "Postmortem".~ download link is dead
 
 #### Backgrounds
-- [Custom Map Background Objects](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27875.html) by evillejedi.
+- ~[Custom Map Background Objects](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27875.html) by evillejedi.~ download link is dead
 
 #### Graphics
-- [Solar System Planets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51333.html) by evillejedi.
-- [Homeworld Ships Converted to Lightwave Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83396.html)
-- [Glowing Ships!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34530.html) by MazerRackham.
+- ~[Solar System Planets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51333.html) by evillejedi.~ download link is dead
+- ~[Homeworld Ships Converted to Lightwave Format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83396.html)~ download link is dead
+- ~[Glowing Ships!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34530.html) by MazerRackham.~ reference to setglareintensity, superseded by modern bloom
 - ["Dust Wars" -Style Engine Trails](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20038.html) by Ammon Ra.
-- [Engine Trail MODs/Enhancements](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23566.html) by Tefeari.
+- ~[Engine Trail MODs/Enhancements](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23566.html) by Tefeari.~ download link dead
 
 #### Art
-- [HW2 Fansite Kit](ftp://ftp.sierra.com/pub/sierra/homeworld2/other/si_homeworld2_fansitekit.zip) Contains large HW2-related graphics.
-- [HW2 Concept Art](http://web.archive.org/*/www.hwaccess.net/downloads/hw2concart/hw2concart.zip) by UberJumper. A very large .ZIP file containing all known HW2 concept art.
+- ~[HW2 Fansite Kit](ftp://ftp.sierra.com/pub/sierra/homeworld2/other/si_homeworld2_fansitekit.zip) Contains large HW2-related graphics.~ download link dead
+- ~[HW2 Concept Art](http://web.archive.org/*/www.hwaccess.net/downloads/hw2concart/hw2concart.zip) by UberJumper. A very large .ZIP file containing all known HW2 concept art.~ download link dead
 
 #### Music
-- [Cataclysm Music in Homeworld 2](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21285.html) by Slamoid.
-- [Original HW music for download](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25010.html)
-- [New Bentusi Voices!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-64002.html) by nemesis11f.
+- ~[Cataclysm Music in Homeworld 2](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21285.html) by Slamoid.~ download link dead
+- ~[Original HW music for download](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25010.html)~ download link dead
+- ~[New Bentusi Voices!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-64002.html) by nemesis11f.~ download link dead
 
 #### Related Pages
 - [Resource Directory](https://github.com/HWRM/KarosGraveyard/wiki/Resource;-Directory) A directory to upload and share resources.
