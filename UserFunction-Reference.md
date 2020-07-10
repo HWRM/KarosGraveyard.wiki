@@ -25,7 +25,7 @@ These functions go into "HomeworldRM\Bin\Release\autoexec.lua".
 - [Universe_RandomPlayerList](UserFunction;-Universe_RandomPlayerList) by Mikali. Returns a randomized list of player indices as the contents of a table.
 - [Player_LaunchAllFromSelected](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) by evillejedi. Launch all ships docked with the selected ships by pressing a key.
 - [Player_ActivateGravwellOnSelected](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
-- [Library of Miscellaneous Sobgroup Functions](http://web.archive.org/*/www.angelfire.com/ego2/inquisitiveidiot/) by inquisitiveidiot.
+- [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library/SobGroup_Library.zip) by InquisitiveIdiot.
 - [SobGroup_ExitHyperSpaceDirection](UserFunction;-SobGroup_ExitHyperSpaceDirection) by Mostly_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
 
 #### Level Functions
