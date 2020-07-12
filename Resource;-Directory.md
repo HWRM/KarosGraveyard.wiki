@@ -7,8 +7,12 @@ Link: https://github.com/HWRM/KarosGraveyard/tree/master/resource
 #### Content
 - Format resources in the directory like this:
   - Resource\Category\Author;-Resource-Name\...
-  - See the [Resource Reference](Resource-Reference) for a list of categories, that can be expanded.
+  - See the [Resource Reference](Resource-Reference) for a list of categories, that can be expanded as needed.
 - Add a link to the resource in the [Resource Reference](Resource-Reference) page.
+
+#### On the Website
+First Sign up for a GitHub account. Then go to the Code section. In the upper right click Add file then Create new file. Create the file path and an About.md file like this:
+![Gif](https://camo.githubusercontent.com/29f2fd0f075716239c61d9cd7dd58c5b02ca297a/687474703a2f2f692e737461636b2e696d6775722e636f6d2f3949666d6a2e676966)
 
 #### In GitHub Desktop
 Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  

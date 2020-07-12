@@ -1,7 +1,7 @@
 
 ## Editing Pages
 ### On the Website
-First Sign up for a GitHub account. Then you can click Edit in the top right of any page.
+First Sign up for a GitHub account. Then you can click Edit in the upper right of any page.
 
 ### In GitHub Desktop
 Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
