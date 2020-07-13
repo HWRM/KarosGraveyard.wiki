@@ -1,6 +1,7 @@
 #### Example
 ```lua
 getShipStr(NewShipType, "ArmourFamily", "Unarmoured_hw1")
+```
 
 #### Scope
 - [Object](Scope;-Object)
