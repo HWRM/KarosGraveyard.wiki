@@ -335,6 +335,12 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.hideNormalAttackUICooldown=1`
 - `NewShipType.canSurround=1` 
   
+*Flight**
+- `NewShipType.agileFlight=1`
+- `NewShipType.homingDistance=2000`
+- `NewShipType.homingDelay=0.5`
+- `NewShipType.strikeGroupSpeed=5000`
+
 
 **Spawn Salvage When Killed**  
 
