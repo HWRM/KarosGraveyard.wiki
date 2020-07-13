@@ -29,6 +29,7 @@ The following list needs a lot of work. If anyone has information about any of t
 #### Variables
 
 - **weaponName = \<sName\>**: The name of the weapon that spawns this missile, such as "Vgr_HeavyFusionMissileLauncher". Note that multi-stage missiles have the same **WeaponName** for each stage; for example, both "Hgn_ClusterTorpedoA" and "Hgn_ClusterTorpedoB" have "Hgn_TorpedoLauncher" as their weaponName.
+- `NewShipType.noCollisionTime=1.5`
 - **lifeTime = \<fTime\>**: How long, in seconds, this munition will exist before it vanishes.
 - **launchTime = \<fTime\>**: How long, in seconds, it takes for this munition to launch. It won't start changing direction, aquiring targets, etc. until this time has passed. Seems to be used to provide a period for the launch animation (if any) to play, but may have other uses.
 - **detectionDistance = \<fDistance\>**: Maximum range at which this munition can detect and aquire targets. You can do some very evil things with this.
