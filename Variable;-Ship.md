@@ -341,6 +341,7 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.homingDelay=0.5`
 - `NewShipType.strikeGroupSpeed=5000`
 - `NewShipType.noCombatGrouping=1`
+- `NewShipType.strikeGroupRadius=350`
 
 **Spawn Salvage When Killed**  
 
