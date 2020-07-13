@@ -1,22 +1,21 @@
 Documentation and analysis for Homeworld Remastered.
 
-Note: The modding section needs more HWRM content. The general section has lots of HWRM content.
-
 ## Modding
 - [Patch Preview](Patch-Preview)
-- [Modding FAQ](Tutorial;-ModdingFAQ) This is a compiled list of Frequently Asked Questions. It answers your more basic modding questions.
+- [2.0 Patch Modding Changes](https://forums.gearboxsoftware.com/t/hwr-2-0-modding-changes/1501768)
+- [Giving Credit for Other's Work](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
+- [Modding FAQ](Tutorial;-ModdingFAQ) Frequently Asked Questions & Answers. Note: Needs to be updated for HWRM.
 - [Homeworld 2 File-Types/Formats](File-Extensions)
 - [Logfiles Explained](Logfiles)
 - [List of non-functional ships](Non-Working-Ships)
-- [List of Mission Objectives](Mission-Objectives) by Mikali.
-- [Giving Credit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
+- [List of Mission Objectives](Mission-Objectives)
 - [Ideas and Speculation](Ideas-and-Speculation)
 
 #### Big Archive
+- [.Big Precedence Order](Big-Precedence-Order) Order .Bigs are loaded and extracted
 - [Map File Spec (BIG)](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18856.html)
 - [.big file format described in detail](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-87631.html)
-- [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
-- [Mod Data Precedence](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-91088.html)
+- [Documentation for HW2 "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc) This is a Microsoft Word Document.
 
 #### Scripting
 - [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
@@ -35,9 +34,6 @@ Note: The modding section needs more HWRM content. The general section has lots 
 #### Audio
 - ~[Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.~ download link is dead
 - [Unused Dialogue](Unused-Dialogue)
-
-#### Patches
-- [2.0 Patch Modding Changes](https://forums.gearboxsoftware.com/t/hwr-2-0-modding-changes/1501768)
 
 #### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
