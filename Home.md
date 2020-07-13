@@ -1,10 +1,4 @@
-### Homeworld Remastered Karos Graveyard
-
-Karos Graveyard is the largest modding wiki for Homeworld Remastered. We have created over a thousand pages to date. Everyone is encouraged to add and update information. See our [Contributor Help](Wiki;-Contributor-Help) page to get started.
-
-
-### News
-- 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub ([more info](Wiki;-About)). Huge thanks to all the original contributors! --Cloaked
+The Homeworld Remastered Karos Graveyard is the largest modding wiki for Homeworld Remastered. It includes tutorials, documentation, a dictionary, resources, tools, links, functions, user functions, scopes, variables, and dumps. The wiki also contains all relevant content from the original Homeworld 2 Karos Graveyard, and all similar modding wiki's are being consolidated into it. Over a thousand pages have been created, and everyone is encouraged to contribute ([Contributor Help](Wiki;-Contributor-Help)).
 
 ### Reference
 - [Wiki](Wiki-Reference)
