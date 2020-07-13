@@ -7,7 +7,7 @@ Core wiki pages for the Homeworld Remastered Karos Graveyard.
 - [About](Wiki;-About)
   - [Similar Wikis](Wiki;-Similar-Wikis)
   - [GitHub Reconstruction](Wiki;-GitHub-Reconstruction)
-  - [Old News](Wiki;-Old-News)
+  - [News](Wiki;-News)
 - [User Help](Wiki;-User-Help)
 - [Contributor Help](Wiki;-Contributor-Help)
   - [Markdown Examples](Wiki;-Markdown-Examples)

@@ -42,6 +42,7 @@ List of functions specific to scope for Homeworld Remastered.
 
 
 ## Comments
+Possibly add a scope page for each of these: Animatics, Keybindings, Lua, Subtitle, UI_Action, UI_ScarEvent --Cloaked (2020-07-13)
 
 ## Page Status
 Updated Formatting? Yes  
