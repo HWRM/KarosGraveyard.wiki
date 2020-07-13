@@ -70,7 +70,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 
 - **mass = \<fMass\>**: Mass in kilograms of the ship. Used to determine damage in a collision.
 - **collisionMultiplier = \<fMultiplier\>**: Multiplier to collision damage from a kamikaze attack.
-
+- `NewShipType.normalCollisionDamageMultiplier = 2`
   
 
 **Maximum Speeds**  
