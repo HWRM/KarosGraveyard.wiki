@@ -5,6 +5,7 @@ Modding tutorials for Homeworld Remastered.
 - [How to upload to Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527)
 - [How to make the Progenitor a playable race](https://forums.gearboxsoftware.com/t/tutorial-making-the-progenitor-a-playable-race/1558522)
 - [Download pre-2.0 .big files.](Tutorial;-Download-Old-Big)
+- [The Art of Modding](https://forums.gearboxsoftware.com/t/the-art-of-modding/1150064)
 - [The Newbie Guide to HW2 Editing](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18633.html) This is a thread on the Relic Forums that contains all the information you need to get started modding the game.
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php)
 - [Tutorials by FleetCommand](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83788.html)
@@ -16,6 +17,9 @@ Modding tutorials for Homeworld Remastered.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 
 #### Scripting
+- [Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121)
+- [How to make a torpedo launching ship](https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824)
+- [How to make defense fields work without MAD animations](https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15)
 - [How to Retrieve Values from within Different Files](Tutorial;-TraverseTables) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html)
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html)
@@ -81,13 +85,14 @@ Modding tutorials for Homeworld Remastered.
 - [A Simple Way to Display Text on the Screen](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57608.html)
 - [How to Display Text on Screen Using ATI Templates](Tutorial;-ATITextTemplate) by SunTzu
 - [Skinning the UI](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-79123.html) by iostream.
-- [How to make tactical icons.](https://www.youtube.com/watch?v=yanI4sPYMdk)
+- [Custom Tactical Icons Tutorial](http://forums.gearboxsoftware.com/t/custom-tactical-icons-tutorial/1508462)
 - [How to Display Custom Ship Icons in Game](Tutorial;-DisplayIconsInGame) by SunTzu
 - [How to Add New Icons for Ships](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22771.html)
 - [How to Add New Icons for Build and Research](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22325.html)
 - [How to Create a New UI Screen and Main Menu Item](Tutorial;-NewUIScreen) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24345.html)
 
 #### Graphics
+- [How to make badges](http://forums.gearboxsoftware.com/t/how-to-make-your-own-ship-badges-for-homeworld-remastered-video-tutorial/100042)
 - [How to Create Custom Badges](Tutorial;-Badges) These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15092.html)
 - [How to Unlock Hidden Character Badges](Tutorial;-HiddenCharacters) by Mikali.
 
@@ -97,13 +102,32 @@ Modding tutorials for Homeworld Remastered.
 - [Homeworld 2 Background Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67383.html)
 - [Tips for Background Creation](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23078.html) by Rob C.
 
-#### Modeling & Texturing
-- [Blender Toolkit Ship Creation Crash Course](https://www.youtube.com/watch?v=M9eMJQn9biA&list=PLE5tU80MR3_3DqwVrHXZVXjWIVS4YrDbF)
-- [Gearbox HW2C to HWRM texturing discussion. Note: images missing.](http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80)
+### Ship Rigging (HODing)
+- [Ship patching](http://forums.gearboxsoftware.com/t/ship-patching-stage-one/1508817)
+- [Tutorial: Blender - Getting A Simple Ship In Game](https://forums.gearboxsoftware.com/t/tutorial-blender-getting-a-simple-ship-in-game/1584343)
+- [Tutorial: 3DSMax - Getting A Simple Ship In Game](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235)
+- [Tutorial: 3DSMax - Turrets](http://forums.gearboxsoftware.com/t/tutorial-turrets/338095)
+- [Tutorial: 3DSMax - Dock Paths and Latch Points](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853)
+- [Tutorial: 3DSMax - Capital Ship Engines](http://forums.gearboxsoftware.com/t/tutorial-capital-ship-engines/618572)
+- [Blender Ship Export for HWR Crash Course YouTube tutorial](https://www.youtube.com/watch?v=M9eMJQn9biA) (forum thread [here](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078))
+- [Tutorial: Old Hod to new HOD](http://forums.gearboxsoftware.com/t/tutorial-oldhod-to-nuhod-with-nathanius/1099827)
+- [How to rig a resource collector](https://forums.gearboxsoftware.com/t/solved-resource-collector-salvage-joint/1558066/6)
+- [Collision boxes and weapon targeting](http://forums.relicnews.com/showthread.php?256695-Tutorial-Collisions-Meshes-Spheres-Boxes-and-You)
+- [How to create Dock and Latch paths](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853)
+- [Hardpoint Guide](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-71121.html) by Tel'Quessir.
+- [How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23651.html)
+- [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
 - [How to Create New Ship Models](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20726.html) by pipakin.
 - [Modeling 101!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22514.html) by FluxX.
 - [Kitbashing with MS3D](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22990.html) by Slamoid.
 - [Alex's "Nose Theory" Ship Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23358.html) by Alex Drake.
+- [How to convert HW and HW:Cata models to HW2 format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-132006.html)
+
+#### Modeling & Texturing (artistic)
+- [The Making of the REARM Vaygr Cruiser](http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292)
+- [Quixel tutorial](http://forums.gearboxsoftware.com/t/tutorial-quixel-suite-2-0/1309192)
+- [Texturing tools & tips](http://forums.gearboxsoftware.com/t/texturing-tools-tips/1308736)
+- [Gearbox HW2C to HWRM texturing discussion. Note: images missing.](http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80)
 - [Maya Modeling Tutorials](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23401.html)
 - [maya import tutorial thread amoung other things](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26105.html) by evillejedi.
 - [MAYA3.0 - HW2- Step By step tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-28285.html) by starfleet.
@@ -114,15 +138,10 @@ Modding tutorials for Homeworld Remastered.
 - [Workaround for VLO in Game](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23234.html)
 - [Adding a Specular Layer to Your Texture](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-71510.html) by SnakeChiken.
 - [A Simple Texturing Tutorial](http://web.archive.org/*/www.hard-light.net/forums/index.php/topic,43189.0)
-- [How to convert HW and HW:Cata models to HW2 format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-132006.html)
-
-#### Hardpoints
-- [How to create Dock and Latch paths](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853)
-- [Hardpoint Guide](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-71121.html) by Tel'Quessir.
-- [How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23651.html)
-- [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
 
 #### Animations
+- [Tutorial: Blender - MAD Animations](https://forums.gearboxsoftware.com/t/tutorial-blender-mad-animations/1638473)
+- [Tutorial: 3DSMax - MAD Animations](http://forums.gearboxsoftware.com/t/tutorial-mad-animations/1496617)
 - [MAD Animation Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29230.html) by Fokker
 - [Madstate Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-55428.html) by DeathWish.
 
@@ -144,7 +163,6 @@ Modding tutorials for Homeworld Remastered.
 #### Localization
 - [How to Play the Game In English If You Own a Version of HW2 That Is In Another Language](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22720.html)
 - [How to Add Language Localizations to HW2](Tutorial;-Localization) by IcePirate. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20336.html)
-
 
 #### Wishlist
 - [Tutorial Wishlist](Tutorial;-Wishlist)
