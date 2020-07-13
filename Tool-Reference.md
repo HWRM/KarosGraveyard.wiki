@@ -111,11 +111,11 @@ The following Big tools are depreciated but occasionally still useful:
 - [Team Colors Chooser](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-98186.html) by EhraniNavy.
 
 #### Modeling Import/Export
-- [3DS Max Scripts](http://forums.gearboxsoftware.com/t/tool-3ds-max-script/1089829) by EchoRed ([source](https://github.com/Drache93/HomeworldRM-MaxScripts))
-- [GIMP Plugin: Export Layers as Textures](http://forums.gearboxsoftware.com/t/plug-in-gimp-hw-exporter-export-layers-to-tga/556573) by Xercodo 
 - [Blender Plugin: HWRM Toolkit](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) by DKesserich
 - [Blender Plugin: HWRM DAE Importer](https://forums.gearboxsoftware.com/t/tool-hwrm-dae-importer-for-blender/1513942) by Dom2
 - [Blender Plugin: HWRM shader for Blender](https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295) by unifin
+- [3DS Max Scripts](http://forums.gearboxsoftware.com/t/tool-3ds-max-script/1089829) by EchoRed ([source](https://github.com/Drache93/HomeworldRM-MaxScripts))
+- [GIMP Plugin: Export Layers as Textures](http://forums.gearboxsoftware.com/t/plug-in-gimp-hw-exporter-export-layers-to-tga/556573) by Xercodo 
 
 #### Animations
 - [MAD Editor](https://forums.gearboxsoftware.com/t/tool-mad-editor/1552750) by radar3301
