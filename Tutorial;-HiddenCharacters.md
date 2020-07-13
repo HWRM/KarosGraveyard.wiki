@@ -1,4 +1,4 @@
-**How to Unlock Hidden Characters** by Mikali  
+**How to Unlock Hidden Character Badges** by Mikali  
   
 Create a file in your "Homeworld2\Bin\" directory named "Autoexec.lua".  
   

@@ -1141,6 +1141,10 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [writeto](Function;-writeto)  
 
 
+### Related Pages
+- [HWRM Functions List](https://forums.gearboxsoftware.com/t/resource-hwr-functions-list-updated-02-14/1556232) A partial list of functions on Gearbox forums, that is being incorporated into this wiki page.
+
+
 ## Comments
 
 If you open up "Homeworld2.exe" in a text-editor, you'll find all the functions listed, along with their error messages. You could use this information to determine what arguments the remaining functions take. Note, that some arguments return the same error message.

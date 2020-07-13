@@ -5,6 +5,7 @@ List of dumps for Homeworld Remastered. These are the foundation for the functio
 
 #### Globals Dumps
 Create new Dump pages by running [ThoughDump.lua v1.3.0](http://isometricland.net/homeworld/homeworld.php) in each scope, using HWRM v2.1 public.  
+- [Campaign Dump](https://forums.gearboxsoftware.com/t/new-globals-dump/1539958)
 The following were generated using "ThoughtDump.lua" in Homeworld 2:
 - [UI Dump](Dump;-UI)
 - [Gametype Dump](Dump;-Gamerule)

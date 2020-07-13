@@ -9,14 +9,13 @@ Modding tools and utilities for Homeworld Remastered.
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
 
 #### Big Archive Extractors/Creators
-- archive.exe by Gearbox. Located here: C:\Program Files (x86)\Steam\steamapps\common\Homeworld\GBXTools\WorkshopTool\Archive.exe
-- archive.exe by Relic Entertainment. [RDN Tools](Tool;-RDN-Tools). [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).
-- ModPackager by Relic Entertainment. [RDN Tools](Tool;-RDN-Tools).
+- [archive.exe](Tutorial;-First-Steps) by Gearbox
+- [XUnpack - .big decryption and extraction GUI](http://forums.gearboxsoftware.com/t/tool-xunpack-big-decryption-and-extraction-gui/541792) by @Xercodo 
+The following Big tools are depreciated but occasionally still useful:
+- [RDN Tools archive.exe](Tool;-RDN-Tools) by Relic Entertainment. [Documentation for "archive.exe"](http://web.archive.org/*/archives.hw2.info/utilities/archive/IC_Archive_Tool_Documentation.doc).
 - [SpookyRAT](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21054.html) by Spooky. [Download](http://web.archive.org/*/www.b5mods.com/tools/general/SpookyRATv200.rar)
 - [unfBig](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57985.html) Big Extractor & Lua Decompiler by unfunf. [Download](http://web.archive.org/*/hwaccess.net/downloads.php?cat_id=8&rowstart=15>  
 - [HW2 Big Extractor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15241.html) by Delphy. [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikali, 2006-01-29]
-- [Bigar](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-94340.html) A .big tool for the Mac.
-- [Automation](Tool;-AutoBig) Automation for big file compression by Veltro
 
 #### Script Decompilers
 - [CFLuaDC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-140357.html) A Lua decompiler by 4E534B.
@@ -32,7 +31,8 @@ Modding tools and utilities for Homeworld Remastered.
 - [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre v2.0" files.
 
 #### Mapping
-- [HW2 Map Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51805.html) 3d map maker by _skunk_
+- [Payday's Map Editor](http://forums.gearboxsoftware.com/t/tool-paydays-map-editor/1546714) by @PayDay
+- [HW2 Map Editor](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751) 3d HW2 and HWRM map maker by _skunk_  [RelicNews Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51805.html)
 - [MissionDude](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-120414.html) 2d level editor by Mikali. Has advanced features for easy creation of complex shapes.
 - [MissionBoySE](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27472.html) level editor by Delphy.
 - [Lathe of Sajuuk](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21442.html) by Vapidfire.
@@ -56,6 +56,7 @@ Modding tools and utilities for Homeworld Remastered.
 - [Balance Testing](Balance-Testing) A list of methods/tools to balance test units.
 
 #### Scripting
+- [Weapon editor](http://forums.gearboxsoftware.com/t/tool-weapon-editor/442410/14) by Xercodo
 - [HW2 Weapon-Script Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52901.html) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
 - [HW2 Starting Fleets Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-31388.html) by ZaTcH
 - [Quick Edit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21497.html) Edit build and research manager by jpaugh78.
@@ -73,6 +74,8 @@ Modding tools and utilities for Homeworld Remastered.
 - [PrintNamespaces](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. Checks for known namespaces. To be used in case "ThoughtDump.lua" doesn't work. [Not really that useful. -Mikali]
 
 #### Graphics
+- [FxToolRM](http://forums.gearboxsoftware.com/t/tool-new-fxtool-for-homeworld-remastered-fxtoolrm/1218833) by radar3301
+- [NIS Tool](http://forums.gearboxsoftware.com/t/tool-nis-editor/1304948) by radar3301
 - [.ROT Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20162.html) by Spooky. Allows you to create .ROT images, as well as extract the source images from them.
 - [.rot to .bmp and .bmp to .rot converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19629.html) by KennyMcCormick.
 - [NVIDIA Texture Tools](http://web.archive.org/*/developer.nvidia.com/object/nv_texture_tools) DDS Plugin/Converter by nVidia.
@@ -89,7 +92,10 @@ Modding tools and utilities for Homeworld Remastered.
 - [Wings 3D](http://www.wings3d.com/) An open-source modeling program.
 
 #### Modeling
-- [DAEnerys](https://bitbucket.org/PayDay_/daenerys/downloads/) General purpose editor used for creating HWRM HODs.
+- [HODOR](http://forums.gearboxsoftware.com/t/example-ships-1/118688) (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
+- [HODOREST- Hodor GUI](http://forums.gearboxsoftware.com/t/tool-hodorest-hodor-gui/126941) by Xercodo
+- [HOD Fixer](https://forums.gearboxsoftware.com/t/tool-hod-fixer-fix-hods-broken-with-rodoh/1555435) - Fixes broken DAEs from RODOH, by 506933395
+- [DAEnerys - DAE Ship Editor](http://forums.gearboxsoftware.com/t/tool-daenerys-dae-ship-editor/540034) General purpose editor used for creating HWRM HODs by PayDay and radar3301
 - [CFHodEd](https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files.
 - [CFHodEdit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-101507.html) by 4E534B. A HOD file editor.
 - [HODEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20855.html) by pipakin.
@@ -103,16 +109,15 @@ Modding tools and utilities for Homeworld Remastered.
 - [Team Colors Chooser](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-98186.html) by EhraniNavy.
 
 #### Modeling Import/Export
-- [Blender DAE Importer](https://github.com/Dom222/hwrm-dae-importer) DAE importer for Blender.
-- [Blender HWRM Toolkit](https://github.com/DKesserich/Homeworld-Remastered-Toolkit) DAE exporter for Blender.
-- [RDN Tools Maya Plugins Converted to Work With Maya 6.5](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-69308.html) by yafn.
-- [RDN Tools Maya Plugins Converted to Work With Maya 5](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22764.html) by yafn.
-- [RDN Tools Maya Plugins Converted to Work With Maya 4](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67207.html) by yafn.
-- [Maya File Converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73258.html)
-- [.HOD Plugin for Milkshape](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20960.html) by pipakin. Unfinished.
+- [3DS Max Scripts](http://forums.gearboxsoftware.com/t/tool-3ds-max-script/1089829) by EchoRed ([source](https://github.com/Drache93/HomeworldRM-MaxScripts))
+- [GIMP Plugin: Export Layers as Textures](http://forums.gearboxsoftware.com/t/plug-in-gimp-hw-exporter-export-layers-to-tga/556573) by Xercodo 
+- [Blender Plugin: HWRM Toolkit](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) by DKesserich
+- [Blender Plugin: HWRM DAE Importer](https://forums.gearboxsoftware.com/t/tool-hwrm-dae-importer-for-blender/1513942) by Dom2
+- [Blender Plugin: HWRM shader for Blender](https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295) by unifin
 
 #### Animations
-- [MADEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-109294.html) by 4E534B. An animations file editor.
+- [MAD Editor](https://forums.gearboxsoftware.com/t/tool-mad-editor/1552750) by radar3301
+- [MADEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-109294.html) Animations file editor by 4E534B
 
 #### Sound
 - [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2. (hw2mt Musicconvertor)

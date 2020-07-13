@@ -1,7 +1,7 @@
 List of user created functions for Homeworld Remastered. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
 
 #### AI Functions
-- None.
+- [Custom AI Script](https://forums.gearboxsoftware.com/t/tool-custom-ai-script/1640215) Script to easily make your own AI.
 
 #### Autoexec Functions
 These functions go into "HomeworldRM\Bin\Release\autoexec.lua".

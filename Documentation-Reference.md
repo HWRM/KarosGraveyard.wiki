@@ -36,6 +36,9 @@ Note: The modding section needs more HWRM content. The general section has lots 
 - ~[Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.~ download link is dead
 - [Unused Dialogue](Unused-Dialogue)
 
+#### Patches
+- [2.0 Patch Modding Changes](https://forums.gearboxsoftware.com/t/hwr-2-0-modding-changes/1501768)
+
 #### Modding Forums
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel. Contains lots of discussion on modding HWRM.
 - [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum. Contains lots of documentation on modding HWRM.
