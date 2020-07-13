@@ -30,6 +30,21 @@ The following Big tools are depreciated but occasionally still useful:
 #### Steam
 - [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre v2.0" files.
 
+#### Multiplayer
+- [Multi-Player Stats Browser](https://forums.gearboxsoftware.com/t/multi-player-stats-browser/407700/1)
+- [Homeworld 2 Game Script for mIRC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18505.html) by Reki. Launch and automatically create a hosted Direct Connect game in IRC chat. Note: It may be possible to create a similar script for HWRM.
+
+#### Scripting
+- [HW2 Starting Fleets Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-31388.html) by ZaTcH
+- [Quick Edit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21497.html) Edit build and research manager by jpaugh78.
+- [HW2 Ship-Script Editor](http://web.archive.org/*/hw2ss.no-ip.org/) A \*.ship file creation utility by ZaTcH.
+- [New ship importing/exporting spreadsheet](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83302.html) by evillejedi.
+- [HW2 Reference Investigator](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-90102.html) by ZaTcH. Verifies the existence of .wepn, .wf, and .miss files referenced by .ship and .wepn files.
+- [NIS Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-141891.html) by 4E534B. A tool to create and edit Non-Interactive Sequences.
+- [HW2 Modding Tools for Textpad](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-151864.html) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
+- [HW2 Pretty-Printer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70535.html) by Mikali. A pretty-printer for LUA 4 code.
+- [Vm Merge](http://lua-users.org/wiki/VmMerge) A helpful lua utility!
+
 #### Mapping
 - [Payday's Map Editor](http://forums.gearboxsoftware.com/t/tool-paydays-map-editor/1546714) by @PayDay
 - [HW2 Map Editor](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751) 3d HW2 and HWRM map maker by _skunk_  [RelicNews Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51805.html)
@@ -45,28 +60,15 @@ The following Big tools are depreciated but occasionally still useful:
 - [HW2 Thumbnail Text Template](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/hw2_thumbnail_template.htm) by Mikali. A template for adding text to level thumbnails.
 - [HW2 Proofreader](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-95360.html) by EhraniNavy. This tool double-checks your level files for errors.
 
-#### Multiplayer
-- [Multi-Player Stats Browser](https://forums.gearboxsoftware.com/t/multi-player-stats-browser/407700/1)
-- [Homeworld 2 Game Script for mIRC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18505.html) by Reki. Launch and automatically create a hosted Direct Connect game in IRC chat.
+#### Weapon
+- [Weapon editor](http://forums.gearboxsoftware.com/t/tool-weapon-editor/442410/14) by Xercodo
+- [HW2 Weapon-Script Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52901.html) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
 
 #### Stats and Balance
 - [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from Homeworld Remastered.
 - [Updated RDN Tuning Spreadsheets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) by Mikali. Cleaned up versions of the spreadsheets included with the RDN toolkit.
 - [Balance Screen](https://github.com/HW-PlayersPatch/Balance_Screen) Used to spawn units and test them in combat.
 - [Balance Testing](Balance-Testing) A list of methods/tools to balance test units.
-
-#### Scripting
-- [Weapon editor](http://forums.gearboxsoftware.com/t/tool-weapon-editor/442410/14) by Xercodo
-- [HW2 Weapon-Script Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52901.html) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
-- [HW2 Starting Fleets Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-31388.html) by ZaTcH
-- [Quick Edit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21497.html) Edit build and research manager by jpaugh78.
-- [HW2 Ship-Script Editor](http://web.archive.org/*/hw2ss.no-ip.org/) A \*.ship file creation utility by ZaTcH.
-- [New ship importing/exporting spreadsheet](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83302.html) by evillejedi.
-- [HW2 Reference Investigator](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-90102.html) by ZaTcH. Verifies the existence of .wepn, .wf, and .miss files referenced by .ship and .wepn files.
-- [NIS Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-141891.html) by 4E534B. A tool to create and edit Non-Interactive Sequences.
-- [HW2 Modding Tools for Textpad](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-151864.html) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
-- [HW2 Pretty-Printer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70535.html) by Mikali. A pretty-printer for LUA 4 code.
-- [Vm Merge](http://lua-users.org/wiki/VmMerge) A helpful lua utility!
 
 #### Dump
 - [thoughtdump.lua](http://web.archive.org/*/archives.hw2.info/data/leveldata/multiplayer/thoughtdump.lua) by Thought. A gametype for creating script dumps.
@@ -119,7 +121,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [MAD Editor](https://forums.gearboxsoftware.com/t/tool-mad-editor/1552750) by radar3301
 - [MADEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-109294.html) Animations file editor by 4E534B
 
-#### Sound
+#### Audio
 - [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2. (hw2mt Musicconvertor)
 - [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip) Used for .AIFR and .FDA files
 - [Winamp .AIF Plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll)
