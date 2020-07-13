@@ -331,7 +331,8 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.maxFalloffScuttleDamageDist=1450*3`
 - `NewShipType.explosiveScuttleDamageOnDeath=3302*3`
 - `NewShipType.maxFalloffForce=500*10`
-- `NewShipType.explosiveDamageOnDeath=660*3`												 
+- `NewShipType.explosiveDamageOnDeath=660*3`
+- `NewShipType.radiusDamageEvadeMod=1.1`										 
 - `NewShipType.hideNormalAttackUICooldown=1`
 - `NewShipType.canSurround=1` 
   
