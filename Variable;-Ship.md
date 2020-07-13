@@ -24,9 +24,9 @@ See below...
 -----
 
   
-The following list needs a lot of work. If anyone with information about any of these values, please help fill in the details. Thanks!  
+~The following list needs a lot of work. If anyone with information about any of these values, please help fill in the details. Thanks!  
 Much of this information can also be found in "ShipTuning.xls", or Mikali's [Updated ShipTuning.xls](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm).  
-A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26309.html) (in the "ShipStatic" table).  
+A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26309.html) (in the "ShipStatic" table).~  
   
 #### Variables
 
@@ -44,7 +44,14 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **unitCapsNumber = \<iUnitCapsNumber\>**
 - **addedUnitCaps = \<iUnitCapsNumber\>**
 
-  
+**Tactics**
+- ~`setTacticsMults(NewShipType, "ENGINEACCEL", 1.10, 0.90, 1.0)`~
+- ~`setTacticsMults(NewShipType, "THRUSTERACCEL", 1.10, 0.90, 1.0)`~
+- ~`setTacticsMults(NewShipType, "ROTATION", 0.95, 1.05, 1.0)`~
+- ~`setTacticsMults(NewShipType, "ROTATIONACCEL", 1.10, 0.90, 1.0)`~
+- ~`setTacticsMults(NewShipType, "FIRERATE", 0.98, 1.02, 1.0)`~
+- `NewShipType.defaultROE="Defensive"`
+- `NewShipType.defaultStance="Neutral"`
   
 **Formations**  
 
@@ -132,6 +139,14 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 
   
 **Targeting**  
+- ~`setTargetBox(NewShipType, 0, -0.4,-0.7,-0.7, 0.4,0.7,0.4)`~
+- `NewShipType.useLayoutBounds=1`
+- `NewShipType.layoutBoundX=200`
+- `NewShipType.layoutBoundY=1250`
+- `NewShipType.layoutBoundZ=280`
+- `NewShipType.layoutCenterX=0`
+- `NewShipType.layoutCenterY=0`
+- `NewShipType.layoutCenterZ=20`
 
 **[TargetRandom](Dictionary;-TargetRandom)**  
 
@@ -288,7 +303,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **launchNrOfShipsInDockFormation = \<iNumberOfShips\>**
 - **launchFormation = \<sFormationName\>**: Formation used after the ship launches. Typically has a value of `dockline`.
 
-  
+- `NewShipType.canJoinStrikeGroup=0`
   
 **Effects**  
 
@@ -307,16 +322,25 @@ If the detection on a ship is higher than the cloaking, then it is visible.
   
 **Shared Model Options**  
 
-- **shipHoldActive = \<bEnable\>**: By default, ship holds are active if the ship hold ability is present. Set this to 0 to disable docking-mouse-over.
+- **shipHoldActive = \<bEnable\>**: By default, ship holds are active if the ship hold ability is present. Set 
+this to 0 to disable docking-mouse-over.
 
-  
+**Scuttle Damage**
+- `NewShipType.minFalloffDamageDist=1450`
+- `NewShipType.maxFalloffDamageDist=1450*1.5`
+- `NewShipType.maxFalloffScuttleDamageDist=1450*3`
+- `NewShipType.explosiveScuttleDamageOnDeath=3302*3`
+- `NewShipType.maxFalloffForce=500*10`
+- `NewShipType.explosiveDamageOnDeath=660*3`												 
+- `NewShipType.hideNormalAttackUICooldown=1`
+- `NewShipType.canSurround=1` 
   
 
 **Spawn Salvage When Killed**  
 
 **Skeleton**  
 
-- **spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.
+~- **spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.~ no longer used?
 
   
   
