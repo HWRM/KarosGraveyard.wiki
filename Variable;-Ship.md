@@ -45,11 +45,6 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **addedUnitCaps = \<iUnitCapsNumber\>**
 
 **Tactics**
-- ~`setTacticsMults(NewShipType, "ENGINEACCEL", 1.10, 0.90, 1.0)`~
-- ~`setTacticsMults(NewShipType, "THRUSTERACCEL", 1.10, 0.90, 1.0)`~
-- ~`setTacticsMults(NewShipType, "ROTATION", 0.95, 1.05, 1.0)`~
-- ~`setTacticsMults(NewShipType, "ROTATIONACCEL", 1.10, 0.90, 1.0)`~
-- ~`setTacticsMults(NewShipType, "FIRERATE", 0.98, 1.02, 1.0)`~
 - `NewShipType.defaultROE="Defensive"`
 - `NewShipType.defaultStance="Neutral"`
   
