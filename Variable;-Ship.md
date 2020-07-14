@@ -131,15 +131,21 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **dustCloudDamageTime = \<fTime\>**
 - **nebulaDamageTime = \<fTime\>**
   
-**Avoidance**  
-**Avoidance Capsule**  
+ 
+**Flight**
 - **MinimalFamilyToFindPathAround = \<sFamilyName\>**: The minimal family of ships that this ship will fly around instead of attempting to fly past. See `AvoidanceFamily` in the "familylist.lua" file for possible values.
-  
-**Flight Maneuvers**  
-**Maneuvers**  
 - **mirrorAboveManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is above it.
 - **mirrorBelowManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is below it.
-
+- `NewShipType.agileFlight=1`
+- `NewShipType.homingDistance=2000`
+- `NewShipType.homingDelay=0.5`
+- `NewShipType.strikeGroupSpeed=5000`
+- `NewShipType.noCombatGrouping=1`
+- `NewShipType.strikeGroupRadius=350`
+- `NewShipType.hideNormalAttackUICooldown=1`
+- `NewShipType.canSurround=1`
+- `NewShipType.canJoinStrikeGroup=0`
+- `NewShipType.AttackPriorityMultiplier=0.96`
 
 **Families**  
 - **BuildFamily = \<sBuildFamilyName\>**: Race-specific build family. See the "familylist.lua" file for possible values.
@@ -184,14 +190,14 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 
 - **TOIcon = \<sIconName\>**: The Tactical Overlay icon to use. Known values are "InvertedY", "Square", "Diamond", "Hexagon", "InvertedPentagon", "Triangle", "Parallelogram", and "Rectangle".
 - **TOScale = \<fScale\>**: Ship's screen size multiplied by this scale for final on-screen size.
-- **[TODistanceFade0](TODistanceFade0) = \<fDistance\>**
-- **[TODistanceDisappear0](TODistanceDisappear0) = \<fDistance\>**
-- **[TODistanceFade1](TODistanceFade1) = \<fDistance\>**
-- **[TODistanceDisappear1](TODistanceDisappear1) = \<fDistance\>**
-- **[TODistanceFade2](TODistanceFade2) = \<fDistance\>**
-- **[TODistanceDisappear2](TODistanceDisappear2) = \<fDistance\>**
-- **[TOGroupScale](TOGroupScale) = \<fScale\>**: Group's screen size multiplied by this for final on-screen size.
-- **[TOGroupMergeSize](TOGroupMergeSize) = \<fSize\>**: Screen size at which a group's TOs will be merged. Measured in percentage of screen size.
+- **TODistanceFade0 = \<fDistance\>**
+- **TODistanceDisappear0 = \<fDistance\>**
+- **TODistanceFade1 = \<fDistance\>**
+- **TODistanceDisappear1 = \<fDistance\>**
+- **TODistanceFade2 = \<fDistance\>**
+- **TODistanceDisappear2 = \<fDistance\>**
+- **TOGroupScale = \<fScale\>**: Group's screen size multiplied by this for final on-screen size.
+- **TOGroupMergeSize = \<fSize\>**: Screen size at which a group's TOs will be merged. Measured in percentage of screen size.
 - **mouseOverMinFadeSize = \<fSize\>**: Size of ship where the mouseover starts to fade, in screen percentage. Must be smaller that "MouseOver Max Fade Size".
 - **mouseOverMaxFadeSize = \<fSize\>**: Size of ship where the mouseover is totally faded.
 - **healthBarStyle = \<iStyle\>** The visual style of the health bar. By default this can only be either 0, 1, or 2.
@@ -199,8 +205,8 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **nlipsRange = \<fRange\>**: If the camera distance is less than this entry, then the N-LIPS value is used.
 - **nlipsFar = \<fRange\>**: The second stage N-LIPS value. This is used when objects are within this distance.
 - **nlipsFarRange = \<fRange\>**: The camera distance at which the N-LIPS Far value kicks in. Between N-LIPS Range and N-LIPS Far Range, the nlips value is linearly interpolated between N-LIPS and N-LIPS Far.
-- **SMRepresentation = \<sRepresentation\>**: The appearance of the ship on the Sensor Manager. Can be either [HardDot](HardDot) or Mesh
-- **[AlwaysInRenderList](AlwaysInRenderList) = \<bAlways\>**: 1 or 0, if set to 1 the ship will be always visible in the detector map even for enemies
+- **SMRepresentation = \<sRepresentation\>**: The appearance of the ship on the Sensor Manager. Can be either `HardDot` or `Mesh`
+- **AlwaysInRenderList = \<bAlways\>**: 1 or 0, if set to 1 the ship will be always visible in the detector map even for enemies
 - **meshRenderLimit = \<fDistance\>**: The screenspace size that defines when the mesh stops rendering and only TO remains. The distance at which the ship disappears from view.
 - **dotRenderLimit = \<fDistance\>**: The camera distance at which the dot stops being rendered.
 - **visibleInSecondary = \<bVisible\>**: Relic User: Is this object's mesh visible when spotted with secondary sensors? 0 = Not visible in secondary sensors. 1 = Visible in secondary sensors. [Need to verify.]
@@ -223,8 +229,8 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **canBlink = \<bEnable\>**: Can Blink in Sensors Manager.
 ~- **canHaveFog = \<bEnable\>**~ no longer used?
 ~- **canHaveShadows = \<bEnable\>**~ no longer used?
-- **[SMHighlightDistMin](SMHighlightDistMin) = \<fDistance\>**: Cedric Lee: Minimum distance between ship and camera before SM ship highlighting starts kicking in. Leave this blank for no highlighting.
-- **[SMHighlightDistMax](SMHighlightDistMax) = \<fDistance\>**: Cedric Lee: Maximum distance between ship and camera at which the SM ship highlighting reaches its max. The max alpha is a SM specific tuning value. Leave this blank for no highlighting.
+- **SMHighlightDistMin = \<fDistance\>**: Cedric Lee: Minimum distance between ship and camera before SM ship highlighting starts kicking in. Leave this blank for no highlighting.
+- **SMHighlightDistMax = \<fDistance\>**: Cedric Lee: Maximum distance between ship and camera at which the SM ship highlighting reaches its max. The max alpha is a SM specific tuning value. Leave this blank for no highlighting.
 - **nbRestrictedHardpoints = \<iNumberOfHardpoints\>**: Number of Restricted Hardpoints. smmatte: currently only used by the mothership because of keeper subsystem.
   
 **Commands & Abilities**  
@@ -268,17 +274,7 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.explosiveDamageOnDeath=660*3`
 - `NewShipType.radiusDamageEvadeMod=1.1`										 
 
-**Flight**
-- `NewShipType.agileFlight=1`
-- `NewShipType.homingDistance=2000`
-- `NewShipType.homingDelay=0.5`
-- `NewShipType.strikeGroupSpeed=5000`
-- `NewShipType.noCombatGrouping=1`
-- `NewShipType.strikeGroupRadius=350`
-- `NewShipType.hideNormalAttackUICooldown=1`
-- `NewShipType.canSurround=1`
-- `NewShipType.canJoinStrikeGroup=0`
-- `NewShipType.AttackPriorityMultiplier=0.96`
+
 
 
 - `NewShipType.unavailableWhenCaptured=1`
