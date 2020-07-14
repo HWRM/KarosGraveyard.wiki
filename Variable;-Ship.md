@@ -77,6 +77,14 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **rotationAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum rotation (turning) speed.
 - **rotationBrakeTime = \<fTime\>**: Time, in seconds, it takes to accelerate to stop rotating (turning).
 
+**Swaying**  
+- **swayUpdateTime = \<fTime\>**
+- **swayOffsetRandomX = \<fAmount\>**
+- **swayOffsetRandomY = \<fAmount\>**
+- **swayOffsetRandomZ = \<fAmount\>**
+- **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
+- **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
+
 **Misc**  
 - **thrusterUsage = \<fPercent\>** Float value between 0 and 1.
 - **accelerationAngle = \<fAngle\>**: The angle (in degrees) of the forward cone of the ship that determines when a ship starts accelerating towards the goal. For fighter, this is usually a high number, because you want them to speed up immediately, while for a battlecruiser this is usually a low number, because the turning speed of the BC is so slow that you want to be pointing more at the target before it accelerates. [Description by [TheDutch](TheDutch)]
@@ -87,30 +95,8 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **goalReachEpsilon = \<fDistance\>**: The minimal distance in meters between a ship and it's destination, before it is said to have reached that destination.
 - **slideMoveRange = \<iRange\>**: vgr_shipyard=600 and hgn_scout=0 ; seemingly INT, as no hw2 ships use FL
 - **controllerType = \<sControllerType\>**: (e.g. "Ship")
-
-**Death Tumble**  
-- **tumbleStaticX = \<fAmount\>** Pitch.
-- **tumbleStaticY = \<fAmount\>** Heading.
-- **tumbleStaticZ = \<fAmount\>** Roll.
-- **tumbleDynamicX = \<fAmount\>** Pitch.
-- **tumbleDynamicY = \<fAmount\>** Heading.
-- **tumbleDynamicZ = \<fAmount\>** Roll.
-- **tumbleSpecialDynamicX = \<fAmount\>** Pitch.
-- **tumbleSpecialDynamicY = \<fAmount\>** Heading.
-- **tumbleSpecialDynamicZ = \<fAmount\>** Roll.
-  
-
-**Relative Move Factor**  
 - **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
-
-**Swaying**  
-- **swayUpdateTime = \<fTime\>**
-- **swayOffsetRandomX = \<fAmount\>**
-- **swayOffsetRandomY = \<fAmount\>**
-- **swayOffsetRandomZ = \<fAmount\>**
-- **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
-- **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
-  
+ 
 **Targeting**  
 - `NewShipType.useLayoutBounds=1`
 - `NewShipType.layoutBoundX=200`
@@ -173,6 +159,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **buildCost = \<iCost\>**: [RU](Dictionary;-RU) cost to build the unit.
 - **buildTime = \<fTime\>**: How long it takes, in seconds, to build the unit.
 - **buildPriorityOrder = \<iOrder\>** The order by which the ships will be displayed in the global build queue UI. The mothership is at the top of the list so it gets the lowest value. This value is only applicable to ships with build queues.
+- `NewShipType.unavailableWhenCaptured=1`
   
 **Sensors**  
 - **retaliationRange = \<fRange\>**: Distance to an enemy unit within which this ship will move to engage if this ship is set to `defensive` or `aggressive` attack mode.
@@ -180,14 +167,9 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **visualRange = \<fRange\>**:
 - **prmSensorRange = \<fRange\>**: Range of the primary sensors, shown in the Sensor Manager by the blue sphere.
 - **secSensorRange = \<fRange\>**: Range of the secondary sensors. This range is always greater than the primary sensors range. Secondary sensors are not shown in the Sensors Manager, and not all enemy ships appear in the secondary sensors range.
-- **detectionStrength = \<fStrength\>** Detection strength used on ships in visual range.
-
-If the detection on a ship is higher than the cloaking, then it is visible.  
-
-  
+- **detectionStrength = \<fStrength\>** Detection strength used on ships in visual range. If the detection on a ship is higher than the cloaking, then it is visible.  
   
 **UI / Rendering**  
-
 - **TOIcon = \<sIconName\>**: The Tactical Overlay icon to use. Known values are "InvertedY", "Square", "Diamond", "Hexagon", "InvertedPentagon", "Triangle", "Parallelogram", and "Rectangle".
 - **TOScale = \<fScale\>**: Ship's screen size multiplied by this scale for final on-screen size.
 - **TODistanceFade0 = \<fDistance\>**
@@ -263,7 +245,18 @@ this to 0 to disable docking-mouse-over.
 - **chanceOfSpecialDeath = \<fChance\>**: Chance of a special death. Must be between 0 and 1.
 - **deadSobFadeTime = \<fMultiplier\>**: Multiplier [0..1] that is used to compute the time it takes for a dead sob to fade out. The fade time is computed by multiplying this with sobDieTime.
 - `NewShipType.trailLinger=3`
-  
+
+**Death Tumble**  
+- **tumbleStaticX = \<fAmount\>** Pitch.
+- **tumbleStaticY = \<fAmount\>** Heading.
+- **tumbleStaticZ = \<fAmount\>** Roll.
+- **tumbleDynamicX = \<fAmount\>** Pitch.
+- **tumbleDynamicY = \<fAmount\>** Heading.
+- **tumbleDynamicZ = \<fAmount\>** Roll.
+- **tumbleSpecialDynamicX = \<fAmount\>** Pitch.
+- **tumbleSpecialDynamicY = \<fAmount\>** Heading.
+- **tumbleSpecialDynamicZ = \<fAmount\>** Roll.  
+
 **Scuttle**
 - `NewShipType.allowScuttle=0`
 - `NewShipType.minFalloffDamageDist=1450`
@@ -276,8 +269,6 @@ this to 0 to disable docking-mouse-over.
 
 
 
-
-- `NewShipType.unavailableWhenCaptured=1`
 
 **Missing from Ship-Tuning**
 These variables are not described in the Ship-Tuning, but are present in the dump.  
