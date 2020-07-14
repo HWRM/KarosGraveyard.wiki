@@ -321,8 +321,7 @@ If the detection on a ship is higher than the cloaking, then it is visible.
   
 
 - **deadSobFadeTime = \<fMultiplier\>**: Multiplier [0..1] that is used to compute the time it takes for a dead sob to fade out. The fade time is computed by multiplying this with sobDieTime.
-
-  
+- `NewShipType.trailLinger=3`
   
 **Shared Model Options**  
 
