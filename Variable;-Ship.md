@@ -40,9 +40,9 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **sideArmourDamage = \<fMultiplier\>**: Damage to the side of the ship is multiplied by this amount.
 - **rearArmourDamage = \<fMultiplier\>**: Damage to the rear of the ship is multiplied by this amount.
 - **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.
-- **useEngagementRanges = \<bFlag\>**: If `1`, can use engagement ranges. If 0, it can't.
-- ~**unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used
-- ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
+~- **useEngagementRanges = \<bFlag\>**: If `1`, can use engagement ranges. If 0, it can't.~ no longer used
+~- **unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used
+~- **addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
 
 **Combat**
 - `NewShipType.defaultROE="Defensive"`
