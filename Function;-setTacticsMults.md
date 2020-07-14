@@ -1,3 +1,8 @@
+**setTacticsMults(\<rShipTable\>, \<sModifier\>, \<fAggressive\>, \<fEvasive\> \<fNeutral\>)**
+
+#### Description
+Modifies stated value according to Aggressive, Evasive, or Neutral stance.
+
 #### Example
 ```lua
 setTacticsMults(NewShipType, "MAXSPEED", 1.0, 1.10, 1.0)
@@ -17,6 +22,13 @@ setTacticsMults(NewShipType, "FIRERATE", 1.0, 1.25, 1.0)
 setTacticsMults(NewShipType, "EXPIRETIME", 1.0, 0.75, 1.0)
 ```
 
+#### Arguments
+- **\<rShipTable\>**: Reference to the ship; this should be `NewShipType`.  
+- **\<sModifier\>**: Type of modifier.
+- **\<fAggressive\>**: Multiplier in Aggressive stance.
+- **\<fEvasive\>**: Multiplier in Evasive stance.
+- **\<fNeutral\>**: Multiplier in Neutral stance.
+
 #### Scope
 - [Object](Scope;-Object)
 
@@ -24,6 +36,7 @@ setTacticsMults(NewShipType, "EXPIRETIME", 1.0, 0.75, 1.0)
 - [Function Reference](Function-Reference)
 
 ## Comments
+- A missile will inherit a ships current stance at the time the missile is launched.
 
 ## Page Status
 Updated Formatting? Yes  
