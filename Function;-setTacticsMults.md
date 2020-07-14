@@ -14,6 +14,7 @@ setTacticsMults(NewShipType, "WEAPONDAMAGE", 1.20, 1.0, 1.0)
 setTacticsMults(NewShipType, "BULLETSPEED", 1.15, 1.0, 1.0)
 setTacticsMults(NewShipType, "DAMAGEAPPLIED", 1.10, 0.90, 1.0)
 setTacticsMults(NewShipType, "FIRERATE", 1.0, 1.25, 1.0)
+setTacticsMults(NewShipType, "EXPIRETIME", 1.0, 0.75, 1.0)
 ```
 
 #### Scope
