@@ -308,8 +308,11 @@ If the detection on a ship is higher than the cloaking, then it is visible.
   
 **Effects**  
 
-- **battleScarMaxTriBase = \<iNumberOfTriangles\>**: clee: Maximum number of battle scar triangles per ship. This is the base value. The actual max is ( base + (inc \* multiplier) ). Set this to zero for ships that do not get battle scars.
-- **battleScarMaxTriInc = \<iNumberOfTriangles\>**: clee: The maximum number of battle scar triangles may be scaled up by adding a multiple of this to the base value. Set this and the base value to zero for ships that do not take battle scars.
+~- **battleScarMaxTriBase = \<iNumberOfTriangles\>**: clee: Maximum number of battle scar triangles per ship. This is the base value. The actual max is ( base + (inc \* multiplier) ). Set this to zero for ships that do not get battle scars.~ no longer used?
+~- **battleScarMaxTriInc = \<iNumberOfTriangles\>**: clee: The maximum number of battle scar triangles may be scaled up by adding a multiple of this to the base value. Set this and the base value to zero for ships that do not take battle scars.~ No longer used?
+- `NewShipType.battleScarCoverage=2`
+- `NewShipType.battleScarBudgetLow = 400`
+- `NewShipType.battleScarBudgetNext = 600`
 - **sobDieTime = \<fTime\>**: Time between when a ship loses all it's health and when the ship is removed from the renderlist.
 - **sobSpecialDieTime = \<fTime\>**
 - **specialDeathSpeed = \<fSpeed\>**: Speed above which there will be a chance on a special death (used for interceptors spawning a fire trail
