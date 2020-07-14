@@ -30,10 +30,10 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
   
 #### Variables
 
-**Basic Ship Stats**  
+**Basic Ship Stats**
 
-- **displayedName = \<sShipName\>**: The name of the ship, displayed when you select the unit. Normally, the name is a reference to the "buildresearch.ucs" file with a value of `"$1234"`, where `1234` is some number. However, you may use normal text here instead of the language table reference, such as `"Hiigaran Battlecruiser"`. According to "ShipTuning.xls", it is not used in the game currently.
-- **sobDescription = \<sDescription\>**: A brief description of the ship, displayed when you select the unit. Normally, the name is a reference to the "buildresearch.ucs" file with a value of `"$1234"`, where `$1234` is a localization ID.
+- **displayedName = \<sShipName\>**: The name of the ship, displayed when you select the unit. Normally, the name is a reference to the "buildresearch.ucs" file with a value of `"$1234"`, where `1234` is some number. However, you may use normal text here instead of the language table reference, such as `"Hiigaran Battlecruiser"`. ~According to "ShipTuning.xls", it is not used in the game currently.~
+- **sobDescription = \<sDescription\>**: A brief description of the ship, displayed when you select the unit. Normally, the name is a reference to the `buildresearch.ucs` file with a value of `"$1234"`, where `$1234` is a localization ID.
 - **maxhealth = \<iHealth\>**: Maximum health, or armor, of the ship.
 - **regentime = \<fTime\>**: The time, in seconds, to repair the ship from 0 health to maximum health. If set to `0`, the ship does not repair itself.
 - **minRegenTime = \<fTime\>**: The minimum time, in seconds, to repair the ship from 0 health to maximum health. This caps the modifiers to health regeneration.
@@ -44,41 +44,32 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - ~**unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used
 - ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
 
-**Tactics**
+**Combat**
 - `NewShipType.defaultROE="Defensive"`
 - `NewShipType.defaultStance="Neutral"`
   
 **Formations**  
-
 - **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr_mothership_parade")
 - **SquadronSize = \<iSize\>**: Number of ships in the squadron when the unit is first built.
 - **formationSpacing = \<fDistance\>**: Distance between ships when in formation.
 - **passiveFormation = \<sFormationName\>**: Formation used when in passive attack mode.
 - **defensiveFormation = \<sFormationName\>**: Formation used when in defensive attack mode.
 - **aggressiveFormation = \<sFormationName\>**: Formation used when in aggressive attack mode.
-
-  
   
 **Ship Physics**  
 
 **Mass**  
-
 - **mass = \<fMass\>**: Mass in kilograms of the ship. Used to determine damage in a collision.
 - `NewShipType.aabbExpand=50`
 - **collisionMultiplier = \<fMultiplier\>**: Multiplier to collision damage from a kamikaze attack.
 - `NewShipType.normalCollisionDamageMultiplier = 2`
-  
 
 **Maximum Speeds**  
-
 - **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by TheBlind]
 - **mainEngineMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second.
 - **rotationMaxSpeed = \<fSpeed\>**: Maximum turning speed in degrees/second.
 
-  
-
-**Accelerations**  
-
+**Accelerations**
 - **thrusterAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum speed when the target is not in the forward cone.
 - **thrusterBrakeTime = \<fTime\>**: Time, in seconds, it takes to stop when the target is not in the forward cone.
 - **mainEngineAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum speed.
@@ -86,10 +77,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **rotationAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum rotation (turning) speed.
 - **rotationBrakeTime = \<fTime\>**: Time, in seconds, it takes to accelerate to stop rotating (turning).
 
-  
-
 **Misc**  
-
 - **thrusterUsage = \<fPercent\>** Float value between 0 and 1.
 - **accelerationAngle = \<fAngle\>**: The angle (in degrees) of the forward cone of the ship that determines when a ship starts accelerating towards the goal. For fighter, this is usually a high number, because you want them to speed up immediately, while for a battlecruiser this is usually a low number, because the turning speed of the BC is so slow that you want to be pointing more at the target before it accelerates. [Description by [TheDutch](TheDutch)]
 - **mirrorAngle = \<fAngle\>**: The angle of the cone behind the ship. If you give a move order within this cone behind the ship, the ships will to a mirror-maneuver, which is also defined in the ship file. [Description by [TheDutch](TheDutch)]
@@ -100,10 +88,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **slideMoveRange = \<iRange\>**: vgr_shipyard=600 and hgn_scout=0 ; seemingly INT, as no hw2 ships use FL
 - **controllerType = \<sControllerType\>**: (e.g. "Ship")
 
-  
-
 **Death Tumble**  
-
 - **tumbleStaticX = \<fAmount\>** Pitch.
 - **tumbleStaticY = \<fAmount\>** Heading.
 - **tumbleStaticZ = \<fAmount\>** Roll.
@@ -113,29 +98,20 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **tumbleSpecialDynamicX = \<fAmount\>** Pitch.
 - **tumbleSpecialDynamicY = \<fAmount\>** Heading.
 - **tumbleSpecialDynamicZ = \<fAmount\>** Roll.
-
   
 
 **Relative Move Factor**  
-
 - **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
 
-  
-
 **Swaying**  
-
 - **swayUpdateTime = \<fTime\>**
 - **swayOffsetRandomX = \<fAmount\>**
 - **swayOffsetRandomY = \<fAmount\>**
 - **swayOffsetRandomZ = \<fAmount\>**
 - **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
 - **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
-
-  
-
   
 **Targeting**  
-- ~`setTargetBox(NewShipType, 0, -0.4,-0.7,-0.7, 0.4,0.7,0.4)`~
 - `NewShipType.useLayoutBounds=1`
 - `NewShipType.layoutBoundX=200`
 - `NewShipType.layoutBoundY=1250`
@@ -143,9 +119,6 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - `NewShipType.layoutCenterX=0`
 - `NewShipType.layoutCenterY=0`
 - `NewShipType.layoutCenterZ=20`
-
-**[TargetRandom](Dictionary;-TargetRandom)**  
-
 - **useTargetRandom = \<bEnable\>** 1 or 0. Activate or desactivate target random. If not activated, enemy ships will shoot toward the ship root point position, if activated, enemy ships shoot at random points in a box defined by the parameters below
 - **targetRandomPointXMin = \<fAmount\>** theoretically values between 0 and 1 but greater number seems to work. DON'T KNOW how work exactly this values.use negative value to go left from the root position and positive for right.this is the left side position of the random shooting box.
 - **targetRandomPointXMax = \<fAmount\>** this is the right side position of the random shooting box
@@ -153,35 +126,22 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **targetRandomPointYMax = \<fAmount\>** this is the top position of the random shooting box
 - **targetRandomPointZMin = \<fAmount\>** use negative value to go back and positive to go front.this is the back position of the random shooting box
 - **targetRandomPointZMax = \<fAmount\>** this is the front position of the random shooting box
-
   
-  
-**[DustCloud](DustCloud) and Nebula Damage**  
-
+**Environmental Damage**  
 - **dustCloudDamageTime = \<fTime\>**
 - **nebulaDamageTime = \<fTime\>**
-
-  
   
 **Avoidance**  
-
 **Avoidance Capsule**  
-
 - **MinimalFamilyToFindPathAround = \<sFamilyName\>**: The minimal family of ships that this ship will fly around instead of attempting to fly past. See `AvoidanceFamily` in the "familylist.lua" file for possible values.
-
-  
   
 **Flight Maneuvers**  
-
 **Maneuvers**  
-
 - **mirrorAboveManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is above it.
 - **mirrorBelowManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is below it.
 
-  
-  
-**Families**  
 
+**Families**  
 - **BuildFamily = \<sBuildFamilyName\>**: Race-specific build family. See the "familylist.lua" file for possible values.
 - **AttackFamily = \<sAttackFamilyName\>**: Determines how the AI reacts to the unit in combat. See the "familylist.lua" file for possible values.
 - **DockFamily = \<sDockFamilyName\>**: See the "familylist.lua" file for possible values.
@@ -190,13 +150,10 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **AutoFormationFamily = \<sAutoFormationFamilyName\>**: See the "familylist.lua" file for possible values.
 - **CollisionFamily = \<sCollisionFamilyName\>**: See the "familylist.lua" file for possible values.
 - **ArmourFamily = \<sArmuorFamilyName\>**: The type of armor the ship has. See the "familylist.lua" file for possible values.
-- **UnitCapsFamily = \<sUnitCapsFamilyName\>**: The family toward which this unit applies for purposes of unit caps. See the "familylist.lua" file for possible values.
-- **[UnitCapsShipType](Dictionary;-UnitCapsShipType) = \<sUnitCapsShipType\>**: special unit caps. exemple: battlecruiser uses capital unit caps, but it has a second limit defined by this variable.See the "familylist.lua" file for possible values.
-
+~- **UnitCapsFamily = \<sUnitCapsFamilyName\>**: The family toward which this unit applies for purposes of unit caps. See the "familylist.lua" file for possible values.~ no longer used
+~- **[UnitCapsShipType](Dictionary;-UnitCapsShipType) = \<sUnitCapsShipType\>**: special unit caps. exemple: battlecruiser uses capital unit caps, but it has a second limit defined by this variable.See the "familylist.lua" file for possible values.~ no longer used
   
-  
-**Ship Counter Rating**  
-
+**AI Weighting**  
 - **fighterValue = \<fAmount\>**
 - **corvetteValue = \<fAmount\>**
 - **frigateValue = \<fAmount\>**
@@ -206,19 +163,12 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **antiFrigateValue = \<fAmount\>**
 - **totalValue = \<fAmount\>**
 
-  
-  
 **Construction**  
-
 - **buildCost = \<iCost\>**: [RU](Dictionary;-RU) cost to build the unit.
 - **buildTime = \<fTime\>**: How long it takes, in seconds, to build the unit.
 - **buildPriorityOrder = \<iOrder\>** The order by which the ships will be displayed in the global build queue UI. The mothership is at the top of the list so it gets the lowest value. This value is only applicable to ships with build queues.
-- `NewShipType.unavailableWhenCaptured=1`
-
-  
   
 **Sensors**  
-
 - **retaliationRange = \<fRange\>**: Distance to an enemy unit within which this ship will move to engage if this ship is set to `defensive` or `aggressive` attack mode.
 - **retaliationDistanceFromGoal = \<fDistance\>**:
 - **visualRange = \<fRange\>**:
@@ -267,22 +217,18 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **selectionPriority = \<iPriority\>** Some type of a priority. 0 means you can't select a ship using the mouse.
 - **militaryUnit = \<bIsMilitary\>**: 1 if it's a military unit, 0 if it's civilian (harvesters, etc). Only of relevance for the Military Selection Priority setting as far as I know.
 - **blobNamePriority = \<iPriority\>**
-- **alternativeHyperspaceV = \<sHyperspaceVisual\>**: Hyperspace visual effect file. Overrides "race.lua".
-- **alternativeHyperspaceA = \<sHyperspaceSound\>**: Hyperspace audio effect file. Overrides "race.lua".
-- **alternativeHyperspaceTime = \<fHyperspaceTime\>**: Hyperspace effect duration. Overrides "race.lua".
-- **canBlink = \<bEnable\>**: Can Blink in Sensors Manager. This is how many seconds it will take for a ship to go from no thrust to 100% thrust. Looks like descriptions for two different things -Mikali.
-- **canHaveFog = \<bEnable\>**
-- **canHaveShadows = \<bEnable\>**
+- **alternativeHyperspaceV = \<sHyperspaceVisual\>**: Hyperspace visual effect file override.
+- **alternativeHyperspaceA = \<sHyperspaceSound\>**: Hyperspace audio effect file override.
+- **alternativeHyperspaceTime = \<fHyperspaceTime\>**: Hyperspace effect duration override.
+- **canBlink = \<bEnable\>**: Can Blink in Sensors Manager.
+~- **canHaveFog = \<bEnable\>**~ no longer used?
+~- **canHaveShadows = \<bEnable\>**~ no longer used?
 - **[SMHighlightDistMin](SMHighlightDistMin) = \<fDistance\>**: Cedric Lee: Minimum distance between ship and camera before SM ship highlighting starts kicking in. Leave this blank for no highlighting.
 - **[SMHighlightDistMax](SMHighlightDistMax) = \<fDistance\>**: Cedric Lee: Maximum distance between ship and camera at which the SM ship highlighting reaches its max. The max alpha is a SM specific tuning value. Leave this blank for no highlighting.
 - **nbRestrictedHardpoints = \<iNumberOfHardpoints\>**: Number of Restricted Hardpoints. smmatte: currently only used by the mothership because of keeper subsystem.
-
-  
   
 **Commands & Abilities**  
-
 **Docking**  
-
 - **dockTimeBetweenTwoFormations = \<fTime\>**
 - **dockTimeBeforeStart = \<fTime\>**
 - **dockNrOfShipsInDockFormation = \<iNumberOfShips\>**
@@ -291,19 +237,15 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **dontDockWithOtherRaceShips = \<bEnable\>**: This allows you to disable docking with ships that are not of the same race. Needs to be enabled for most frigate and up ships, except the single player ships. (Otherwise, you would be able to recycle ships.)
 - **ignoreRaceWhenDocking = \<bEnable\>**: 0 = cannot dock with allies of another race, 1 = can dock with allies of another race.
 
-  
-
-**Launch Command**  
-
+**Launch Command**
+- **shipHoldActive = \<bEnable\>**: By default, ship holds are active if the ship hold ability is present. Set 
+this to 0 to disable docking-mouse-over.
 - **launchTimeBetweenTwoFormations = \<fTime\>**
 - **launchTimeBeforeStart = \<fTime\>**
 - **launchNrOfShipsInDockFormation = \<iNumberOfShips\>**
 - **launchFormation = \<sFormationName\>**: Formation used after the ship launches. Typically has a value of `dockline`.
 
-- `NewShipType.canJoinStrikeGroup=0`
-  
 **Effects**  
-
 ~- **battleScarMaxTriBase = \<iNumberOfTriangles\>**: clee: Maximum number of battle scar triangles per ship. This is the base value. The actual max is ( base + (inc \* multiplier) ). Set this to zero for ships that do not get battle scars.~ no longer used?
 ~- **battleScarMaxTriInc = \<iNumberOfTriangles\>**: clee: The maximum number of battle scar triangles may be scaled up by adding a multiple of this to the base value. Set this and the base value to zero for ships that do not take battle scars.~ No longer used?
 - `NewShipType.battleScarCoverage=2`
@@ -313,18 +255,11 @@ If the detection on a ship is higher than the cloaking, then it is visible.
 - **sobSpecialDieTime = \<fTime\>**
 - **specialDeathSpeed = \<fSpeed\>**: Speed above which there will be a chance on a special death (used for interceptors spawning a fire trail
 - **chanceOfSpecialDeath = \<fChance\>**: Chance of a special death. Must be between 0 and 1.
-
-  
-
 - **deadSobFadeTime = \<fMultiplier\>**: Multiplier [0..1] that is used to compute the time it takes for a dead sob to fade out. The fade time is computed by multiplying this with sobDieTime.
 - `NewShipType.trailLinger=3`
   
-**Shared Model Options**  
-
-- **shipHoldActive = \<bEnable\>**: By default, ship holds are active if the ship hold ability is present. Set 
-this to 0 to disable docking-mouse-over.
-
-**Scuttle Damage**
+**Scuttle**
+- `NewShipType.allowScuttle=0`
 - `NewShipType.minFalloffDamageDist=1450`
 - `NewShipType.maxFalloffDamageDist=1450*1.5`
 - `NewShipType.maxFalloffScuttleDamageDist=1450*3`
@@ -332,9 +267,7 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.maxFalloffForce=500*10`
 - `NewShipType.explosiveDamageOnDeath=660*3`
 - `NewShipType.radiusDamageEvadeMod=1.1`										 
-- `NewShipType.hideNormalAttackUICooldown=1`
-- `NewShipType.canSurround=1` 
-  
+
 **Flight**
 - `NewShipType.agileFlight=1`
 - `NewShipType.homingDistance=2000`
@@ -342,35 +275,31 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.strikeGroupSpeed=5000`
 - `NewShipType.noCombatGrouping=1`
 - `NewShipType.strikeGroupRadius=350`
-
-**Attack
+- `NewShipType.hideNormalAttackUICooldown=1`
+- `NewShipType.canSurround=1`
+- `NewShipType.canJoinStrikeGroup=0`
 - `NewShipType.AttackPriorityMultiplier=0.96`
 
-**Spawn Salvage When Killed**  
 
-**Skeleton**  
+- `NewShipType.unavailableWhenCaptured=1`
 
-~- **spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.~ no longer used?
-
-  
-  
-
-**Missing from Ship-Tuning** These variables are not described in the Ship-Tuning, but are present in the dump.  
-
+**Missing from Ship-Tuning**
+These variables are not described in the Ship-Tuning, but are present in the dump.  
 - **selectionSizeMax**
 - **selectionSizeMin**
 - **pixelColour**
 
-  
+**Spawn Salvage When Killed**  
+**Skeleton**  
+~- **spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.~ no longer used?
+
+
   
 #### Related Pages
-
 [StartShipConfig](Function;-StartShipConfig)
-
 [Variable Reference](Variable-Reference)
 
 ## Comments
-
 Renamed page to [VariableShip](Variable;-Ship).
 
 --Thought (2003-10-14 18:27:02)
