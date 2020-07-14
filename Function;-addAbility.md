@@ -485,7 +485,12 @@ addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
-  
+### **CanBeSalvageCaptured**
+#### Example
+```lua
+addAbility(NewShipType,"CanBeSalvageCaptured",0,1,0,1,1,"SalCap");
+```
+
 #### Related Pages
 
 [addShipAbility()](Function;-AddShipAbility)
