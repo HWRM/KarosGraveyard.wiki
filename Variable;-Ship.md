@@ -40,9 +40,9 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **sideArmourDamage = \<fMultiplier\>**: Damage to the side of the ship is multiplied by this amount.
 - **rearArmourDamage = \<fMultiplier\>**: Damage to the rear of the ship is multiplied by this amount.
 - **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.
-~- **useEngagementRanges = \<bFlag\>**: If `1`, can use engagement ranges. If 0, it can't.~ no longer used
-~- **unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used
-~- **addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
+- ~**useEngagementRanges = \<bFlag\>**: If `1`, can use engagement ranges. If 0, it can't.~ no longer used  
+- ~**unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used  
+- ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
 
 **Combat**
 - `NewShipType.defaultROE="Defensive"`
@@ -234,8 +234,8 @@ this to 0 to disable docking-mouse-over.
 - **launchFormation = \<sFormationName\>**: Formation used after the ship launches. Typically has a value of `dockline`.
 
 **Effects**  
-~- **battleScarMaxTriBase = \<iNumberOfTriangles\>**: clee: Maximum number of battle scar triangles per ship. This is the base value. The actual max is ( base + (inc \* multiplier) ). Set this to zero for ships that do not get battle scars.~ no longer used?
-~- **battleScarMaxTriInc = \<iNumberOfTriangles\>**: clee: The maximum number of battle scar triangles may be scaled up by adding a multiple of this to the base value. Set this and the base value to zero for ships that do not take battle scars.~ No longer used?
+- ~**battleScarMaxTriBase = \<iNumberOfTriangles\>**: clee: Maximum number of battle scar triangles per ship. This is the base value. The actual max is ( base + (inc \* multiplier) ). Set this to zero for ships that do not get battle scars.~ no longer used?
+- ~**battleScarMaxTriInc = \<iNumberOfTriangles\>**: clee: The maximum number of battle scar triangles may be scaled up by adding a multiple of this to the base value. Set this and the base value to zero for ships that do not take battle scars.~ No longer used?
 - `NewShipType.battleScarCoverage=2`
 - `NewShipType.battleScarBudgetLow = 400`
 - `NewShipType.battleScarBudgetNext = 600`
@@ -267,9 +267,6 @@ this to 0 to disable docking-mouse-over.
 - `NewShipType.explosiveDamageOnDeath=660*3`
 - `NewShipType.radiusDamageEvadeMod=1.1`										 
 
-
-
-
 **Missing from Ship-Tuning**
 These variables are not described in the Ship-Tuning, but are present in the dump.  
 - **selectionSizeMax**
@@ -278,7 +275,7 @@ These variables are not described in the Ship-Tuning, but are present in the dum
 
 **Spawn Salvage When Killed**  
 **Skeleton**  
-~- **spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.~ no longer used?
+- ~**spawnShipOnDeath = \<sShipName\>**: This spawns a Skeleton ship when this ship is blown up. The skeleton can be used for debris that dead motherships leave behind. The debris will basically be treated as a megalith. Noone owns it, and noone can select it. The name is tha name of the HOD file to load.~ no longer used?
 
 
   
