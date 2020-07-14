@@ -218,6 +218,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **buildCost = \<iCost\>**: [RU](Dictionary;-RU) cost to build the unit.
 - **buildTime = \<fTime\>**: How long it takes, in seconds, to build the unit.
 - **buildPriorityOrder = \<iOrder\>** The order by which the ships will be displayed in the global build queue UI. The mothership is at the top of the list so it gets the lowest value. This value is only applicable to ships with build queues.
+- `NewShipType.unavailableWhenCaptured=1`
 
   
   
