@@ -45,7 +45,8 @@ List of variables for Homeworld Remastered.
 #### R
 - [Races](Variable;-Races)  
 - [Region](Variable;-Region)  
-- [Research](Variable;-Research)  
+- [Research](Variable;-Research)
+- [Resource](Variable;-Resource)  
   
 #### S
 - [Ship](Variable;-Ship)  
