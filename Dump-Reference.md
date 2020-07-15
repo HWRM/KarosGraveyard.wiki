@@ -1,12 +1,13 @@
-List of dumps for Homeworld Remastered. These are the foundation for the function, scope, and variable lists.  
+List of dumps for Homeworld Remastered. These are the foundation for the function, scope, and variable lists. Create new Dump pages with [ThoughtDump](ThoughtDump).  
 
 #### Exe Strings
 - [Executable Strings](Dump;-Exe-Strings) All strings from the HWRM executable.
 
 #### Globals Dumps
-Create new Dump pages by running [ThoughtDump.lua v1.3.0](http://isometricland.net/homeworld/homeworld.php) in each scope, using HWRM v2.1 public.  
+Homeworld Remastered:
 - [Campaign Dump](https://forums.gearboxsoftware.com/t/new-globals-dump/1539958)
-The following were generated using "ThoughtDump.lua" in Homeworld 2:
+- [UI/Gametype/Object Dumps](https://karosgraveyard.fandom.com/wiki/Globals_Dumps) These were created on other versions than 2.1, so best to redo these on 2.1.
+Homeworld 2:
 - [UI Dump](Dump;-UI)
 - [Gametype Dump](Dump;-Gamerule)
 - [AI Dump](Dump;-AI)

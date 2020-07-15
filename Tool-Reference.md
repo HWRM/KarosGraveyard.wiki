@@ -73,8 +73,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [Balance Testing](Balance-Testing) A list of methods/tools to balance test units.
 
 #### Dump
-- [thoughtdump.lua](http://web.archive.org/*/archives.hw2.info/data/leveldata/multiplayer/thoughtdump.lua) by Thought. A gametype for creating script dumps.
-- [ThoughtDump 1.x](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An updated version of Thought's script.
+- [ThoughtDump.lua](ThoughtDump) A gametype for creating script dumps by Thought & Mikali.
 - [PrintNamespaces](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. Checks for known namespaces. To be used in case "ThoughtDump.lua" doesn't work. [Not really that useful. -Mikali]
 
 #### Graphics
