@@ -1,4 +1,4 @@
-# Filtering and Tags
+# Filters and Tags
 
 ## PassFilter
 #### Description
