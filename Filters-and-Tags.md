@@ -47,6 +47,7 @@ SG_Pass_Tags = "sgf_common,sgf_hgn"
 ```
 
 #### Notes
+- If you are using filters and default strike groups you must add sgf_gbx and sgf_hwrm to PassFilter to avoid a spontaneous crash.
 - [Just Say No To Hacked Files - Gearbox Forums](https://forums.gearboxsoftware.com/t/mod-filtering-just-say-no-to-hacked-files/539459)
 
 #### Scope
