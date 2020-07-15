@@ -4,6 +4,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Patch Preview](Patch-Preview)
 - [2.0 Patch Modding Changes](https://forums.gearboxsoftware.com/t/hwr-2-0-modding-changes/1501768)
 - [Giving Credit for Other's Work](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23624.html)
+- [Cursor Badge and Language Mods](Cursor-Badge-and-Language-Mods)
 - [Modding FAQ](Tutorial;-ModdingFAQ) Frequently Asked Questions & Answers. Note: Needs to be updated for HWRM.
 - [Homeworld 2 File-Types/Formats](File-Extensions)
 - [Logfiles Explained](Logfiles)
