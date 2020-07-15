@@ -1,17 +1,17 @@
-**Filtering and Tags**
+# Filtering and Tags
 
-**ExtFilter**
+## ExtFilter
 #### Description
-Tags that are only used during the initial loading phase of the game.
+Tags referenced here are only used during the initial loading phase of the game.
 
 #### Example
 ```lua
 ExtFilter = "races_gbx,races_hw2,races_hgn,races_hwrm,races_dm,races_dm_hw2,races_gbx_hwrmc"
 ```
 
-**Tags**
+## Tags
 #### Description
-Tags that are only used once an asset has passed the ExtFilter check and will be used in-game.
+Tags referenced here are only used once an asset has passed the ExtFilter check and will be used in-game.
 
 #### Example
 ```lua
@@ -20,6 +20,18 @@ Tags = "race_gbx,race_hw2,race_hgn,race_hwrm,race_dm,race_dm_hw2,race_gbx_hwrmc"
 
 #### Notes
 - [Just Say No To Hacked Files - Gearbox Forums](https://forums.gearboxsoftware.com/t/mod-filtering-just-say-no-to-hacked-files/539459)
+
+#### Scope
+
+#### Related Pages
+
+## Comments
+
+## Page Status
+Updated Formatting? Yes  
+Updated for HWRM? Initial  
+
+***
 
 As of the 8/13 patch there’s a new way for Mods to control what content a user sees when enabling their mod.
 Many files have a new element called ‘ExtFilter’, which defines the tags those files expose to the initial external filtering code.
