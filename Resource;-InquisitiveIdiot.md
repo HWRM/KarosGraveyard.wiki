@@ -21,3 +21,10 @@ Hive Carrier Mod
 
 AIMod - Gamerule only
 AIMod - Gamerule only, Hgn only
+
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  
