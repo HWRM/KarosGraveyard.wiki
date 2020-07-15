@@ -1,3 +1,5 @@
+To download old pre-v2.0 HWRM .big files (not the entire game/exe):
+
 Download [DepotDownloader](https://github.com/SteamRE/DepotDownloader)
 
 Create a text file in the DepotDownloader directory. Call it `hwrm.txt` and copy the below text into it and save the file. This is a list of all .big files you want to retrieve a previous version of.

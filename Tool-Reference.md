@@ -3,7 +3,8 @@ Modding tools and utilities for Homeworld Remastered.
 #### Tool Collections
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
 - [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB.
-- [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) The HW2 modding tools compiled as a single archive. [Currently a work in progress. -Mikali]
+- [Homeworld 2 Mod Tools](https://www.moddb.com/games/homeworld-2/downloads/homeworld2-classic-mod-tools) A small collection of HW2 modding tools.
+- [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) HW2 modding tools compiled as a single archive.
 - [RelicNews List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
 - [RelicNews List of Open Source Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25158.html)
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
@@ -16,6 +17,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [SpookyRAT](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21054.html) by Spooky. [Download](http://web.archive.org/*/www.b5mods.com/tools/general/SpookyRATv200.rar)
 - [unfBig](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57985.html) Big Extractor & Lua Decompiler by unfunf. [Download](http://web.archive.org/*/hwaccess.net/downloads.php?cat_id=8&rowstart=15>  
 - [HW2 Big Extractor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15241.html) by Delphy. [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikali, 2006-01-29]
+- [Big Decrypter](https://github.com/mon/bigDecrypter/releases) No longer needed after the HWRM 2.0 patch.
 
 #### Script Decompilers
 - [CFLuaDC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-140357.html) A Lua decompiler by 4E534B.
@@ -95,6 +97,7 @@ The following Big tools are depreciated but occasionally still useful:
 
 #### Modeling
 - [HODOR](http://forums.gearboxsoftware.com/t/example-ships-1/118688) (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
+- **RODOH** Converts HW2C HOD to DAE (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
 - [HODOREST- Hodor GUI](http://forums.gearboxsoftware.com/t/tool-hodorest-hodor-gui/126941) by Xercodo
 - [HOD Fixer](https://forums.gearboxsoftware.com/t/tool-hod-fixer-fix-hods-broken-with-rodoh/1555435) - Fixes broken DAEs from RODOH, by 506933395
 - [DAEnerys - DAE Ship Editor](http://forums.gearboxsoftware.com/t/tool-daenerys-dae-ship-editor/540034) General purpose editor used for creating HWRM HODs by PayDay and radar3301
