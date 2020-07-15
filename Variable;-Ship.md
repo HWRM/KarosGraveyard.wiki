@@ -45,16 +45,18 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
 
 **Combat**
-- `NewShipType.defaultROE="Defensive"`
-- `NewShipType.defaultStance="Neutral"`
+- **defaultROE = \<sROE>**: defines default Rules of Engagement for a ship. Valid values are `Offensive`, `Defensive`, and `Passive`.
+- **defaultStance = \<sStance>**: defines default Stance for a ship. Valid values are `Aggressive`, `Evasive`, and `Neutral`.
   
 **Formations**  
 - **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr_mothership_parade")
 - **SquadronSize = \<iSize\>**: Number of ships in the squadron when the unit is first built.
+- **buildBatch = \<iValue>**: Number of ships in a batch (for strikegroup formations).
+- **batchFormation = \<sStrikegroup>**: Default strikegroup formation when built.
 - **formationSpacing = \<fDistance\>**: Distance between ships when in formation.
-- **passiveFormation = \<sFormationName\>**: Formation used when in passive attack mode.
-- **defensiveFormation = \<sFormationName\>**: Formation used when in defensive attack mode.
-- **aggressiveFormation = \<sFormationName\>**: Formation used when in aggressive attack mode.
+- ~**passiveFormation = \<sFormationName\>**: Formation used when in passive attack mode.~
+- ~**defensiveFormation = \<sFormationName\>**: Formation used when in defensive attack mode.~
+- ~**aggressiveFormation = \<sFormationName\>**: Formation used when in aggressive attack mode.~
   
 **Ship Physics**  
 
@@ -209,14 +211,15 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **alternativeHyperspaceA = \<sHyperspaceSound\>**: Hyperspace audio effect file override.
 - **alternativeHyperspaceTime = \<fHyperspaceTime\>**: Hyperspace effect duration override.
 - **canBlink = \<bEnable\>**: Can Blink in Sensors Manager.
-~- **canHaveFog = \<bEnable\>**~ no longer used?
-~- **canHaveShadows = \<bEnable\>**~ no longer used?
+- ~**canHaveFog = \<bEnable\>**~ no longer used?
+- ~**canHaveShadows = \<bEnable\>**~ no longer used?
 - **SMHighlightDistMin = \<fDistance\>**: Cedric Lee: Minimum distance between ship and camera before SM ship highlighting starts kicking in. Leave this blank for no highlighting.
 - **SMHighlightDistMax = \<fDistance\>**: Cedric Lee: Maximum distance between ship and camera at which the SM ship highlighting reaches its max. The max alpha is a SM specific tuning value. Leave this blank for no highlighting.
 - **nbRestrictedHardpoints = \<iNumberOfHardpoints\>**: Number of Restricted Hardpoints. smmatte: currently only used by the mothership because of keeper subsystem.
   
 **Commands & Abilities**  
-**Docking**  
+**Docking**
+- holdSlots  
 - **dockTimeBetweenTwoFormations = \<fTime\>**
 - **dockTimeBeforeStart = \<fTime\>**
 - **dockNrOfShipsInDockFormation = \<iNumberOfShips\>**
