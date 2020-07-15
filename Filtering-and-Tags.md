@@ -1,5 +1,24 @@
 # Filtering and Tags
 
+## PassFilter
+#### Description
+Tags referenced here are used to determine if an asset will be used in-game. Found in `data\scripts\configfilters.lua`
+
+#### Example
+```lua
+PassFilter="rules_dm,levels_dm"
+
+```
+
+## FailFilter
+#### Description
+Tags referenced here are used to determine if an asset will not be used in-game. Found in `data\scripts\configfilters.lua`
+
+#### Example
+```lua
+FailFilter="rules_dm_hw1,rules_dm_hw2"
+```
+
 ## ExtFilter
 #### Description
 Tags referenced here are only used during the initial loading phase of the game.
