@@ -26,9 +26,6 @@ Links to other useful websites for Homeworld Remastered.
 - [RelicNews Forums - About](Dictionary;-RelicNews) Note: Updated tips as of 2020 --Cloaked
 - [Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) Developers of Homeworld 2.
 - [Lua Website](https://www.lua.org/) the programming language
-- [Lua 4.0 Reference Manual](http://www.lua.org/manual/4.0/) version used in Homeworld Remastered.
-- [Lua 5.0 Tutorial Directory](lua-users.org/wiki/TutorialDirectory) this is for a different version, but is still helpful.
-- [LuaForge](http://luabinaries.sourceforge.net/) Download site for Lua binaries.
 - [Lua Users' Group](http://lua-users.org/)
 
 #### Stores

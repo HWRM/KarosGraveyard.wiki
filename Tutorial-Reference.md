@@ -23,7 +23,7 @@ Modding tutorials for Homeworld Remastered.
 - [How to Retrieve Values from within Different Files](Tutorial;-TraverseTables) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html)
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html)
-- [Lua 5 Tutorial](http://web.archive.org/*/lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HWRM uses Lua version 4; but, this tutorial may still be somewhat useful.]
+- [Lua 5 Tutorial](http://lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HWRM uses Lua version 4; but, this tutorial may still be somewhat useful.]
 
 #### Mapping
 - [How to make maps for HWRM](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751)

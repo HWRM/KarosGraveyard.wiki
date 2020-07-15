@@ -46,6 +46,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [HW2 Modding Tools for Textpad](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-151864.html) by OlmyS. A clip library and syntax highlighting file for use with Textpad.
 - [HW2 Pretty-Printer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70535.html) by Mikali. A pretty-printer for LUA 4 code.
 - [Vm Merge](http://lua-users.org/wiki/VmMerge) A helpful lua utility!
+- [LuaBinaries](http://luabinaries.sourceforge.net/) Download site for Lua binaries.
 
 #### Mapping
 - [Payday's Map Editor](http://forums.gearboxsoftware.com/t/tool-paydays-map-editor/1546714) by @PayDay
