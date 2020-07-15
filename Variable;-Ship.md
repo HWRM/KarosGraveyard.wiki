@@ -39,7 +39,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **minRegenTime = \<fTime\>**: The minimum time, in seconds, to repair the ship from 0 health to maximum health. This caps the modifiers to health regeneration.
 - **sideArmourDamage = \<fMultiplier\>**: Damage to the side of the ship is multiplied by this amount.
 - **rearArmourDamage = \<fMultiplier\>**: Damage to the rear of the ship is multiplied by this amount.
-- **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.
+- **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.  
 - ~**useEngagementRanges = \<bFlag\>**: If `1`, can use engagement ranges. If 0, it can't.~ no longer used  
 - ~**unitCapsNumber = \<iUnitCapsNumber\>**~ no longer used  
 - ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
@@ -144,8 +144,8 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **AutoFormationFamily = \<sAutoFormationFamilyName\>**: See the "familylist.lua" file for possible values.
 - **CollisionFamily = \<sCollisionFamilyName\>**: See the "familylist.lua" file for possible values.
 - **ArmourFamily = \<sArmuorFamilyName\>**: The type of armor the ship has. See the "familylist.lua" file for possible values.
-~- **UnitCapsFamily = \<sUnitCapsFamilyName\>**: The family toward which this unit applies for purposes of unit caps. See the "familylist.lua" file for possible values.~ no longer used
-~- **[UnitCapsShipType](Dictionary;-UnitCapsShipType) = \<sUnitCapsShipType\>**: special unit caps. exemple: battlecruiser uses capital unit caps, but it has a second limit defined by this variable.See the "familylist.lua" file for possible values.~ no longer used
+- ~**UnitCapsFamily = \<sUnitCapsFamilyName\>**: The family toward which this unit applies for purposes of unit caps. See the "familylist.lua" file for possible values.~ no longer used
+- ~**[UnitCapsShipType](Dictionary;-UnitCapsShipType) = \<sUnitCapsShipType\>**: special unit caps. exemple: battlecruiser uses capital unit caps, but it has a second limit defined by this variable.See the "familylist.lua" file for possible values.~ no longer used
   
 **AI Weighting**  
 - **fighterValue = \<fAmount\>**
