@@ -13,6 +13,7 @@ Core wiki pages for the Homeworld Remastered Karos Graveyard.
   - [Markdown Examples](Wiki;-Markdown-Examples)
   - [Sandbox](Wiki;-Sandbox)
 - [Road Map](Wiki;-Road-Map)
+- [Discussion](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/1)
 
 ## Comments
 

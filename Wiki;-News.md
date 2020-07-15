@@ -1,3 +1,5 @@
+2020-07-14: Announced the wiki on Gearbox Forums [here](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/1). --Cloaked
+
 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub. Huge thanks to all the original contributors! --Cloaked
 
 2006-04-21: Moved to new domain, upgraded to Wikka, and cleaned up lots of spam. You now need to have a user account to edit or comment on pages. Please report any problems on my user page. Thanks, --Thought
