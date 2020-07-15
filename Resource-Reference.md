@@ -1,8 +1,15 @@
 Useful file resources for Homeworld Remastered; including scripts, graphics, audio, and mod features that could help out other moders. If you've created any that you feel are useful, and would like to share them, please list them here.  
 
+### File Resources
+- [Gearbox Modder Resources](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modder-resources/123)
+- [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
+- ~[Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.~ download link is dead
+- ~[Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)~ download link on sub-page appears to be dead.
+- ~[Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.~ all listed download links are dead
+- ~[The EMP Minelayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70931.html) by ZaTcH.~ download link is dead
+- ~[Simple, working point-buy system](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88025.html) by Le Sun Tzu.~ download link is dead
 
 ### Scripts
-- [Decompiled Scripts](Resource;-DecompiledScripts)
 - [Modified "hiigaran00.lua"](Resource;-Modhiigaran00) for your reference, a heavily modified "hiigaran00.lua" (starting fleet file for the singleplayer campaign).
 - ~['template' SP mission script file](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-84130.html) by Le Sun Tzu.~ script download link dead
 - [modular single player scripts](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-97055.html) by evillejedi.
@@ -17,20 +24,9 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - [Fuel Management Script](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-Fuel-Mgmt) by InquisitiveIdiot.
 - [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library) by InquisitiveIdiot.
 
-### File Resources
-- [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
-- ~[Non-Linear Gameplay Example](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70138.html) by Mikali. A proof-of-concept of nonlinear gameplay.~ download link is dead
-- ~[Core and core fragments](Resource;-CoresLatched) with latchpoints for salvaging for RU's - [Veltro](Veltro01)~ download link on sub-page appears to be dead.
-- ~[Teleportation mod](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20345.html) by Tamerlane.~ all listed download links are dead
-- ~[The EMP Minelayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70931.html) by ZaTcH.~ download link is dead
-- ~[Simple, working point-buy system](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-88025.html) by Le Sun Tzu.~ download link is dead
-
 #### UI
 - ~[Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A "Credits" menu item for the main menu, so that you can display a list of contributers.~ download link is dead
 - ~[Campaign Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. An unfinished "Campaign" menu item for the main menu. Includes an example singleplayer campaign with 15 missions called "Postmortem".~ download link is dead
-
-#### Backgrounds
-- ~[Custom Map Background Objects](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27875.html) by evillejedi.~ download link is dead
 
 #### Graphics
 - ~[Solar System Planets](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-51333.html) by evillejedi.~ download link is dead
@@ -38,6 +34,9 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - ~[Glowing Ships!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34530.html) by MazerRackham.~ reference to setglareintensity, superseded by modern bloom
 - ["Dust Wars" -Style Engine Trails](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20038.html) by Ammon Ra.
 - ~[Engine Trail MODs/Enhancements](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23566.html) by Tefeari.~ download link dead
+
+#### Backgrounds
+- ~[Custom Map Background Objects](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-27875.html) by evillejedi.~ download link is dead
 
 #### Art
 - ~[HW2 Fansite Kit](ftp://ftp.sierra.com/pub/sierra/homeworld2/other/si_homeworld2_fansitekit.zip) Contains large HW2-related graphics.~ download link dead

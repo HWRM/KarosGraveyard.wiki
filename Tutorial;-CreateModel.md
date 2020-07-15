@@ -14,7 +14,6 @@ If you're using the community tools you'll need:
 - [HardEd](http://web.archive.org/*/www.brambletyefarm.com/p/harded.zip) for editing ship hardpoints (where to put the guns and engines and such)
 
   
-Too add a new race you'll need [Decompiled Scripts](Resource;-DecompiledScripts).  
   
 **Creating the Model**  
 
