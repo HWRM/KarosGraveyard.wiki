@@ -18,6 +18,15 @@ Tags referenced here are only used once an asset has passed the ExtFilter check 
 Tags = "race_gbx,race_hw2,race_hgn,race_hwrm,race_dm,race_dm_hw2,race_gbx_hwrmc"
 ```
 
+## SG_Pass_Tags
+#### Description
+Tags referenced here are used to filter strike groups.
+
+#### Example
+```lua
+SG_Pass_Tags = "sgf_common,sgf_hgn"
+```
+
 #### Notes
 - [Just Say No To Hacked Files - Gearbox Forums](https://forums.gearboxsoftware.com/t/mod-filtering-just-say-no-to-hacked-files/539459)
 
