@@ -4,3 +4,10 @@ Quote from a developer: "Yes. I've got things working for mods that have localiz
 
 ### Related Pages
 - [Custom Music and UI](https://github.com/HW-PlayersPatch/Development/issues/325) Ideas on how to use optional/custom grapics and audio online.
+
+
+## Comments
+
+## Page Status
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
