@@ -29,7 +29,7 @@ The following list needs a lot of work. If anyone with information about any of 
 A complete list of variables can also be found in the [Objects Dump](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26309.html) (in the "ShipStatic" table).~  
   
 #### Variables
-General
+#### General
 - **displayedName = \<sShipName\>**: The name of the ship, displayed when you select the unit. Normally, the name is a reference to the "buildresearch.ucs" file with a value of `"$1234"`, where `1234` is some number. However, you may use normal text here instead of the language table reference, such as `"Hiigaran Battlecruiser"`. ~According to "ShipTuning.xls", it is not used in the game currently.~
 - **sobDescription = \<sDescription\>**: A brief description of the ship, displayed when you select the unit. Normally, the name is a reference to the `buildresearch.ucs` file with a value of `"$1234"`, where `$1234` is a localization ID.
 - **maxhealth = \<iHealth\>**: Maximum health, or armor, of the ship.
@@ -46,7 +46,7 @@ General
 - **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr_mothership_parade")
 - `NewShipType.holdSlots=3`
 
-Strike Groups
+#### Strike Groups
 - **defaultROE = \<sROE>**: defines default Rules of Engagement for a ship. Valid values are `Offensive`, `Defensive`, and `Passive`.
 - **defaultStance = \<sStance>**: defines default Stance for a ship. Valid values are `Aggressive`, `Evasive`, and `Neutral`.
 - `NewShipType.canSurround=1`
@@ -56,7 +56,7 @@ Strike Groups
 - `NewShipType.strikeGroupRadius=350`
 - `NewShipType.strikeGroupSpeed=5000`
 
-Movement
+#### Movement
 - **mass = \<fMass\>**: Mass in kilograms of the ship. Used to determine damage in a collision.
 - **collisionMultiplier = \<fMultiplier\>**: Multiplier to collision damage from a kamikaze attack.
 - **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by TheBlind]
@@ -79,7 +79,7 @@ Movement
 - **controllerType = \<sControllerType\>**: (e.g. "Ship")
  **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
 
-Death Tumble
+#### Death Tumble
 - **tumbleStaticX = \<fAmount\>** Pitch.
 - **tumbleStaticY = \<fAmount\>** Heading.
 - **tumbleStaticZ = \<fAmount\>** Roll.
@@ -90,7 +90,7 @@ Death Tumble
 - **tumbleSpecialDynamicY = \<fAmount\>** Heading.
 - **tumbleSpecialDynamicZ = \<fAmount\>** Roll.  
 
-Flight Sway
+#### Flight Sway
 - **swayUpdateTime = \<fTime\>**
 - **swayOffsetRandomX = \<fAmount\>**
 - **swayOffsetRandomY = \<fAmount\>**
@@ -98,7 +98,7 @@ Flight Sway
 - **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
 - **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
 
-Targeting
+#### Targeting
 - `NewShipType.useLayoutBounds=1`
 - `NewShipType.layoutBoundX=200`
 - `NewShipType.layoutBoundY=1250`
@@ -107,17 +107,17 @@ Targeting
 - `NewShipType.layoutCenterY=0`
 - `NewShipType.layoutCenterZ=20`
 
-Environment
+#### Environment
 - **dustCloudDamageTime = \<fTime\>**
 - **nebulaDamageTime = \<fTime\>**
 
-Maneuver
+#### Maneuver
 - **mirrorAboveManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is above it.
 - **mirrorBelowManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is below it.
 - `NewShipType.specialTurnLeftManeuver="EmergencyLeftTurn, NinetyDegLeftTurn, None"`
 - `NewShipType.specialTurnRightManeuver="EmergencyRightTurn, NinetyDegRightTurn, None"`
 
-Family
+#### Family
 - **MinimalFamilyToFindPathAround = \<sFamilyName\>**: The minimal family of ships that this ship will fly around instead of attempting to fly past. See `AvoidanceFamily` in the "familylist.lua" file for possible values.
 - **BuildFamily = \<sBuildFamilyName\>**: Race-specific build family. See the "familylist.lua" file for possible values.
 - **AttackFamily = \<sAttackFamilyName\>**: Determines how the AI reacts to the unit in combat. See the "familylist.lua" file for possible values.
@@ -129,7 +129,7 @@ Family
 - **ArmourFamily = \<sArmuorFamilyName\>**: The type of armor the ship has. See the "familylist.lua" file for possible values.
 - `NewShipType.CombatFamily="Fighter_Lance"`
 
-AI
+#### AI
 - `NewShipType.AttackPriorityMultiplier=0.96`
 - **fighterValue = \<fAmount\>**
 - **corvetteValue = \<fAmount\>**
@@ -140,12 +140,12 @@ AI
 - **antiFrigateValue = \<fAmount\>**
 - **totalValue = \<fAmount\>**
 
-Build
+#### Build
 - **buildCost = \<iCost\>**: [RU](Dictionary;-RU) cost to build the unit.
 - **buildTime = \<fTime\>**: How long it takes, in seconds, to build the unit.
 - **buildPriorityOrder = \<iOrder\>** The order by which the ships will be displayed in the global build queue UI. The mothership is at the top of the list so it gets the lowest value. This value is only applicable to ships with build queues.
 
-Sensors
+#### Sensors
 - **retaliationRange = \<fRange\>**: Distance to an enemy unit within which this ship will move to engage if this ship is set to `defensive` or `aggressive` attack mode.
 - **retaliationDistanceFromGoal = \<fDistance\>**:
 - **visualRange = \<fRange\>**:
@@ -153,7 +153,7 @@ Sensors
 - **secSensorRange = \<fRange\>**: Range of the secondary sensors. This range is always greater than the primary sensors range. Secondary sensors are not shown in the Sensors Manager, and not all enemy ships appear in the secondary sensors range.
 - **detectionStrength = \<fStrength\>** Detection strength used on ships in visual range. If the detection on a ship is higher than the cloaking, then it is visible.  
 
-UI
+#### UI
 - **TOIcon = \<sIconName\>**: The Tactical Overlay icon to use. Known values are "InvertedY", "Square", "Diamond", "Hexagon", "InvertedPentagon", "Triangle", "Parallelogram", and "Rectangle".
 - **TOScale = \<fScale\>**: Ship's screen size multiplied by this scale for final on-screen size.
 - **TODistanceFade0 = \<fDistance\>**
@@ -179,7 +179,7 @@ UI
 - `NewShipType.SMPixelSize = 2.5`
 - `NewShipType.hideNormalAttackUICooldown=1`
 
-Visibility
+#### Visibility
 - **AlwaysInRenderList = \<bAlways\>**: 1 or 0, if set to 1 the ship will be always visible in the detector map even for enemies
 - **meshRenderLimit = \<fDistance\>**: The screenspace size that defines when the mesh stops rendering and only TO remains. The distance at which the ship disappears from view.
 - **dotRenderLimit = \<fDistance\>**: The camera distance at which the dot stops being rendered.
@@ -191,14 +191,14 @@ Visibility
 - **downLOD = \<nDistance\>**: Similar to above, but **decreases** the LOD when the camera moves **farther** than the specified distance.
 - **minimumZoomFactor = \<fFactor\>**: Adjusts how close the camera can get to a ship. 1.0 is normal, 0.75 means the camera can get 75% closer. for example. [MinimumZoomFactor](MinimumZoomFactor) is based on the collision sphere of the ship. So 1.0 is zoomed in all the way such that the collision sphere hits the edges of the screen.
 
-Selection
+#### Selection
 - **selectionLimit = \<fRange\>**: Screen area below which object is unselectable, in normalized screen area. The object may only be selected when its distance from the camera is less than or equal to this number in meters.
 - **preciseSelectionLimit = \<fRange\>**: Screen area above which to do precise selections, in normalized screen area.
 - **preciseATILimit = \<fRange\>** Some sort of a range.
 - **selectionPriority = \<iPriority\>** Some type of a priority. 0 means you can't select a ship using the mouse.
 - **militaryUnit = \<bIsMilitary\>**: 1 if it's a military unit, 0 if it's civilian (harvesters, etc). Only of relevance for the Military Selection Priority setting as far as I know.
 
-Miscellaneous
+#### Miscellaneous
 - **canBlink = \<bEnable\>**: Can Blink in Sensors Manager.
 - `NewShipType.shadowType=2`
 - **alternativeHyperspaceV = \<sHyperspaceVisual\>**: Hyperspace visual effect file override.
@@ -214,7 +214,7 @@ Miscellaneous
 - ~`NewShipType.homingDelay=0.5`~
 - ~`NewShipType.homingDistance=2000`~
 
-Dock
+#### Dock
 - **dockTimeBetweenTwoFormations = \<fTime\>**
 - **dockTimeBeforeStart = \<fTime\>**
 - **dockNrOfShipsInDockFormation = \<iNumberOfShips\>**
@@ -223,13 +223,13 @@ Dock
 - **dontDockWithOtherRaceShips = \<bEnable\>**: This allows you to disable docking with ships that are not of the same race. Needs to be enabled for most frigate and up ships, except the single player ships. (Otherwise, you would be able to recycle ships.)
 - **ignoreRaceWhenDocking = \<bEnable\>**: 0 = cannot dock with allies of another race, 1 = can dock with allies of another race.
 
-Launch
+#### Launch
 - **launchTimeBetweenTwoFormations = \<fTime\>**
 - **launchTimeBeforeStart = \<fTime\>**
 - **launchNrOfShipsInDockFormation = \<iNumberOfShips\>**
 - **launchFormation = \<sFormationName\>**: Formation used after the ship launches. Typically has a value of `dockline`.
 
-Death
+#### Death
 - `NewShipType.battleScarCoverage=2`
 - `NewShipType.battleScarBudgetLow = 400`
 - `NewShipType.battleScarBudgetNext = 600`
@@ -242,7 +242,7 @@ Death
 - `NewShipType.trailLinger=3`
 - `NewShipType.normalCollisionDamageMultiplier = 2`
 
-Scuttle
+#### Scuttle
 - `NewShipType.allowScuttle=0`
 - `NewShipType.minFalloffDamageDist=1450`
 - `NewShipType.maxFalloffDamageDist=1450*1.5`
@@ -251,9 +251,6 @@ Scuttle
 - `NewShipType.maxFalloffForce=500*10`
 - `NewShipType.explosiveDamageOnDeath=660*3`
 - `NewShipType.radiusDamageEvadeMod=1.1`
-
-
-
   
 #### Related Pages
 [StartShipConfig](Function;-StartShipConfig)
