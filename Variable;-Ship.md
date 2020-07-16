@@ -107,13 +107,13 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - `NewShipType.layoutCenterX=0`
 - `NewShipType.layoutCenterY=0`
 - `NewShipType.layoutCenterZ=20`
-- **useTargetRandom = \<bEnable\>** 1 or 0. Activate or desactivate target random. If not activated, enemy ships will shoot toward the ship root point position, if activated, enemy ships shoot at random points in a box defined by the parameters below
-- **targetRandomPointXMin = \<fAmount\>** theoretically values between 0 and 1 but greater number seems to work. DON'T KNOW how work exactly this values.use negative value to go left from the root position and positive for right.this is the left side position of the random shooting box.
-- **targetRandomPointXMax = \<fAmount\>** this is the right side position of the random shooting box
-- **targetRandomPointYMin = \<fAmount\>** use negative value to go down and positive to go up. this is the bottom position of the random shooting box
-- **targetRandomPointYMax = \<fAmount\>** this is the top position of the random shooting box
-- **targetRandomPointZMin = \<fAmount\>** use negative value to go back and positive to go front.this is the back position of the random shooting box
-- **targetRandomPointZMax = \<fAmount\>** this is the front position of the random shooting box
+- ~**useTargetRandom = \<bEnable\>** 1 or 0. Activate or desactivate target random. If not activated, enemy ships will shoot toward the ship root point position, if activated, enemy ships shoot at random points in a box defined by the parameters below~
+- ~**targetRandomPointXMin = \<fAmount\>** theoretically values between 0 and 1 but greater number seems to work. DON'T KNOW how work exactly this values.use negative value to go left from the root position and positive for right.this is the left side position of the random shooting box.~
+- ~**targetRandomPointXMax = \<fAmount\>** this is the right side position of the random shooting box~
+- ~**targetRandomPointYMin = \<fAmount\>** use negative value to go down and positive to go up. this is the bottom position of the random shooting box~
+- ~**targetRandomPointYMax = \<fAmount\>** this is the top position of the random shooting box~
+- ~**targetRandomPointZMin = \<fAmount\>** use negative value to go back and positive to go front.this is the back position of the random shooting box~
+- ~**targetRandomPointZMax = \<fAmount\>** this is the front position of the random shooting box~
   
 **Environmental Damage**  
 - **dustCloudDamageTime = \<fTime\>**
