@@ -1,4 +1,4 @@
-Test page for Ship variable order documentation
+When in doubt use this order for variables and functions in .ship files. Other arrangements may result in crashes.
 
 - **displayedName = \<sShipName\>**
 - **sobDescription = \<sDescription\>**
