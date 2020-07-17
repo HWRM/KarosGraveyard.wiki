@@ -64,6 +64,8 @@ Movement
 - **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
 - **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
 
+- `setTargetBox()`
+
 Targeting
 - `NewShipType.useLayoutBounds=1`
 - `NewShipType.layoutBoundX=200`
@@ -204,6 +206,8 @@ AI
 
 - `StartShipWeaponConfig(NewShipType,"Hgn_KineticAutoGun","Weapon_FrontGun","Fire")`
 - `addShield(NewShipType,"EMP",75,20)`
+- `StartShipHardPointConfig()`
+- `SpawnSalvageOnDeath()`
 
 - `NewShipType.battleScarCoverage=2`
 - `NewShipType.battleScarBudgetLow = 400`
@@ -217,10 +221,10 @@ AI
 - `NewShipType.trailLinger=3`
 - `NewShipType.normalCollisionDamageMultiplier = 2`
 
-- `setEngineTrail(NewShipType,0,4,"trail_ribbon.tga",0.001,0.5,0.025,6)`
-- `setEngineTrail(NewShipType,1,4,"trail_ribbon.tga",0.001,0.5,0.025,6)`
-- `setEngineBurn(NewShipType,7,0.5,1,15,0,0.7,0.1,20)`
-- `loadShipPatchList(NewShipType,"data:sound/sfx/ship/Hiigaran/Fighter/",0,"HScoutEng","")`
+- `setEngineTrail()`
+- `setEngineBurn()`
+- `setEngineGlow()`
+- `loadShipPatchList()`
 
 - `NewShipType.allowScuttle=0`
 - `NewShipType.minFalloffDamageDist=1450`
