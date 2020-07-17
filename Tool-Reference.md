@@ -64,7 +64,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [HW2 Proofreader](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-95360.html) by EhraniNavy. This tool double-checks your level files for errors.
 
 #### Weapon
-- [Weapon editor](http://forums.gearboxsoftware.com/t/tool-weapon-editor/442410/14) by Xercodo
+- [Weapon Editor](https://github.com/Xercodo/WeaponEd) by Xercodo
 - [HW2 Weapon-Script Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52901.html) by ZaTcH. Allows easy editing of the \*.wepn files to modify weapon damage, accuracy, etc.
 
 #### Stats and Balance
@@ -131,6 +131,9 @@ The following Big tools are depreciated but occasionally still useful:
 - [Homesong](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/Homesong.exe) Extracts Homeworld 1 music.[Dead link.]
 - [Penesound](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/penesound.zip) Extracts all HW and HW:C sound files.[Dead link.]
 - [AIF-R Manipulator](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-137649.html) by 4E534B. Allows you to manipulate AIF-R files.
+
+#### Shaders
+[Animated Shader](https://github.com/CMDBob/HomeworldRemastered-AnimatedShader) by CmdBob
 
 #### Related Pages
 - [Tool Directory](https://github.com/HWRM/KarosGraveyard/wiki/Tool;-Directory) A directory to upload and share old tools.
