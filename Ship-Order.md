@@ -1,72 +1,67 @@
 Test page for Ship variable order documentation
 
-General
-- **displayedName = \<sShipName\>**: The name of the ship, displayed when you select the unit. Normally, the name is a reference to the "buildresearch.ucs" file with a value of `"$1234"`, where `1234` is some number. However, you may use normal text here instead of the language table reference, such as `"Hiigaran Battlecruiser"`. ~According to "ShipTuning.xls", it is not used in the game currently.~
-- **sobDescription = \<sDescription\>**: A brief description of the ship, displayed when you select the unit. Normally, the name is a reference to the `buildresearch.ucs` file with a value of `"$1234"`, where `$1234` is a localization ID.
-- **maxhealth = \<iHealth\>**: Maximum health, or armor, of the ship.
-- **regentime = \<fTime\>**: The time, in seconds, to repair the ship from 0 health to maximum health. If set to `0`, the ship does not repair itself.
-- **minRegenTime = \<fTime\>**: The minimum time, in seconds, to repair the ship from 0 health to maximum health. This caps the modifiers to health regeneration.
-- **sideArmourDamage = \<fMultiplier\>**: Damage to the side of the ship is multiplied by this amount.
-- **rearArmourDamage = \<fMultiplier\>**: Damage to the rear of the ship is multiplied by this amount.
+- **displayedName = \<sShipName\>**
+- **sobDescription = \<sDescription\>**
+- **maxhealth = \<iHealth\>**
+- **regentime = \<fTime\>**
+- **minRegenTime = \<fTime\>**
+- **sideArmourDamage = \<fMultiplier\>**
+- **rearArmourDamage = \<fMultiplier\>**
 
 - `setTacticsMults()`
 - `setSpeedvsAccuracyApplied()`
 
-- **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.
-- **SquadronSize = \<iSize\>**: Number of ships in the squadron when the unit is first built.
-- **buildBatch = \<iValue>**: Number of ships in a batch (for strikegroup formations).
-- **formationSpacing = \<fDistance\>**: Distance between ships when in formation.
-- **batchFormation = \<sStrikegroup>**: Default strikegroup formation when built.
+- **isTransferable = \<bFlag\>**
+- **SquadronSize = \<iSize\>**
+- **buildBatch = \<iValue>**
+- **formationSpacing = \<fDistance\>**
+- **batchFormation = \<sStrikegroup>**
 - ~**addedUnitCaps = \<iUnitCapsNumber\>**~ no longer used
-- **paradeData = \<sName\>**: Supports Parade, such as Carrier, Building emplacements, etc. (e.g. "vgr_mothership_parade")
-- **defaultROE = \<sROE>**: defines default Rules of Engagement for a ship. Valid values are `Offensive`, `Defensive`, and `Passive`.
-- **defaultStance = \<sStance>**: defines default Stance for a ship. Valid values are `Aggressive`, `Evasive`, and `Neutral`.
+- **paradeData = \<sName\>**
+- **defaultROE = \<sROE>**
+- **defaultStance = \<sStance>**
 - holdSlots  
 
-Movement
-- **mass = \<fMass\>**: Mass in kilograms of the ship. Used to determine damage in a collision.
-- **collisionMultiplier = \<fMultiplier\>**: Multiplier to collision damage from a kamikaze attack.
-- **thrusterMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second when the target is not in the forward cone (see acceleration Angle) [Changed by TheBlind]
-- **mainEngineMaxSpeed = \<fSpeed\>**: Maximum forward speed in meters/second.
-- **rotationMaxSpeed = \<fSpeed\>**: Maximum turning speed in degrees/second.
-- **thrusterAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum speed when the target is not in the forward cone.
-- **thrusterBrakeTime = \<fTime\>**: Time, in seconds, it takes to stop when the target is not in the forward cone.
-- **mainEngineAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum speed.
-- **mainEngineBrakeTime = \<fTime\>**: Time, in seconds, it takes to stop.
-- **rotationAccelTime = \<fTime\>**: Time, in seconds, it takes to accelerate to maximum rotation (turning) speed.
-- **rotationBrakeTime = \<fTime\>**: Time, in seconds, it takes to accelerate to stop rotating (turning).
-- **thrusterUsage = \<fPercent\>** Float value between 0 and 1.
-- **accelerationAngle = \<fAngle\>**: The angle (in degrees) of the forward cone of the ship that determines when a ship starts accelerating towards the goal. For fighter, this is usually a high number, because you want them to speed up immediately, while for a battlecruiser this is usually a low number, because the turning speed of the BC is so slow that you want to be pointing more at the target before it accelerates. [Description by [TheDutch](TheDutch)]
-- **mirrorAngle = \<fAngle\>**: The angle of the cone behind the ship. If you give a move order within this cone behind the ship, the ships will to a mirror-maneuver, which is also defined in the ship file. [Description by [TheDutch](TheDutch)]
+- **mass = \<fMass\>**
+- **collisionMultiplier = \<fMultiplier\>**
+- **mainEngineMaxSpeed = \<fSpeed\>**
+- **rotationMaxSpeed = \<fSpeed\>**
+- **thrusterAccelTime = \<fTime\>**
+- **thrusterBrakeTime = \<fTime\>**
+- **mainEngineAccelTime = \<fTime\>**
+- **mainEngineBrakeTime = \<fTime\>**
+- **rotationAccelTime = \<fTime\>**
+- **rotationBrakeTime = \<fTime\>**
+- **accelerationAngle = \<fAngle\>**
+- **mirrorAngle = \<fAngle\>**
 - **secondaryTurnAngle = \<fAngle\>**
 - **maxBankingAmount = \<fAngle\>**
-- **descendPitch = \<fAngle\>**: If set to 360, along with maxBankingAmount, ships can achieve rolls/dives/etc, however, depending on the ship, this can be really **undesirable.**
-- **goalReachEpsilon = \<fDistance\>**: The minimal distance in meters between a ship and it's destination, before it is said to have reached that destination.
-- **slideMoveRange = \<iRange\>**: vgr_shipyard=600 and hgn_scout=0 ; seemingly INT, as no hw2 ships use FL
-- **controllerType = \<sControllerType\>**: (e.g. "Ship")
+- **descendPitch = \<fAngle\>**
+- **goalReachEpsilon = \<fDistance\>**
+- **slideMoveRange = \<iRange\>**
+- **controllerType = \<sControllerType\>**
 
-- **tumbleStaticX = \<fAmount\>** Pitch.
-- **tumbleStaticY = \<fAmount\>** Heading.
-- **tumbleStaticZ = \<fAmount\>** Roll.
-- **tumbleDynamicX = \<fAmount\>** Pitch.
-- **tumbleDynamicY = \<fAmount\>** Heading.
-- **tumbleDynamicZ = \<fAmount\>** Roll.
-- **tumbleSpecialDynamicX = \<fAmount\>** Pitch.
-- **tumbleSpecialDynamicY = \<fAmount\>** Heading.
-- **tumbleSpecialDynamicZ = \<fAmount\>** Roll.  
+- **tumbleStaticX = \<fAmount\>**
+- **tumbleStaticY = \<fAmount\>**
+- **tumbleStaticZ = \<fAmount\>**
+- **tumbleDynamicX = \<fAmount\>**
+- **tumbleDynamicY = \<fAmount\>**
+- **tumbleDynamicZ = \<fAmount\>**
+- **tumbleSpecialDynamicX = \<fAmount\>**
+- **tumbleSpecialDynamicY = \<fAmount\>**
+- **tumbleSpecialDynamicZ = \<fAmount\>** 
 
- **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
+ **relativeMoveFactor = \<fMultiplier\>**
 
 - **swayUpdateTime = \<fTime\>**
 - **swayOffsetRandomX = \<fAmount\>**
 - **swayOffsetRandomY = \<fAmount\>**
 - **swayOffsetRandomZ = \<fAmount\>**
-- **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
-- **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
+- **swayBobbingFactor = \<fAmount\>**
+- **swayRotateFactor = \<fAmount\>**
 
 - `setTargetBox()`
 
-Targeting
 - `NewShipType.useLayoutBounds=1`
 - `NewShipType.layoutBoundX=200`
 - `NewShipType.layoutBoundY=1250`
@@ -75,31 +70,27 @@ Targeting
 - `NewShipType.layoutCenterY=0`
 - `NewShipType.layoutCenterZ=20`
 
-Environment
 - **dustCloudDamageTime = \<fTime\>**
 - **nebulaDamageTime = \<fTime\>**
 
-Family
-- **MinimalFamilyToFindPathAround = \<sFamilyName\>**: The minimal family of ships that this ship will fly around instead of attempting to fly past. See `AvoidanceFamily` in the "familylist.lua" file for possible values.
-
-- **mirrorAboveManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is above it.
-- **mirrorBelowManeuver = \<sManeuverName\>**: The ship performs the specified flight maneuver when an enemy is below it.
+- **MinimalFamilyToFindPathAround = \<sFamilyName\>**
+- **mirrorAboveManeuver = \<sManeuverName\>**
+- **mirrorBelowManeuver = \<sManeuverName\>**
 - `NewShipType.specialTurnLeftManeuver="EmergencyLeftTurn, NinetyDegLeftTurn, None"`
 - `NewShipType.specialTurnRightManeuver="EmergencyRightTurn, NinetyDegRightTurn, None"`
 
-- **BuildFamily = \<sBuildFamilyName\>**: Race-specific build family. See the "familylist.lua" file for possible values.
-- **AttackFamily = \<sAttackFamilyName\>**: Determines how the AI reacts to the unit in combat. See the "familylist.lua" file for possible values.
-- **DockFamily = \<sDockFamilyName\>**: See the "familylist.lua" file for possible values.
-- **AvoidanceFamily = \<sAvoidanceFamilyName\>**: See the "familylist.lua" file for possible values.
-- **DisplayFamily = \<sDisplayFamilyName\>**: See the "familylist.lua" file for possible values.
-- **AutoFormationFamily = \<sAutoFormationFamilyName\>**: See the "familylist.lua" file for possible values.
-- **CollisionFamily = \<sCollisionFamilyName\>**: See the "familylist.lua" file for possible values.
-- **ArmourFamily = \<sArmuorFamilyName\>**: The type of armor the ship has. See the "familylist.lua" file for possible values.
+- **BuildFamily = \<sBuildFamilyName\>**
+- **AttackFamily = \<sAttackFamilyName\>**
+- **DockFamily = \<sDockFamilyName\>**
+- **AvoidanceFamily = \<sAvoidanceFamilyName\>**
+- **DisplayFamily = \<sDisplayFamilyName\>**
+- **AutoFormationFamily = \<sAutoFormationFamilyName\>**
+- **CollisionFamily = \<sCollisionFamilyName\>**
+- **ArmourFamily = \<sArmuorFamilyName\>**
 - `NewShipType.CombatFamily="Fighter_Lance"`
 
 - `setSupplyValue()
 
-AI
 - `NewShipType.AttackPriorityMultiplier=0.96`
 - **fighterValue = \<fAmount\>**
 - **corvetteValue = \<fAmount\>**
@@ -110,9 +101,9 @@ AI
 - **antiFrigateValue = \<fAmount\>**
 - **totalValue = \<fAmount\>**
 
-- **buildCost = \<iCost\>**: [RU](Dictionary;-RU) cost to build the unit.
-- **buildTime = \<fTime\>**: How long it takes, in seconds, to build the unit.
-- **buildPriorityOrder = \<iOrder\>** The order by which the ships will be displayed in the global build queue UI. The mothership is at the top of the list so it gets the lowest value. This value is only applicable to ships with build queues.
+- **buildCost = \<iCost\>**
+- **buildTime = \<fTime\>**
+- **buildPriorityOrder = \<iOrder\>**
 
 - **retaliationRange = \<fRange\>**: Distance to an enemy unit within which this ship will move to engage if this ship is set to `defensive` or `aggressive` attack mode.
 - **retaliationDistanceFromGoal = \<fDistance\>**:
