@@ -25,6 +25,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Useful Functions](Function;-Useful-Functions) Handy HWRM functions grouped by type.
 - [Big List of Error Messages](Error-Messages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikali]
 - [Modifiable Values](Modifiable-Values)
+- [.ship File Order](Ship-Order)
 
 #### Graphics
 - [UI](UI)
