@@ -23,11 +23,11 @@ The following Big tools are depreciated but occasionally still useful:
 - [CFLuaDC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-140357.html) A Lua decompiler by 4E534B.
 
 #### Text Editors
-- [VS Code](https://code.visualstudio.com/) Its a big upgrade from older text editors like Notepad++.
-- [Notepad++](https://notepad-plus-plus.org/) Used by Gearbox
-- [Sublime Text](https://www.sublimetext.com/) - Used by Gearbox
+- [VS Code](https://code.visualstudio.com/) Text editor with advanced code highlighting features.
+- [Notepad++](https://notepad-plus-plus.org/) Text editor with code highlighting.
+- [Sublime Text](https://www.sublimetext.com/) Text editor with code highlighting.
 - [List of LUA-supporting text editors](http://lua-users.org/wiki/LuaEditorSupport)
-- [SciTE](http://web.archive.org/*/www.scintilla.org/SciTE) A text editor with support for Lua syntax highlighting, as well as running scripts via a console.
+- [SciTE](https://scintilla.org/SciTE.html) A text editor with support for Lua syntax highlighting, as well as running scripts via a console.
 
 #### Steam
 - [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre v2.0" files.
