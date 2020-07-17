@@ -8,6 +8,10 @@ General
 - **minRegenTime = \<fTime\>**: The minimum time, in seconds, to repair the ship from 0 health to maximum health. This caps the modifiers to health regeneration.
 - **sideArmourDamage = \<fMultiplier\>**: Damage to the side of the ship is multiplied by this amount.
 - **rearArmourDamage = \<fMultiplier\>**: Damage to the rear of the ship is multiplied by this amount.
+
+- `setTacticsMults()`
+- `setSpeedvsAccuracyApplied()`
+
 - **isTransferable = \<bFlag\>**: If `1`, can be transferred to allies in multiplayer. If 0, it can't.
 - **SquadronSize = \<iSize\>**: Number of ships in the squadron when the unit is first built.
 - **buildBatch = \<iValue>**: Number of ships in a batch (for strikegroup formations).
@@ -91,6 +95,8 @@ Family
 - **ArmourFamily = \<sArmuorFamilyName\>**: The type of armor the ship has. See the "familylist.lua" file for possible values.
 - `NewShipType.CombatFamily="Fighter_Lance"`
 
+- `setSupplyValue()
+
 AI
 - `NewShipType.AttackPriorityMultiplier=0.96`
 - **fighterValue = \<fAmount\>**
@@ -154,6 +160,8 @@ AI
 - **selectionPriority = \<iPriority\>** Some type of a priority. 0 means you can't select a ship using the mouse.
 - **militaryUnit = \<bIsMilitary\>**: 1 if it's a military unit, 0 if it's civilian (harvesters, etc). Only of relevance for the Military Selection Priority setting as far as I know.
 
+
+
 - **canBlink = \<bEnable\>**: Can Blink in Sensors Manager.
 - `NewShipType.shadowType=2`
 - **alternativeHyperspaceV = \<sHyperspaceVisual\>**: Hyperspace visual effect file override.
@@ -166,6 +174,9 @@ AI
 
 - **nbRestrictedHardpoints = \<iNumberOfHardpoints\>**: Number of Restricted Hardpoints. smmatte: currently only used by the mothership because of keeper subsystem.
 
+- `addAbility(NewShipType,"MoveCommand",1,0)`
+- `addAbility(NewShipType,"CanDock",1,1)`
+
 - **dockTimeBetweenTwoFormations = \<fTime\>**
 - **dockTimeBeforeStart = \<fTime\>**
 - **dockNrOfShipsInDockFormation = \<iNumberOfShips\>**
@@ -174,12 +185,25 @@ AI
 - **dontDockWithOtherRaceShips = \<bEnable\>**: This allows you to disable docking with ships that are not of the same race. Needs to be enabled for most frigate and up ships, except the single player ships. (Otherwise, you would be able to recycle ships.)
 - **ignoreRaceWhenDocking = \<bEnable\>**: 0 = cannot dock with allies of another race, 1 = can dock with allies of another race.
 
+- `addAbility(NewShipType,"CanLaunch")`
+
 - **launchTimeBetweenTwoFormations = \<fTime\>**
 - **launchTimeBeforeStart = \<fTime\>**
 - **launchNrOfShipsInDockFormation = \<iNumberOfShips\>**
 - **launchFormation = \<sFormationName\>**: Formation used after the ship launches. Typically has a value of `dockline`.
 
+- `addAbility(NewShipType,"ParadeCommand",1)`
+- `addAbility(NewShipType,"WaypointMove")`
+- `addAbility(NewShipType,"CanAttack"...)`
+- `addAbility(NewShipType,"GuardCommand",1,3000,500)`
+- `addAbility(NewShipType,"HyperspaceViaGateCommand",1,3,1,0.3)`
+- `addAbility(NewShipType,"RetireAbility",1,0)`
+- `LoadModel(NewShipType,1)`
+
 - `NewShipType.canJoinStrikeGroup=0`
+
+- `StartShipWeaponConfig(NewShipType,"Hgn_KineticAutoGun","Weapon_FrontGun","Fire")`
+- `addShield(NewShipType,"EMP",75,20)`
 
 - `NewShipType.battleScarCoverage=2`
 - `NewShipType.battleScarBudgetLow = 400`
@@ -192,6 +216,11 @@ AI
 - **shipHoldActive = \<bEnable\>**: By default, ship holds are active if the ship hold ability is present. Set this to 0 to disable docking-mouse-over.
 - `NewShipType.trailLinger=3`
 - `NewShipType.normalCollisionDamageMultiplier = 2`
+
+- `setEngineTrail(NewShipType,0,4,"trail_ribbon.tga",0.001,0.5,0.025,6)`
+- `setEngineTrail(NewShipType,1,4,"trail_ribbon.tga",0.001,0.5,0.025,6)`
+- `setEngineBurn(NewShipType,7,0.5,1,15,0,0.7,0.1,20)`
+- `loadShipPatchList(NewShipType,"data:sound/sfx/ship/Hiigaran/Fighter/",0,"HScoutEng","")`
 
 - `NewShipType.allowScuttle=0`
 - `NewShipType.minFalloffDamageDist=1450`
