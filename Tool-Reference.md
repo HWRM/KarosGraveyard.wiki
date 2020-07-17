@@ -90,6 +90,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [DXGM Patcher](http://web.archive.org/*/members.lycos.co.uk/jaennirin/DXGM/DXGMpatcher.zip) by Jaen-ni-rin. Makes HW2 divX files openable by normal DivX players.
 - [GUILayout](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-93581.html) by Relic. A thread describing how to get the tool, GUILayout, from the Incredible Creatures toolkit to work with HW2.
 - [Font Editor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19545.html) by Crook.
+- [HWRM Font Creator](https://github.com/lone-wolf-akela/HWR_FontCreator) by lone wolf akela
 
 #### Model Editors
 - [Blender](https://www.blender.org/) An open-source modeling program.
