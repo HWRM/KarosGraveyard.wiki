@@ -22,12 +22,14 @@ There's two versions of the RelicNews Forums, most of the time you want to use t
   - Description: Simple HTML archival site. As of 2014, all pages of all threads appear to be backed up on web.archive.org.
 
 #### Link Format
-Links in these "bad" formats have less than complete information:
+Links in these "bad" formats have less than complete information:  
 - http://web.archive.org/web/http://forums.relicnews.com/showthread.php?t=74824 (Hi-Fi with ? )
 - http://web.archive.org/web/http://forums.relicnews.com/showthread.php/t=74824 (Hi-Fi with / )
-- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php/t-74824.html (Lo-Fi with / )
-Links in this "good" format have ~99% complete information:
-- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-74824.html (Lo-Fi with ? )
+- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php/t-74824.html (Lo-Fi with / )  
+
+Links in this "good" format have ~99% complete information:  
+- http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-74824.html (Lo-Fi with ? )  
+
 If you have a link in the bad format, just take the thread id (like t-74824), and plop it into the good format.
 
 #### Reliable Dates
