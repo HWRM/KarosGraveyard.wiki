@@ -33,15 +33,22 @@ The following list needs a lot of work. If anyone has information about any of t
 - **lifeTime = \<fTime\>**: How long, in seconds, this munition will exist before it vanishes.
 - **launchTime = \<fTime\>**: How long, in seconds, it takes for this munition to launch. It won't start changing direction, aquiring targets, etc. until this time has passed. Seems to be used to provide a period for the launch animation (if any) to play, but may have other uses.
 - **detectionDistance = \<fDistance\>**: Maximum range at which this munition can detect and aquire targets. You can do some very evil things with this.
+- **proximityDetonationDist = \<fDistance\>**: I can't get this to work.
 - **clusterDistance = \<fDistance\>**: Range from **target** at which this munition will detonate and release its submunitions.
 - **numberSubMunitions = \<iNrof\>**: Number of submunition packages this munition carries. For example, a multistage missile would have 1 and a Hiigaran cluster torpedo has 4.
 - **subMunitionName = \<sName\>**: Name of the submunition package to spawn when this munition detonates, for example, "Hgn_ClusterTorpedoB".
 - **clusterAngle = \<?\>**: Probably the angle to deploy submunitions at.
-- **proximityDetonationDist = \<fDistance\>**: I can't get this to work.
+- `NewShipType.trackingSpeedMultiplier=1.8`
+- **density = \<?\>**
+- `NewShipType.slowdownFactor=0.5`
+- **targetAngle = \<?\>**
 - **spiralsPerSecondMin = \<?\>**
 - **spiralsPerSecondMax = \<?\>**
-- **targetAngle = \<?\>**
-- **density = \<?\>**
+
+
+
+
+
 
   
 #### Related Pages
