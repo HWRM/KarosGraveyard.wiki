@@ -11,7 +11,15 @@ To do...
 `NewSubSystemType.displayedName = "AdvancedArray"`
 
 #### Variables
-To do...
+- `NewSubSystemType.type="System"`
+- `NewSubSystemType.typeString="Research"`
+- `NewSubSystemType.collateralDamage=100`
+- `NewSubSystemType.inactiveTimeAfterDamage=10`
+- `NewSubSystemType.activateHealthPercentage=0.1`
+- `NewSubSystemType.costToBuild=1500`
+- `NewSubSystemType.timeToBuild=75`
+- `NewSubSystemType.isResearch=1`
+- `NewSubSystemType.visible=1`
 
 ## Comments
 
