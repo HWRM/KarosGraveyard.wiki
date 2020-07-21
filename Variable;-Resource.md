@@ -49,6 +49,12 @@ See below...
 - `NewResourceType.SMFadeMinAlpha = 0.1`
 - `NewResourceType.SMPixelSize = 1.1`
 
+- `NewResourceType = StartCloudConfig()`
+- `NewResourceType.pixelSize=1`
+- `NewResourceType.pixelColour={1.0, 0.349, 0.199, 1.0}`
+- `NewResourceType.lightningEffectName="lightning_combo"`
+- `NewResourceType.chargedLightningEffectName="lightning_charged"`
+
 - `NewNebulaType = StartNebulaConfig()`
 - `NewNebulaType.damageMultiplier=0`
 
