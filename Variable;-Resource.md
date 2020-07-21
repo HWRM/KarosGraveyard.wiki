@@ -40,6 +40,15 @@ See below...
 - `NewResourceType.angularFriction=0.5`
 - `NewResourceType.salvageSpeedFraction=0.4`
 
+- `NewResourceType = StartPebbleConfig()`
+- `NewResourceType.meshRenderLimit=900`
+- `NewResourceType.dotRenderLimit=30000`
+- `NewResourceType.pixelSize=2.0`
+- `NewResourceType.pixelColour={0.69411, 0.545, 0.41176, 1.0}`
+- `NewResourceType.SMFadeDistance = 150000`
+- `NewResourceType.SMFadeMinAlpha = 0.1`
+- `NewResourceType.SMPixelSize = 1.1`
+
 - `NewNebulaType = StartNebulaConfig()`
 - `NewNebulaType.damageMultiplier=0`
 
