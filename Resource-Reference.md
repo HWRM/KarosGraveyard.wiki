@@ -23,6 +23,7 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - [Hive Carrier Mod](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-Hive-Carrier-Mod) by InquisitiveIdiot.
 - [Fuel Management Script](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-Fuel-Mgmt) by InquisitiveIdiot.
 - [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library) by InquisitiveIdiot.
+- [XSystem](https://github.com/lone-wolf-akela/XSystem) scripting library by lone wolf akela.
 
 #### UI
 - ~[Credits Menu Item](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm) by Mikali. A "Credits" menu item for the main menu, so that you can display a list of contributers.~ download link is dead
