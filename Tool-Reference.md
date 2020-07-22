@@ -18,6 +18,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [unfBig](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57985.html) Big Extractor & Lua Decompiler by unfunf. [Download](http://web.archive.org/*/hwaccess.net/downloads.php?cat_id=8&rowstart=15>)  
 - [HW2 Big Extractor](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15241.html) by Delphy. [Download](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld2/RelicArchiveExtractor.exe) [Dead Link. -Mikali, 2006-01-29]
 - [Big Decrypter](https://github.com/mon/bigDecrypter/releases) No longer needed after the HWRM 2.0 patch.
+ - [LoneWolf Archiver](https://github.com/lone-wolf-akela/LoneWolf_Archiver) alternative to Relic's Archive.exe for Homeworld2 & HomeworldRM by lone wolf akela. 
 
 #### Script Decompilers
 - [CFLuaDC](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-140357.html) A Lua decompiler by 4E534B.
@@ -31,6 +32,7 @@ The following Big tools are depreciated but occasionally still useful:
 
 #### Steam
 - [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository. Used to download "pre v2.0" files.
+- [Workshop Uploader](https://github.com/lone-wolf-akela/Homeworld_WorkShopUploader) upload any files to Homeworld steam workshop. By lone wolf akela.
 
 #### Multiplayer
 - [Multi-Player Stats Browser](https://forums.gearboxsoftware.com/t/multi-player-stats-browser/407700/1)
@@ -113,6 +115,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [hullgen](https://www.deviantart.com/strangelet/art/HullGen-V1-0-23233727) by strangelet. A random hull-texture generator.
 - [TexRD](http://web.archive.org/*/www.texrd.com/) A random seamless texture generator.
 - [Team Colors Chooser](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-98186.html) by EhraniNavy.
+- [HOD Fixer](https://github.com/lone-wolf-akela/HomeworldRM-HOD_Fixer) batch convert HODs from "Triangle Strip" format to "Triangle List" format. By lone wolf akela
 
 #### Modeling Import/Export
 - [Blender Plugin: HWRM Toolkit](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) by DKesserich
