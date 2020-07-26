@@ -106,7 +106,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [HODOREST- Hodor GUI](http://forums.gearboxsoftware.com/t/tool-hodorest-hodor-gui/126941) by Xercodo
 - [HOD Fixer](https://forums.gearboxsoftware.com/t/tool-hod-fixer-fix-hods-broken-with-rodoh/1555435) - Fixes broken DAEs from RODOH, by 506933395
 - [DAEnerys - DAE Ship Editor](http://forums.gearboxsoftware.com/t/tool-daenerys-dae-ship-editor/540034) General purpose editor used for creating HWRM HODs by PayDay and radar3301
-- [CFHodEd](https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files.
+- [CFHodEd](https://github.com/Fallen-Angel/CFHodEd) Tool for manipulating HWRM .hod files. Does not work with post-2.0 patch HODs.
 - [CFHodEdit](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-101507.html) by 4E534B. A HOD file editor.
 - [HODEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20855.html) by pipakin.
 - [HOD Read/Write Class Library](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20949.html) by pipakin (see the fourth post).
