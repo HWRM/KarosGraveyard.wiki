@@ -102,7 +102,7 @@ The following Big tools are depreciated but occasionally still useful:
 
 #### Modeling
 - [HODOR](http://forums.gearboxsoftware.com/t/example-ships-1/118688) (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
-- **RODOH** Converts HW2C HOD to DAE (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
+- [RODOH](https://forums.gearboxsoftware.com/t/rodoh-has-cometh/291320) Converts HW2C HOD to DAE (Installed by Steam [here](http://i.imgur.com/eZTpK2R.png?1))
 - [HODOREST- Hodor GUI](http://forums.gearboxsoftware.com/t/tool-hodorest-hodor-gui/126941) by Xercodo
 - [HOD Fixer](https://forums.gearboxsoftware.com/t/tool-hod-fixer-fix-hods-broken-with-rodoh/1555435) - Fixes broken DAEs from RODOH, by 506933395
 - [DAEnerys - DAE Ship Editor](http://forums.gearboxsoftware.com/t/tool-daenerys-dae-ship-editor/540034) General purpose editor used for creating HWRM HODs by PayDay and radar3301
