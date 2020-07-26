@@ -89,7 +89,6 @@ The following Big tools are depreciated but occasionally still useful:
 - [NVIDIA Texture Tools](http://web.archive.org/*/developer.nvidia.com/object/nv_texture_tools) DDS Plugin/Converter by nVidia.
 - [.DDS Converter](http://web.archive.org/*/www.levels4you.com/review.l4y?file=11236) by Yannick 'Bluehair' Leon. Converts various image formats to .DDS.
 - [Background Creation Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-64661.html) No, it's not finished, yet; but, Crook has released his source code.
-- [POV-Ray Solar System Generator](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/povsolarsys.htm) by Mikali. Useful for generating level backgrounds.
 - [.AVI Converter](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34133.html) by Jaen-ni-rin. Converts .AVIs to HW2's special DivX format.
 - [DXGM Patcher](http://web.archive.org/*/members.lycos.co.uk/jaennirin/DXGM/DXGMpatcher.zip) by Jaen-ni-rin. Makes HW2 divX files openable by normal DivX players.
 - [GUILayout](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-93581.html) by Relic. A thread describing how to get the tool, GUILayout, from the Incredible Creatures toolkit to work with HW2.
