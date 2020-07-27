@@ -77,7 +77,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **goalReachEpsilon = \<fDistance\>**: The minimal distance in meters between a ship and it's destination, before it is said to have reached that destination.
 - **slideMoveRange = \<iRange\>**: vgr_shipyard=600 and hgn_scout=0 ; seemingly INT, as no hw2 ships use FL
 - **controllerType = \<sControllerType\>**: (e.g. "Ship")
- **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
+- **relativeMoveFactor = \<fMultiplier\>**: The value is multiplied by the ship's radius to determine how close, in meters, the ship can get to a piece of terrain, such as an asteroid.
 
 #### Death Tumble
 - **tumbleStaticX = \<fAmount\>** Pitch.
@@ -91,12 +91,12 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - **tumbleSpecialDynamicZ = \<fAmount\>** Roll.  
 
 #### Flight Sway
-- **swayUpdateTime = \<fTime\>**
-- **swayOffsetRandomX = \<fAmount\>**
-- **swayOffsetRandomY = \<fAmount\>**
-- **swayOffsetRandomZ = \<fAmount\>**
-- **swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.
-- **swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.
+- ~**swayUpdateTime = \<fTime\>**~ possibly no longer used
+- ~**swayOffsetRandomX = \<fAmount\>**~ possibly no longer used
+- ~**swayOffsetRandomY = \<fAmount\>**~ possibly no longer used
+- ~**swayOffsetRandomZ = \<fAmount\>**~ possibly no longer used
+- ~**swayBobbingFactor = \<fAmount\>** Looks to be between 0 and 1.~ possibly no longer used
+- ~**swayRotateFactor = \<fAmount\>** Looks to be between 0 and 1.~ possibly no longer used
 
 #### Targeting
 - `NewShipType.useLayoutBounds=1`
@@ -253,7 +253,7 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - `NewShipType.radiusDamageEvadeMod=1.1`
   
 #### Related Pages
-[StartShipConfig](Function;-StartShipConfig)
+[StartShipConfig](Function;-StartShipConfig)  
 [Variable Reference](Variable-Reference)
 
 ## Comments
