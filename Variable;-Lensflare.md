@@ -1,0 +1,37 @@
+fadetimes = { 0.1, 0.2, 0.1, 0.2 }  
+--      Notes:  fadeUpHi is the number of seconds it takes the offset 1 end to appear  
+--              fadeUpLo is the number of seconds it takes the offset -1 end to appear  
+--              fadeDownHi is the number of seconds it takes the offset 1 end to disappear  
+--              fadeDownLo is the number of seconds it takes the offset -1 end to disappear  
+
+washoutColour = {1,0.9,0.8,1}  
+washoutStrength = 0.0  
+--      Notes: the washout is a fullscreen effect that is strongest when the bright spot is at the center of the screen  
+--              colour - is the colour of the wash, r, g, b, alpha  
+--              strength - is the intensity of the wash  
+
+```lua
+hotspots =
+{
+	{
+		texture = "data:Effect/LensFlare/M02_Flare.tga",
+		offset = 1,
+		scale = 4,
+		rotation = 1,
+		colour = {1,1,1,1},
+	},
+	{
+		texture = "data:Effect/LensFlare/M02_Flare.tga",
+		offset = 1,
+		scale = 2,
+		rotation = 1,
+		colour = {1,1,1,0.5},
+	}
+}
+```
+--		Notes:	offset of 1 is the position of the flare  
+--              offset of 0 is the center of the screen  
+--              offset of -1 is the position on the screen opposite the flare  
+--              scale multiplies the size of the flare  
+--              rotation should be a whole number  
+--              colour adjusts the colour of the flare texture.  r, g, b, alpha  
