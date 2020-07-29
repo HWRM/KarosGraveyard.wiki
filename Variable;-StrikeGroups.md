@@ -158,6 +158,13 @@ SupplyLimits =
 }
 ```
 
+```
+SubFormations =
+{
+	default = "Wall"
+}
+```
+
 ```lua
 strikegroup =
 {
