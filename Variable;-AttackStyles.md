@@ -78,9 +78,9 @@ Data =
 
 ***
 
-RandomActions = 
-BeingAttackedActions =
-FiringActions = 
+RandomActions = {}  
+BeingAttackedActions = {}  
+FiringActions = {}  
 
 #### Actions Variables
 - **Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
