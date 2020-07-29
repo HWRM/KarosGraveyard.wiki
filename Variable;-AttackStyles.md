@@ -11,10 +11,18 @@ Data =
 }
 ```
 
-#### Variables
 - **AttackStyleName = \<sDescription\>**: valid observed values are FaceTarget, AttackRun, JustShoot, CircleStrafe, FlyRound, Kamikaze, MoveToTargetAndShoot, DogFight
+
+#### Variables
 - **angleFromUp = \<iAmount\>**: Ship is happy if we are less than this angle from the target up vector. (FaceTarget) 
 - **angleVariation = \<fAmount\>**: Multiply CircleSegmentAngle by from 1-AngleVariation to 1+AngleVariation. (FlyRound) 
+- approachAngle = 1,
+- attackEngineMult = 1,
+- attackEngineMultAg = 1.0,
+- attackEngineMultEv = 1.05,
+- breakEngineMult = 1,
+- breakEngineMultAg = 1.02,
+- breakEngineMultEv = 1.05,
 - **axisRotation = \<fAmount\>**: Axis used for circling will be rotated by between -/+ this amount each step of the circle. (FlyRound) 
 - **circleHeight = \<fAmount\>**: Circle midpoint will be this far above the target centre. (FlyRound) 
 - **circleSegmentAngle = \<fAmount\>**: Angle between points on the circle. (FlyRound) 
