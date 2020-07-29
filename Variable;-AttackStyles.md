@@ -28,7 +28,9 @@ Data =
 - **circleSegmentAngle = \<fAmount\>**: Angle between points on the circle. (FlyRound) 
 - **coordSysToUse = \<sDescription\>**: Valid observed values are Attacker, Target, TargetAttackPoint. (AttackRun) 
 - **distanceFromTarget = \<fAmount\>**: Ships will fly at this distance from the target's surface. (FlyRound) 
-- **distanceFromTargetToBreak = \<fAmount\>**: Break off the attack run when this distance from the target. (AttackRun) 
+- **distanceFromTargetToBreak = \<fAmount\>**: Break off the attack run when this distance from the target. (AttackRun)
+- distanceFromTargetToBreakAg = {500.0,700,1},
+- distanceFromTargetToBreakEv = {700.0,800,1},
 - **distanceVariation = \<iAmount\>**: Multiply DistanceFromTarget by from 1-DistanceVariation to 1+DistanceVariation. (FlyRound) 
 - **faceTarget = \<bValue\>**: Face target horizontally and vertically. Valid values are 0 or 1. (CircleStrafe) 
 - **faceTargetHorizontal = \<bValue\>**: Face the target horizontally only, don't tilt up or down. Valid values are 0 or 1. (JustShoot) 
@@ -47,6 +49,8 @@ Data =
 - **m_tooLongOutOfRange = \<fAmount\>**: When facing faster targets we will start moving after they have been out of range for this long. (FaceTarget, MoveToTargetAndShoot) 
 - **maxAxisRotation = \<fAmount\>**: Axis will never be more than this many degrees from vertical. (FlyRound) 
 - **maxBreakDistance = \<fAmount\>**: Maximum distance to get from the target when breaking away. (AttackRun)
+- maxBreakDistanceAg = {1300.0,1800,1},
+- maxBreakDistanceEv = {1800.0,1900,1},
 - **maxSegmentsToCut = \<iAmount\>**: When cutting across the circle skip up to this many segments. (FlyRound) 
 - **maxTimeToSpendFlyingToAbove = \<fAmount\>**: FaceTarget 
 - **maxTimeToSpendTryingToMatchHeight = \<fAmount\>**: (MoveToTargetAndShoot) 
@@ -58,8 +62,11 @@ Data =
 - **percentChanceOfCutting = \<fAmount>**: Percentage chance that after completing a segment of the circle a ship will cut across the circle. (FlyRound) 
 - **rangeMultiplierForHeight = \<fAmount\>**: Multiply the optimum range by this to work out the +/- bounds for height difference from the target. (CircleStrafe) 
 - **safeDistanceFromTargetToDoActions = \<fAmount\>**: (AttackRun) 
+- safeDistanceFromTargetToDoActionsAg = 500.0,
+- safeDistanceFromTargetToDoActionsEv = 200.0,
 - **slideDistanceMultipler = \<fAmount\>**: Once in range and facing the target we will slide around maintaining heading until we are more than this distance multiplied by our range from the target, then we will fly normally to catch up. (FaceTarget) 
-- **stopAndFaceTheTargetDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
+- **stopAndFaceTheTargetDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget)
+- **strikeGroupFaceFlightDir = \<bValue\>**: Make sure strike group members face their flight direction while following the leader rather than face their target as the follow.
 - **tooFastMultiplier = \<fAmount\>**: (FaceTarget) 
 - **tooSlowSpeed = \<fAmount\>**: (FaceTarget) 
 - **tryToGetAboveTarget= \<bValue\>** Valid values are 0 or 1. (FaceTarget) 
@@ -68,6 +75,12 @@ Data =
 - **verticalFlip = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
 - **verticalMax = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
 - **verticalMin = \<fAmount\>**: Data for picking the position in space to fly to when we break off the attack run. 0-1 range. (AttackRun) 
+
+***
+
+RandomActions = 
+BeingAttackedActions =
+FiringActions = 
 
 #### Actions Variables
 - **Type = \<sDescription\>**: observed valid values are NoAction, PickNewTarget, InterpolateTarget, MoveRoundTarget, FlightManuever, StrafeReRange, StrafeReHeight, StrafeReSpin 
