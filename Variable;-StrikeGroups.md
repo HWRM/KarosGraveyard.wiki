@@ -12,24 +12,24 @@ OffsetFromParent a table containing XYZ coordinates
 Children table
 
 ***
-Name = "Batch_Dart"
-Order = -1.0		-- Means invisible to UI
-Hint = "$5480"
-Title = "$5479"
-Hotkey = 106
-Tags = "sgf_vgr"
-UIAlias = "Vgr_Dart"
-BatchRestrict = 1
-LayoutMode = "Nodes"
-StanceGrouping = "Batch"
-StanceGroupingAg = "Shape"
-StanceGroupingEv = "Subs"
-DeathDamage = 0.90
-FriendlyFire = { 0.8, 0.0, 0.0 }       -- Base, Pop, PopSqrt
-PopDecay = 0.01
-	SpacingRange = 	 { 25, 2.85, 200, 1.1 }
-	SpacingRangeAg = { 25, 2.85, 200, 1.1 }
-	SpacingRangeEv = { 25, 3.45,  200, 2.0 }
+Name = "Batch_Dart"  
+Order = -1.0		-- Means invisible to UI  
+Hint = "$5480"  
+Title = "$5479"  
+Hotkey = 106  
+Tags = "sgf_vgr"  
+UIAlias = "Vgr_Dart"  
+BatchRestrict = 1  
+LayoutMode = "Nodes"  
+StanceGrouping = "Batch"  
+StanceGroupingAg = "Shape"  
+StanceGroupingEv = "Subs"  
+DeathDamage = 0.90  
+FriendlyFire = { 0.8, 0.0, 0.0 }       -- Base, Pop, PopSqrt  
+PopDecay = 0.01  
+	SpacingRange = 	 { 25, 2.85, 200, 1.1 }  
+	SpacingRangeAg = { 25, 2.85, 200, 1.1 }  
+	SpacingRangeEv = { 25, 3.45,  200, 2.0 }  
 
 ```lua
 Multipliers = {
