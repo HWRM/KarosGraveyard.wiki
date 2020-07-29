@@ -3,12 +3,12 @@ Found in "data\scripts\flightmaneuvers.lua".
 
 -----
 
-delayBase = 0.0
-delayPop = 0.0
-delayPopSqr = 0.125
-delayRandom = 0.5
-damageMultiplier = 0.15
-reformAtFinish=0
+delayBase = 0.0  
+delayPop = 0.0  
+delayPopSqr = 0.125  
+delayRandom = 0.5  
+damageMultiplier = 0.15  
+reformAtFinish=0  
   
 flightManeuvers table  
 
