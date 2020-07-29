@@ -1,3 +1,7 @@
+-- A lensflare can be thought of as a line segment with one end at the position of the flare,   
+--  the center of the line is at the center of the screen and the other end is directly opposite the bright spot.  The flare pivots around the center of the screen.  
+--  The end that is directly on the bright spot is offset 1, the center of the screen is offset 0, the opposite end is offset -1
+
 fadetimes = { 0.1, 0.2, 0.1, 0.2 }  
 --      Notes:  fadeUpHi is the number of seconds it takes the offset 1 end to appear  
 --              fadeUpLo is the number of seconds it takes the offset -1 end to appear  
