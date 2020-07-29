@@ -27,6 +27,7 @@ List of variables for Homeworld Remastered.
 - [ID Codes](http://web.archive.org/*/variableid%20codes/)  
   
 #### L
+- [Lensflare](Variable;-Lensflare)
 - [Locale](Variable;-Locale)  
   
 #### M
