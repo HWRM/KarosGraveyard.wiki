@@ -149,7 +149,12 @@ UnitLimit = 32
 ```
 SupplyLimits =
 {
-	LayoutFighter = 25,
+	LayoutFighter = 10,
+	LayoutCorvette = 6,
+	LayoutFrigate = 4,
+	LayoutDestroyer = 1,
+	LayoutBattleCruiser = 1,
+	LayoutResource = 9,
 }
 ```
 
