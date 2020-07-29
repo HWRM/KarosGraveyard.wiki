@@ -11,7 +11,7 @@ Data =
 }
 ```
 
-- **AttackStyleName = \<sDescription\>**: valid observed values are FaceTarget, AttackRun, JustShoot, CircleStrafe, FlyRound, Kamikaze, MoveToTargetAndShoot, DogFight
+- **AttackStyleName = \<sDescription\>**: valid observed values are FaceTarget, AttackRun, JustShoot, CircleStrafe, FlyRound, Kamikaze, MoveToTargetAndShoot, DogFight, FollowLeader
 
 #### Variables
 - **angleFromUp = \<iAmount\>**: Ship is happy if we are less than this angle from the target up vector. (FaceTarget) 
@@ -24,18 +24,26 @@ Data =
 - breakEngineMultAg = 1.02,
 - breakEngineMultEv = 1.05,
 - **axisRotation = \<fAmount\>**: Axis used for circling will be rotated by between -/+ this amount each step of the circle. (FlyRound) 
-- **circleHeight = \<fAmount\>**: Circle midpoint will be this far above the target centre. (FlyRound) 
+- **circleHeight = \<fAmount\>**: Circle midpoint will be this far above the target centre. (FlyRound)
+- circleHeightAg = -100.0,
+- circleHeightEv = -400.0,
 - **circleSegmentAngle = \<fAmount\>**: Angle between points on the circle. (FlyRound) 
 - **coordSysToUse = \<sDescription\>**: Valid observed values are Attacker, Target, TargetAttackPoint. (AttackRun) 
-- **distanceFromTarget = \<fAmount\>**: Ships will fly at this distance from the target's surface. (FlyRound) 
+- **distanceFromTarget = \<fAmount\>**: Ships will fly at this distance from the target's surface. (FlyRound)
+- distanceFromTargetAg = 1400.0,
+- distanceFromTargetEv = 1600.0, 
 - **distanceFromTargetToBreak = \<fAmount\>**: Break off the attack run when this distance from the target. (AttackRun)
 - distanceFromTargetToBreakAg = {500.0,700,1},
 - distanceFromTargetToBreakEv = {700.0,800,1},
 - **distanceVariation = \<iAmount\>**: Multiply DistanceFromTarget by from 1-DistanceVariation to 1+DistanceVariation. (FlyRound) 
+- distanceVariationAg = 0.1,
+- distanceVariationEv = 0.2,
 - **faceTarget = \<bValue\>**: Face target horizontally and vertically. Valid values are 0 or 1. (CircleStrafe) 
 - **faceTargetHorizontal = \<bValue\>**: Face the target horizontally only, don't tilt up or down. Valid values are 0 or 1. (JustShoot) 
 - **faceTargetVertical = \<bValue\>**: Face the target vertically only, don't rotate left or right. Valid values are 0 or 1. (JustShoot) 
 - **facingAngle = \<iAmount\>**: (FaceTarget) 
+- flyToLeaderBecauseItsFarOutOfRangeDelay = 2.0,
+- flyToLeaderBecauseItsMovingAwayDelay = 2.0,
 - **flyToAboveTheTargetDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
 - **flyToTargetBecauseItsFarOutOfRangeDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
 - **flyToTargetBecauseItsMovingAwayDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget) 
@@ -60,14 +68,17 @@ Data =
 - **moveAttackMaxDistanceMultiplier = \<fAmount\>**: When doing a move attack we will break off after we get further than this multiplied by our max weapon range from the target. (FaceTarget) 
 - **optimumRangeMultiplier = \<fAmount\>**: Our ship radius multiplied by this and then added on to the enemy radius defines the distance which we will try to maintain from the target. (CircleStrafe) 
 - **percentChanceOfCutting = \<fAmount>**: Percentage chance that after completing a segment of the circle a ship will cut across the circle. (FlyRound) 
+- percentChanceOfCuttingAg = 5.0,
+- percentChanceOfCuttingEv = 0.1,
 - **rangeMultiplierForHeight = \<fAmount\>**: Multiply the optimum range by this to work out the +/- bounds for height difference from the target. (CircleStrafe) 
 - **safeDistanceFromTargetToDoActions = \<fAmount\>**: (AttackRun) 
 - safeDistanceFromTargetToDoActionsAg = 500.0,
 - safeDistanceFromTargetToDoActionsEv = 200.0,
-- **slideDistanceMultipler = \<fAmount\>**: Once in range and facing the target we will slide around maintaining heading until we are more than this distance multiplied by our range from the target, then we will fly normally to catch up. (FaceTarget) 
+- **slideDistanceMultiplier = \<fAmount\>**: Once in range and facing the target we will slide around maintaining heading until we are more than this distance multiplied by our range from the target, then we will fly normally to catch up. (FaceTarget) 
 - **stopAndFaceTheTargetDelay = \<fAmount\>**: Delays for the things the attack style can do, stated in seconds. (FaceTarget)
 - **strikeGroupFaceFlightDir = \<bValue\>**: Make sure strike group members face their flight direction while following the leader rather than face their target as the follow.
 - **tooFastMultiplier = \<fAmount\>**: (FaceTarget) 
+- **tooLongOutOfRange = \<fValue\>**: when facing faster targets we will start moving after they have been out of range for this long.
 - **tooSlowSpeed = \<fAmount\>**: (FaceTarget) 
 - **tryToGetAboveTarget= \<bValue\>** Valid values are 0 or 1. (FaceTarget) 
 - **tryToMatchHeight = \<bValue\>** Valid values are 0 or 1. (FaceTarget) 
