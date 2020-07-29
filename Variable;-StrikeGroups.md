@@ -17,6 +17,26 @@ Order = -1.0		-- Means invisible to UI
 Hint = "$5480"  
 Title = "$5479"  
 Hotkey = 106  
+AI = 2  
+
+```lua
+Icon = {
+	texture = "DATA:UI\\NewUI\\Taskbar\\FormationIcons\\form_ico_delta.dds",
+	uvRect = { 0/128, 0/512, 128/128, 128/512 },
+	patch_X = { 4,-120, 4,0 },
+	patch_Y = { 4,-120,4, 0 },
+	patch_Scale = 1,
+		
+	Surface = {
+		surface = "ui_multistate";
+		{ prop = "state0", float3 = { 0.0, 0.0, 1.0 } },
+		{ prop = "state1", float3 = { 0.0, 0.0, 0.0 } },
+		{ prop = "state2", float3 = { 0.0, 0.0, 0.0 } },
+		{ prop = "decal", float3 = { 0.0, 0.0, 0.0 } },
+	}
+}
+```
+ExtFilter = "sgf_gbx,sgf_hwrm"  
 Tags = "sgf_vgr"  
 UIAlias = "Vgr_Dart"  
 BatchRestrict = 1  
@@ -47,25 +67,6 @@ Multipliers = {
 
    },
     ENGINEACCEL = {
-
--- HW2 Pop - 3,4,6,9,12,15
--- HW2 Scout - 1,1+,2,3,4,5
-
--- Hig Pop - 5,6,10,15,20,25
--- Hig Fighter - 1,1+,2,3,4,5
-
--- Hig Pop - 3,4,6,12,18,21
--- Hig Vette - 1,1+,2,4,6,7
-
--- Vay Pop - 7,8,14,21,28,35
--- Vay Fighter -1,1+,2,3,4,5
-
--- Vay Pop - 6,7,12,18,24,30
--- Vay Bomber - 1,1+,2,3,4,5
-
--- Vaygr Pop 4,5,8,16,24,28
--- Vay Vette - 1,1+,2,4,6,7
-
 		{ "Vgr_Interceptor", "Graph", 7, 0.85, 8, 0.85, 14, 0.85, 21, 0.85, 28, 0.80},
 
 		{ "Corvette", "Graph", 3, 0.85, 4, 0.85, 6, 0.85, 12, 0.85, 18, 0.80},
@@ -78,25 +79,6 @@ Multipliers = {
 
    },
     THRUSTERACCEL = {
-
--- HW2 Pop - 3,4,6,9,12,15
--- HW2 Scout - 1,1+,2,3,4,5
-
--- Hig Pop - 5,6,10,15,20,25
--- Hig Fighter - 1,1+,2,3,4,5
-
--- Hig Pop - 3,4,6,12,18,21
--- Hig Vette - 1,1+,2,4,6,7
-
--- Vay Pop - 7,8,14,21,28,35
--- Vay Fighter -1,1+,2,3,4,5
-
--- Vay Pop - 6,7,12,18,24,30
--- Vay Bomber - 1,1+,2,3,4,5
-
--- Vaygr Pop 4,5,8,16,24,28
--- Vay Vette - 1,1+,2,4,6,7
-
 		{ "Vgr_Interceptor", "Graph", 7, 0.85, 8, 0.85, 14, 0.85, 21, 0.85, 28, 0.80},
 
 		{ "Corvette", "Graph", 3, 0.85, 4, 0.85, 6, 0.85, 12, 0.85, 18, 0.80},
@@ -106,25 +88,6 @@ Multipliers = {
 
    },
     ROTATION = {
-
--- HW2 Pop - 3,4,6,9,12,15
--- HW2 Scout - 1,1+,2,3,4,5
-
--- Hig Pop - 5,6,10,15,20,25
--- Hig Fighter - 1,1+,2,3,4,5
-
--- Hig Pop - 3,4,6,12,18,21
--- Hig Vette - 1,1+,2,4,6,7
-
--- Vay Pop - 7,8,14,21,28,35
--- Vay Fighter -1,1+,2,3,4,5
-
--- Vay Pop - 6,7,12,18,24,30
--- Vay Bomber - 1,1+,2,3,4,5
-
--- Vaygr Pop 4,5,8,16,24,28
--- Vay Vette - 1,1+,2,4,6,7
-
 		{ "Vgr_Interceptor", "Graph", 7, 0.85, 8, 0.85, 14, 0.85, 21, 0.85, 28, 0.80},
 
 		{ "Corvette", "Graph", 3, 0.85, 4, 0.85, 6, 0.85, 12, 0.85, 18, 0.80},
