@@ -7,6 +7,7 @@ List of variables for Homeworld Remastered.
 - [AutoexecGlobalVariables](Variable;-AutoexecGlobalVariables)  
   
 #### B
+- [Background](Variable;-Background)
 - [Build](Variable;-Build)  
   
 #### C
