@@ -34,6 +34,27 @@ Note: the maximum cumulative factors are given in "tuning.lua".
 - ResourceCapacity
 - DefenseFieldTime
 
+#### Potentials
+These multiplier names are found in the executable but unconfirmed at this time. If you test them or find them used in-engine, please add your findings and move them to the main list
+```
+ACCURACYAPPLIED
+BULLETSPEED
+CUSTOMCOMMANDTIME
+DAMAGEAPPLIED
+ENGINEACCEL
+ENGINEBRAKE
+EXPIRETIME
+FIRERATE
+FLIGHTPERF
+ROTATION
+ROTATIONACCEL
+ROTATIONBRAKE
+THRUSTER
+THRUSTERACCEL
+THRUSTERBRAKE
+TURRETSPEED
+WEAPONCONE
+```
   
 #### Related Pages
 
