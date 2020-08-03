@@ -14,6 +14,7 @@
 - [addPoint](Function;-addPoint)  
 - [addReactiveFleetSlot](Function;-addReactiveFleetSlot) Campaign only.  
 - [addReactiveFleetResourceSlot](Function;-addReactiveFleetResourceSlot) Campaign only.  
+- [addReactiveFleetResourceSlotDustCloud](Function;-addReactiveFleetResourceSlotDustCloud) Campaign only.  
 - [addResourcePatch](Function;-addResourcePatch) addResourcePatch is an old unused function! Please use addAstroid, addSalvage or addDustCloud instead!  
 - [addSalvage](Function;-addSalvage)  
 - [addSphere](Function;-addSphere)  
