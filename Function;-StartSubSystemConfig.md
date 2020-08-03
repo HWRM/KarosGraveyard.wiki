@@ -1,5 +1,8 @@
 .subs files
 
+#### Related Pages
+[Subsystem Variable Reference](Variable;-Subsystem)
+
 ## Comments
 
 ## Page Status
