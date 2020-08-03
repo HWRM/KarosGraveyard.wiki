@@ -28,6 +28,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [addReactiveFleetSlot](Function;-addReactiveFleetSlot)  
 - [addRegion](Function;-addRegion)  
 - [addSalvage](Function;-addSalvage)  
+- [addSensorsPlane](Function;-addSensorsPlane)  
 - [addShield](Function;-addShield)  
 - [AddShipAbility](Function;-AddShipAbility)  
 - [AddShipMultiplier](Function;-AddShipMultiplier)  
