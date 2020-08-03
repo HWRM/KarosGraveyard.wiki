@@ -25,6 +25,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [addPebble](Function;-addPebble)  
 - [addPoint](Function;-addPoint)  
 - [addReactiveFleetResourceSlot](Function;-addReactiveFleetResourceSlot)  
+- [addReactiveFleetResourceSlotDustCloud](Function;-addReactiveFleetResourceSlotDustCloud)
 - [addReactiveFleetSlot](Function;-addReactiveFleetSlot)  
 - [addRegion](Function;-addRegion)  
 - [addSalvage](Function;-addSalvage)  
