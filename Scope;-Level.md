@@ -19,6 +19,7 @@
 - [addSphere](Function;-addSphere)  
 - [addSquadron](Function;-addSquadron)  
 - [addSquadronToSOBGroup](Function;-addSquadronToSOBGroup)  
+- [addTendrils](Function;-addTendrils)
 - [addToSOBGroup](Function;-addToSOBGroup)  
   
 #### C
@@ -56,6 +57,7 @@
 - [setMaxCameraDistance](Function;-setMaxCameraDistance)  
 - [setMusicPath](Function;-setMusicPath) (Gametype)  
 - [setNebulaAmbient](Function;-setNebulaAmbient)  
+- [setObjectAttributes](Function;-setObjectAttributes)
 - [setSensorsManagerCameraDistances](Function;-setSensorsManagerCameraDistances)  
 - [setSensorsThreshold](Function;-setSensorsThreshold)  
 - [setUseLighting](Function;-setUseLighting) (Gametype)  
