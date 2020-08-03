@@ -1,4 +1,4 @@
-I don't have time at the moment, but here are parameters for the level functions. -Mikali
+I don't have time at the moment, but here are parameters for the level functions thanks to user PayDay at the Gearbox forum. -Mikali
 
 	addAsteroid(string type, table position, float multiplier, float rotX, float rotY, float rotZ, float rotSpeed)
 	addPoint(string name, table position, table rotation)
