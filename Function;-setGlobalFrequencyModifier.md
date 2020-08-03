@@ -1,5 +1,10 @@
 data\soundscripts\speechlogic\chatter.lua
 
+#### Example
+```lua
+setGlobalFrequencyModifier(0.8)
+```
+
 ## Comments
 
 ## Page Status
