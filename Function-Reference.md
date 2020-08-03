@@ -11,6 +11,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [addAmbientSound](Function;-addAmbientSound) 
 - [addAnimTurretSound](Function;-addAnimTurretSound)
 - [addAsteroid](Function;-addAsteroid)  
+- [addAxisAlignBox](Function;-addAxisAlignBox)
 - [addCamera](Function;-addCamera)
 - [AddClassName](Function;-AddClassName) 
 - [addCloud](Function;-addCloud)  
