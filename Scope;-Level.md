@@ -1,4 +1,4 @@
-I don't have time at the moment, but here are parameters for the level functions:
+I don't have time at the moment, but here are parameters for the level functions. -Mikali
 
 	addAsteroid(string type, table position, float multiplier, float rotX, float rotY, float rotZ, float rotSpeed)
 	addPoint(string name, table position, table rotation)
