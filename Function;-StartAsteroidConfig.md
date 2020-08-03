@@ -1,5 +1,8 @@
 .resource files
 
+#### Related Pages
+[Resource Variable Reference](Variable;-Resource)
+
 ## Comments
 
 ## Page Status
