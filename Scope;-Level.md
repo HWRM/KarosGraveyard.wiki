@@ -17,6 +17,7 @@
 - [addReactiveFleetResourceSlotDustCloud](Function;-addReactiveFleetResourceSlotDustCloud) Campaign only.  
 - [addResourcePatch](Function;-addResourcePatch) addResourcePatch is an old unused function! Please use addAstroid, addSalvage or addDustCloud instead!  
 - [addSalvage](Function;-addSalvage)  
+- [addSensorsPlane](Function;-addSensorsPlane)
 - [addSphere](Function;-addSphere)  
 - [addSquadron](Function;-addSquadron)  
 - [addSquadronToSOBGroup](Function;-addSquadronToSOBGroup)  
