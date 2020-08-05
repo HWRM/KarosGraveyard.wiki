@@ -1,50 +1,57 @@
 List of example properties in each available FX style. 
 fx = { style = "", properties = {}, }
-STYLE_RING
-STYLE_BEAM
-STYLE_SPRAY
-STYLE_LIGHT
-STYLE_HYPERSPACE
-STYLE_TRAIL
-STYLE_COMBO
-STYLE_LENSFLARE 
+STYLE_RING  
+STYLE_BEAM  
+STYLE_SPRAY  
+STYLE_LIGHT  
+STYLE_HYPERSPACE  
+STYLE_TRAIL  
+STYLE_COMBO  
+STYLE_LENSFLARE   
+
+***
 
 STYLE_SPRAY 
-property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }, 
-property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }, 
-property_02 = { name = "Emitter_ScaleSpeed", type = "VARTYPE_BOOL", value = 0, }, 
-property_03 = { name = "Emitter_Direction", type = "VARTYPE_INT", value = 0, }, 
-property_04 = { name = "Emitter_InheritVelocity", type = "VARTYPE_FLOAT", value = 0, }, 
-property_05 = { name = "Emitter_Drag", type = "VARTYPE_FLOAT", value = 0.95000, }, 
-property_06 = { name = "Emitter_Rate", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2.28333, 1, 2.24167, }, }, 
-property_07 = { name = "Emitter_Rate_LOD%", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }, 
-property_08 = { name = "Emitter_Deviation", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 20, 1, 25, }, }, 
-property_09 = { name = "Emitter_Volume", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }, 
-property_10 = { name = "Emitter_Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }, 
-property_11 = { name = "Particle_Speed", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 8.73333, 1, 8.20000, }, }, 
-property_12 = { name = "Emitter_RotRate", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }, 
-property_13 = { name = "Particle_Fx", type = "VARTYPE_STRING", value = "BOARDING_BEAM_SMOKE", }, property_14 = { name = "Particle_Dynamics", type = "VARTYPE_INT", value = 0, }, 
-property_15 = { name = "Gravwell_Strength", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 9.81000, 1, 9.81000, }, }, 
-property_16 = { name = "Particle_Scale", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1.50000, 1, 1.50000, }, }, 
-property_17 = { name = "Force_First", type = "VARTYPE_BOOL", value = 0, }, 
+property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }   
+property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }   
+property_02 = { name = "Emitter_ScaleSpeed", type = "VARTYPE_BOOL", value = 0, }  
+property_03 = { name = "Emitter_Direction", type = "VARTYPE_INT", value = 0, }   
+property_04 = { name = "Emitter_InheritVelocity", type = "VARTYPE_FLOAT", value = 0, }  
+property_05 = { name = "Emitter_Drag", type = "VARTYPE_FLOAT", value = 0.95000, }  
+property_06 = { name = "Emitter_Rate", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2.28333, 1, 2.24167, },}   
+property_07 = { name = "Emitter_Rate_LOD%", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }  
+property_08 = { name = "Emitter_Deviation", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 20, 1, 25, }, }  
+property_09 = { name = "Emitter_Volume", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }  
+property_10 = { name = "Emitter_Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }   
+property_11 = { name = "Particle_Speed", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 8.73333, 1, 8.20000, }, }  
+property_12 = { name = "Emitter_RotRate", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }   
+property_13 = { name = "Particle_Fx", type = "VARTYPE_STRING", value = "BOARDING_BEAM_SMOKE", }  
+property_14 = { name = "Particle_Dynamics", type = "VARTYPE_INT", value = 0, }   
+property_15 = { name = "Gravwell_Strength", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 9.81000, 1, 9.81000, }, }   
+property_16 = { name = "Particle_Scale", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1.50000, 1, 1.50000, }, }   
+property_17 = { name = "Force_First", type = "VARTYPE_BOOL", value = 0, }  
+
+***
 
 STYLE_BEAM 
-property_00 = { name = "Duration", type = "VARTYPE_FLOAT", value = 1.50000, }, 
-property_01 = { name = "Loop", type = "VARTYPE_BOOL", value = 1, }, 
-property_02 = { name = "Blending", type = "VARTYPE_INT", value = 2, }, 
-property_03 = { name = "Texture", type = "VARTYPE_STRING", value = "DATA:ART/FX/PROJECTILES/SINGLE_SMALL.TGA", }, 
-property_04 = { name = "SelfIlluminated", type = "VARTYPE_BOOL", value = 1, }, 
-property_05 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, -2, 0, 0, }, entry_01 = { 1, -5, 0, 200, }, }, }, 
-property_06 = { name = "Length", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 140, 1, 140, }, }, 
-property_07 = { name = "Noise", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }, 
-property_08 = { name = "Segments", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, }, 
-property_09 = { name = "Texture_U_Offset", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }, 
-property_10 = { name = "Texture_U_Repeat", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, }, 
-property_11 = { name = "Width", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2, 1, 2, }, }, 
-property_12 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 1, 1, 1, 1, }, entry_01 = { 1, 1, 1, 1, 1, }, }, }, 
-property_13 = { name = "Arc", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }, 
+property_00 = { name = "Duration", type = "VARTYPE_FLOAT", value = 1.50000, }   
+property_01 = { name = "Loop", type = "VARTYPE_BOOL", value = 1, }   
+property_02 = { name = "Blending", type = "VARTYPE_INT", value = 2, }   
+property_03 = { name = "Texture", type = "VARTYPE_STRING", value = "DATA:ART/FX/PROJECTILES/SINGLE_SMALL.TGA", }   
+property_04 = { name = "SelfIlluminated", type = "VARTYPE_BOOL", value = 1, }   
+property_05 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, -2, 0, 0, }, entry_01 = { 1, -5, 0, 200, }, }, }   
+property_06 = { name = "Length", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 140, 1, 140, }, }   
+property_07 = { name = "Noise", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }   
+property_08 = { name = "Segments", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, }   
+property_09 = { name = "Texture_U_Offset", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }   
+property_10 = { name = "Texture_U_Repeat", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, }   
+property_11 = { name = "Width", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2, 1, 2, }, }  
+property_12 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 1, 1, 1, 1, }, entry_01 = { 1, 1, 1, 1, 1, }, }, }   
+property_13 = { name = "Arc", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }   
 property_14 = { name = "LengthEpsilon", type = "VARTYPE_FLOAT", value = 0.30000, }, 
 property_15 = { name = "WidthEpsilon", type = "VARTYPE_FLOAT", value = 0.15000, }, 
+
+***
 
 STYLE_RING 
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.05046, 1.71332, 0.09047, 2.30685, 0.15866, 2.92545, 0.20625, 7.91304, 0.24875, 8.74203, 0.31000, 9.25217, 0.48625, 9.76232, 0.90125, 10.27246, 1, 10.80000, }, }, 
@@ -77,6 +84,8 @@ property_26 = { name = "SortOrder", type = "VARTYPE_INT", value = 6, },
 property_27 = { name = "DepthOffset", type = "VARTYPE_FLOAT", value = 50, }, 
 property_28 = { name = "PointDistance", type = "VARTYPE_FLOAT", value = -1, }, 
 
+***
+
 STYLE_LIGHT 
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.08375, 102.94511, 0.14750, 0, 0.19000, 0, 0.19875, 60.05040, 0.23625, 2.13333, 0.28500, 101.71954, 0.36375, 0, 0.56375, 0, 0.61625, 72.30602, 0.68500, 0, 0.72625, 44.11808, 0.76375, 0, 0.80625, 0, 0.83875, 33.08801, 0.92000, 0, 1, 0, }, }, }, 
 property_01 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_02 = { 1, 0.55660, 0.23200, 0.03151, 1, }, entry_00 = { 0, 0.59434, 0.27515, 0.02803, 1, }, entry_01 = { 0.51642, 0.66038, 0.23900, 0.08099, 1, }, }, }, 
@@ -84,6 +93,8 @@ property_02 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { e
 property_03 = { name = "Loop", type = "VARTYPE_BOOL", value = 1, }, 
 property_04 = { name = "Duration", type = "VARTYPE_FLOAT", value = 5, }, 
 property_05 = { name = "Priority", type = "VARTYPE_INT", value = 0, }, 
+
+***
 
 STYLE_HYPERSPACE 
 property_00 = { name = "Width", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 
@@ -157,12 +168,16 @@ property_12 = { name = "Texture", type = "VARTYPE_STRING", value = "DATA:ART/FX/
 property_13 = { name = "EdgeTexture", type = "VARTYPE_STRING", value = "DATA:ART/FX/TEXTURES/HYPERSPACE_EDGE1.TGA", }, 
 property_14 = { name = "EdgeTexture2", type = "VARTYPE_STRING", value = "DATA:ART/FX/TEXTURES/HYPERSPACE_EDGE2.TGA",}, 
 
+***
+
 STYLE_LENSFLARE 
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 50, 1, 50, }, }, }, 
 property_01 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 0, 0, 0, 0.39623, }, entry_01 = { 1, 0, 0, 0, 0.37736, }, }, }, 
 property_02 = { name = "LensFlare", type = "VARTYPE_STRING", value = "Frigate_Flare", }, 
 property_03 = { name = "Duration", type = "VARTYPE_FLOAT", value = 100, }, 
 property_04 = { name = "Infinite", type = "VARTYPE_BOOL", value = 0, }, 
+
+***
 
 STYLE_COMBO 
 property_00 = { name = "Fx1", type = "VARTYPE_STRING", value = "DEBRIS_SHIP_CHUNK01", }, }, 
@@ -173,6 +188,8 @@ property_04 = { name = "FX5", type = "VARTYPE_STRING", value = "", },
 property_05 = { name = "FX6", type = "VARTYPE_STRING", value = "", }, 
 property_06 = { name = "FX7", type = "VARTYPE_STRING", value = "", }, 
 property_07 = { name = "FX8", type = "VARTYPE_STRING", value = "", }, 
+
+***
 
 STYLE_TRAIL 
 property_00 = { name = "Length", type = "VARTYPE_FLOAT", value = 1, }, 
