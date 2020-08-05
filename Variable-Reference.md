@@ -19,7 +19,8 @@ List of variables for Homeworld Remastered.
   
 #### F
 - [FamilyList](Variable;-FamilyList)  
-- [FlightManeuvers](Variable;-FlightManeuvers)  
+- [FlightManeuvers](Variable;-FlightManeuvers)
+- [FX](Variable;-FX)  
   
 #### G
 - [GameTypeGlobalVariables](Variable;-GameTypeGlobalVariables)  
