@@ -11,6 +11,15 @@ STYLE_LENSFLARE
 
 ***
 
+Blending: Determines the kind of transparency that the particles will render with. Possible values are:
+0 No blending  
+1 Alpha blend  
+2 Additive blend  
+3 Multiply blend  
+4 AdditiveAlpha (used for beam fx(antialiasing)  
+
+***
+
 STYLE_SPRAY 
 property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }   
 property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }   
