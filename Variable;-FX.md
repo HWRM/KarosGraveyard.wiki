@@ -11,7 +11,7 @@ STYLE_LENSFLARE
 
 ***
 
-Blending: Determines the kind of transparency that the particles will render with. Possible values are:
+Blending: Determines the kind of transparency that the particles will render with. Possible values are:  
 0 No blending  
 1 Alpha blend  
 2 Additive blend  
