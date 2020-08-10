@@ -23,7 +23,7 @@ The missile and subsystem equivalent of [LoadModel](Function;-LoadModel).
 - [LoadModel](Function;-LoadModel)
 
 ## Comments
-Note that there is no "Shared" version of this function like there is for ships.
+Note that there is no "Shared" version of this function like there is for ships. - Mikali
 
 ## Page Status
 Updated Formatting? Initial  
