@@ -128,7 +128,7 @@ Modding tutorials for Homeworld Remastered.
 - [Quixel tutorial](http://forums.gearboxsoftware.com/t/tutorial-quixel-suite-2-0/1309192)
 - [Texturing tools & tips](http://forums.gearboxsoftware.com/t/texturing-tools-tips/1308736)
 - [Gearbox HW2C to HWRM texturing discussion. Note: images missing.](http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80)
-- [Maya Modeling Tutorials](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23401.html)
+- ~[Maya Modeling Tutorials](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23401.html)~ all the links in this one seem to be dead
 - [maya import tutorial thread amoung other things](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26105.html) by evillejedi.
 - [MAYA3.0 - HW2- Step By step tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-28285.html) by starfleet.
 - [Maya Plugs and getting shaders to work right.](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26790.html)
