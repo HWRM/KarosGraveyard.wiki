@@ -7,6 +7,7 @@ List of dumps for Homeworld Remastered. These are the foundation for the functio
 Homeworld Remastered:
 - [Campaign Dump](https://forums.gearboxsoftware.com/t/new-globals-dump/1539958)
 - [UI/Gametype/Object Dumps](https://karosgraveyard.fandom.com/wiki/Globals_Dumps) These were created on other versions than 2.1, so best to redo these on 2.1.
+
 Homeworld 2:
 - [UI Dump](Dump;-UI)
 - [Gametype Dump](Dump;-Gamerule)
