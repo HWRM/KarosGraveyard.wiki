@@ -1,3 +1,5 @@
+**setSpeedvsAccuracyApplied(\<rShipTable\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>,  \<fMultiplier4\>, \<fSpeed5\>, \<fMultiplier5\>)**
+
 #### Description
 
 #### Example
