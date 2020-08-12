@@ -1,20 +1,16 @@
-**CPU_GetVar(?)**  
-  
+**CPU_GetVar(\<iPlayerIndex\>, \<sGlobalVariable\>)**
+
 #### Description
+Return the number value of a global variable from a particular CPU player's script.
+For string variables, use CPU_GetVarString
 
-Unknown.
-
-  
 #### Example
+CPU_GetVar(1,"g_LOD")
 
-Note: no instances of this function being used within the game files can be found.
-
-  
 #### Arguments
-
-Unknown.
-
-  
+<iPlayerIndex>: the index number of the CPU player.
+<sGlobalVariable>: the name of the variable, in string.  
+ 
 #### Related Pages
 
 [Function Reference](Function-Reference)
@@ -23,4 +19,4 @@ Unknown.
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated for HWRM? Initial
