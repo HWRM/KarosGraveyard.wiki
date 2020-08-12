@@ -8,8 +8,8 @@ For string variables, use CPU_GetVarString
 CPU_GetVar(1,"g_LOD")
 
 #### Arguments
-<iPlayerIndex>: the index number of the CPU player.
-<sGlobalVariable>: the name of the variable, in string.  
+\<iPlayerIndex\>: the index number of the CPU player.
+\<sGlobalVariable\>: the name of the variable, in string.  
  
 #### Related Pages
 
