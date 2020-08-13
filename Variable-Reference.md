@@ -23,6 +23,7 @@ List of variables for Homeworld Remastered.
 - [FX](Variable;-FX)  
   
 #### G
+- [GameEvent](Variable;-GameEvent)
 - [GameTypeGlobalVariables](Variable;-GameTypeGlobalVariables)  
   
 #### I
