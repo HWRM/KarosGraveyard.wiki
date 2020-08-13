@@ -491,6 +491,34 @@ addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)
 addAbility(NewShipType,"CanBeSalvageCaptured",0,1,0,1,1,"SalCap");
 ```
 
+### **CustomCommand**
+addAbility(NewShipType,"CustomCommand",<bIsActive>,<sName>,<numUnknown1>,<numUnknown2>,<fCapacity>,<fEnergyCutoff>,<fEnergyCost>,<fEnergyRegen>,<fEnergyMinimum>,<sCustomCodePath>,<sFunctionStart>,<sFunctionDo>,<sFunctionFinish>,<sCustomGroup>,<fRefreshTime>,<iCmdIndex>,<?bLatent?bExplode?>)
+
+#### Example
+```lua
+addAbility(NewShipType,"CustomCommand",1,"Missile",1,0,600, 0, 1, 20,100,"data:ship/Ben_RuCarrier/Ben_RuCarrier.lua","Start_Ben_RuCarrier","Do_Ben_RuCarrier","Finish_Ben_RuCarrier","Ben_RuCarrier",0.2,1,1,0)
+```
+
+#### Arguments
+<bIsActive>: is the ability active by default? (0 = inactive, 1 = active)
+<sName>: Seems like the name of the custom ability?
+<numUnknown1>: Unknown, usually is 1.
+<numUnknown2>: Unknown, usually is 0.
+<fCapacity>: Total energy.
+<fEnergyCutoff>: if the remaining energy is this much or lower, player can stop the ability manually.
+<fEnergyCost>: Energy cost per 0.1 seconds
+<fEnergyRegen>: amount of energy recharged per 0.1 seconds.
+<fEnergyMinimum>: minimum amount of energy required to activate the ability.
+<sCustomCodePath>: path to the script file.
+<sFunctionStart>: name of the "start" function.
+<sFunctionDo>: name of the "do" function.
+<sFunctionFinish>: name of the "finish" function
+<sCustomGroup>: the name of a Sobgroup which will contain the ship.
+<fRefreshTime>: The "do" function will be excuted every <fRefreshTime> seconds.
+<iCmdIndex>: The ability icon(defined in ui\newui\taskbar\tb_commandpanel.lua)
+<bLatent>: custom command flag to make it run as latent - If true, this custom command can run while another command is active (used to allow commands to keep running while you move ships, attack, etc).
+<bExplode>: custom command flag to destroy ship when depleted - When usage energy runs out, ship will explode.
+
 #### Related Pages
 
 [addShipAbility()](Function;-AddShipAbility)
