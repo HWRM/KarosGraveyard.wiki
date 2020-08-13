@@ -1,5 +1,10 @@
 List of example properties in each available FX style. 
-fx = { style = "", properties = {}, }
+
+`fx = { 
+   style = "", 
+   properties = {}, 
+}`
+
 STYLE_RING  
 STYLE_BEAM  
 STYLE_SPRAY  
@@ -21,6 +26,7 @@ Blending: Determines the kind of transparency that the particles will render wit
 ***
 
 STYLE_SPRAY 
+
 property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }   
 property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }   
 property_02 = { name = "Emitter_ScaleSpeed", type = "VARTYPE_BOOL", value = 0, }  
@@ -43,6 +49,7 @@ property_17 = { name = "Force_First", type = "VARTYPE_BOOL", value = 0, }
 ***
 
 STYLE_BEAM 
+
 property_00 = { name = "Duration", type = "VARTYPE_FLOAT", value = 1.50000, }   
 property_01 = { name = "Loop", type = "VARTYPE_BOOL", value = 1, }   
 property_02 = { name = "Blending", type = "VARTYPE_INT", value = 2, }   
@@ -63,6 +70,7 @@ property_15 = { name = "WidthEpsilon", type = "VARTYPE_FLOAT", value = 0.15000, 
 ***
 
 STYLE_RING 
+
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.05046, 1.71332, 0.09047, 2.30685, 0.15866, 2.92545, 0.20625, 7.91304, 0.24875, 8.74203, 0.31000, 9.25217, 0.48625, 9.76232, 0.90125, 10.27246, 1, 10.80000, }, }, 
 property_01 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }  
 property_02 = { name = "SpinX", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }  
@@ -95,7 +103,8 @@ property_28 = { name = "PointDistance", type = "VARTYPE_FLOAT", value = -1, }
 
 ***
 
-STYLE_LIGHT   
+STYLE_LIGHT  
+ 
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.08375, 102.94511, 0.14750, 0, 0.19000, 0, 0.19875, 60.05040, 0.23625, 2.13333, 0.28500, 101.71954, 0.36375, 0, 0.56375, 0, 0.61625, 72.30602, 0.68500, 0, 0.72625, 44.11808, 0.76375, 0, 0.80625, 0, 0.83875, 33.08801, 0.92000, 0, 1, 0, }, }, }  
 property_01 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_02 = { 1, 0.55660, 0.23200, 0.03151, 1, }, entry_00 = { 0, 0.59434, 0.27515, 0.02803, 1, }, entry_01 = { 0.51642, 0.66038, 0.23900, 0.08099, 1, }, }, }  
 property_02 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 10, }, entry_01 = { 1, 0, 0, 10, }, }, }  
@@ -106,6 +115,7 @@ property_05 = { name = "Priority", type = "VARTYPE_INT", value = 0, }
 ***
 
 STYLE_HYPERSPACE   
+
 property_00 = { name = "Width", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 
 0,  0, 
 0.01734, 0, 
@@ -180,6 +190,7 @@ property_14 = { name = "EdgeTexture2", type = "VARTYPE_STRING", value = "DATA:AR
 ***
 
 STYLE_LENSFLARE 
+
 property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 50, 1, 50, }, }, }  
 property_01 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 0, 0, 0, 0.39623, }, entry_01 = { 1, 0, 0, 0, 0.37736, }, }, }  
 property_02 = { name = "LensFlare", type = "VARTYPE_STRING", value = "Frigate_Flare", }  
@@ -189,6 +200,7 @@ property_04 = { name = "Infinite", type = "VARTYPE_BOOL", value = 0, }
 ***
 
 STYLE_COMBO 
+
 property_00 = { name = "Fx1", type = "VARTYPE_STRING", value = "DEBRIS_SHIP_CHUNK01", }, }  
 property_01 = { name = "Fx2", type = "VARTYPE_STRING", value = "", }   
 property_02 = { name = "FX3", type = "VARTYPE_STRING", value = "", }  
@@ -201,6 +213,7 @@ property_07 = { name = "FX8", type = "VARTYPE_STRING", value = "", }
 ***
 
 STYLE_TRAIL 
+
 property_00 = { name = "Length", type = "VARTYPE_FLOAT", value = 1, }   
 property_01 = { name = "Width", type = "VARTYPE_FLOAT", value = 5, }   
 property_02 = { name = "Blending", type = "VARTYPE_INT", value = 2, }   
