@@ -843,6 +843,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [SobGroup_GetSobGroupRepairingGroup](Function;-SobGroup_GetSobGroupRepairingGroup)  
 - [SobGroup_GetSobGroupSalvagingGroup](Function;-SobGroup_GetSobGroupSalvagingGroup)  
 - [SobGroup_GetSpeed](Function;-SobGroup_GetSpeed)  
+- [SobGroup_GetStaticF](Function;-SobGroup_GetStaticF)
 - [SobGroup_GetSquadronsInsideDustCloud](Function;-SobGroup_GetSquadronsInsideDustCloud)  
 - [SobGroup_GetSquadronsInsideNebula](Function;-SobGroup_GetSquadronsInsideNebula)  
 - [SobGroup_GetTactics](Function;-SobGroup_GetTactics)  
