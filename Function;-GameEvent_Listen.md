@@ -1,0 +1,1 @@
+GameEvent_Listen(<iEventID>,<sCallback>)
