@@ -835,7 +835,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [SobGroup_GetAttackers](Function;-SobGroup_GetAttackers)  
 - [SobGroup_GetHardPointHealth](Function;-SobGroup_GetHardPointHealth)  
 - [SobGroup_GetPosition](Function;-SobGroup_GetPosition)
-- SobGroup_GetROE  
+- [SobGroup_GetROE](Function;-SobGroup_GetROE)
+- [SobGroup_GetShipType](Function;-SobGroup_GetShipType)
 - [SobGroup_GetSobGroupBeingCapturedGroup](Function;-SobGroup_GetSobGroupBeingCapturedGroup)  
 - [SobGroup_GetSobGroupCapturingGroup](Function;-SobGroup_GetSobGroupCapturingGroup)  
 - [SobGroup_GetSobGroupDockedWithGroup](Function;-SobGroup_GetSobGroupDockedWithGroup)  
