@@ -1,4 +1,4 @@
-**SobGroup_GetStaticF(\<sShipType\>, \<sStaticName\>)
+**SobGroup_GetStaticF(\<sShipType\>, \<sStaticName\>)**
 
 #### Description
 Get the \<sStaticName\> value of \<sShipType\>, and returns as number.
