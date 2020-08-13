@@ -263,6 +263,9 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [FX_StopEvent](Function;-FX_StopEvent)  
 
 #### G
+- [GameEvent_Listen](Function;-GameEvent_Listen)
+- [GameEvent_IsListening](Function;-GameEvent_IsListening)
+- [GameEvent_UnListen](Function;-GameEvent_UnListen)
 - [gamemisc_dumprules](Function;-gamemisc_dumprules)  
 - [gcinfo](Function;-gcinfo)  
 - [GetActualPlayerFleetExtraRU](Function;-GetActualPlayerFleetExtraRU)  
