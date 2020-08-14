@@ -853,6 +853,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [SobGroup_GroupInGroup](Function;-SobGroup_GroupInGroup)  
 - [SobGroup_GuardSobGroup](Function;-SobGroup_GuardSobGroup)  
 - [SobGroup_HasFiredAtSobGroup](Function;-SobGroup_HasFiredAtSobGroup)  
+- [SobGroup_HasSubsystem](Function;-SobGroup_HasSubsystem)
 - [SobGroup_HasUpgrade](Function;-SobGroup_HasUpgrade)  
 - [SobGroup_HealthPercentage](Function;-SobGroup_HealthPercentage)  
 - [SobGroup_InStrikeGroup](Function;-SobGroup_InStrikeGroup)  
