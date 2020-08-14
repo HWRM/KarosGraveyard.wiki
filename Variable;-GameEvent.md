@@ -1,3 +1,6 @@
+#### Description
+Constant values related to GameEvent functions.
+
 GE_CloakingStatusChange = 29  
 GE_CloudEvent = 43   
 GE_Combat = 36  
@@ -21,9 +24,6 @@ GE_SalCapStarting = 15
 GE_SalCapTechnologyReturned = 21  
 GE_SalCapWaiting = 17  
 GE_ShipCaptured = 13  
-#### Description
-Constant values related to GameEvent functions.
-
 GE_ShipCaptureFailed = 14  
 GE_ShipDocked = 27  
 GE_ShipLaunched = 28  
