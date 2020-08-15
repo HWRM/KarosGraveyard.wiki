@@ -2,7 +2,7 @@ Modding tools and utilities for Homeworld Remastered.
 
 #### Tool Collections
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
-- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB.
+- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB (abbreviated HWU Tools)
 - [Homeworld 2 Mod Tools](https://www.moddb.com/games/homeworld-2/downloads/homeworld2-classic-mod-tools) A small collection of HW2 modding tools.
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) HW2 modding tools compiled as a single archive.
 - [RelicNews List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
@@ -130,7 +130,7 @@ The following Big tools are depreciated but occasionally still useful:
 - [MADEd](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-109294.html) Animations file editor by 4E534B
 
 #### Audio
-- [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2. (hw2mt Musicconvertor)
+- [HW2 Music Tool](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67517.html) by ZaTcH. For importing custom music/sounds into HW2. (hw2mt Musicconvertor, included in the HWU Tools)
 - [.AIFR Encoder](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/AIFR_encoder.zip) Used for .AIFR and .FDA files
 - [Winamp .AIF Plugin](http://web.archive.org/*/www.3ddownloads.com/relicnews/aifr/In_Aif.dll)
 - [Homesong](http://web.archive.org/*/www.a-fluffy.demon.co.uk/homeworld/utilities/Homesong.exe) Extracts Homeworld 1 music.[Dead link.]
