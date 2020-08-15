@@ -57,22 +57,22 @@ General documentation thats not necessarily modding related, but may be too tech
 - [Mods](Mods) Links to mod indexes that have been created by the community.
 
 #### Ship Stats
-- [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from HWRM.
+- [Stats Tool](https://forums.gearboxsoftware.com/t/tool-stats-tool/1501938/1) (GearBox) Shows Ship, Weapon, Research, Subsystem and UnitCap stats from HWRM.
 - [Balcora Gate](https://www.balcora-gate.com/) See the Data Lookup feature.
-- [Updated RDN Tuning Spreadsheets for HW2C](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
+- [Updated RDN Tuning Spreadsheets for HW2C](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-75811.html) (RelicNews) by Mikali. Cleaned-up versions of Relic's Tuning spreadsheets.
 - [Homeworld2 Unit Stats](http://web.archive.org/web/20040415132736/http://www.silentthunder.de/SITH/units.php)
-- [Ship vs. Ship Odds for HWRM](https://forums.gearboxsoftware.com/t/guide-hwrm-ship-vs-ship-stats-v1-3-0/1543317/1) by Mikali
+- [Ship vs. Ship Odds for HWRM](https://forums.gearboxsoftware.com/t/guide-hwrm-ship-vs-ship-stats-v1-3-0/1543317/1) (GearBox) by Mikali
 
 #### Balance
 - [Balance Testing](Balance-Testing) List of methods to balance test HWRM.
 
 #### Lore
 This information should all be moved to [Encyclopedia Hiigara](https://homeworld.fandom.com).
-- [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83943.html)
-- [Map of the Homeworld universe](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-134776.html)
-- [HW Universe Timeline Project](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70267.html)
-- [Dustwars info released](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34254.html)
-- [Aborted Homeworld Novel script by Peter Watts!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-81850.html)
+- [Relic Forums - Just how big are the ships of homeworld?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83943.html) (RelicNews)
+- [Map of the Homeworld universe](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-134776.html) (RelicNews)
+- [HW Universe Timeline Project](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-70267.html) (RelicNews)
+- [Dustwars info released](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-34254.html) (RelicNews)
+- [Aborted Homeworld Novel script by Peter Watts!](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-81850.html) (RelicNews)
 
 #### Related Pages
 - [Links](Links) See the modding section for other useful sites.
