@@ -7,6 +7,16 @@ Note that many LUA files have no (or almost no) scope -- they are simply storage
 
 -----
 
+#HWRM
+
+Data\ship\hgn_mothership\hgn_mothership.lua *[can dump]*
+
+**did work**
+dofilepath
+globals
+**didn't work**
+
+# HW2C
   
 data\leveldata\multiplayer\deathmatch.lua *[can dump]*  
 
