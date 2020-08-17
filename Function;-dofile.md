@@ -13,7 +13,7 @@
   
 #### Arguments
 
-**\<sFileName\>**: the name of the file to execute as a Lua chunk. The path to the file is relative to the "Bin\Release" folder.
+**\<sFileName\>**: the name of the file to execute as a Lua chunk. The path to the file is relative to the "Bin\Release" folder. Unlike the `dofilepath` function, `dofile` does not understand aliases such as "Data" or "Player".
 
   
 #### Related Functions
