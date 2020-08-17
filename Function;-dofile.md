@@ -8,12 +8,12 @@
   
 #### Example
 
-`  `
+`dofile("test_file.lua")`
 
   
 #### Arguments
 
-**\<sFileName\>**: the name of the file to execute as a Lua chunk.
+**\<sFileName\>**: the name of the file to execute as a Lua chunk. The path to the file is relative to the "Bin\Release" folder.
 
   
 #### Related Functions
