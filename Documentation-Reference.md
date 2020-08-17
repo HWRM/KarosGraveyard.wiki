@@ -12,6 +12,7 @@ Documentation and analysis for Homeworld Remastered.
 - [List of Mission Objectives](Mission-Objectives)
 - [Ideas and Speculation](Ideas-and-Speculation)
 - [Filters and Tags](Filters-and-Tags)
+- [Loading Sequence](Loading-Sequence)
 
 #### Big Archive
 - [.Big Precedence Order](Big-Precedence-Order) Order .Bigs are loaded and extracted
