@@ -27,7 +27,6 @@ Links to other useful websites for Homeworld Remastered.
 - [Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) Developers of Homeworld 2.
 - [Lua Website](https://www.lua.org/) the programming language
 - [Lua Users' Group](http://lua-users.org/)
-- [Lua 4.0 reference manual](http://www.lua.org/manual/4.0/)
 
 #### Stores
 - [Steam Store](https://store.steampowered.com/app/244160/Homeworld_Remastered_Collection/)
