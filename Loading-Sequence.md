@@ -1,3 +1,5 @@
+Please expand the list to include additional steps.
+
 1. *.ship
 2. def_build.lua
 3. def_research.lua
