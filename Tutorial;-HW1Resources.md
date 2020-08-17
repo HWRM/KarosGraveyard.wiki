@@ -150,7 +150,7 @@ slv_chunk_sml08 (700RUs)
 
 Harvestable dust clouds and nebulae are missing in the converted maps.  
 Since harvestable nebulae and dust clouds don't exist in HW2, they would need to be created from scratch. B1FF's converter simply adds an additional asteroid near the original dust cloud to cover the cloud's RU component. I'm not sure what he did with respect to nebulae (my converter ignores them).  
-I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://web.archive.org/*/www.geocities.com/Area51/Quadrant/3864/homeworld.htm)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
+I've created a map function, called "addBranch" (available in my Map Functions archive, [here](http://isometricland.net/homeworld/homeworld.php)), that distributes objects using a similar method to how nebulae are arranged in HW1. However, HOD files for the individual nebula chunks would still need to be created from scratch.
 
   
 **4. Resource Placement**  
