@@ -1,0 +1,1 @@
+*.ship > def_build.lua > def_research.lua > data:UI\Font\SmallFonts7.rcf > *.level > gamerules
