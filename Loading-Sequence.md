@@ -1,4 +1,4 @@
-Please expand the list to include additional steps.
+This list is incomplete. Please expand the list.
 
 1. *.ship
 2. def_build.lua
