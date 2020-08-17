@@ -1,4 +1,4 @@
-The sequence in which game files are loaded. This list is incomplete.
+The sequence in which game files are loaded. This list is incomplete and may branch.
 
 1. *.ship
 2. def_build.lua
