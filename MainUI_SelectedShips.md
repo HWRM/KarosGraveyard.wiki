@@ -1,7 +1,7 @@
 MainUI_SelectedShips(\<sSobGroupName\>)
 
 #### Description
-Get the ships that player is currently selected, and put them into <sSobGroupName>.
+Get the ships that player is currently selected, and put them into \<sSobGroupName\>.
 Note: This only works for local player and his/her ships. The function won't work in multiplayer.
 
 #### Example
