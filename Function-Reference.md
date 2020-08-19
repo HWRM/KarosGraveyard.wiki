@@ -542,6 +542,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [MainUI_DisableCommand](Function;-MainUI_DisableCommand)  
 - [MainUI_PopAllEnabledCommandStates](Function;-MainUI_PopAllEnabledCommandStates)  
 - [MainUI_PopEnabledCommandState](Function;-MainUI_PopEnabledCommandState)  
+- [MainUI_ScarEvent](Function;-MainUI_ScarEvent)  
+- [MainUI_SelectedShips](Function;-MainUI_SelectedShips)  
 - [MainUI_UserEventData](Function;-MainUI_UserEventData)  
 - [MainUI_UserEventData2](Function;-MainUI_UserEventData2)  
 - [math_and](Function;-math_and)  
