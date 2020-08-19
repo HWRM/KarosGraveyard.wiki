@@ -1,0 +1,24 @@
+MainUI_ScarEvent(\<sStringToEvaluate\>)
+
+#### Description
+Evaluates a string as a chunk, and applies it to current main rule.  
+Allow all manner of main rule functions & variable assignments to be called from within SP missions and gametypes. 
+This function is useful for UI elements and keybinds. However it doesn't work in multiplayer.
+
+#### Example
+
+(from FX:Galaxy Mod)
+onMouseClicked = [[MainUI_ScarEvent("NameSelected()")]],
+
+#### Arguments
+**\<sStringToEvaluate\>**: the string to evaluate.
+ 
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
+## Comments
+
+## Page Status
+Updated Formatting? Initial
+Updated for HWRM? Initial
