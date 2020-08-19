@@ -1,4 +1,4 @@
-MainUI_ScarEvent(\<sStringToEvaluate\>)
+MainUI_ScarEvent(<sStringToEvaluate>)
 
 #### Description
 Evaluates a string as a chunk, and applies it to current main rule.  
@@ -8,10 +8,11 @@ This function is useful for UI elements and keybinds. However it doesn't work in
 #### Example
 
 (from FX:Galaxy Mod)
+
 onMouseClicked = [[MainUI_ScarEvent("NameSelected()")]],
 
 #### Arguments
-**\<sStringToEvaluate\>**: the string to evaluate.
+**<sStringToEvaluate>**: the string to evaluate.
  
 #### Related Pages
 
