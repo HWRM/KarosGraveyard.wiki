@@ -41,7 +41,7 @@ The first 5 `sg_` variables are for the campaign. This essentially prevents AI f
     CpuResearch_Init()
     CpuMilitary_Init()
 
-It then calls the Init's for all the other subsections of the AI. This being generating a list of all ships, the Init for how it manages what to build, research & spend on military. The subsystem and resource Init's are strangely called in the `CpuBuild_Init()`. There is not a reason why, you can move them to default with the other Init's. Personally, I would move them to the default.
+It then calls the Init's for all the other subsections of the AI. This being generating a list of all ships, the Init for how it manages what to build, research & spend on military. The subsystem and resource Init's are strangely called in the `CpuBuild_Init()`. There is no particular reason why, you can move them to default with the other Init's. Personally, I would move them to the default.
 
 	  sg_kDemandResetValue = SelfRace_GetNumber("ai_demand_reset_value", 4.0)
 
@@ -57,7 +57,7 @@ Finally, it then gets `sg_kDemandResetValue` from the race that is being played,
 
 ## doai
 
-doai is an important function, as this is what runs your AI. Now despite it is important - it has a couple of error's for handling HW1 races.  But let's start with going through the function.
+doai is an important function, as this is what runs your AI. Now despite it's importance - it has a couple of error's for handling HW1 races.  But let's start with going through the function.
 
     function doai()
 	  CacheCurrentState();
@@ -186,7 +186,7 @@ It then calculates the threat of its chosen enemy (`s_militaryStrengthVersusTarg
 
 ## CalcOpenBuildChannels
 
-CalcOpenBuildChannels decides the amount of ships the AI use to build things. For example, if you have 2 carriers you will have 2 build slots.  
+CalcOpenBuildChannels decides the amount of ships the AI use to build things. For example, if you have 2 carriers you will have 4 build slots.  
 
     function CalcOpenBuildChannels()
 	  local numShipsBuildingShips = NumShipsBuildingShips()
@@ -200,7 +200,7 @@ CalcOpenBuildChannels decides the amount of ships the AI use to build things. Fo
 
 Firstly, it gets the number of ships building ships & subsystems (`numShipsBuildingShips` & `numShipsBuildingSubSystems`) and combines the number. It then also checks if anything is being researched (`researchItem`).
 
-Some races do not have subysystems, and if this is the case it ignores `numShipsBuildingSubSystems`. This check seems unnecessary, as `numShipsBuildingSubSystem()s` would probably be 0 anyway - but would need checking.
+Some races do not have subysystems, and if this is the case it ignores `numShipsBuildingSubSystems`. This check seems unnecessary, as `numShipsBuildingSubSystems()` would probably be 0 anyway - but would need checking.
 
 	local numItemsBuilding = numShipsBuilding + researchItem
 	local totalBuildShips = BuildShipCount()*2
@@ -208,7 +208,7 @@ Some races do not have subysystems, and if this is the case it ignores `numShips
 	local numRUs = GetRU()
 	sg_allowedBuildChannels = numCollecting/5;
 
-Next it combines the number of ships & subsystems being built and if something is being researched (`numItemsBuilding`), works out the amount of build ships (`totalBuildShips`) (*2 as you can build ships and subsystem at the same time). It gets the number of collectors collecting (`numCollecting`) and the players current RU's (`numRUs`).
+Next it combines the number of ships & subsystems being built and if something is being researched (`numItemsBuilding`), works out the amount of build ships (`totalBuildShips`) (*2 as you can build a ship and subsystem at the same time). It gets the number of collectors collecting (`numCollecting`) and the players current RU's (`numRUs`).
 
 It then works out the allowed build channels based on the amount of collectors collecting * 5. So, if a player has 20 collectors it will have 4 build channels.
 
@@ -216,7 +216,7 @@ It then works out the allowed build channels based on the amount of collectors c
       sg_allowedBuildChannels = BuildShipCount()*2 -- make it totalBuildShips
     end
 
-If build by ships is set to 1 (or more), the build channels are determined from ships count rather than number of collects.  It should just use the `totalBuildShips` variable for efficieny. HW1 races are set to 1.
+If build by ships is set to 1 (or more), the build channels are determined from ships count rather than number of collects.  It should just use the `totalBuildShips` variable for efficiency. HW1 races are set to 1.
 
     if (numRUs > 500) then
       sg_allowedBuildChannels = sg_allowedBuildChannels + (numRUs-500)/1000
@@ -235,7 +235,7 @@ It then scales the allowed build channels on the amount of cash the player has. 
       s_shipBuildQueuesFull = SelfRace_GetNumber("persona_build_ships_befull", 1.0)	-- 0.0 HW1
     end
 
-`adjBuildEst` gets a scalar from the race files that will artificially inflate how much ships it think's its building. The higher it is the less ships it will build at once.
+`adjBuildEst` gets a scalar from the race files that will artificially inflate how many ships it think's its building. The higher it is the less ships it will build at once.
 
 A boolean variable is initialised for if the queues are full (`s_shipBuildQueuesFull`) which if the amount of ships & subsystems that can be used at once is greater or equal to the number of ships currently being built * the `adjBuildEst` scalar, set ship queues to full (`s_shipBuildQueuesFull`). **`persona_build_ships_befull` is 0 across all races however meaning that this check will always be ignored. Should be changed on HW2 races in scripts/races/race/props/default.lua**
 
@@ -248,7 +248,7 @@ Next, if you are building more things than you are able to, remove the least nee
 
 ## SpendMoney
 
-Finally, one of the most important functions in default, is the SpendMoney. This is what trigger's functions to build ships & subsystem or research. This functions itself does not have any bugs, but it's a bit messy.
+Finally, one of the most important functions in default, is the SpendMoney. This is what trigger's functions to build a ship, subsystem or research. This function itself does not have any bugs, but it's a bit messy.
 
     function SpendMoney()
       if (s_numOpenBuildChannels > 0) then
@@ -264,7 +264,7 @@ Finally, one of the most important functions in default, is the SpendMoney. This
 
 Firstly, it checks if there are open build channels, if so, it then does its next check. 
 
-Next, if the AI is allowed to build (`sg_dobuild`), if it's build queues (`s_shipBuildQueuesFull`) aren't full, and if the research demand (`sg_reseachDemand`) is lower than 0 it will run `CpuBuild_Process()`. In the `CpuBuild_Process()` it decides to build something, it will return 1 otherwise it would return 0. If it returns 1 (to signify it build something). 
+Next, if the AI is allowed to build (`sg_dobuild`), if it's build queues (`s_shipBuildQueuesFull`) aren't full, and if the research demand (`sg_reseachDemand`) is lower than 0 it will run `CpuBuild_Process()`. In the `CpuBuild_Process()` if it does build something it will return 1, if it doesn't build something it returns 0.
 
 **It would then update the `s_numOpenBuildChannels`, but every race with `persona_build_open_chan_adjust` is set to 0. This is pointless for 2 reasons, 1) s_numOpenBuildChannels isn't used again and will be updated the next time `doai()` is run 2) all races have `persona_build_open_chan_adjust` set to 0 anyway**. It then increases the research demand (`sg_reseachDemand`) by 1 and set `buildHasBeenDone` to 1.
 
@@ -275,7 +275,7 @@ Next, if the AI is allowed to build (`sg_dobuild`), if it's build queues (`s_shi
         if (didResearch == 1) then
           sg_reseachDemand = -sg_kDemandResetValue
 
-Next it does a pointless check for `s_numOpenBuildChannels`, this is because it has already been checked. Next it checks if the AI is allowed to research (`sg_doresearch`). For a strange reason, the result of CpuResearch_Process() is placed in `didResearch` when it could just be in the if statement, but either way the function will run and if it does research something ti will return 1, otherwise it returns 0. If it was able to start researching something it then resets the research demand.
+Next it does a pointless check for `s_numOpenBuildChannels`, this is because it has already been checked. Next it checks if the AI is allowed to research (`sg_doresearch`). For a strange reason, the result of `CpuResearch_Process()` is placed in `didResearch` when it could just be in the if statement, but either way the function will run and if it does research something it will return 1, otherwise it returns 0. If it was able to start researching something it then resets the research demand.
 
           else
             if (sg_reseachDemand>=0 and sg_dobuild==1 and s_shipBuildQueuesFull==0 and buildHasBeenDone == 0) then
@@ -321,7 +321,7 @@ Here is a bug fixed & cleaned version of the function:
 # Summary
 The default.lua page does not do much decision making, but mostly runs initialisation's and run's functions which go on to do the decision making. It controls how much money to spend, if it can attack after the no rush time as well as calculates the size of its and its enemies’ military fleets and its build capacity.
 
-I will publish a cleaned a fix AI once this 7 part series is complete.
+I will publish a cleaned and fixed AI once this 7 part series is complete.
 
 ### Bugs:
 * (for races with `bigSpender` as 1, a hw1 race) If player has exactly 2800 cash the AI will not spend any money
