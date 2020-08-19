@@ -1,4 +1,4 @@
-MainUI_SelectedShips(<sSobGroupName>)
+MainUI_SelectedShips(\<sSobGroupName\>)
 
 #### Description
 Get the ships that player is currently selected, and put them into <sSobGroupName>.
@@ -9,7 +9,7 @@ Note: This only works for local player and his/her ships. The function won't wor
 MainUI_SelectedShips("selectedShips")
 
 #### Arguments
-<sSobGroupName>: the sobgroup that will be filled with.
+\<sSobGroupName\>: the sobgroup that will be filled with.
  
 #### Related Pages
 
