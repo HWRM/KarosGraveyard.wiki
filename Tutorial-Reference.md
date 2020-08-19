@@ -80,7 +80,7 @@ Modding tutorials for Homeworld Remastered.
 - [How do i get ai to build new ships???](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85182.html) (RelicNews)
 - [How to get AI to behave in singleplayer the way it does in multiplayer](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21997.html) (RelicNews) - See the "11th Sep 05" post
 - [Making the Keeper Build Ships Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-95007.html) (RelicNews)
-- [Description of the default.lua AI file](https://github.com/HWRM/KarosGraveyard/wiki/The-AI,-default.lua-(1-7))
+- [Description of the default.lua AI file](https://github.com/HWRM/KarosGraveyard/wiki/The-AI,-default.lua-(1-7)) by Bings
 
 #### User Interface
 - [A Simple Way to Display Text on the Screen](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57608.html) (RelicNews)
