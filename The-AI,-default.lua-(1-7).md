@@ -237,7 +237,7 @@ It then scales the allowed build channels on the amount of cash the player has. 
 
 `adjBuildEst` gets a scalar from the race files that will artificially inflate how much ships it think's its building. The higher it is the less ships it will build at once.
 
-A boolean variable is initialised for if the queues are full (`s_shipBuildQueuesFull`) which if the amount of ships & subsystems that can be used at once is greater or equal to the number of ships currently being built * the `adjBuildEst` scalar, set ship queues to full (`s_shipBuildQueuesFull`). **`persona_build_ships_befull` is 0 across all races however meaning that this check will always be ignored.**
+A boolean variable is initialised for if the queues are full (`s_shipBuildQueuesFull`) which if the amount of ships & subsystems that can be used at once is greater or equal to the number of ships currently being built * the `adjBuildEst` scalar, set ship queues to full (`s_shipBuildQueuesFull`). **`persona_build_ships_befull` is 0 across all races however meaning that this check will always be ignored. Should be changed on HW2 races in scripts/races/race/props/default.lua**
 
 	  if (s_numOpenBuildChannels <= -1.5) then		
 	    RemoveLeastNeededItem()		
@@ -326,7 +326,7 @@ I will publish a cleaned a fix AI once this 7 part series is complete.
 ### Bugs:
 * (for races with `bigSpender` as 1, a hw1 race) If player has exactly 2800 cash the AI will not spend any money
 * (for races with `bigSpender` as 1, a hw1 race) If the player has under 2800 cash it will ignore the check for if the player has less than 1800 cash
-* `persona_build_ships_befull` is 0 across all races (throttles amount race builds, would be used for HW1 races) (**FIX:** should be 1 one HW2 races)
+* `persona_build_ships_befull` is 0 across all races (throttles amount a race can build, would be used for HW1 races) (**FIX:** should be 1 one on HW2 races scripts/races/race/props/default.lua)
 * The no-rush time is over-compensated (by 6, 12 & 18 seconds) (is also doing the maths every 2 seconds, which is unnecessary)
 
 ### Potential bugs
