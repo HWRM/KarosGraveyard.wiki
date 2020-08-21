@@ -1,17 +1,14 @@
 **setEngineTrail(\<rNewObjectType\>, \<iIndex\>, \<fTrailLingerTime\>, \<sTrailTextureName\>, \<fBulgeFrequency\>, \<fTextureScrollFactor\>, \<fTextureScaleactor\>, \<fDiameterFactor\>)**  
   
 #### Description
-
-Fill me.
-
+Parameters for engine trails that follow behind each ship when in motion. Corresponding DAE/HOD joint must start at index EngineNozzle1 instead of EngineNozzle0.
   
 #### Example
-
-`setEngineTrail(NewShipType, 0, 4, "trail_ribbon.tga", 1, 2, 0.025, 3)`
-
+```lua
+setEngineTrail(NewShipType, 0, 4, "trail_ribbon.tga", 1, 2, 0.025, 3)`
+```
   
 #### Arguments
-
 **\<rNewObjectType\>**: [NewShipType](Dictionary;-NewShipType) or [NewMissileType](NewMissileType).  
 **\<iIndex\>**:  
 **\<fTrailLingerTime\>**:  
@@ -20,10 +17,8 @@ Fill me.
 **\<fTextureScrollFactor\>**:  
 **\<fTextureScaleactor\>**:  
 **\<fDiameterFactor\>**: thickness.
-
   
 #### Related Pages
-
 [Function Reference](Function-Reference)
 
 ## Comments
