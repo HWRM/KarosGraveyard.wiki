@@ -9,38 +9,9 @@ The in-game speed can be increased or decreased using keyboard shortcuts. This w
 1. Open your player configuration file in notepad located here: "HomeworldRM\Bin\Profiles\Profile1\PLAYERCFG.LUA"
 2. Put the following code in the ControlsOptions area of your file:
 ```lua
-{
-0,
-"TurboEnable(4)",
-0,
-0,
-"debugbind2",
-{
-16,
-220,
-},
-},
-{
-0,
-"TurboEnable(1)",
-0,
-0,
-"debugbind2",
-{
-17,
-220,
-},
-},
-{
-0,
-"TurboEnable(2)",
-0,
-0,
-"debugbind1",
-{
-220,
-},
-},
+{0,"TurboEnable(4)",0,0,"debugbind2",{16,220,},},
+{0,"TurboEnable(1)",0,0,"debugbind2",{17,220,},},
+{0,"TurboEnable(2)",0,0,"debugbind1",{220,},},
 ```
 
 ### Alternative Instructions
