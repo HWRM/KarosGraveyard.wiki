@@ -11,7 +11,7 @@ The tools will be installed to `C:\Program Files (x86)\Steam\steamapps\common\Ho
 Within the `\GBXTools\WorkshopTool\` directory exists `Archive.exe`. This is a command-line tool which can do various things with the compressed data files that store HWRM's moddable data.
 1. Open any Command Line Interface (CLI) on your machine (such as the Command Prompt), and cd into `Archive.exe`'s location: 
 ```bash
-cd C:\Program Files (x86)\Steam\steamapps\common\Homeworld\GBXTools\WorkshopTool
+cd "C:\Program Files (x86)\Steam\steamapps\common\Homeworld\GBXTools\WorkshopTool"
 ```
 2. The files we're after are the `xxx.big` files located in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld\HomeworldRM\Data`. I prefer to copy these into `Archive.exe`'s directory as it makes the commands much simpler. You can play around with it as you get more comfortable though. When modding, you only need to keep the files you actually want to change - do not bother to include any files you aren't modifying. That means if you want to make changes to a HW2 ship, you're *only* going to be interested in `HW2Ships.big`. I'll go forwards with this as an example.
 3. Extract the contents of the big into a folder:
