@@ -120,7 +120,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **HyperspaceCommand**
+### **HyperspaceCommand**
 
   
 
@@ -148,7 +148,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **CanAttack**
+### **CanAttack**
 
   
 
@@ -175,7 +175,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **GuardCommand**
+### **GuardCommand**
 
   
 
@@ -200,7 +200,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **Harvest**
+### **Harvest**
 
   
 
@@ -224,7 +224,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **CanBuildShips**
+### **CanBuildShips**
 
   
 
@@ -249,7 +249,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **FormHyperspaceGateCommand**
+### **FormHyperspaceGateCommand**
 
   
 
@@ -271,7 +271,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **HyperspaceViaGateCommand**
+### **HyperspaceViaGateCommand**
 
   
 
@@ -292,7 +292,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **CanBeCaptured**
+### **CanBeCaptured**
 
   
 
@@ -316,7 +316,7 @@ addAbility(NewShipType, "SalvageCommand", 1)
   
   
 
-- **CanBeSalvaged**
+### **CanBeSalvaged**
 
   
 
