@@ -6,7 +6,9 @@ Clears any tumble effect caused by [SobGroup_Tumble](https://github.com/HWRM/Kar
 
 #### Example
 
-`SobGroup_ClearTumble("my-group")`
+```lua
+SobGroup_ClearTumble("my-group")
+```
 
 #### Arguments
 
