@@ -30,5 +30,5 @@ Although [SobGroup_ClearTumble](https://github.com/HWRM/KarosGraveyard/wiki/Func
 
 ## Page Status
 
-- Updated Formatting? Initial
-- Updated for HWRM? Initial
+- Updated Formatting? Yes
+- Updated for HWRM? N/A
