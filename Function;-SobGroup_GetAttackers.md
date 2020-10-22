@@ -9,7 +9,6 @@ Creates the group, after emptying it, if it does not already exist.
 #### Example
 
 `SobGroup_GetAttackers("Universe_TeamShips1", "allEnemySob")`
-
   
 #### Arguments
 
@@ -19,10 +18,11 @@ Creates the group, after emptying it, if it does not already exist.
   
 #### Related Pages
 
+[SobGroup_ClearTumble](#)
 [FunctionReference](Function-Reference)
 
 ## Comments
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes 
