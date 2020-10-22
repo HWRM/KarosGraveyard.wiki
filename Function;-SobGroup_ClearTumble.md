@@ -18,7 +18,7 @@ SobGroup_ClearTumble("my-group")
 
 #### Related Pages
 
-- [SobGroup_Tumble](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_Tumble)
+- [SobGroup_Tumble](Function;-SobGroup_Tumble)
 - [FunctionReference](Function-Reference)
 
 ## Comments
