@@ -2,7 +2,7 @@
 
 #### Description
 
-Clears any tumble effect caused by [SobGroup_Tumble](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_Tumble).
+Clears any tumble effect caused by [SobGroup_Tumble](Function;-SobGroup_Tumble).
 
 #### Example
 
