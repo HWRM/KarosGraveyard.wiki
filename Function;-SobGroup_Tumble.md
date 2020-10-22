@@ -6,7 +6,9 @@ Causes ships in `sSobGroupName` to _tumble_, meaning their pitch/yaw/roll values
 
 #### Example
 
-`SobGroup_Tumble("my-group", { 0.75, 0.0, -0.75 })`
+```lua
+SobGroup_Tumble("my-group", { 0.75, 0.0, -0.75 })
+```
 
 #### Arguments
 
