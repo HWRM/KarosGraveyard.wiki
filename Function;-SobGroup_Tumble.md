@@ -19,14 +19,14 @@ SobGroup_Tumble("my-group", { 0.75, 0.0, -0.75 })
 
 #### Related Pages
 
-- [SobGroup_ClearTumble](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_ClearTumble)
+- [SobGroup_ClearTumble](Function;-SobGroup_ClearTumble)
 - [FunctionReference](Function-Reference)
 
 ## Comments
 
 Be careful not to call this function with high values in `tTumbleVector`, or repeatedly call this function again and again with vector values which will only increase - ships can begin spinning wildly out of control and will be immobile/unusable until they finally slow down (which can be minutes).
 
-Although [SobGroup_ClearTumble](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_ClearTumble) exists, it's generally unnecessary to use if the target ships aren't tumbling too wildly, as calling `SobGroup_Tumble` does not prevent ships from moving/righting themselves.
+Although [SobGroup_ClearTumble](Function;-SobGroup_ClearTumble) exists, it's generally unnecessary to use if the target ships aren't tumbling too wildly, as calling `SobGroup_Tumble` does not prevent ships from moving/righting themselves.
 
 ## Page Status
 
