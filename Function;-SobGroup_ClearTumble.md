@@ -25,5 +25,5 @@ Although this function exists, it's generally unnecessary to use if the target s
 
 ## Page Status
 
-Updated Formatting? Initial
-Updated for HWRM? Initial
+- Updated Formatting? Initial
+- Updated for HWRM? Initial
