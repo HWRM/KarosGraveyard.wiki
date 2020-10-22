@@ -18,11 +18,10 @@ Creates the group, after emptying it, if it does not already exist.
   
 #### Related Pages
 
-[SobGroup_ClearTumble](#)
 [FunctionReference](Function-Reference)
 
 ## Comments
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Yes 
+Updated for HWRM? Initial
