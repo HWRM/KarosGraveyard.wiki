@@ -1,7 +1,7 @@
-**addMagneticField(\<rShipTable\>,\<sFieldType\>,\<iRadius\>,\<iMissileBlockPercent\>,\<sMissileBlockEffect>,\<iBulletBlockPercent\>,\<iBulletBlockPercent\>,\<sBulletBlockEffect\>,\<iInstantBlockPercent\>,<sInstantBlockEffect\>,\<sFieldEffect\>)**
+**addMagneticField(\<rShipTable\>,\<sFieldType\>,\<iRadius\>,\<iMissilePassPercent\>,\<sMissileBlockEffect>,\<iBulletBlockPercent\>,\<iBulletPassPercent\>,\<sBulletBlockEffect\>,\<iInstantPassPercent\>,<sInstantBlockEffect\>,\<sFieldEffect\>)**
 
 #### Description
-Adds a field of \<sFieldType\> to a ship.
+Adds a field of `<sFieldType>` to a ship.
 
 #### Example
 ```lua
@@ -12,11 +12,11 @@ addMagneticField(NewShipType,"MagneticField",1000,99,"defenseField_generic",15,"
 **\<rShipTable\>**: Reference to the ship; this should be `NewShipType`.  
 **\<sFieldType\>**: The type of field; only `"MagneticField"` seems available.  
 **\<iRadius\>**: Radius (in meters?) (from ship origin?) of field effect.  
-**\<iMissileBlockPercent\>**: Percentage of missiles blocked by field effect.  
+**\<iMissilePassPercent\>**: Percentage of missiles _not_ blocked by field effect.  
 **\<sMissileBlockEffect\>**: Reference to FX played when missile is blocked.  
-**\<iBulletBlockPercent\>**: Percentage of bullets blocked by field effect.  
+**\<iBulletPassPercent\>**: Percentage of bullets _not_ blocked by field effect.  
 **\<sBulletBlockEffect\>**: Reference to FX played when bullet is blocked.  
-**\<iInstantBlockPercent\>**: Percentage of instant hit weapons blocked by field effect.  
+**\<iInstantPassPercent\>**: Percentage of instant hit weapons _not_ blocked by field effect.  
 **\<sInstantBlockEffect\>**: Reference to FX played when instant hit weapon is blocked.
 **\<sFieldEffect\>**: Reference to FX played when MagneticField is active.
 
@@ -27,6 +27,8 @@ addMagneticField(NewShipType,"MagneticField",1000,99,"defenseField_generic",15,"
 - [Function Reference](Function-Reference)
 
 ## Comments
+
+Keep in mind the numbers supplied indicate the amount of weapon fire that should _pass through_ the magnetic field, and not the percentage _blocked_. That is, given a value of `100`, 100% of weapon fire will pass through.
 
 ## Page Status
 Updated Formatting? Yes  
