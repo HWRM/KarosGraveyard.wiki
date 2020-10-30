@@ -42,9 +42,9 @@ SobGroup abilities. These are just named number references which can be passed t
 | `AB_Custom`                          | `31`  | Such as hw1 gravwell ability                                                                          |
 
 #### Related Pages
-[Variable Reference](Variable-Reference)
-[SobGroup_CanDoAbility](Function;-SobGroup_CanDoAbility)
-[SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)
+[Variable Reference](Variable-Reference)  
+[SobGroup_CanDoAbility](Function;-SobGroup_CanDoAbility)  
+[SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)  
 
 ## Comments
 
