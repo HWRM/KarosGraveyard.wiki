@@ -2,7 +2,7 @@
   
 #### Description
 
-Returns `1` if **any** member of \<sQuerySobGroup\> is in \<sSourceSobGroup\>, else `0`.
+Returns `1` if **any** member of `sQuerySobGroup` is in `sSourceSobGroup`, else `0`.
 
 #### Example
 
