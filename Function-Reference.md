@@ -833,6 +833,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [SobGroup_FillSobGroupInVolume](Function;-SobGroup_FillSobGroupInVolume)  
 - [SobGroup_FillSubstract](Function;-SobGroup_FillSubstract)  
 - [SobGroup_FillUnion](Function;-SobGroup_FillUnion)  
+- [SobGroup_FilterExclude](Function;-SobGroup_FilterExclude)
+- [SobGroup_FilterInclude](Function;-SobGroup_FilterInclude)
 - [SobGroup_FollowPath](Function;-SobGroup_FollowPath)  
 - [SobGroup_ForceStayDockedIfDocking](Function;-SobGroup_ForceStayDockedIfDocking)  
 - [SobGroup_FormHyperspaceGate](Function;-SobGroup_FormHyperspaceGate)  
