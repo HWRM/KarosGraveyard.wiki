@@ -52,7 +52,7 @@ Credit to [this post](https://forums.gearboxsoftware.com/t/selection-filerinclud
 
 #### Related Pages
 
-- [FunctionReference](Function-Reference)
+- [Function Reference](Function-Reference)
 - [SobGroup Abilities List](Variable;-Abilities)
 - [addAbility Abilities List](Function;-addAbility)
 - [SobGroup_FilterExclude](Function;-SobGroup_FilterExclude)
