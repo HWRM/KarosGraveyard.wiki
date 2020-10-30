@@ -33,6 +33,22 @@ SobGroup_FilterInclude("ships-currently-repairing", "my-group", "currentcommand"
 | `"attackfamily"`        |                                                                                                                                                                      | Presumably any valid attack family. See the [FamilyList](Variable;-FamilyList) variable reference.                                                                             |
 | `"displayfamily"`       |                                                                                                                                                                      | Presumably any valid display family. See the [FamilyList](Variable;-FamilyList) variable reference.                                                                            |
 
+`sFilterType` may _also_ potentially be one of these:
+
+```
+ShipClass
+AutoformationFamily
+UnitCapsFamily
+ScriptFlagsSetAll
+ScriptFlagsSetAny
+Health
+Awake
+ScriptFlagsUnset
+NearPoint
+SquadronList
+```
+
+Credit to [this post](https://forums.gearboxsoftware.com/t/selection-filerinclude-selection-filterexclude/1865530/2) on the GBX forums.
 
 #### Related Pages
 
