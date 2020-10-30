@@ -14,14 +14,14 @@ Note: to activate an ability us [SobGroup_AbilityActivate](Function;-SobGroup_Ab
 #### Arguments
 
 **\<sSobGroupName\>**: the name of the sobgroup.  
-**\<iAbility\>**: Valid abilities are [listed here](Variable;-Abilities)
+**\<iAbility\>**: Valid abilities are [listed here](Variable;-Abilities).
 
   
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)
+[Abilities list](Variable;-Abilities)
+[Function Reference](Function-Reference)  
+[SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)  
 
 ## Comments
 
