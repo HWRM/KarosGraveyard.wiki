@@ -19,7 +19,7 @@ Note: to activate an ability us [SobGroup_AbilityActivate](Function;-SobGroup_Ab
   
 #### Related Pages
 
-[Abilities list](Variable;-Abilities)
+[Abilities list](Variable;-Abilities)  
 [Function Reference](Function-Reference)  
 [SobGroup_AbilityActivate](Function;-SobGroup_AbilityActivate)  
 
