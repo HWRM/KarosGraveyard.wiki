@@ -5,7 +5,7 @@
 Extremely useful catch-all function for finding most things out about a given group. Used heavily in `kasutil.lua`. Note: string arguments passed for `sFilterType` and `sFilterParam` are case insensitive.
 
 ---
-See the reference for [SobGroup_FilterInclude](Function;-SobGroup_FilterInclude) for details.
+**See the reference for [SobGroup_FilterInclude](Function;-SobGroup_FilterInclude) for details.**
 
 ---
 
