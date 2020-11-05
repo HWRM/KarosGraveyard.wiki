@@ -2,7 +2,8 @@ The Tool Directory is a repository for older modding tools that can be used with
 
 If you've got an old tool lurking on your hard drive, then please add it here. This ensures all current and future modders have access to the tool, without risk of it being lost as niche sites go offline.
 
-Link: https://github.com/HWRM/KarosGraveyard/tree/master/tool
+Link: 
+https://github.com/HWRM/KarosGraveyard/tree/master/Tool
 
 
 ### Contributing
