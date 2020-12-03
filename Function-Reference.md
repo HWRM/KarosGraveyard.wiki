@@ -749,6 +749,8 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [setPatchVol](Function;-setPatchVol)  
 - [setPauseTime](Function;-setPauseTime)  
 - [setPenetration](Function;-setPenetration)  
+- [setRangeBoost](Function;-setRangeBoost)  
+- [setRangeByStance](Function;-setRangeByStance)  
 - [setSensorsManagerCameraDistances](Function;-setSensorsManagerCameraDistances)
 - [setSpecialDieTime](Function;-setSpecialDieTime)
 - [SetSpeechFolder](Function;-SetSpeechFolder)  
