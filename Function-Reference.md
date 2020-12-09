@@ -712,6 +712,7 @@ List of functions regardless of scope (the environment) for Homeworld Remastered
 - [setBallistics](Function;-setBallistics)  
 - [setConcurrentBuildLimit](Function;-setConcurrentBuildLimit)  
 - [setDamageFalloff](Function;-setDamageFalloff) 
+- [setDamageMultFactor](Function;-setDamageMultFactor) 
 - [setDefaultMusic](Function;-setDefaultMusic)  
 - [setDetailLevel](Function;-setDetailLevel)  
 - [setDustCloudAmbient](Function;-setDustCloudAmbient)  
