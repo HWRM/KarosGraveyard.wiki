@@ -1,3 +1,5 @@
+**setRangeByStance(\<tObjectType\>, \<fPassive\>, \<fNeutral\>, \<Aggressive\>)**
+
 #### Description
 
 #### Example
@@ -7,14 +9,12 @@ setRangeByStance(NewWeaponType, 1.0, 1.0, 1.0)
 
 #### Arguments
 
-#### Notes
-
 #### Scope
 - [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
-
-[Function Reference](Function-Reference)
+- [Function Reference](Function-Reference)
 
 ## Comments
 
