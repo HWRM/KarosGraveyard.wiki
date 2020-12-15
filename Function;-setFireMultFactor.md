@@ -12,7 +12,7 @@ setFireMultFactor(NewWeaponType, 1.0);
 **\<fValue\>:**  
   
 #### Scope  
-[Weapon](Scope;-Weapon) 
+[Weapon](Scope;-Weapon)
 
 ## Comments
 
