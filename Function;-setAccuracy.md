@@ -15,12 +15,9 @@
 **\<bEnable\>**: enables/disables the ability. 0 means that the ability is added by something else, while 1 means that the ship has that ability from the beginning.  
 **\<vFamilyName1\>** to **\<vFamilyNameN\>**: the name of a family.  
 **\<fValue1\>** to **\<fValueN\>**: the accuracy multiplier versus the named family. Must be between 0 and 1.
-
   
 #### Scope  
-
-- [Object Scope](Scope;-Object)
-
+[Weapon](Scope;-Weapon)
   
 #### Related Pages
 
