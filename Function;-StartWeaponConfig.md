@@ -1,7 +1,7 @@
-**[StartWeaponConfig](Function;-StartWeaponConfig)(\<sWeaponName\>, \<sWeaponType\>, \<sWeaponFireType\>, \<sWeaponFireName\>, \<sActivation\>, \<fWeaponFireSpeed\>, \<fWeaponFireRange\>, \<fWeaponFireRadius\>, \<fWeaponFireLifetime\>, \<fWeaponFireMisc1\>, \<iWeaponFireAxis\>, \<iMaxEffectsSpawned\>, \<iUseVelocityPred\>, \<iCheckLineOfFire\>, \<fFireTime\>, \<fBurstFireTime\>, \<fBurstWaitTime\>, \<iShootAtSecondaries\>, \<iShootAtSurroundings\>, \<fMaxAzimuthSpeed\>, \<fMaxDeclinationSpeed\>, \<fSpeedMultiplierWhenPointingAtTarget\>, \<sWeaponShieldPenetration\>, \<iTrackTargetsOutsideRange\>, \<fWaitUntillCodeRedState\>, \<iInstantHitThreshold\>)**  
+**StartWeaponConfig(\<sWeaponName\>, \<sWeaponType\>, \<sWeaponFireType\>, \<sWeaponFireName\>, \<sActivation\>, \<fWeaponFireSpeed\>, \<fWeaponFireRange\>, \<fWeaponFireRadius\>, \<fWeaponFireLifetime\>, \<fWeaponFireMisc1\>, \<iWeaponFireAxis\>, \<iMaxEffectsSpawned\>, \<iUseVelocityPred\>, \<iCheckLineOfFire\>, \<fFireTime\>, \<fBurstFireTime\>, \<fBurstWaitTime\>, \<iShootAtSecondaries\>, \<iShootAtSurroundings\>, \<fMaxAzimuthSpeed\>, \<fMaxDeclinationSpeed\>, \<fSpeedMultiplierWhenPointingAtTarget\>, \<sWeaponShieldPenetration\>, \<iTrackTargetsOutsideRange\>, \<fWaitUntillCodeRedState\>, \<iInstantHitThreshold\>)**  
   
 #### Description
-This function is called within a ".wepn" file, and defines the characteristics of a weapon, such as projectile graphics, muzzle velocity, maximum range, and rate of fire. Call [StartWeaponConfig](Function;-StartWeaponConfig) only once per ".wepn" file.
+This function is called within a ".wepn" file, and defines the characteristics of a weapon, such as projectile graphics, muzzle velocity, maximum range, and rate of fire. Call StartWeaponConfig only once per ".wepn" file.
 
   
 #### Example
