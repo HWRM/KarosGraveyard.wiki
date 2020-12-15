@@ -1,4 +1,4 @@
-**setAccuracy(\<vObjectType\>, \<fDefault\>, {\<vFamilyName1\> = \<fValue1\>,}, {\<vFamilyName2\> = \<fValue2\>,}, ... , {\<vFamilyNameN\> = \<fValueN\>,},)**  
+**setAccuracy(\<vObjectType\>, \<fDefault\>, {\<vFamilyName1\> = \<fValue1\>}, {\<vFamilyName2\> = \<fValue2\>}, ... , {\<vFamilyNameN\> = \<fValueN\>})**  
   
 #### Description
 Sets a default accuracy for the weapon with override values on a per-family basis. If a weapon is set to 0 accuracy against a family it will not target that family.
