@@ -1,8 +1,12 @@
-- [setFireMultFactor](Function;-setFireMultFactor)
-- [StartWeaponConfig](Function;-StartWeaponConfig)
+### Scope for Functions used in .wepn files.
+
+- [addAnimTurretSound](Function; addAnimTurretSound)
 - [AddWeaponResult](Function;-AddWeaponResult)
-- [setPenetration](Function;-setPenetration)
 - [setAccuracy](Function;-setAccuracy)
 - [setAngles](Function;-setAngles)
-- [setMiscValues](Function;-setMiscValues)
 - [setFireMultFactor](Function;-setFireMultFactor)
+- [setLifetimeMult](Function; setLifetimeMult)
+- [setMiscValues](Function;-setMiscValues)
+- [setMissProperties](Function; setMissProperties)
+- [setPenetration](Function;-setPenetration)
+- [StartWeaponConfig](Function;-StartWeaponConfig)
