@@ -5,6 +5,7 @@ addAnimTurretSound(NewWeaponType,"Data:Sound/SFX/ETG/SPECIAL/SPECIAL_ABILITIES_T
 
 #### Scope
 - [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
