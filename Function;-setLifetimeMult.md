@@ -3,8 +3,9 @@
 setLifetimeMult(NewWeaponType, 1.65);
 ```
 
-#### Scope
+#### Scope  
 - [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
