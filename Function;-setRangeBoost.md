@@ -22,4 +22,4 @@ setRangeBoost(NewWeaponType, 1.0)
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
