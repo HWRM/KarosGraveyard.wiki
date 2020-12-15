@@ -1,3 +1,7 @@
+**setLifetimeMult(\<tObjectType\>, \<fValue\>)**
+
+#### Description
+
 #### Example
 ```lua
 setLifetimeMult(NewWeaponType, 1.65);
