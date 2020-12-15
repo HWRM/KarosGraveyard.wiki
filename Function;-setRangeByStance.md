@@ -8,6 +8,10 @@ setRangeByStance(NewWeaponType, 1.0, 1.0, 1.0)
 ```
 
 #### Arguments
+- **\<tObjectType\>**: 
+- **\<fPassive\>**:
+- **\<fNeutral\>**:
+- **\<Aggressive\>**:
 
 #### Scope
 - [Object](Scope;-Object)
@@ -20,4 +24,4 @@ setRangeByStance(NewWeaponType, 1.0, 1.0, 1.0)
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
