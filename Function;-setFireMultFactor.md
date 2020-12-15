@@ -8,11 +8,11 @@ setFireMultFactor(NewWeaponType, 1.0);
 ```
 
 #### Arguments
-**\<rWeaponTable\>:** Reference to the weapon; this should be `NewWeaponType`.  
-**\<fValue\>:**  
+- **\<rWeaponTable\>:** Reference to the weapon; this should be `NewWeaponType`.  
+- **\<fValue\>:**  
   
 #### Scope  
-[Weapon](Scope;-Weapon)
+- [Weapon](Scope;-Weapon)
 
 ## Comments
 
