@@ -39,7 +39,9 @@ This function is called within a ".wepn" file, and defines the characteristics o
 25. **\<fWaitUntillCodeRedState\>:** Animation hookup. With this set, the weapon cannot fire untill the Code Red Animation finishes. (See the Vaygr Missile Frigate.)
 26. **\<iInstantHitThreshold\>:** If the target has less than this health, the beam will go through the target ship.
 
-  
+#### Scope  
+[Weapon](Scope;-Weapon)
+
 #### Related Pages
 
 [AddWeaponResult](Function;-AddWeaponResult)
