@@ -20,11 +20,11 @@ setAngles(NewWeaponType, 0, -180, 180, -5, 60)
 - **\<fMaxDeclination\>**: Specifies the maximum declination (vertical tracking) of a turret, in degrees. That is, how far a turret's barrels may swivel up. This is in relation to the turret's orientation. (See **\<fMinDeclination\>**.)
 
 #### Scope  
+- [Object](Scope;-Object)
 - [Weapon](Scope;-Weapon)
   
 #### Related Pages
 - [Function Reference](Function-Reference)
-- [Object Scope](Scope;-Object)
 - [StartShipWeaponConfig](Function;-StartShipWeaponConfig)
 - [StartWeaponConfig](Function;-StartWeaponConfig)
 
