@@ -1,3 +1,5 @@
+**setRangeBoost(\<tObjectType\>, \<fValue\>)**
+
 #### Description
 
 #### Example
@@ -6,15 +8,15 @@ setRangeBoost(NewWeaponType, 1.0)
 ```
 
 #### Arguments
-
-#### Notes
+- **\<tObjectType\>**:
+- **\<fValue\>**:
 
 #### Scope
 - [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
-
-[Function Reference](Function-Reference)
+- [Function Reference](Function-Reference)
 
 ## Comments
 
