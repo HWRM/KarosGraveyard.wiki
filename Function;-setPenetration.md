@@ -18,6 +18,8 @@ This function is called within a ".wepn" file, and is used to determine a weapon
 4.  **\<sFamily1\>** to **\<sFamilyN\>**: Name of an armor family that has an exception to the default penetration value. One exception may be defined for each armor family. Possible values are the names of the armor families as defined in the familylist.lua file.
 5.  **\<fPenetration1\>** to **\<fPenetrationN\>**: Penetration value for each corresponding armor family exception. (See **\<fDefaultPenetration\>**.)
 
+#### Scope  
+[Weapon](Scope;-Weapon)
   
 #### Related Pages
 
