@@ -20,6 +20,8 @@ This function must be called from within a ".wepn" file.
 5.  **\<fMinDeclination\>**: Specifies the minimum declination (vertical tracking) of a turret, in degrees. That is, how far a turret's barrels may swivel down. This is in relation to the turret's orientation. This value determines how far a turret may aim up if the turret is mounted on on the bottom of a ship, and how far it may aim right if mounted vertically on the left side.
 6.  **\<fMaxDeclination\>**: Specifies the maximum declination (vertical tracking) of a turret, in degrees. That is, how far a turret's barrels may swivel up. This is in relation to the turret's orientation. (See **\<fMinDeclination\>**.)
 
+#### Scope  
+[Weapon](Scope;-Weapon)
   
 #### Related Pages
 
