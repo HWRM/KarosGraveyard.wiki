@@ -20,7 +20,9 @@ This function is called in a ".wepn" file, and is used to define the effect that
 6.  **\<fMaximumEffect\>**: The maximum power of the specified Effect, such as maximum damage. Set this to 0 if sSpawnedWeaponEffect is set.
 7.  **\<sSpawnedWeaponEffect\>**: This is a weapon effect that is spawned if **\<sEffect\>** equals "SpawnWeaponFire" and the Condition is met. Generally, the name of another weapon is input here, most notably those that create areas of effect (e.g., "hgn_smallempburst" and "hgn_burstcannonburst").
 
-  
+#### Scope  
+[Weapon](Scope;-Weapon)
+
 #### Related Pages
 
 [Function Reference](Function-Reference)
