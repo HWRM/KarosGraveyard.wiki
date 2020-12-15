@@ -1,8 +1,8 @@
-Function; setFireMultFactor
-Function; StartWeaponConfig
-Function; AddWeaponResult
-Function; setPenetration
-Function; setAccuracy
-Function; setAngles
-Function; setMiscValues
-Function; setFireMultFactor
+[setFireMultFactor](Function;-setFireMultFactor)
+[StartWeaponConfig](Function;-StartWeaponConfig)
+[AddWeaponResult](Function;-AddWeaponResult)
+[setPenetration](Function;-setPenetration)
+[setAccuracy](Function;-setAccuracy)
+[setAngles](Function;-setAngles)
+[setMiscValues](Function;-setMiscValues)
+[setFireMultFactor](Function;-setFireMultFactor)
