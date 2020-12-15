@@ -1,4 +1,4 @@
-### Scope for Functions used in .wepn files.
+### Scope for Functions used in `.wepn` files.
 
 - [addAnimTurretSound](Function;-addAnimTurretSound)
 - [AddWeaponResult](Function;-AddWeaponResult)
