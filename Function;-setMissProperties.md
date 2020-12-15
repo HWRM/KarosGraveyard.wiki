@@ -18,6 +18,7 @@ setMissProperties(NewWeaponType, 0.02, 0.04, 0.20, 0.35, 0.55, 0.65);
 **\<fLifetime\>**: Lifetime of bullet marked as a miss.
 
 #### Scope  
+- [Weapon](Scope;-Weapon)
 
 ## Comments
 - Miss Cone: In Homeworld 2 accuracy modeling, if a bullet is marked as a miss, bullet steering was turned off and “noise” was added to the bullet trajectory to make it fire off-center. The amount of noise added to the initial trajectory (up or down plus left or right) created a miss cone. The miss cone is now definable on a per weapon basis and can be expanded or contracted (to zero).
