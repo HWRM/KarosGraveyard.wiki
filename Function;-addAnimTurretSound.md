@@ -1,7 +1,12 @@
+**addAnimTurretSound(\<tShipTable\>, \<sPath\>)**
+
 #### Example
 ```lua
 addAnimTurretSound(NewWeaponType,"Data:Sound/SFX/ETG/SPECIAL/SPECIAL_ABILITIES_TURRET_ON");
 ```
+#### Arguments
+- **\<tShipTable\>**:
+- **\<sPath\>**:
 
 #### Scope
 - [Object](Scope;-Object)
@@ -11,7 +16,7 @@ addAnimTurretSound(NewWeaponType,"Data:Sound/SFX/ETG/SPECIAL/SPECIAL_ABILITIES_T
 - [Function Reference](Function-Reference)
 
 ## Comments
-Found in `.wepn` files.
+- Found in `.wepn` files.
 
 ## Page Status
 Updated Formatting? Yes  
