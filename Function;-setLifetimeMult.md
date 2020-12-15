@@ -7,6 +7,10 @@
 setLifetimeMult(NewWeaponType, 1.65);
 ```
 
+#### Arguments
+- **\<tObjectType\>**: Reference to the weapon; this should be `NewWeaponType`.
+- **\<fValue\>**:
+
 #### Scope  
 - [Object](Scope;-Object)
 - [Weapon](Scope;-Weapon)
