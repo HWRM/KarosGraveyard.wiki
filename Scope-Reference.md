@@ -28,17 +28,28 @@ List of functions specific to scope for Homeworld Remastered.
 - [Madstate](Scope;-Madstate)
 - [Matvec](Scope;-Matvec)
 
+#### N
+- [Nebula](Scope;-Nebula)
+
 #### O
 - [Object](Scope;-Object)
 
+#### R
+- [Resource](Scope;-Resource)
+
 #### S
+- [Ship](Scope;-Ship)
 - [SpeechLogic](Scope;-SpeechLogic)
 - [Subtitle](Scope;-Subtitle)
+- [SubSystem](Scope;-SubSystem)
 
 #### U
 - [UI](Scope;-UI)
 - [UnitCaps](Scope;-UnitCaps)
 - [Unknown](Scope;-Unknown)
+
+#### W
+- [Weapon](Scope;-Weapon)
 
 
 ## Comments
