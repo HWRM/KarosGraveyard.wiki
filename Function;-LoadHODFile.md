@@ -13,6 +13,7 @@ LoadHODFile(NewSubSystemType, 1)
 - **\<bEnable\>:** 0 = false, 1 = true.
 
 #### Scope
+- [Missile](Scope;-Missile)
 - [Object](Scope;-Object)
 - [SubSystem](Scope;-SubSystem)
 
