@@ -1,7 +1,7 @@
-**addCustomCode()**  
+**addCustomCode(\<sPath\>)**  
   
 #### Description
-- Allows you to call an external .lua file. 
+Allows you to call an external .lua file. 
   
 #### Example
 ```lua
@@ -10,8 +10,9 @@ addCustomCode(NewShipType,"data:Ship/Kus_Mothership/Kus_Mothership.lua","Load_Ku
 
 #### Arguments
   
-#### Scope  
-[Object](Scope;-Object)
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 ## Comments
 
