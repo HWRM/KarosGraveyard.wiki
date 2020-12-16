@@ -15,6 +15,7 @@ setBallistics(NewWeaponType,0,0.9);
 **\<fFireBehind\>**: Valid values from 0.0 (minimum deflection) to 1.0 (maximum deflection).
 
 #### Scope
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
