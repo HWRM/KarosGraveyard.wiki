@@ -9,12 +9,13 @@ setConcurrentBuildLimit(NewShipType,0,2);
 ```
 
 #### Arguments
-**\<rShipTable\>**: Reference to the ship; this should be `NewShipType`.  
-**\<bBuildType\>**: Ship can build multiple ships; `1` for no and `0` for yes.  
-**\<iBuildMode\>**: Number of possible concurrent build queues.
+- **\<rShipTable\>**: Reference to the ship; this should be `NewShipType`.  
+- **\<bBuildType\>**: Ship can build multiple ships; `1` for no and `0` for yes.  
+- **\<iBuildMode\>**: Number of possible concurrent build queues.
 
 #### Scope
-[Object](Scope;-Object)
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
@@ -24,4 +25,4 @@ setConcurrentBuildLimit(NewShipType,0,2);
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Yes
+Updated for HWRM? Yes  
