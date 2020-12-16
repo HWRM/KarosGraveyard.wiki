@@ -1,5 +1,8 @@
 .resource files
 
+#### Scope
+- [Missile](Scope;-Missile)
+
 #### Related Pages
 [Resource Variable Reference](Variable;-Resource)
 
