@@ -25,5 +25,5 @@ LoadModel(NewShipType, 1)
 ## Comments
 
 ## Page Status
-Updated Formatting? Yes
-Updated for HWRM? Yes
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
