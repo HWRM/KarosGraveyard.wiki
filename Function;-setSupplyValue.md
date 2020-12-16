@@ -15,6 +15,7 @@ setSupplyValue(NewShipType, "Resource", 1.0)
 
 #### Scope
 - [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function;-Reference)
