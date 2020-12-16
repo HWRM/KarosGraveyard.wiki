@@ -10,6 +10,7 @@ loadShipPatchList(NewShipType,"data:sound/sfx/ship/",0,"Hiigaran/Carrier/Engines
 #### Arguments
   
 #### Scope  
+- [Missile](Scope;-Missile)
 - [Object](Scope;-Object)
 - [Ship](Scope;-Ship)
 - [SubSystem](Scope;-SubSystem)
