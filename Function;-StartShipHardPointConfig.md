@@ -9,8 +9,9 @@ Note: See this [discussion](http://web.archive.org/web/http://forums.relicnews.c
 
   
 #### Example
-
-`StartShipHardPointConfig(NewShipType, "Production 1", "HardPoint_Production1", "System", "Production", "Destroyable", "", "Vgr_C_Production_Fighter", "Vgr_C_Production_Corvette", "Vgr_C_Production_Frigate", "", "", "", "", "")`  
+```lua
+StartShipHardPointConfig(NewShipType, "Production 1", "HardPoint_Production1", "System", "Production", "Destroyable", "", "Vgr_C_Production_Fighter", "Vgr_C_Production_Corvette", "Vgr_C_Production_Frigate", "", "", "", "", "")
+```
 Note: the above example defines a hardpoint on a Vaygr carrier, able to build one of the three production facilities.
 
   
@@ -25,14 +26,16 @@ Note: the above example defines a hardpoint on a Vaygr carrier, able to build on
 **\<sDefaultSubsystem\>:** the name of the subsystem that appears here by default (e.g. when the ship is built).  
 **\<sFittingSubsystem1\>** to **\<sFittingSubsystem8\>**: the names of the subsystems that can be built on this hardpoint.
 
-  
+#### Notes
+
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
+
 #### Related Pages
-
-[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23059.html)
-
-[Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57202.html)
-
-[Function Reference](Function-Reference)
+- [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23059.html)
+- [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57202.html)
+- [Function Reference](Function-Reference)
 
 ## Comments
 
