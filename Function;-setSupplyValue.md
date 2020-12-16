@@ -24,4 +24,4 @@ setSupplyValue(NewShipType, "Resource", 1.0)
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
