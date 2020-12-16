@@ -19,6 +19,7 @@ setEngineTrail(NewShipType, 0, 4, "trail_ribbon.tga", 1, 2, 0.025, 3)`
 **\<fDiameterFactor\>**: thickness.
 
 #### Scope
+- [Missile](Scope;-Missile)
 - [Object](Scope;-Object)
 - [Ship](Scope;-Ship)
 
