@@ -31,11 +31,14 @@ SpawnSalvageOnDeath(NewShipType,"Slv_Chunk_Lrg03",1, 0.40,0,0,0, 0,0,0,50,0,0,0,
 - **\<fTumbleZ\>**:
 - **\<fTumbleRandom\>**:
 
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
+
 #### Related Pages
-[Function Reference](Function-Reference)
+- [Function Reference](Function-Reference)
 
 ## Comments
-
 
 ## Page Status
 Updated Formatting? Initial  
