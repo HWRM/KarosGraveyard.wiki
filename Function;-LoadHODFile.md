@@ -14,7 +14,7 @@ LoadHODFile(NewSubSystemType, 1)
 
 #### Scope
 - [Object](Scope;-Object)
-- [Ship](Scope;-Ship)
+- [SubSystem](Scope;-SubSystem)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
