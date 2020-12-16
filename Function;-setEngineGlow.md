@@ -12,6 +12,8 @@ setEngineGlow(NewShipType,1,1,1.02,20,300,50,1.5,{0.27, 0.47, .69, 0.25});
 - **\<vObjectType>**: Usually NewShipType.
 
 #### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
@@ -19,6 +21,6 @@ setEngineGlow(NewShipType,1,1,1.02,20,300,50,1.5,{0.27, 0.47, .69, 0.25});
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
  
