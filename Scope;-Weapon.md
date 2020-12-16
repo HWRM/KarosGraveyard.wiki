@@ -4,6 +4,7 @@
 - [AddWeaponResult](Function;-AddWeaponResult)
 - [setAccuracy](Function;-setAccuracy)
 - [setAngles](Function;-setAngles)
+- [setBallistics](Function;-setBallistics)
 - [setFireMultFactor](Function;-setFireMultFactor)
 - [setLifetimeMult](Function;-setLifetimeMult)
 - [setMiscValues](Function;-setMiscValues)
@@ -12,4 +13,5 @@
 - [setPenetration](Function;-setPenetration)
 - [setRangeBoost](Function;-setRangeBoost)
 - [setRangeByStance](Function;-setRangeByStance)
+- [setSpeedvsAccuracyAgainst](Function;-setSpeedvsAccuracyAgainst)
 - [StartWeaponConfig](Function;-StartWeaponConfig)
