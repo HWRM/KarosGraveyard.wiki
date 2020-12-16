@@ -22,6 +22,7 @@ setTargetBox(NewShipType, 0, -0.4,-0.7,-0.7, 0.4,0.7,0.4)
 #### Scope
 - [Object](Scope;-Object)
 - [Ship](Scope;-Ship)
+- [SubSystem](Scope;-SubSystem)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
