@@ -22,6 +22,7 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 - \<fSpeed5\>: Speed value.
 
 #### Scope
+- [Weapon](Scope;-Weapon)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
@@ -30,4 +31,4 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
