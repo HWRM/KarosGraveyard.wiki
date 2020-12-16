@@ -34,6 +34,7 @@ setEngineBurn(NewShipType, 15, 0.5,1, 15, 0, 0.7, 0.1, 25)
 - **\<fFlareSize\>**: Diameter of Static flare. This serves as the 'corona' of the jet.
 
 #### Scope
+- [Missile](Scope;-Missile)
 - [Object](Scope;-Object)
 - [Ship](Scope;-Ship)
 
