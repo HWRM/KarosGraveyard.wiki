@@ -1,4 +1,4 @@
-**addCustomCode(\<sPath\>)**  
+**addCustomCode(\<tObjectType\>, \<sPath\>, \<sFunction1\>, \<sFunctionN\>, \<sShip\>, \<iValue\>)**  
   
 #### Description
 Allows you to call an external .lua file. 
