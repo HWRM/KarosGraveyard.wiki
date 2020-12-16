@@ -27,6 +27,7 @@ List of functions specific to scope for Homeworld Remastered.
 - [Macro](Scope;-Macro)
 - [Madstate](Scope;-Madstate)
 - [Matvec](Scope;-Matvec)
+- [Missile](Scope;-Missile)
 
 #### N
 - [Nebula](Scope;-Nebula)
