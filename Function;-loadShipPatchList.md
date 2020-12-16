@@ -10,10 +10,14 @@ loadShipPatchList(NewShipType,"data:sound/sfx/ship/",0,"Hiigaran/Carrier/Engines
 #### Arguments
   
 #### Scope  
-[Object](Scope;-Object)
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
+
+#### Related Pages
+- [Function Reference](Function-Reference)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
