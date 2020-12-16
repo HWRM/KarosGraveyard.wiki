@@ -500,34 +500,36 @@ addAbility(NewShipType,"CustomCommand",1,"Missile",1,0,600, 0, 1, 20,100,"data:s
 ```
 
 #### Arguments
-<bIsActive>: is the ability active by default? (0 = inactive, 1 = active)
-<sName>: Seems like the name of the custom ability?
-<numUnknown1>: Unknown, usually is 1.
-<numUnknown2>: Unknown, usually is 0.
-<fCapacity>: Total energy.
-<fEnergyCutoff>: if the remaining energy is this much or lower, player can stop the ability manually.
-<fEnergyCost>: Energy cost per 0.1 seconds
-<fEnergyRegen>: amount of energy recharged per 0.1 seconds.
-<fEnergyMinimum>: minimum amount of energy required to activate the ability.
-<sCustomCodePath>: path to the script file.
-<sFunctionStart>: name of the "start" function.
-<sFunctionDo>: name of the "do" function.
-<sFunctionFinish>: name of the "finish" function
-<sCustomGroup>: the name of a Sobgroup which will contain the ship.
-<fRefreshTime>: The "do" function will be excuted every <fRefreshTime> seconds.
-<iCmdIndex>: The ability icon(defined in ui\newui\taskbar\tb_commandpanel.lua)
-<bLatent>: custom command flag to make it run as latent - If true, this custom command can run while another command is active (used to allow commands to keep running while you move ships, attack, etc).
-<bExplode>: custom command flag to destroy ship when depleted - When usage energy runs out, ship will explode.
+- <bIsActive>: is the ability active by default? (0 = inactive, 1 = active)
+- <sName>: Seems like the name of the custom ability?
+- <numUnknown1>: Unknown, usually is 1.
+- <numUnknown2>: Unknown, usually is 0.
+- <fCapacity>: Total energy.
+- <fEnergyCutoff>: if the remaining energy is this much or lower, player can stop the ability manually.
+- <fEnergyCost>: Energy cost per 0.1 seconds
+- <fEnergyRegen>: amount of energy recharged per 0.1 seconds.
+- <fEnergyMinimum>: minimum amount of energy required to activate the ability.
+- <sCustomCodePath>: path to the script file.
+- <sFunctionStart>: name of the "start" function.
+- <sFunctionDo>: name of the "do" function.
+- <sFunctionFinish>: name of the "finish" function
+- <sCustomGroup>: the name of a Sobgroup which will contain the ship.
+- <fRefreshTime>: The "do" function will be excuted every <fRefreshTime> seconds.
+- <iCmdIndex>: The ability icon(defined in ui\newui\taskbar\tb_commandpanel.lua)
+- <bLatent>: custom command flag to make it run as latent - If true, this custom command can run while another command is active (used to allow commands to keep running while you move ships, attack, etc).
+- <bExplode>: custom command flag to destroy ship when depleted - When usage energy runs out, ship will explode.
+
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
-
-[addShipAbility()](Function;-AddShipAbility)
-
-[Information Provided by mecha](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18156.html)
-
-[Function Reference](Function-Reference)
+- [addShipAbility()](Function;-AddShipAbility)
+- [Function Reference](Function-Reference)
 
 ## Comments
+
+[Information Provided by mecha](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18156.html)
 
 Added function description.  
 Added [CanAttack](CanAttack) example.  
