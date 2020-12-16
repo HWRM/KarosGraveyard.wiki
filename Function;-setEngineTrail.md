@@ -9,20 +9,24 @@ setEngineTrail(NewShipType, 0, 4, "trail_ribbon.tga", 1, 2, 0.025, 3)`
 ```
   
 #### Arguments
-**\<rNewObjectType\>**: [NewShipType](Dictionary;-NewShipType) or [NewMissileType](NewMissileType).  
-**\<iIndex\>**:  
-**\<fTrailLingerTime\>**:  
-**\<sTrailTextureName\>**:  
-**\<fBulgeFrequency\>**:  
-**\<fTextureScrollFactor\>**:  
-**\<fTextureScaleactor\>**:  
+- **\<rNewObjectType\>**: [NewShipType](Dictionary;-NewShipType) or [NewMissileType](NewMissileType).  
+- **\<iIndex\>**:  
+- **\<fTrailLingerTime\>**:  
+- **\<sTrailTextureName\>**:  
+- **\<fBulgeFrequency\>**:  
+- **\<fTextureScrollFactor\>**:  
+- **\<fTextureScaleactor\>**:  
 **\<fDiameterFactor\>**: thickness.
-  
+
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
+
 #### Related Pages
-[Function Reference](Function-Reference)
+- [Function Reference](Function-Reference)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
