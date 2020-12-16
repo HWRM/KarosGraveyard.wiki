@@ -1,29 +1,28 @@
 **addShield(\<rShipTable\>,\<sShieldType\>,\<iMaxShield\>,\<iShieldRechargeTime\>)**  
   
 #### Description
-
 Adds a shield of \<sShieldType\> to a ship.
-
   
 #### Example
-
-`addShield(NewShipType,"EMP",220,20)`
-
+```lua
+addShield(NewShipType,"EMP",220,20)
+```
   
 #### Arguments
-
-**\<rShipTable\>:** Reference to the ship; this should be `NewShipType`.  
-**\<sShieldType\>:** The type of shield; only `"EMP"` seems available.  
-**\<iMaxShield\>:** Max value of the shield for this ship; the value is in the same units as health and damage.  
-**\<iShieldRechargeTime\>:** Time in seconds for the shield to go from 0 to max value.
-
+- **\<rShipTable\>:** Reference to the ship; this should be `NewShipType`.  
+- **\<sShieldType\>:** The type of shield; only `"EMP"` seems available.  
+- **\<iMaxShield\>:** Max value of the shield for this ship; the value is in the same units as health and damage.  
+- **\<iShieldRechargeTime\>:** Time in seconds for the shield to go from 0 to max value.
   
-#### Scope  
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
-[Object](Scope;-Object)
+#### Related Pages
+- [Function Reference](Function-Reference)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
