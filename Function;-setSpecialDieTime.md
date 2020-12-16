@@ -5,6 +5,7 @@ setSpecialDieTime(NewShipType, "BIGROCK", 3)
 
 #### Scope
 - [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
@@ -13,4 +14,4 @@ setSpecialDieTime(NewShipType, "BIGROCK", 3)
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
