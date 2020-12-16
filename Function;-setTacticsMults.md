@@ -15,17 +15,16 @@ setTacticsMults(NewShipType, "MAXSPEED", 1.0, 1.10, 1.0)
 - **\<fEvasive\>**: Multiplier in Evasive stance.
 - **\<fNeutral\>**: Multiplier in Neutral stance.
 
-#### Notes
-- A missile will inherit a ships current stance at the time the missile is launched.
-
 #### Scope
 - [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
 
 ## Comments
+- A missile will inherit a ships current stance at the time the missile is launched.
 
 ## Page Status
 Updated Formatting? Yes  
-Updated for HWRM? Initial  
+Updated for HWRM? Yes
