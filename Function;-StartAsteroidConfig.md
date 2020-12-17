@@ -1,10 +1,18 @@
-.resource files
+**StartAsteroidConfig()**
+
+#### Example
+```lua
+StartAsteroidConfig()
+```
+
+#### Scope
+- [Resource](Scope;-Resource)
 
 #### Related Pages
-[Resource Variable Reference](Variable;-Resource)
+- [Resource Variable Reference](Variable;-Resource)
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
