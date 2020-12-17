@@ -1,4 +1,4 @@
-.resource files
+**StartSalvageConfig()**
 
 #### Example
 ```lua
