@@ -6,3 +6,4 @@
 
 #### Related Pages
 - [Function Reference](Function-Reference)
+- [Resource Variable Reference](Variable;-Resource)
