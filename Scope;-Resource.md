@@ -1,4 +1,4 @@
-### Scope for Functions used in `.resource` files.
+### Scope for Functions used in `.resource`, `.pebble`, `.cloud`, and `.dustcloud` files.
 - [StartAsteroidConfig](Function;-StartAsteroidConfig)
 - [StartDustCloudConfig](Function;-StartDustCloudConfig)
 - [StartNebulaConfig](Function;-StartNebulaConfig)
