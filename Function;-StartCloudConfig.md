@@ -1,7 +1,15 @@
-.cloud files
+**StartCloudConfig()**
+
+#### Example
+```lua
+StartCloudConfig()
+```
+
+#### Scope
+- [Resource](Scope;-Resource)
 
 #### Related Pages
-[Resource Variable Reference](Variable;-Resource)
+- [Resource Variable Reference](Variable;-Resource)
 
 ## Comments
 
