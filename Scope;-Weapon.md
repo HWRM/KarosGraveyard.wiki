@@ -9,6 +9,7 @@
 - [setDamageFalloff](Function;-setDamageFalloff)  
 - [setDamageMultFactor](Function;-setDamageMultFactor)  
 - [setFireMultFactor](Function;-setFireMultFactor)
+- [setFrustratedTimers](Function;-setFrustratedTimers)
 - [setLifetimeMult](Function;-setLifetimeMult)
 - [setMiscValues](Function;-setMiscValues)
 - [setMissileKiller](Function;-setMissileKiller)
