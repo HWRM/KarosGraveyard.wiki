@@ -11,6 +11,7 @@
 - [setFireMultFactor](Function;-setFireMultFactor)
 - [setFrustratedTimers](Function;-setFrustratedTimers)
 - [setLifetimeMult](Function;-setLifetimeMult)
+- [setMagneticFieldPenetration](Function;-setMagneticFieldPenetration)  
 - [setMiscValues](Function;-setMiscValues)
 - [setMissileKiller](Function;-setMissileKiller)
 - [setMissProperties](Function;-setMissProperties)
