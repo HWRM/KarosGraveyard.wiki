@@ -13,7 +13,12 @@ setAccuracyFalloff(NewWeaponType, 0.15/2000.0, 0.1);
 **\<fFalloff/fRange\>:**   
 **\<fPercentageStart\>:** 
   
-#### Scope  
+#### Scope
+- [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
+
+#### Related Pages
+- [Function Reference](Function-Reference)  
 
 ## Comments
 - For Homeworld 2 style bullet steering, it acts as a multiplier against the weapon accuracy against its target, reducing the chance the bullet will steer into its target. For ballistics enabled weapons it acts as a multiplier against the weapon accuracy against its target, reducing the chance the bullet will be considered an aimed shot if it strikes its target.
