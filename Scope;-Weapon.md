@@ -1,7 +1,7 @@
 ### Scope for Functions used in `.wepn` files.
 
 - [addAnimTurretSound](Function;-addAnimTurretSound)
-- [addWeaponResult](Function;-AddWeaponResult)
+- [AddWeaponResult](Function;-AddWeaponResult)
 - [setAccuracy](Function;-setAccuracy)
 - [setAngles](Function;-setAngles)
 - [setBallistics](Function;-setBallistics)
