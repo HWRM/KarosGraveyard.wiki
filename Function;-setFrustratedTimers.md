@@ -12,7 +12,12 @@ setFrustratedTimers(NewWeaponType, 0.0, 10.0);
 **\<fMin\>:**  
 **\<fMax\>:**
   
-#### Scope  
+#### Scope
+- [Object](Scope;-Object)
+- [Weapon](Scope;-Weapon)
+
+#### Related Pages
+- [Function Reference](Function-Reference) 
 
 ## Comments
 
