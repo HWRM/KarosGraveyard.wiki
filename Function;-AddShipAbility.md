@@ -5,24 +5,23 @@
 Quote from Mecha ([discussion thread](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18386.html)):  
 "***AddShipAbility** is part of the modifier system, it says that this ship enables the defense field ability in other ships. You've set it to "ThisShipOnly" so it enables an already present defense field ability on the same ship. This is kind of pointless, just set the defense field ability to be active by default, no need for using the modifier system.*"
 
-  
-
 Used by eg. the cloaking and defense field abilities. Is this function required/obsolete? -VarisWiki  
 It works the same way as [AddSubSystemAbility](Function;-AddSubSystemAbility).
 
-  
 #### Example
-
-`AddShipAbility(NewShipType, "DefenseField", 1, "ThisShipOnly", 0)`
-
+```lua
+AddShipAbility(NewShipType, "DefenseField", 1, "ThisShipOnly", 0)
+```
   
 #### Arguments
   
+#### Scope
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
+
 #### Related Pages
-
-[Function Reference](Function-Reference)
-
-[AddSubSystemAbility](Function;-AddSubSystemAbility)
+- [Function Reference](Function-Reference)
+- [AddSubSystemAbility](Function;-AddSubSystemAbility)
 
 ## Comments
 
