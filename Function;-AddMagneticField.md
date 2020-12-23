@@ -21,7 +21,8 @@ addMagneticField(NewShipType,"MagneticField",1000,99,"defenseField_generic",15,"
 **\<sFieldEffect\>**: Reference to FX played when MagneticField is active.
 
 #### Scope
-[Object](Scope;-Object)
+- [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
