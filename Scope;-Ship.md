@@ -6,6 +6,7 @@
 - [AddShipAbility](Function;-AddShipAbility)
 - [AddMagneticField](Function;-AddMagneticField)
 - [LoadModel](Function;-LoadModel)
+- [LoadSharedModel](Function;-LoadSharedModel)
 - [loadShipPatchList](Function;-loadShipPatchList)
 - [setConcurrentBuildLimit](Function;-setConcurrentBuildLimit)
 - [setEngineBurn](Function;-setEngineBurn)
