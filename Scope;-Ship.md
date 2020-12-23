@@ -13,6 +13,7 @@
 - [setEngineGlow](Function;-setEngineGlow)
 - [setEngineTrail](Function;-setEngineTrail)
 - [setSpecialDieTime](Function;-setSpecialDieTime)
+- [setSpeedvsAccuracyApplied](Function;-setSpeedvsAccuracyApplied)
 - [setSupplyValue](Function;-setSupplyValue)
 - [SpawnSalvageOnDeath](Function;-SpawnSalvageOnDeath)
 - [StartShipConfig](Function;-StartShipConfig)
