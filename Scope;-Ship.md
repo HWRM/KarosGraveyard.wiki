@@ -2,6 +2,8 @@
 
 - [addAbility](Function;-addAbility)
 - [addCustomCode](Function;-addCustomCode)
+- [AddShipAbility](Function;-AddShipAbility)
+- [AddMagneticField](Function;-AddMagneticField)
 - [LoadModel](Function;-LoadModel)
 - [loadShipPatchList](Function;-loadShipPatchList)
 - [setConcurrentBuildLimit](Function;-setConcurrentBuildLimit)
