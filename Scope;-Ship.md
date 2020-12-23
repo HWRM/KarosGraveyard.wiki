@@ -2,6 +2,7 @@
 
 - [addAbility](Function;-addAbility)
 - [addCustomCode](Function;-addCustomCode)
+- [addShield](Function;-addShield)
 - [AddShipAbility](Function;-AddShipAbility)
 - [AddMagneticField](Function;-AddMagneticField)
 - [LoadModel](Function;-LoadModel)
