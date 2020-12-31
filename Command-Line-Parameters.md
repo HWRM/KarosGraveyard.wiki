@@ -220,14 +220,14 @@ Note, demo's do not work. These are legacy parameters:
 - -skeletonShip
 
 ### Testing
-- -load \<mapname\> - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
-- **-Camera_Target=\<x, y, z\>** - 
-- **-Camera_Eye=\<x, y, z\>** - 
-- **-Spawn_Back=\<background\>** - 
-- **-Spawn_Ship_\<N\>=\<shipname\>** - 
-- **-Spawn_Pos_\<N\>=\<x, y, z\>** - 
-- **-Spawn_Rot_\<N\>=\<x, y, z\>** - 
-- **-Spawn_Team_\<N\>=\<iTeam\>** - 
+- **-load \<mapname\>** - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
+- **-Camera_Target=\<x, y, z\>** - Point camera is looking at.
+- **-Camera_Eye=\<x, y, z\>** - Camera origin.
+- **-Spawn_Back=\<background\>** - Background to use for map.
+- **-Spawn_Ship_\<N\>=\<shipname\>** - Ship to be spawned in map.
+- **-Spawn_Pos_\<N\>=\<x, y, z\>** - Initial location of spawned ship.
+- **-Spawn_Rot_\<N\>=\<x, y, z\>** - Initial rotation of spawned ship.
+- **-Spawn_Team_\<N\>=\<iTeam\>** - Possible values are 0 for friendly or 1 for enemy.
 
 ### Mods/Modding
 - -workshopmod \<path\mod.big\> - Loads a mod .big file from HomeworldRM\Workshop\\<path\mod.big\>. You can load multiple files like this: \<path1\mod1.big\>,\<path2\mod2.big\>
