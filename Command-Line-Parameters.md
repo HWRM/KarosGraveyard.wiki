@@ -219,7 +219,7 @@ Note, demo's do not work. These are legacy parameters:
 - -luaplayer_console
 - -skeletonShip
 
-### #Testing
+### Testing
 - **-load \<mapname\>** - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
 - **-Camera_Target=\<x, y, z\>** - Point camera is looking at.
 - **-Camera_Eye=\<x, y, z\>** - Camera origin.
