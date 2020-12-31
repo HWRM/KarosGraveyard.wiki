@@ -221,7 +221,13 @@ Note, demo's do not work. These are legacy parameters:
 
 ### Testing
 - -load \<mapname\> - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
-
+- **-Camera_Target=\<x, y, z\>** - 
+- **-Camera_Eye=\<x, y, z\>** - 
+- **-Spawn_Back=\<background\>** - 
+- **-Spawn_Ship_\<N\>=\<shipname\>** - 
+- **-Spawn_Pos_\<N\>=\<x, y, z\>** - 
+- **-Spawn_Rot_\<N\>=\<x, y, z\>** - 
+- **-Spawn_Team_\<N\>=\<iTeam\>** - 
 
 ### Mods/Modding
 - -workshopmod \<path\mod.big\> - Loads a mod .big file from HomeworldRM\Workshop\\<path\mod.big\>. You can load multiple files like this: \<path1\mod1.big\>,\<path2\mod2.big\>
