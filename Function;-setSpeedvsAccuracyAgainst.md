@@ -1,7 +1,7 @@
-**setSpeedvsAccuracyAgainst(\<rWeaponTable\>, \<fMultiplier1\>, \<fSpeed1\>, \<fMultiplier2\>, \<fSpeed2\>, \<fMultiplier3\>, \<fSpeed3\>, \<fMultiplier4\>, \<fSpeed4\>, \<fMultiplier5\>, \<fSpeed5\>);**
+**setSpeedvsAccuracyAgainst(\<tObjectType\>, \<bOverride\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>, \<fMultiplier4\>);**
 
 #### Description
-- Accuracy adjustments for this weapon against targets traveling within SPEEDRANGES
+- Accuracy adjustments for this weapon against targets traveling within speed ranges.
 
 #### Example
 ```lua
@@ -9,17 +9,16 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 ```
 
 #### Arguments
-- \<rShipTable\>: Reference to the ship. Should be `NewShipType`.
-- \<fMultiplier1\>: Multiplier value.
-- \<fSpeed1\>: Speed value.
-- \<fMultiplier2\>: Multiplier value.
-- \<fSpeed2\>: Speed value.
-- \<fMultiplier3\>: Multiplier value.
-- \<fSpeed3\>: Speed value.
-- \<fMultiplier4\>: Multiplier value.
-- \<fSpeed4\>: Speed value.
-- \<fMultiplier5\>: Multiplier value.
-- \<fSpeed5\>: Speed value.
+- \<tObjectType\>: Reference to the Object Type. Should always be 'NewWeaponType'
+- \<bOverride\>: Dictates whether speed of target overrides the targeting priority. If disabled ('0'), weapon will prioritize targets in speed range with highest accuracy multiplier.
+- \<fSpeed1\>: Max speed of first speed range.
+- \<fMultiplier1\>: Accuracy multiplier value.
+- \<fSpeed2\>: Max speed of second speed range.
+- \<fMultiplier2\>: Accuracy multiplier value.
+- \<fSpeed3\>: Max speed of third speed range.
+- \<fMultiplier3\>: Accuracy multiplier value.
+- \<fSpeed4\>: Max speed of fourth speed range.
+- \<fMultiplier4\>: Accuracy multiplier value.
 
 #### Scope
 - [Weapon](Scope;-Weapon)
