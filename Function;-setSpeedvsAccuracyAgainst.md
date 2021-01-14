@@ -9,8 +9,8 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 ```
 
 #### Arguments
-- \<tObjectType\>: Reference to the Object Type. Should always be 'NewWeaponType'
-- \<bOverride\>: Dictates whether speed of target overrides the targeting priority. If disabled ('0'), weapon will prioritize targets in speed range with highest accuracy multiplier.
+- \<tObjectType\>: Reference to the Object Type. Should always be `NewWeaponType`
+- \<bOverride\>: Dictates whether speed of target overrides the targeting priority. If disabled (`0`), weapon will prioritize targets in speed range with highest accuracy multiplier.
 - \<fSpeed1\>: Max speed of first speed range.
 - \<fMultiplier1\>: Accuracy multiplier value.
 - \<fSpeed2\>: Max speed of second speed range.
