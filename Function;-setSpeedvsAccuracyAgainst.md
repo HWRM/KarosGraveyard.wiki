@@ -1,11 +1,13 @@
-**setSpeedvsAccuracyAgainst(\<tObjectType\>, \<bOverride\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>, \<fMultiplier4\>, \<fSpeed5\>, \<fMultiplier5\>);**
+**setSpeedvsAccuracyAgainst(\<tObjectType\>, \<bOverride\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>, \<fMultiplier4\>, \<fSpeed5\>, \<fMultiplier5\>, \<fSpeed6\>, \<fMultiplier6\>);**
 
 #### Description
-- Accuracy adjustments for this weapon against targets traveling within speed ranges.
+- Accuracy adjustments for this weapon against targets traveling within speed ranges. Accommodates up to six pairs of speed/accuracy settings. Unused speed/accuracy pairs are omitted (see examples).
 
 #### Example
 ```lua
-setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 1.2, 535, 4.0);
+setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0);
+
+setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 5.0, 100, 1.0, 200, 1.75, 235, 1.85, 240, 1.0, 300, 0.05);
 ```
 
 #### Arguments
@@ -21,6 +23,8 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 - \<fMultiplier4\>: Accuracy multiplier value.
 - \<fSpeed5\>: Max speed of fifth speed range.
 - \<fMultiplier5\>: Accuracy multiplier value.
+- \<fSpeed6\>: Max speed of sixth speed range.
+- \<fMultiplier6\>: Accuracy multiplier value.
 
 #### Scope
 - [Weapon](Scope;-Weapon)
