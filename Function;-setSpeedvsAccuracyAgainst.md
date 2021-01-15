@@ -1,4 +1,4 @@
-**setSpeedvsAccuracyAgainst(\<tObjectType\>, \<bOverride\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>, \<fMultiplier4\>);**
+**setSpeedvsAccuracyAgainst(\<tObjectType\>, \<bOverride\>, \<fSpeed1\>, \<fMultiplier1\>, \<fSpeed2\>, \<fMultiplier2\>, \<fSpeed3\>, \<fMultiplier3\>, \<fSpeed4\>, \<fMultiplier4\>, \<fSpeed5\>, \<fMultiplier5\>);**
 
 #### Description
 - Accuracy adjustments for this weapon against targets traveling within speed ranges.
@@ -19,6 +19,8 @@ setSpeedvsAccuracyAgainst(NewWeaponType, 1, 50.0, 1.5, 200, 1.1, 300, 1.0, 487, 
 - \<fMultiplier3\>: Accuracy multiplier value.
 - \<fSpeed4\>: Max speed of fourth speed range.
 - \<fMultiplier4\>: Accuracy multiplier value.
+- \<fSpeed5\>: Max speed of fifth speed range.
+- \<fMultiplier5\>: Accuracy multiplier value.
 
 #### Scope
 - [Weapon](Scope;-Weapon)
