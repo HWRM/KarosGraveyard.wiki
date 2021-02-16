@@ -492,7 +492,28 @@ addAbility(NewShipType,"CanBeSalvageCaptured",0,1,0,1,1,"SalCap");
 ```
 
 ### **CustomCommand**
-addAbility(NewShipType,"CustomCommand",<bIsActive>,<sName>,<numUnknown1>,<numUnknown2>,<fCapacity>,<fEnergyCutoff>,<fEnergyCost>,<fEnergyRegen>,<fEnergyMinimum>,<sCustomCodePath>,<sFunctionStart>,<sFunctionDo>,<sFunctionFinish>,<sCustomGroup>,<fRefreshTime>,<iCmdIndex>,<?bLatent?bExplode?>)
+
+```lua
+addAbility(NewShipType,"CustomCommand",
+  <bEnabled>,
+  <sName>,
+  <fUnknown1>,
+  <fUnknown2>,
+  <fCapacity>,
+  <fEnergyCutoff>,
+  <fEnergyCost>,
+  <fEnergyRegen>,
+  <fEnergyMinReactivate>,
+  <sCustomCodePath>,
+  <sFuncStart>,
+  <sFuncDo>,
+  <sFuncFinish>,
+  <sCustomGroupName>,
+  <fDoFuncInterval>,
+  <iIconIndex>,
+  <bLatent>,
+  <bFatal>)
+```
 
 #### Example
 ```lua
@@ -500,24 +521,27 @@ addAbility(NewShipType,"CustomCommand",1,"Missile",1,0,600, 0, 1, 20,100,"data:s
 ```
 
 #### Arguments
-- `bIsActive`: is the ability active by default? (0 = inactive, 1 = active)
-- `sName`: Seems like the name of the custom ability?
-- `numUnknown1`: Unknown, usually is 1.
-- `numUnknown2`: Unknown, usually is 0.
-- `fCapacity`: Total energy.
-- `fEnergyCutoff`: Energy level at which manual de-activation is allowed. Somewhat strangely, this value is actually `fCapacity - fEnergyCutoff`, for example if we have a max capacity of `1000`, and this value is set to `800`, manual de-activation is possible at `1000 - 800 = 200`
-- `fEnergyCost`: Energy cost per 0.1 seconds
-- `fEnergyRegen`: amount of energy recharged per 0.1 seconds.
-- `fEnergyMinimum`: Refers to the minimum energy required to activate the ability. Somewhat strangely, this value is actually `fCapacity - fEnergyMinimum`, for example if we have a max capacity of `1000`, and this value is set to `800`, the minimum activation energy is `1000 - 800 = 200`
-- `sCustomCodePath`: path to the script file.
-- `sFunctionStart`: name of the "start" function.
-- `sFunctionDo`: name of the "do" function.
-- `sFunctionFinish`: name of the "finish" function
-- `sCustomGroup`: the name of a Sobgroup which will contain the ship.
-- `fRefreshTime`: The "do" function will be excuted every <fRefreshTime> seconds.
-- `iCmdIndex`: The ability icon(defined in ui\newui\taskbar\tb_commandpanel.lua)
-- `bLatent`: custom command flag to make it run as latent - If true, this custom command can run while another command is active (used to allow commands to keep running while you move ships, attack, etc).
-- `bExplode`: custom command flag to destroy ship when depleted - When usage energy runs out, ship will explode.
+
+| **Param**              | **Type**            | **Description**                                                                                                                                                                                                                                                                    |
+|------------------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `bEnabled`             | `number (boolean)`  | Is the ability enabled ('active') by default? Possible values are `0` for disabled, `1` for enabled.for                                                                                                                                                                            |
+| `sName`                | `string`            | The name of the ability, although this value is not used by the UI.                                                                                                                                                                                                                |
+| `fUnknown1`            | `number (boolean?)` | Unknown value, usually set to `1`.                                                                                                                                                                                                                                                 |
+| `fUnknown2`            | `number (boolean?)` | Unknown value, usually set to `0`.                                                                                                                                                                                                                                                 |
+| `fCapacity`            | `number`            | The maximum energy of the ability                                                                                                                                                                                                                                                  |
+| `fEnergyCutoff`        | `number`            | Energy level at which manual de-activation is allowed. Somewhat strangely, this value is actually `fCapacity - fEnergyCutoff`, for example if we have a max capacity of `1000`, and this value is set to `800`, manual de-activation is possible at `1000 - 800 = 200`             |
+| `fEnergyCost`          | `number`            | Energy cost every tick (every 0.1 seconds). Multiply this by 10 for energy/s.                                                                                                                                                                                                      |
+| `fEnergyRegen`         | `number`            | Energy regen every tick (every 0.1 seconds). Multiply by 10 for energy/s                                                                                                                                                                                                           |
+| `fEnergyMinReactivate` | `number`            | Refers to the minimum energy required to activate the ability. Somewhat strangely, this value is actually `fCapacity - fEnergyMinReactivate`, for example if we have a max capacity of `1000`, and this value is set to `800`, the minimum activation energy is `1000 - 800 = 200` |
+| `sCustomCodePath`      | `string`            | The file path to the script file containing the start/do/finish functions for the ability.                                                                                                                                                                                         |
+| `sFuncStart`           | `string`            | The name of the 'start' function, which is invoked upon the ability being activated. Called once. Typically named `Start_<race>_<ship>`, e.g `Start_Kus_Scout`, but can be any name you want.                                                                                      |
+| `sFuncDo`              | `string`            | The name of the 'do' function, which is repeatedly invoked through the duration of the ability. The time between 'do' calls is set with the `fFuncDoInterval` param (below). Typically named `Do_<race>_<ship>`, e.g `Do_Kus_Scout`, but can be any name you want.                 |
+| `sFuncFinish`          | `string`            | The name of the 'finish' function, which is invoked when the ability ends. Called once. Typically named `Finish_<race>_<ship>`, e.g `Finish_Kus_Scout`, but can be any name you want.                                                                                              |
+| `sCustomGroupName`     | `string`            | The name of the sobgroup containing the ship using the ability. This will be set as the value of the first param (typically called `CustomGroup`) in the 'start'/'do'/'finish' functions.                                                                                          |
+| `fDoFuncInterval`      | `number`            | The interval (in _seconds_), between calls to the 'do' functio, referred to by `sFuncDo` (above).                                                                                                                                                                                  |
+| `iIconIndex`           | `number (int)`      | The display index of the icon in the UI.                                                                                                                                                                                                                                           |
+| `bLatent`              | `number (boolean)`  | Whether or not the ability can be used while performing other actions, such as moving/attacking/docking etc.                                                                                                                                                                       |
+| `bFatal`               | `number (boolean)`  | Whether or not the the ship will explode upon energy depletion (for example, HW1 gravwell generators).                                                                                                                                                                             |
 
 #### Scope
 - [Object](Scope;-Object)
