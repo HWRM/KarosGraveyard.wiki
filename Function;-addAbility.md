@@ -508,7 +508,7 @@ addAbility(NewShipType,"CustomCommand",1,"Missile",1,0,600, 0, 1, 20,100,"data:s
 - <fEnergyCutoff>: if the remaining energy is this much or lower, player can stop the ability manually.
 - <fEnergyCost>: Energy cost per 0.1 seconds
 - <fEnergyRegen>: amount of energy recharged per 0.1 seconds.
-- <fEnergyMinimum>: minimum amount of energy required to activate the ability.
+- <fEnergyMinimum>: Refers to the minimum energy required to activate the ability. Somewhat strangely, this value is actually `fCapacity - fEnergyMinimum`, for example if we have a max capacity of `1000`, and this value is set to `800`, the minimum activation energy is `1000 - 800 = 200`
 - <sCustomCodePath>: path to the script file.
 - <sFunctionStart>: name of the "start" function.
 - <sFunctionDo>: name of the "do" function.
