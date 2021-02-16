@@ -119,7 +119,9 @@ addAbility(NewShipType, "ParadeCommand", 1)
 ---
 
 ### **WaypointMove**
-- **addAbility(\<rShip\>, "WaypointMove")**
+```lua
+addAbility(<rShip>, "WaypointMove")
+```
 
 #### Example
 ```lua
