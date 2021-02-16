@@ -15,33 +15,51 @@
 -----
 
 ## Abilities
+
 ### **MoveCommand**  
-**addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
+
+```lua
+addAbility(<rShip>, "MoveCommand",
+  <bIsActive>,
+  <bOneShot>)
+```
 
 #### Example
+
 ```lua
 addAbility(NewShipType, "MoveCommand", 1, 0)
 ```
 
 #### Arguments
+
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
 
+---
+
 ### **CanDock**
-**addAbility(\<rShip\>, "CanDock", \<bIsActive\>, \<bByPlayer\>)**
+
+```lua
+addAbility(<rShip>, "CanDock",
+  <bIsActive>,
+  <bByPlayer>)
+```
 
 #### Example
 ```lua
 addAbility(NewShipType, "CanDock", 1, 0)`
-```  
+```
 
 #### Arguments
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
 
+---
 
 ### **CanLaunch**
-**addAbility(\<rShip\>, "CanLaunch")**
+```lua
+addAbility(<rShip>, "CanLaunch")
+```
 
 #### Example
 ```lua
@@ -51,8 +69,22 @@ addAbility(NewShipType, "CanLaunch")
 #### Arguments
 - No additional arguments.
 
+---
+
 ### **ShipHold**
-**addAbility(\<rShip\>, "ShipHold", \<bIsActive\>, \<fDropoffRate\>, \<iShipholdSize\>, \<sUnknown\>, \<sDockFamilyList\>)**
+```lua
+addAbility(<rShip>, "ShipHold",
+  <bIsActive>,
+  <fDropoffRate>,
+  <iShipholdSize>,
+  <sUnknown>,
+  <sDockFamilyList>,
+  <fRepairRate>,
+  <tRepairRateException1>,
+  <tRepairRateException2>,
+  <tRepairRateException3>,
+  <tRepairRateException4>)
+```
 
 #### Example
 ```lua
@@ -66,20 +98,25 @@ addAbility(NewShipType, "ShipHold", 1, 40, 10, "rallypoint", "Fighter, Corvette,
 - **\<sEffectName\>**: the name of the effect to use for the rally point.  
 - **\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
 - **\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).  
-- **\<tRepairException1\>** thru **\<tRepairException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
+- **\<tRepairRateException1\>** through **\<tRepairRateException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
 
+---
 
 ### **ParadeCommand**
-- **addAbility(\<rShip\>, "ParadeCommand", \<bIsActive\>)**
+```lua
+addAbility(<rShip>, "ParadeCommand",
+  <bIsActive>)
+```
 
 #### Example
 ```lua
-addAbility(NewShipType, "ParadeCommand", 1)`
+addAbility(NewShipType, "ParadeCommand", 1)
 ```
 
 #### Arguments
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
+---
 
 ### **WaypointMove**
 - **addAbility(\<rShip\>, "WaypointMove")**
@@ -92,9 +129,14 @@ addAbility(NewShipType, "WaypointMove")
 #### Arguments
 - No additional arguments.
 
+---
 
 ### **CaptureCommand**
-- **addAbility(\<rShip\>, "CaptureCommand", \<bIsActive\>, \<fLatchOffset\>)**
+```lua
+addAbility(<rShip>, "CaptureCommand",
+  <bIsActive>,
+  <fLatchOffset>)
+```
 
 #### Example
 ```lua
@@ -105,9 +147,13 @@ addAbility(NewShipType, "CaptureCommand", 1, -50)
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<fLatchOffset\>**: offset from target's latch point.
 
+---
 
 ### **SalvageCommand**
-**addAbility(\<rShip\>, "SalvageCommand", \<bIsActive\>)**
+```lua
+addAbility(<rShip>, "SalvageCommand",
+  <bIsActive>)
+```
 
 #### Example
 ```lua
@@ -117,24 +163,24 @@ addAbility(NewShipType, "SalvageCommand", 1)
 #### Arguments
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
 
-  
-  
+---
 
 ### **HyperspaceCommand**
-
-  
-
-**addAbility(\<rShip\>, "HyperspaceCommand", \<bIsActive\>, \<fCostFactor\>, \<fCostMin\>, \<fCostMax\>, \<fRecoveryTime\>, \<fTransitTime\>)**
-
-  
+```lua
+addAbility(<rShip>, "HyperspaceCommand",
+  <bIsActive>,
+  <fCostFactor>,
+  <fCostMin>,
+  <fCostMax>,
+  <fRecoveryTime>,
+  <fTransitTime>)
+```
 
 #### Example
 
-  
-
-`addAbility(NewShipType, "HyperSpaceCommand", 0, 1, 600, 1200, 0, 3)`
-
-  
+```lua
+addAbility(NewShipType, "HyperSpaceCommand", 0, 1, 600, 1200, 0, 3)
+```
 
 #### Arguments
 
@@ -145,20 +191,28 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<fRecoveryTime\>**: hyperspace recovery time. Note: this is kind of vague. -Mikali - this denotes time it takes till the ship responds to orders after arrival - Daton  
 **\<fTransitTime\>** hyperspace transit time. Note: this is kind of vague. -Mikali - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton
 
-  
-  
+---
 
 ### **CanAttack**
-
-  
-
-**addAbility("NewShipType", "CanAttack", \<bIsActive\>, \<iNumberOfShips\>, \<bKamikaze\>, \<bInterpolate\>, \<fSplitDelay\>, \<fDistanceMultiplier\>, \<sAttackFamilies\>, \<sAttackStyle\>, \<tStyleException1\>, ..., \<tStyleExceptionN\>)**  
+```lua
+addAbility("NewShipType", "CanAttack",
+  <bIsActive>,
+  <iNumberOfShips>,
+  <bKamikaze>,
+  <bInterpolate>,
+  <fSplitDelay>,
+  <fDistanceMultiplier>,
+  <sAttackFamilies>,
+  <sAttackStyle>,
+  <tStyleException1>, ...,
+  <tStyleExceptionN>)
+```  
   
 #### Example
 
-`addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})`  
-
-  
+```lua
+addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})
+```  
 
 #### Arguments
 
@@ -172,24 +226,21 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<sAttackStyle\>**: the default method (style) that the ship will use to engage all targets.  
 **\<StyleException1\>** thru **\<tStyleExceptionN\>**: exceptions that override \<sDefaultAttack\> for the specified family.
 
-  
-  
+---
 
 ### **GuardCommand**
-
-  
-
-**addAbility(\<rShip\>, "GuardCommand", \<bIsActive\>, \<fGuardRadius\>, \<fGuardDistance\>)**
-
-  
+```lua
+addAbility(<rShip>, "GuardCommand",
+  <bIsActive>,
+  <fGuardRadius>,
+  <fGuardDistance>)
+```
 
 #### Example
 
-  
-
-`addAbility(NewShipType, "GuardCommand", 1, 3000, 1000)`
-
-  
+```lua
+addAbility(NewShipType, "GuardCommand", 1, 3000, 1000)
+```
 
 #### Arguments
 
@@ -197,22 +248,23 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<fGuardRadius\>**: the radius from the guarded ship within which an enemy ship fall for the guarding ship to pursue it.  
 **\<fGuardDistance\>**: the distance from the guarded ship that the guarding ship will hover.
 
-  
-  
+---
 
 ### **Harvest**
 
-  
-
-**addAbility(\<rShip\>, "Harvest", \<bIsActive\>, \<fCapacity\>, \<fHarvestRate\>, \<fHarvestRadius\>)**
-
-  
+```lua
+addAbility(<rShip>, "Harvest",
+  <bIsActive>,
+  <fCapacity>,
+  <fHarvestRate>,
+  <fHarvestRadius>)
+```
 
 #### Example
 
-`addAbility(NewShipType, "Harvest", 1, 300, 4, 8)`
-
-  
+```lua
+addAbility(NewShipType, "Harvest", 1, 300, 4, 8)
+```
 
 #### Arguments
 
@@ -221,24 +273,21 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<fHarvestRate\>**: the collector can harvest this many RUs per second.  
 **\<fHarvestRadius\>**: the distance from the resource object that the ship will hover while harvesting.
 
-  
-  
+---
 
 ### **CanBuildShips**
-
-  
-
-**addAbility(\<rShip\>, "CanBuildShips", \<bIsActive\>, \<sBuildFamilies\>, \<sDisplayFamilies\>)**
-
-  
+```lua
+addAbility(<rShip>, "CanBuildShips",
+  <bIsActive>,
+  <sBuildFamilies>,
+  <sDisplayFamilies>)
+```
 
 #### Example
 
-  
-
-`addAbility(NewShipType, "CanBuildShips", 1, "Fighter_Vgr,  Corvette_Vgr,  Utility_Vgr,  Frigate_Vgr,  SubSystem_Vgr,  Platform_Vgr,  Shipyard_Vgr,  Probe_Vgr", "Utility,  Fighter,  Corvette,  Frigate,  Platform,  SubSystemModule,  SubSystemSensors,  Capital")`
-
-  
+```lua
+addAbility(NewShipType, "CanBuildShips", 1, "Fighter_Vgr,  Corvette_Vgr,  Utility_Vgr,  Frigate_Vgr,  SubSystem_Vgr,  Platform_Vgr,  Shipyard_Vgr,  Probe_Vgr", "Utility,  Fighter,  Corvette,  Frigate,  Platform,  SubSystemModule,  SubSystemSensors,  Capital")
+```
 
 #### Arguments
 
@@ -246,20 +295,25 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<sBuildFamilies\>**: a comma-separated list of build families that the ship can build.  
 **\<sDisplayFamilies\>**: a comma-separated list of display families that the ship can build.
 
-  
-  
+---
 
 ### **FormHyperspaceGateCommand**
 
-  
-
-**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fEnterRadius\>, \<fExitRadius\>, \<fCostToLink\>, \<fCostToJump\>)**  
+```lua
+addAbility(<rShip>, "FormHyperspaceGateCommand",
+  <bIsActive>,
+  <fEnterRadius>,
+  <fExitRadius>,
+  <fCostToLink>,
+  <fCostToJump>)
+```
   
 #### Example
 
-`addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)`  
+```lua
+addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)
+```
 
-  
 #### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
@@ -268,20 +322,24 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<fCostToLink\>**: the cost to link two gates.  
 **\<fCostToJump\>**: the cost to jump, per squadron.
 
-  
-  
+---
 
 ### **HyperspaceViaGateCommand**
 
-  
-
-**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fTransitTime\>, \<fCostMultiplier\>, \<fDamageMultiplier\>)**  
+```lua
+addAbility(<rShip>, "HyperSpaceViaGateCommand",
+  <bIsActive>,
+  <fTransitTime>,
+  <fCostMultiplier>,
+  <fDamageMultiplier>)
+```
   
 #### Example
 
-`addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)`  
+```lua
+addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)
+```
 
-  
 #### Arguments
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
@@ -289,58 +347,57 @@ addAbility(NewShipType, "SalvageCommand", 1)
 **\<fCostMultiplier\>**: multiplier for the cost of using a gate. Multiply this by the gate's cost to work out how much using a gate costs.  
 **\<fDamageMultiplier\>**: damage due to gate destruction. Multiply this by the max health to ge the damage taken if we are in hyperspace and the gate blows up.
 
-  
-  
+---
 
 ### **CanBeCaptured**
 
-  
-
-**addAbility(\<rShip\>, "CanBeCaptured", \<fCaptureTime\>, \<fSlowFactor\>)**
-
-  
+```lua
+addAbility(<rShip>, "CanBeCaptured",
+  <fCaptureTime>,
+  <fSlowFactor>)
+```
 
 #### Example
 
-  
-
-`addAbility(NewShipType, "CanBeCaptured", 160, 0.1)`
-
-  
+```lua
+addAbility(NewShipType, "CanBeCaptured", 160, 0.1)
+```
 
 #### Arguments
 
 **\<fCaptureTime\>**: the amount of time it takes for the ship to be captured.  
 **\<fSlowFactor\>**: the ship is slowed by this factor when being captured.
 
-  
-  
+---
 
 ### **CanBeSalvaged**
 
-  
-
-**addAbility(\<rShip\>, "CanBeSalvaged")**
-
-  
+```lua
+addAbility(\<rShip\>, "CanBeSalvaged")
+```
 
 #### Example
 
-  
+```lua
+addAbility(NewShipType, "CanBeSalvaged")
+```
 
-`  ` Note: Function used in single player mission to salvage offline Mover. See file kpr_mover_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram
-
-  
+**Note:** Function used in single player mission to salvage offline Mover. See file kpr_mover_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram
 
 #### Arguments
 
 No additional arguments.
 
-  
-  
+---
 
 ### **SensorPing**
-**addAbility(\<rShip\>, "SensorPing", \<bIsActive\>, \<bInfinitePing\>, \<fPingDuration\>, \<fDetectionStrength\>)**
+```lua
+addAbility(<rShip>, "SensorPing",
+  <bIsActive>,
+  <bInfinitePing>,
+  <fPingDuration>,
+  <fDetectionStrength>)
+```
 
 #### Example
 ```lua
@@ -353,9 +410,12 @@ addAbility(NewShipType, "SensorPing", 0, 1, 10, 2.5)
 - **\<fPingDuration\>**: the amount of time the ping lasts (in seconds).  
 - **\<fDetectionStrength\>**: the anti-cloak detection strength.
 
+---
 
 ### **CanBeRepaired**
-**addAbility(\<rShip\>, "CanBeRepaired")**
+```lua
+addAbility(\<rShip\>, "CanBeRepaired")
+```
 
 #### Example
 ```lua
@@ -380,8 +440,20 @@ addAbility(NewShipType, "RepairCommand", 0, 500, 9, {SuperCap = "18",}, {Flagshi
 - **\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).  
 - **\<tRepairException1\>** thru **\<tRepairExceptionN\>**: overrides \<fRepairRate\> for the named dock family.
 
+---
+
 ### **CloakAbility**
-**addAbility(\<rShip\>, "CloakAbility", \<bIsActive\>, \<iCloakNumber\>, \<fCloakRadius\>, \<fEnergyCutoff\>, \<fEnergyUsage\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>)**
+```lua
+addAbility(<rShip>, "CloakAbility",
+  <bIsActive>,
+  <iCloakNumber>,
+  <fCloakRadius>,
+  <fEnergyCutoff>,
+  <fEnergyUsage>,
+  <fEnergyCost>,
+  <fEnergyRegen>,
+  <fEnergyMinimum>)
+```
 
 #### Example
 ```lua
@@ -398,9 +470,14 @@ addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)
 - **\<fEnergyRegen\>**: amount of energy recharged per second.  
 - **\<fEnergyMinimum\>**: minimum amount of energy required for the ship to cloak.
 
+---
 
 ### **SpecialAttack**
-**addAbility(\<rShip\>, "SpecialAttack", \<bIsActive\>, \<sAttackName\>)**
+```lua
+addAbility(<rShip>, "SpecialAttack",
+  <bIsActive>,
+  <sAttackName>)
+```
 
 #### Example
 ```lua
@@ -423,9 +500,14 @@ addAbility(NewShipType, "RetireAbility", 1, 1)
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
 
+---
 
 ### **MinelayerAbility**
-**addAbility(\<rShip\>, "MinelayerAbility", \<bIsActive\>, \<bTimeToLay\>)**
+```lua
+addAbility(<rShip>, "MinelayerAbility",
+  <bIsActive>,
+  <bTimeToLay>)
+```
 
 #### Example
 ```lua
@@ -437,9 +519,21 @@ addAbility(NewShipType, "MinelayerAbility", 1, 3.5)
 - **\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
 ~`  ` Note: this ability must be enable if you want the ship able to shoot attackable missile~
 
+---
 
 ### **DefenseFieldAbility**
-**addAbility(\<rShip\>, "DefenseFieldAbility", \<bIsActive\>, \<bIsEngaged\>, \<fFieldRadius\>, \<fEnergyUsage\>, \<fEnergyCutoff\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>, \<sEffectName\>)**
+```lua
+addAbility(<rShip>, "DefenseFieldAbility",
+  <bIsActive>,
+  <bIsEngaged>,
+  <fFieldRadius>,
+  <fEnergyUsage>,
+  <fEnergyCutoff>,
+  <fEnergyCost>,
+  <fEnergyRegen>,
+  <fEnergyMinimum>,
+  <sEffectName>)
+```
 
 #### Example
 ```lua
@@ -457,9 +551,16 @@ addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, 
 - **\<fEnergyMinimum\>**: if the remaining energy is \>=[maximum - this] , you can engage the ability.  
 - **\<sEffectName\>**: the name of the effect that determines the appearance of the field.
   
+---
 
 ### **DefenseFieldShieldAbility**
-**addAbility(\<rShip\>, "DefenseFieldShieldAbility", \<bIsActive\>, \<fShieldRadius\>, \<fFieldMultiplier\>, \<fNebulaMultiplier\>)**
+```lua
+addAbility(<rShip>, "DefenseFieldShieldAbility",
+  <bIsActive>,
+  <fShieldRadius>,
+  <fFieldMultiplier>,
+  <fNebulaMultiplier>)
+```
 
 #### Example
 ```lua
@@ -472,9 +573,14 @@ addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)
 - **\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.  
 - **\<fNebulaMultiplier\>**: the amount of damage the ship receives from nebulae is factored by this amount.
 
+---
 
 ### **HyperspaceInhibitorAbility**
-**addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
+```lua
+addAbility(<rShip>, "HyperspaceInhibitorAbility",
+  <bIsActive>,
+  <bInhibitorRadius>)
+```
 
 #### Example
 ```lua
@@ -485,11 +591,27 @@ addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)
 - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 - **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
+---
+
 ### **CanBeSalvageCaptured**
+todo; needs documenting
+
+```lua
+addAbility(<rShip>, "CanBeSalvageCaptured",
+  <bIsActive>,
+  ?,
+  ?,
+  ?,
+  ?,
+  ?)
+```
+
 #### Example
 ```lua
 addAbility(NewShipType,"CanBeSalvageCaptured",0,1,0,1,1,"SalCap");
 ```
+
+---
 
 ### **CustomCommand**
 
@@ -542,6 +664,8 @@ addAbility(NewShipType,"CustomCommand",1,"Missile",1,0,600, 0, 1, 20,100,"data:s
 | `iIconIndex`           | `number (int)`      | The display index of the icon in the UI.                                                                                                                                                                                                                                           |
 | `bLatent`              | `number (boolean)`  | Whether or not the ability can be used while performing other actions, such as moving/attacking/docking etc.                                                                                                                                                                       |
 | `bFatal`               | `number (boolean)`  | Whether or not the the ship will explode upon energy depletion (for example, HW1 gravwell generators).                                                                                                                                                                             |
+
+---
 
 #### Scope
 - [Object](Scope;-Object)
