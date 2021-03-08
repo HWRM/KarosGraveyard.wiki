@@ -1,10 +1,10 @@
-**SobGroup_FillSubstract(\<sSobGroupReturnName\>, \<sSourceGroup\>, \<sSubtractGroup\>)**  
+**SobGroup_FillSubstract(\<sSobGroupOut\>, \<sSourceGroup\>, \<sSubtractGroup\>)**  
   
 #### Description
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-Fills \<sSobGroupReturnName\> with the remainder obtained after subtracting \<sSobGroupName2\> from \<sSobGroupName1\> (e.g., if \<sSobGroupName1\> contains A, B, and C, and \<sSobGroupName2\> contains B, then \<sSobGroupReturnName\> will contain only A and C).
+Fills \<sSobGroupOut\> with the remainder obtained after subtracting \<sSubstractGroup\> from \<sSourceGroup\> (e.g., if \<sSourceGroup\> contains A, B, and C, and \<sSubtractGroup\> contains B, then \<sSobGroupOut\> will contain only A and C).
 
   
 #### Example
