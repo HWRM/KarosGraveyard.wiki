@@ -58,6 +58,7 @@ SG_Pass_Tags = "sgf_common,sgf_hgn"
 #### Notes
 - If you are using filters and default strike groups you must add sgf_gbx and sgf_hwrm to PassFilter to avoid a spontaneous crash.
 - [Just Say No To Hacked Files - Gearbox Forums](https://forums.gearboxsoftware.com/t/mod-filtering-just-say-no-to-hacked-files/539459)
+- Discussion on how filters work can be found here [https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/9](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/9) and here [https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/11](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/11)
 
 #### Scope
 
