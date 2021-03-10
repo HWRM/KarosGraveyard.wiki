@@ -1,58 +1,52 @@
 # Filters and Tags
+## Filters
+### Description
+To enable the usage of filters, you must create a file called "configfilters.lua" in `data\scripts\`. There are 2 things that you you can put in the file, the first being a PassFilter and the second being a FailFilter. **If you have a PassFilter, anything that's not in the pass filter will FAIL.**
 
-## PassFilter
-#### Description
-Tags referenced here are used to determine if an asset will be used in-game. Found in `data\scripts\configfilters.lua`
+### **If you are going to use filters, always add "sgf_gbx,sgf_hwrm" to the PassFilter list, or Homeworld will crash randomly.**
 
-#### Example
-```lua
-PassFilter="rules_dm,levels_dm"
+Filters are used to determine if an asset will be loaded by the engine. Filters are found usually at the top of a file, in the format ``ExtFilter = "..."``. They are found in races, levels, campaigns & strike groups. You could have, for example, ``ExtFilter = "myCustomCampaign"``, and in your configfilters.lua file you would have a ``PassFilter = "myCustomCampaign, sgf_gbx, sgf_hwrm"`` Found in `data\scripts\configfilters.lua`
 
-```
+### PassFilter
+This is used to tell the engine to load content.
 
-## FailFilter
-#### Description
-Tags referenced here are used to determine if an asset will not be used in-game. Found in `data\scripts\configfilters.lua`
-
-#### Example
-```lua
-FailFilter="rules_dm_hw1,rules_dm_hw2"
-```
-
-## ExtFilter
-#### Description
-Tags referenced here are only used during the initial loading phase of the game. Found in `data\scripts\<racename>.lua`
+### FailFilter
+This is used to tell the engine to not load content
 
 #### Example
 ```lua
-ExtFilter = "races_gbx,races_hw2,races_hgn,races_hwrm,races_dm,races_dm_hw2,races_gbx_hwrmc"
+PassFilter="myCustomCampaign,sgf_gbx,sgf_hwrm" -- Enables custom campaign and required strike groups (to avoid a crash)
+FailFilter="levels_dm,levels_hw1,levels_dm_hw1" -- Disables default homeworld levels
 ```
 
 ## Tags
-#### Description
-Tags referenced here are only used once an asset has passed the ExtFilter check and will be used in-game. Found in `data\scripts\<racename>.lua`
-
-#### Example
-```lua
-Tags = "race_gbx,race_hw2,race_hgn,race_hwrm,race_dm,race_dm_hw2,race_gbx_hwrmc"
-```
-
-## Level_Pass_Tags
+### Description
+Tags can be applies to races, for example the default Homeworld deathmatch and deathmatch homeworld 1 races only gamerules, one gamerule uses all the homeworld races and another gamerule uses only 2 factions, all races would have a tag ``"race_dm"``, and add another tag to the homeworld 1 races called ``"race_dm_hw1"``, and in your 4 races gamerule you would add ``Race_Pass_Tags = "race_dm"`` and in the hw1 races gamerule you would add ``"race_dm_hw1"``. This tells the rules to only load races with the tag ``"race_dm_hw1"``.
 
 
-## Race_Pass_Tags
+### Race_Pass_Tags 
+Applies to races
 
+### Level_Pass_Tags
+Applies to levels
 
-## Race_Paths
+### Race_Paths
+Usage unknown
 
+### SG_Pass_Tags
+Applies to strike groups
 
-## SG_Pass_Tags
-#### Description
-Tags referenced here are used to filter strike groups. Found in `data\scripts\<racename>.lua`
-
-#### Example
 ```lua
 SG_Pass_Tags = "sgf_common,sgf_hgn"
+```
+
+### Example
+```lua
+-- in scripts/rules/deathmath.lua
+Race_Pass_Tags = "race_dm" -- only allows homeworld 1 races to play in this rule
+
+-- in scripts/rules/deathmathhw1.lua -- homeworld 1 only races
+Race_Pass_Tags = "race_dm_hw1" -- only allows homeworld 1 races to play in this rule
 ```
 
 #### Notes
