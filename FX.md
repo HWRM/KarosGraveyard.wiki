@@ -13,7 +13,7 @@ The FX system in HWRM is used to create effects for weapons, damage, and other s
 
 
 #### Related Pages
-- [Variable Reference - FX](Variable; FX)
+- [Variable Reference - FX](Variable;-FX)
 
 
 ## Comments
