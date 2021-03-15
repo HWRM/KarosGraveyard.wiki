@@ -30,10 +30,11 @@ Documentation and analysis for Homeworld Remastered.
 
 #### Graphics
 - [UI](UI)
+- [FX](FX)
+- [Shaders](Shaders)
 
 #### Modeling
 - [List of ship hardpoints](Ship-Hardpoints) [Needs work. -Mikali]
-- [Shaders](Shaders)
 
 #### Audio
 - ~[Definitive List of Character Dialogue](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21721.html) by NovaBurn.~ download link is dead
