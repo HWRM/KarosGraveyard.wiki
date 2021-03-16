@@ -6,7 +6,10 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - [Gearbox Modder Resources](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modder-resources/123)
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
 
-### Scripts
+### Utility scripts
+- [RODOH/HODOR blunk conversion scripts](https://forums.gearboxsoftware.com/t/hodor-rodoh-scripts-for-maintenance-of-mods-and-conversion-of-classic-mods/1639116), for both routine mod maintenance and conversion from HW2 mods.
+
+### Gameplay Scripts
 - [Modified "hiigaran00.lua"](Resource;-Modhiigaran00) for your reference, a heavily modified "hiigaran00.lua" (starting fleet file for the singleplayer campaign).
 - [modular single player scripts](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-97055.html) by evillejedi.
 - [No-Micro](Resource;-No-Micro) by InquisitiveIdiot.
