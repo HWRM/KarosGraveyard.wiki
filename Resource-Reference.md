@@ -18,6 +18,7 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - [Fuel Management Script](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-Fuel-Mgmt) by InquisitiveIdiot.
 - [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/tree/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library) by InquisitiveIdiot.
 - [XSystem](https://github.com/lone-wolf-akela/XSystem) scripting library by lone wolf akela.
+- [Minimum Viable Prototype campaign framework](https://forums.gearboxsoftware.com/t/tool-minimum-viable-prototype-framework-for-persistent-campaign-production-updated-9-2/1636306), a system for simply rapidly building a persistant campaign out of missions with timed waves of ships.
 
 ### Graphics
 - ["Dust Wars" -Style Engine Trails](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20038.html) by Ammon Ra.
