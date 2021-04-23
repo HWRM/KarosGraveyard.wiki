@@ -119,8 +119,8 @@ The following Big tools are depreciated but occasionally still useful:
 - [HOD Fixer](https://github.com/lone-wolf-akela/HomeworldRM-HOD_Fixer) batch convert HODs from "Triangle Strip" format to "Triangle List" format. By lone wolf akela
 
 #### Modeling Import/Export
-- [Blender Plugin: HWRM Toolkit](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) by DKesserich
-- [Blender Plugin: HWRM DAE Importer](https://forums.gearboxsoftware.com/t/tool-hwrm-dae-importer-for-blender/1513942) by Dom2
+- [Blender Plugin: HWRM Toolkit](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) by DKesserich (on github here (https://github.com/DKesserich/Homeworld-Remastered-Toolkit)
+- [Blender Plugin: HWRM DAE Importer](https://forums.gearboxsoftware.com/t/tool-hwrm-dae-importer-for-blender/1513942) by Dom2 (note: this has now been forked into the Blender Toolkit above, so no need to download separately)
 - [Blender Plugin: HWRM shader for Blender](https://forums.gearboxsoftware.com/t/hwrm-shader-blender-cycles-v1-0/1317295) by unifin
 - [3DS Max Scripts](http://forums.gearboxsoftware.com/t/tool-3ds-max-script/1089829) by EchoRed ([source](https://github.com/Drache93/HomeworldRM-MaxScripts))
 - [GIMP Plugin: Export Layers as Textures](http://forums.gearboxsoftware.com/t/plug-in-gimp-hw-exporter-export-layers-to-tga/556573) by Xercodo 
