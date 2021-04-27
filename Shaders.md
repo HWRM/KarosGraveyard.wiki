@@ -14,7 +14,7 @@ https://forums.gearboxsoftware.com/t/hwrm-2-0-per-ship-shader-controls-system/15
 
 http://www.moddb.com/mods/resurgence/downloads/hwrm-shader-blender-cycles-v10  
 
-HODs automatically share textures with the same name to reduce memory load.  
+
 
 most common shaders  
 - ship: pretty much all regular ships 
@@ -27,21 +27,7 @@ important shader related files
 - HOD_ALIAS.MANIFEST - located in data > shaders, associates .surf files with shader names that are referenced in 3dsMax when creating the DAE (see above).
 - MOD_ALIAS.MANIFEST - same function as HOD_ALIAS.MANIFEST, for use by mod authors. Place any custom shader names here.
 
-Note: These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing.   
-DIFF = standard diffuse map. No alpha channel.  
-DIFX = diffuse, thruster shader "off" status  
-REFL = RGB channels (grayscale) | black = non-reflective, white = fully reflective  
-SPEC = RGB channels (grayscale) | black = not shiny, white = very shiny  
-GLOW = RGB channels (grayscale) | black = no self-illumination, white = fully self-illuminated  
-PAIN = alpha channel (grayscale) | black = metal, white = paint (?)  
-STRP = alpha channel (grayscale) | black = no stripe color, white = stripe color  
-TEAM = alpha channel (grayscale) | black = no team color, white = team color  
-GLOX = self-illumination, thruster shader "off" status  
-STRX = stripe color, thruster shader "off" status  
-TEAX = team color, thruster shader "off" status  
-SPEX = specular, thruster shader "off" status  
-REFX = glossiness, thruster shader "off" status  
-NORM = Standard normal map. No alpha.  
+
 
 Texture and Memory Considerations
 from Bitvenom (http://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/394) 
@@ -68,4 +54,67 @@ vert - vertex shader
 frag - fragment shader, receives inputs from vertex shader  
 prog - links vert and frag  
 surf - texture hookup  
-imp - config/options (implementation) logic  
+imp - config/options (implementation) logic 
+
+<br />
+
+New Start
+
+H1 Shader Pipeline Documentation
+There are mod_ counterparts for many of the .manifest files so that modders can isolate their information from the stock game files.
+
+H2 Globals
+Globals exposed and used for the shaders are listed in data > shaders > named_globals.manifest - there is a mod_globals.manifest as well. Most of the global values are self-explanatory or suitably documented in named_globals.manifest, others requiring more detail can be listed below.
+
+lightCore - used for the primary level lighting - float28 arranged like so, with .w values unused.
+[0] ambient light location
+[1] key light location
+[2] key light diffuse color
+[3] key light specular color
+[4] fill light location
+[5] fill light diffuse color
+[6] fill light specular color
+
+H2 Config
+To add a new graphics option (this includes enabling the use of a new screen-space shader), you must alter several files.
+
+1) add the option to ot_video.lua in data > ui > newui > optionstabs using the formatting examples in that file
+2) add the new option to the hide/show lists in fegameoptions.lua and ingameoptions.lua in data > ui > newui
+3) add the new setting to dev_config.manifest (or mod_config) using the formatting examples in that file
+4) if setup correctly, the new setting will generate a save state entry in playercfg.lua (in bin > profile)
+
+H2 Layout bindings
+0 - vertex position
+1 - mesh normals
+2 - mesh normal tangent information
+3 - mesh normal bitangent information
+6 - uv map 1 information
+7 - uv map 2 information
+
+H2 Matrices
+Keylight
+Altlight
+Projection
+Modelview
+Camera
+Cameraproj
+Lastcamera
+Lastcameraproj
+
+H2 Textures
+These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. HODs automatically share textures with the same name to reduce memory load.
+
+DIFF = standard diffuse map. No alpha channel.  
+DIFX = diffuse, thruster shader "off" status  
+REFL = RGB channels (grayscale) | black = non-reflective, white = fully reflective  
+SPEC = RGB channels (grayscale) | black = not shiny, white = very shiny  
+GLOW = RGB channels (grayscale) | black = no self-illumination, white = fully self-illuminated  
+PAIN = alpha channel (grayscale) | black = metal, white = paint (?)  
+STRP = alpha channel (grayscale) | black = no stripe color, white = stripe color  
+TEAM = alpha channel (grayscale) | black = no team color, white = team color  
+GLOX = self-illumination, thruster shader "off" status  
+STRX = stripe color, thruster shader "off" status  
+TEAX = team color, thruster shader "off" status  
+SPEX = specular, thruster shader "off" status  
+REFX = glossiness, thruster shader "off" status  
+NORM = Standard normal map. No alpha.  
