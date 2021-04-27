@@ -61,7 +61,7 @@ imp - config/options (implementation) logic
 New Start
 
 H1 Shader Pipeline Documentation
-There are mod_ counterparts for many of the .manifest files so that modders can isolate their information from the stock game files.
+The HWR Shader Pipeline uses GLSL (instead of HLSL). There are mod_ counterparts for many of the .manifest files so that modders can isolate their information from the stock game files.
 
 H2 Globals
 Globals exposed and used for the shaders are listed in data > shaders > named_globals.manifest - there is a mod_globals.manifest as well. Most of the global values are self-explanatory or suitably documented in named_globals.manifest, others requiring more detail can be listed below.
