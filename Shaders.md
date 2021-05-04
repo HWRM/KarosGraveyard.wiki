@@ -101,6 +101,11 @@ Cameraproj
 Lastcamera
 Lastcameraproj
 
+H2 SURF files
+depthFunc options: always less gequal lequal 
+cull options: none front back
+fill options: poly polys points lines
+
 H2 Textures
 These are the most common textures used for ship and thruster shaders. Other shaders use additional custom maps. Refer to SHADERS.MAP file for full listing. HODs automatically share textures with the same name to reduce memory load.
 
