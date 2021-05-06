@@ -2,7 +2,7 @@
   
 #### Description
 - Allows up to 32 channels.
-- Used in conjunction with (addShaderProp)[Function;-addShaderProp] to modify shader materials from LUA.
+- Used in conjunction with [addShaderProp](Function;-addShaderProp) to modify shader materials from LUA.
   
 #### Example
 ```lua
