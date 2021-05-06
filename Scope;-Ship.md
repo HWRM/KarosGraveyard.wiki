@@ -2,6 +2,7 @@
 
 - [addAbility](Function;-addAbility)
 - [addCustomCode](Function;-addCustomCode)
+- [addShaderProp](Function;-addShaderProp)  
 - [addShield](Function;-addShield)
 - [AddShipAbility](Function;-AddShipAbility)
 - [AddMagneticField](Function;-AddMagneticField)
@@ -12,6 +13,7 @@
 - [setEngineBurn](Function;-setEngineBurn)
 - [setEngineGlow](Function;-setEngineGlow)
 - [setEngineTrail](Function;-setEngineTrail)
+- [setShaderChannels](Function;-setShaderChannels)  
 - [setSpecialDieTime](Function;-setSpecialDieTime)
 - [setSpeedvsAccuracyApplied](Function;-setSpeedvsAccuracyApplied)
 - [setSupplyValue](Function;-setSupplyValue)
