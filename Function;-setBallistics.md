@@ -1,18 +1,21 @@
-**setBallistics(\<rWeaponTable\>,\<bEnabled\>,\<fFireAhead\>,\<fFireBehind\>)**
+**setBallistics(\<rWeaponTable\>,\<bEnabled\>,\<fFireAhead\>,\<fFireBehind?\>)**
 
 #### Description
-- Controls ballistic modeling on the weapon.
+- Controls ballistic modelling on the weapon.
 
 #### Example
 ```lua
-setBallistics(NewWeaponType,0,0.9);
+setBallistics(NewWeaponType, 0, 0.9);
 ```
 
 #### Arguments
-**\<rWeaponTable\>**: Reference to the weapon; this should be `NewWeaponType`.  
-**\<bEnabled\>**: Ballistic modeling enabled for weapon; `0` for yes and `1` for no.  
-**\<fFireAhead\>**: Valid values from 0.0 (minimum deflection) to 1.0 (maximum deflection).  
-**\<fFireBehind\>**: Valid values from 0.0 (minimum deflection) to 1.0 (maximum deflection).
+
+| **Param**     | **Type**           | **Description**                                                                                                                                                                                                                                                                 |
+|---------------|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `bEnabled`    | `number (boolean)` | `0`: Ballistics **enabled**, `1`: Ballistics *disabled*          .                                                                                                                                                                                                                     |
+| `fFireAhead`  | `number (float)`   | Values between `0` and `1`. Not well understood; May be the only configurable param (if `fFireBehind` doesn't exist). Seems to control how much 'deflection' a ballistic projectile has, i.e how much it will 'lead' the target. A value of `1.0` is probably the upper limit. |
+| `fFireBehind` | `number (float)?`  | Values between `0` and `1`, maybe. If exists, is thought to control the delection for 'trailing' shots. Whatever that means.                                                                                                                                                   |
+|               |                    |                                                                                                                                                                                                                                                                                 |
 
 #### Scope
 - [Weapon](Scope;-Weapon)
