@@ -4,7 +4,7 @@
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-Fills \<sSobGroupOut\> with the remainder obtained after subtracting \<sSubstractGroup\> from \<sSourceGroup\> (e.g., if \<sSourceGroup\> contains A, B, and C, and \<sSubtractGroup\> contains B, then \<sSobGroupOut\> will contain only A and C).
+Fills `<sSobGroupOut>` with the remainder obtained after subtracting `<sSubstractGroup>` from `<sSourceGroup>` (e.g., if `<sSourceGroup>` contains A, B, and C, and `<sSubtractGroup>` contains B, then `<sSobGroupOut>` will contain only A and C).
 
   
 #### Example
