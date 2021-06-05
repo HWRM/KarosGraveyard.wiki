@@ -26,15 +26,15 @@ end
 
 #### Arguments
 
-| **Param**       | **Type** | **Description**                                      |
-|-----------------|----------|------------------------------------------------------|
-| `sSobGroupName` | `string` | The SobGroup who's health fraction will be returned. |
+| **Param**       | **Type** | **Description**            |
+|-----------------|----------|----------------------------|
+| `sSobGroupName` | `string` | The fresh SobGroup's name. |
 
 #### Returns
 
 | **Type** | **Description**                                     |
 |----------|-----------------------------------------------------|
-| `number` | The health fraction (between `0` and `1` inclusive) |
+| `string` | The name of the freshened SobGroup (as passed in).  |
   
 #### Related Pages
 
