@@ -1,4 +1,6 @@
-**SobGroup_GetHealth(\<sSobGroupName\>)**  
+**SobGroup_GetHealth(\<sSobGroupName\>)**
+
+By [Novaras (Fear)](https://github.com/Novaras)
   
 #### Description
 
