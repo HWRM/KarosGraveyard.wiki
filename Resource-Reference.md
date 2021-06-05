@@ -6,6 +6,10 @@ Useful file resources for Homeworld Remastered; including scripts, graphics, aud
 - [Gearbox Modder Resources](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modder-resources/123)
 - [Homeworld Font MicrogrammaDBolExt Download](https://fontzone.net/font-download/microgrammadbolext)
 
+### Mod Scaffolding
+
+- [modkit](https://github.com/Novaras/modkit), a file structure scaffold to build new mods off of
+
 ### Utility scripts
 - [RODOH/HODOR blunk conversion scripts](https://forums.gearboxsoftware.com/t/hodor-rodoh-scripts-for-maintenance-of-mods-and-conversion-of-classic-mods/1639116), for both routine mod maintenance and conversion from HW2 mods.
 
