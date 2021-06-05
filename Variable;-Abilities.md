@@ -4,6 +4,10 @@ SobGroup abilities. These are just named number references which can be passed t
 
 #### Examples
 
+```lua
+-- Disable dock ability for all ships in "my-sobgroup" ('1' would enable it)
+SobGroup_AbilityActivate("my-sobgroup", AB_Dock, 0);
+```
 
 #### Variables
 
