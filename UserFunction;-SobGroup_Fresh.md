@@ -14,6 +14,7 @@ SobGroup_Fresh("example-group"); -- string "example-group" is returned, and that
 
 #### Definition
 
+```lua
 --- Creates a new sobgroup if one doesn't exist, then clears the group to ensure the group referenced by the return string is clear.
 -- @param name [string] The name of the SobGroup to create/clear.
 -- @return [string] The name provided
