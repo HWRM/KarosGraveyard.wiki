@@ -27,6 +27,7 @@ These functions go into "HomeworldRM\Bin\Release\autoexec.lua".
 - [Player_ActivateGravwellOnSelected](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) by evillejedi. Activate/deactivate gravwell on all selected ships with the ability by pressing a key.
 - [SobGroup Functions Library](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/InquisitiveIdiot%3B-SobGroup-Library/SobGroup_Library.zip) by InquisitiveIdiot.
 - [SobGroup_ExitHyperSpaceDirection](UserFunction;-SobGroup_ExitHyperSpaceDirection) by Mostly_harmless. Allows you to cause a sobgroup to exit hyperspace facing a particular direction.
+- [SobGroup_GetHealth](UserFunction;-SobGroup_GetHealth) by [Novaras (Fear)](https://github.com/Novaras). Gets the current HP of a SobGroup as a fraction of the max HP (between 0 and 1, ala [`SobGroup_SetHealth`](Function;-SobGroup_SetHealth)) 
 
 #### Level Functions
 - [asteroidAdd](UserFunction;-asteroidAdd) by Mikali. Uses the HW1 method of populating volumes with resources, instead of placing each asteroid individually.
