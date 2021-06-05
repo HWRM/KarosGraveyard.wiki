@@ -37,9 +37,9 @@ end
   
 #### Related Pages
 
+- [User-created Functions](UserFunction-Reference)
 - [Function Reference](Function-Reference)
 - [`SobGroup_SetHealth`](Function;-SobGroup_SetHealth)
-- 
 
 ## Comments
 
