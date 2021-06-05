@@ -1,6 +1,6 @@
 #### Description
 
-SobGroup abilities. These are just named number references which can be passed to various stock functions, such as [SobGroup_CanDoAbility](Function;-SobGroup_CanDoAbility).
+A list of 'commands', or the type of actions a SobGroup may be performing. Seemingly only usable with the function [`SobGroup_GetCommandTargets`](Function;-SobGroup_GetCommandTargets). May be related to [`SobGroup_CustomCommand`](Function;-SobGroup_CustomCommand) or [`SobGroup_CustomCommandTargets`](Function;-SobGroup_CustomCommandTargets).
 
 #### Examples
 
