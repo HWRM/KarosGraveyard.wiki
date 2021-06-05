@@ -2,25 +2,29 @@
   
 #### Description
 
-Creates an empty \<sSobGroupName\> if it doesn't already exist.
+Creates an new, empty SobGroup referenced by `sSobGroupName` if it doesn't already exist.
 
-  
 #### Example
 
-`  `
-
+```lua
+SobGroup_Create("my-group"); -- Creates a new group referenced by the string "my-group", if it doesn't already exist.
+```
   
 #### Arguments
-  
-  
-#### Scope
-  
-  
+
+| **Param**       | **Type** |  **Description**                         |
+|-----------------|----------|------------------------------------------|
+| `sSobGroupName` | `string` | The name of the (potentially new) group. |
+
+#### Returns
+
+_`nil`_
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
+- [SobGroup_Clear](Function;-SobGroup_Clear)
+- [Function Reference](Function-Reference)
+- [SCAR (SCripting at Relic) Reference](SCAR)
 
 ## Comments
 
