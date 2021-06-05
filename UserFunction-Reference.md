@@ -1,3 +1,5 @@
+> **Note:** you can quickly discover any user functions on Karos by expanding the 'Pages' dropdown on the right, and searching using the search bar. Some functions in the wiki may not have been added to this list by accident.
+
 List of user created functions for Homeworld Remastered. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
 
 #### AI Functions
