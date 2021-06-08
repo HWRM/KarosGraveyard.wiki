@@ -145,7 +145,8 @@ where
 * roty, rotz are angles of rotation (not relevant for spheres)
 * properties is...
 
-Note: In HW2, X is to the left, Y is up, and Z is forward when looking at the 180 marker on the Sensors Manager pie-plate. In HW1, X is to the right, Z is up, and Y is forward when looking at the 300 marker on the Sensors Manager. Both games use a right-handed coordinate system. -Mikali  
+Note: In HW2, X is to the left, Y is up, and Z is forward when looking at the 180 marker on the Sensors Manager pie-plate. In HW1, X is to the right, Z is up, and Y is forward when looking at the 300 marker on the Sensors Manager. Both games use a right-handed coordinate system. -Mikali
+
 Note: for the Rectangle layout (actually a box-shaped prism), `radius`, `length` and `roty` refer to its x, y, and z dimensions, respectively. (There's no way, in this case, to rotate it around the y-axis.) Also for boxes, the length, width, and height paramaters are the distances from the box's center to the its sides--not the distance from one end to the other as in the case of cylinders.
 
 Example contents of an HW1 distribution file:  
@@ -182,18 +183,18 @@ Resources are collected at a much slower rate in HW2 than in HW1. This means tha
 
 ### HW1  
 
-* resourcesAtOneTime 660 ; number of resources it will try to get before returning home  
-* maxresources 650 ; carrying capacity  
-* harvestRate 3 ; eat asteroid every n+1 frames. This value must be 1,3,7,15, or 31  
-* harvestAmount 5 ; harvest asteroid for this many RUs every n+1 frames specified above  
+* resourcesAtOneTime 660 ; number of resources it will try to get before returning home
+* maxresources 650 ; carrying capacity
+* harvestRate 3 ; eat asteroid every n+1 frames. This value must be 1,3,7,15, or 31
+* harvestAmount 5 ; harvest asteroid for this many RUs every n+1 frames specified above
 Note: in HW1, a frame is 1/16 second. After doing the math, one finds that the HW1 resource collector collects resources at a rate of 20RUs per second.
 
 ### HW2  
 
-* ResourceCapacity 200 RUs  
-* ResourceRate 8 RUs per second  
-* DropOffTime 4 seconds  
-Note: this is much slower than in HW1.  
+* ResourceCapacity 200 RUs
+* ResourceRate 8 RUs per second
+* DropOffTime 4 seconds
+Note: this is much slower than in HW1.
 * Harvest Distance From Resource 300 meters
 
 ## 10. Resource Amounts
