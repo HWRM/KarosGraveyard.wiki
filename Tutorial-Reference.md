@@ -33,7 +33,7 @@ Modding tutorials for Homeworld Remastered.
 - [Making Maps Programmatically -- Part 2](Tutorial;-MappingProgrammatic2)
 - [Making maps programatically](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19265.html) (RelicNews) Some tips on using Lua scripting to your advantage when making maps.
 - [Do-it-your-self RandomMap code here! -Copy & Paste-](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19454.html) (RelicNews) Directions on how to use random functions in your maps.
-- [HW1 to HW2 Map Conversion](Tutorial;-HW1Resources) by Mikali.
+- [HW1 to HW2 Map Conversion](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-HW1-to-HW2-Map-Conversion) by Mikali.
 
 #### Ship/SubSystem
 - [Basic ship creation. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
