@@ -20,7 +20,7 @@ Modding tutorials for Homeworld Remastered.
 - [Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
 - [How to make a torpedo launching ship](https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
 - [How to make defense fields work without MAD animations](https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
-- [How to Retrieve Values from within Different Files](Tutorial:-How to Retrieve Values from within Different Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
+- [How to Retrieve Values from within Different Files](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-How-to-Retrieve-Values-from-Within-Different-Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) (RelicNews) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html) (RelicNews)
 - [Lua 5 Tutorial](http://lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HWRM uses Lua version 4; but, this tutorial may still be somewhat useful.]
