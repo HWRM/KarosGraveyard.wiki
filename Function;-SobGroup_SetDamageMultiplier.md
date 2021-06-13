@@ -31,7 +31,9 @@ SobGroup_SetDamageMultiplier("my-group", 3); -- c = c + (b * (3 - 1)) = c + 2b =
 SobGroup_SetDamageMultiplier("my-group", -1); -- c = c + (b * (-1 - 1)) = c + -2b = b
 ```
 
-You can see we don't pass `0.3`, `-3`, or anything that you may have initially assumed. The comments show how this works (`b` is the base damage, and `c` is initially set to this value).
+You can see we don't pass `0.3`, `-3`, or anything that you may have initially assumed. The comments show how this works (`b` is the base damage, and `c` is initially set to this value). You can see that to get back to the base value, we need to figure out which value will undo passing `3` initially. This happens to be `-1`, and the relationship is: `abs(1 - 3) = abs(1 - -1)`.
+
+Knowing this relationship between positive and negative calls to this function, you should be able to figure out what values you need to supply to achieve a desired value.
 
 #### Arguments
 
