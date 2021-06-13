@@ -39,6 +39,12 @@ You can see we don't pass `0.3`, `-3`, or anything that you may have initially a
 |-----------------|----------|--------------------------------------------------------------------------------------|
 | `sSobGroupName` | `string` | The group who's attack will be modified.                                             |
 | `fMultiplier`   | `number` | `base * (fMultiplier - 1)` will be added to the current attack of the group's ships. |
+
+#### Returns
+
+| **Type** | **Description** |
+|----------|-----------------|
+| `number` | Always `1`.     |
   
 #### Related Pages
 
