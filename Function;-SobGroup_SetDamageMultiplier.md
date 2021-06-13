@@ -21,6 +21,18 @@ Since this function works with running totals, if the above call was run within 
 | 2      | 100  | 300     | `100 * (3 - 1) = 200`      | 500    |
 | 3      | 100  | 500     | `100 * (3 - 1) = 200`      | 700    |
 
+This has the consequence that it's a little tricky to change this value back later:
+
+```lua
+-- b = base damage
+-- here, c = b
+SobGroup_SetDamageMultiplier("my-group", 3); -- c = c + (b * (3 - 1)) = c + 2b = 3b
+-- but here, c is now 3b
+SobGroup_SetDamageMultiplier("my-group", -1); -- c = c + (b * (-1 - 1)) = c + -2b = b
+```
+
+You can see we don't pass `0.3`, `-3`, or anything that you may have initially assumed. The comments show how this works (`b` is the base damage, and `c` is initially set to this value).
+
 #### Arguments
 
 | **Param**       | **Type** | **Description**                                                                      |
