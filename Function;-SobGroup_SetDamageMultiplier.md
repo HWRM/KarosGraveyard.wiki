@@ -5,6 +5,8 @@
 Sets the 'damage multiplier' of `sSobGroup`. This function works somewhat strangely: **The damage is set to `current + (base * (fMultiplier - 1))`**, where `current` is the current damage this ship deals (which may have already been altered by previous `SobGroup_SetDamageMultiplier` calls), and `base` is the base damage this weapon usually deals.
 
 This will modify _all_ the effects for the weapons (set by [Function;-AddWeaponResult](https://github.com/HWRM/KarosGraveyard/wiki/Function;-AddWeaponResult)) used by the ships within `sSobGroupName`, including `"Push"` effects and so on. The damage a weapon deals cannot become negative, although these other effects are not limited in this way.
+
+If a weapons damage is multiplied to a negative value, the weapon instead deals 0 damage and may not play its projectile effects correctly (i.e an ion beam will flare its muzzle and spawn hit clouds on the target, but the beam itself will not appear).
   
 #### Example
 
