@@ -1,4 +1,4 @@
-**SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, \<iCommand\>)**  
+**SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, [\<iCommand\>](Variable;-Commands))**  
   
 #### Description
 
@@ -21,7 +21,7 @@ SobGroup_GetCommandTarget("output-group", "source-group", COMMAND_Attack);
 |----------------|----------------|------------------------------------------------------------------------------------|
 | `sTargetGroup` | `string`       | The group to fill with ships which are targeted by `sSourceGroup` with `iCommand`. |
 | `sSourceGroup` | `string`       | The group performing `iCommand`.                                                   |
-| `iCommand`     | `number (int)` | A 'command'. One of the [`COMMAND_` globals](Variable;-Commands)                                    |
+| `iCommand`     | `number (int)` | A 'command'. One of the [`COMMAND_` globals](Variable;-Commands)                   |
   
 #### Related Pages
 
