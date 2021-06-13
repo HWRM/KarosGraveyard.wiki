@@ -1,0 +1,34 @@
+**SobGroup_SetDamageMultiplier(\<sSobGroupName\>, \<fMultiplier\>)**
+
+> Note: This is a provisional description. More testing needs to be done, especially with fractional and/or negative values for `fMultiplier`
+
+#### Description
+
+Sets the 'damage multiplier' of `sSobGroup`. This function works somewhat strangely: **The damage is set to `current + (base * (fMultiplier - 1))`**, where `current` is the current damage this ship deals (which may have already been altered by previous `SobGroup_SetDamageMultiplier` calls), and `base` is the base damage this weapon usually deals.
+  
+#### Example
+
+```lua
+-- multiplies the current damage dealt by ships in "my-group" by 2
+SobGroup_SetDamageMultiplier("my-group", 3);
+```
+
+Since this function works with running totals, if the above call was run within a ship's `update` customcode hook, the ship's damage would have `base * (3 - 1)` damage added every time the hook was called. If we start with `100` base damage we get: `100 -> 300 -> 500 -> 700 -> ...`
+
+| Call # | Base | Current | `base * (fMultiplier - 1)` | Result |
+|--------|------|---------|----------------------------|--------|
+| 1      | 100  | 100     | `100 * (3 - 1) = 200`      | 300    |
+| 2      | 100  | 300     | `100 * (3 - 1) = 200`      | 500    |
+| 3      | 100  | 500     | `100 * (3 - 1) = 200`      | 700    |
+
+#### Arguments
+
+| **Param**       | **Type** | **Description**                                                                      |
+|-----------------|----------|--------------------------------------------------------------------------------------|
+| `sSobGroupName` | `string` | The group who's attack will be modified.                                             |
+| `fMultiplier`   | `number` | `base * (fMultiplier - 1)` will be added to the current attack of the group's ships. |
+  
+#### Related Pages
+
+[Function Reference](Function-Reference)
+
