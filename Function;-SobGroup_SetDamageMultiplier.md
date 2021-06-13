@@ -7,6 +7,8 @@ Sets the 'damage multiplier' of `sSobGroup`. This function works somewhat strang
 This will modify _all_ the effects for the weapons (set by [Function;-AddWeaponResult](https://github.com/HWRM/KarosGraveyard/wiki/Function;-AddWeaponResult)) used by the ships within `sSobGroupName`, including `"Push"` effects and so on. The damage a weapon deals cannot become negative, although these other effects are not limited in this way.
 
 If a weapons damage is multiplied to a negative value, the weapon instead deals 0 damage and may not play its projectile effects correctly (i.e an ion beam will flare its muzzle and spawn hit clouds on the target, but the beam itself will not appear).
+
+There is no upper or lower bound on the results of this function, so you can achieve crazy numbers pretty easily.
   
 #### Example
 
