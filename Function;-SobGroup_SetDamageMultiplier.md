@@ -9,7 +9,7 @@ Sets the 'damage multiplier' of `sSobGroup`. This function works somewhat strang
 #### Example
 
 ```lua
--- multiplies the current damage dealt by ships in "my-group" by 2
+-- adds `base * (3 - 1)` damage to the current damage for all ships in "my-group"
 SobGroup_SetDamageMultiplier("my-group", 3);
 ```
 
