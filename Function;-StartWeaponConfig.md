@@ -10,32 +10,32 @@ StartWeaponConfig(NewWeaponType, "Gimble", "Bullet", "Improved_Plasma_Bomb", "Sp
 ```
   
 #### Arguments
-- **\<sWeaponName\>:** Reference to the weapon. Generally, this will be `NewWeaponType`.
-- **\<sWeaponType\>:** How the weapon tracks targets. Possible values are "Gimble", "AnimatedTurret", or "Fixed". "Gimble" indicates the weapon is not in a turret but can aim at targets within a certain cone. "AnimatedTurret" indicates that the weapon is mounted in a visible, moving turret. "Fixed" indicates the weapon can only fire in a fixed (unchanging) direction, such as the ion cannon on the Ion Cannon Frigate.
-- **\<sWeaponFireType\>:** Type of projectile, possible values are "InstantHit", "Bullet", "Mine", "Missile", or "SphereBurst". "InstantHit" is generally used with beam weapons, and causes the weapon's damage or other effects to take place immediately upon firing. "Bullet" indicates an unguided projectile. "Mine" indicates the projectile is dropped where the ship is located, and waits to detonate when an enemy ship moves nearby. "Missile" indicates a guided projectile. "[SphereBurst](Dictionary;-SphereBurst)" indicates an area of effect weapon. "[SphereBurst](Dictionary;-SphereBurst)" weapons require two ".wepn" files to be defined. The first ".wepn" file defines how the weapon is fired, while the second ".wepn" file defines the effects of a hit or miss. See "hgn_smallemp.wepn" and "hgn_smallempburst.wepn" for an example.
-- **\<sWeaponFireName\>:** The name of the weapon fire script (".wf" file) that specifies effects details.
-- **\<sActivation\>:** Indicates the context in which the weapon is used. Possible values are "Normal", "Special Attack", "Normal Only", or "Dropped". "Normal" indicates the weapon is always used during any attack. "Special Attack" indicates the weapon is used only after being activated by research or by the special attack key, which is also active only after researching something. "Normal Only" indicates the weapon is used only if a special attack is not researched. "Dropped" indicates that the weapon fires only when the Deploy Mines key is used. This is used with mines, only.
-- **\<fWeaponFireSpeed\>:** The velocity of the projectile. For "Missile" weapons, this is the initial velocity. For "InstantHit" and "SphereBurst" weapons, set this to 0.
-- **\<fWeaponFireRange\>:** Maximum range at which the weapon may fire. Note that this does not indicate the maximum range of the projectile.
-- **\<fWeaponFireRadius\>:** Only used for "SphereBurst". This determines the radius of the blast, within which all specified ships are affected by the weapon.
-- **\<fWeaponFireLifetime\>:** Duration of the projectile, in seconds. Used for beam weapons, only.
-- **\<fWeaponFireMisc1\>:** For beam weapons, this is the anticipation time. The time after the firing sequence starts until the beam appears.
-- **\<iWeaponFireAxis\>:** For missiles only. The direction of ejection for the missile. Possible values: 0 (Forward), 1 (Left), and 2 (Up).
-- **\<iMaxEffectsSpawned\>:** Maximum number of hit effects to spawn over the life-time of the weapon. If **\<fWeaponFireLifetime\>** is 0, then 1 effect will be spawned.
-- **\<iUseVelocityPred\>:** If enabled, the weapon will lead the target. Otherwise, it fires directly at the target.
-- **\<iCheckLineOfFire\>:** If enabled, the weapon checks for friendlies in the way before firing.
-- **\<fFireTime\>:** Delay between shots, in seconds.
-- **\<fBurstFireTime\>:** Duration of a burst, in seconds. Divide this value by **\<iFireTime\>** to determine how many shots are fired per burst.
-- **\<fBurstWaitTime\>:** Delay between bursts, in seconds.
-- **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. See mecha's "30th Sep 03" post [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17737.html) on Band Box/Drag Attack.
-- **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW!**).
-- **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
-- **\<fMaxDeclinationSpeed\>:** Vertical tracking speed of the weapon.
-- **\<fSpeedMultiplierWhenPointingAtTarget\>:** When the weapon is over the target ship, its speed is modified by this. Use a value smaller than 1 to make beams sweep slowly over the target.
-- **\<sWeaponShieldPenetration\>:** Possible values are "Normal", "Enhanced", or "Bypass". This argument has no obvious effect. The chance that a weapon penetrates a defense field is set by the [setPenetration](Function;-setPenetration) function.
-- **\<iTrackTargetsOutsideRange\>:** If enabled, the weapon tracks targets outside of its range.
-- **\<fWaitUntillCodeRedState\>:** Animation hookup. With this set, the weapon cannot fire untill the Code Red Animation finishes. (See the Vaygr Missile Frigate.)
-- **\<iInstantHitThreshold\>:** If the target has less than this health, the beam will go through the target ship.
+1. **\<sWeaponName\>:** Reference to the weapon. Generally, this will be `NewWeaponType`.
+2. **\<sWeaponType\>:** How the weapon tracks targets. Possible values are "Gimble", "AnimatedTurret", or "Fixed". "Gimble" indicates the weapon is not in a turret but can aim at targets within a certain cone. "AnimatedTurret" indicates that the weapon is mounted in a visible, moving turret. "Fixed" indicates the weapon can only fire in a fixed (unchanging) direction, such as the ion cannon on the Ion Cannon Frigate.
+3. **\<sWeaponFireType\>:** Type of projectile, possible values are "InstantHit", "Bullet", "Mine", "Missile", or "SphereBurst". "InstantHit" is generally used with beam weapons, and causes the weapon's damage or other effects to take place immediately upon firing. "Bullet" indicates an unguided projectile. "Mine" indicates the projectile is dropped where the ship is located, and waits to detonate when an enemy ship moves nearby. "Missile" indicates a guided projectile. "[SphereBurst](Dictionary;-SphereBurst)" indicates an area of effect weapon. "[SphereBurst](Dictionary;-SphereBurst)" weapons require two ".wepn" files to be defined. The first ".wepn" file defines how the weapon is fired, while the second ".wepn" file defines the effects of a hit or miss. See "hgn_smallemp.wepn" and "hgn_smallempburst.wepn" for an example.
+4. **\<sWeaponFireName\>:** The name of the weapon fire script (".wf" file) that specifies effects details.
+5. **\<sActivation\>:** Indicates the context in which the weapon is used. Possible values are "Normal", "Special Attack", "Normal Only", or "Dropped". "Normal" indicates the weapon is always used during any attack. "Special Attack" indicates the weapon is used only after being activated by research or by the special attack key, which is also active only after researching something. "Normal Only" indicates the weapon is used only if a special attack is not researched. "Dropped" indicates that the weapon fires only when the Deploy Mines key is used. This is used with mines, only.
+6. **\<fWeaponFireSpeed\>:** The velocity of the projectile. For "Missile" weapons, this is the initial velocity. For "InstantHit" and "SphereBurst" weapons, set this to 0.
+7. **\<fWeaponFireRange\>:** Maximum range at which the weapon may fire. Note that this does not indicate the maximum range of the projectile.
+8. **\<fWeaponFireRadius\>:** Only used for "SphereBurst". This determines the radius of the blast, within which all specified ships are affected by the weapon.
+9. **\<fWeaponFireLifetime\>:** Duration of the projectile, in seconds. Used for beam weapons, only.
+10. **\<fWeaponFireMisc1\>:** For beam weapons, this is the anticipation time. The time after the firing sequence starts until the beam appears.
+11. **\<iWeaponFireAxis\>:** For missiles only. The direction of ejection for the missile. Possible values: 0 (Forward), 1 (Left), and 2 (Up).
+12. **\<iMaxEffectsSpawned\>:** Maximum number of hit effects to spawn over the life-time of the weapon. If **\<fWeaponFireLifetime\>** is 0, then 1 effect will be spawned.
+13. **\<iUseVelocityPred\>:** If enabled, the weapon will lead the target. Otherwise, it fires directly at the target.
+14. **\<iCheckLineOfFire\>:** If enabled, the weapon checks for friendlies in the way before firing.
+15. **\<fFireTime\>:** Delay between shots, in seconds.
+16. **\<fBurstFireTime\>:** Duration of a burst, in seconds. Divide this value by **\<iFireTime\>** to determine how many shots are fired per burst.
+17. **\<fBurstWaitTime\>:** Delay between bursts, in seconds.
+18. **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. See mecha's "30th Sep 03" post [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17737.html) on Band Box/Drag Attack.
+19. **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW!**).
+20. **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
+21. **\<fMaxDeclinationSpeed\>:** Vertical tracking speed of the weapon.
+22. **\<fSpeedMultiplierWhenPointingAtTarget\>:** When the weapon is over the target ship, its speed is modified by this. Use a value smaller than 1 to make beams sweep slowly over the target.
+23. **\<sWeaponShieldPenetration\>:** Possible values are "Normal", "Enhanced", or "Bypass". This argument has no obvious effect. The chance that a weapon penetrates a defense field is set by the [setPenetration](Function;-setPenetration) function.
+24. **\<iTrackTargetsOutsideRange\>:** If enabled, the weapon tracks targets outside of its range.
+25. **\<fWaitUntillCodeRedState\>:** Animation hookup. With this set, the weapon cannot fire untill the Code Red Animation finishes. (See the Vaygr Missile Frigate.)
+26. **\<iInstantHitThreshold\>:** If the target has less than this health, the beam will go through the target ship.
 
 #### Scope  
 - [Object](Scope;-Object)
