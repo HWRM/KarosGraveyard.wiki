@@ -6,6 +6,8 @@ Sets the position of all the ships in `sGroup`. **Note that this means that any 
 
 The ships are not despawned, nor is the repositioning instant, although it happens extremely quickly (presumably around 1/20th of a second or less).
 
+> **Note:** Exactly how this repositioning interacts with other things such as push effects, hyperspace, despawning, etc. needs investigation.
+
 #### Example
 
 ```lua
