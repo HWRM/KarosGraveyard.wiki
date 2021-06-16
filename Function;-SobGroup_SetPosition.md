@@ -28,7 +28,7 @@ SobGroup_SetPosition("my-group", pos);
 #### Related Pages
 
 - [Function Reference](Function-Reference)
-- `[SobGroup_GetPosition](Function;-SobGroup_GetPosition)`
+- [`SobGroup_GetPosition`](Function;-SobGroup_GetPosition)
 
 ## Comments
 
