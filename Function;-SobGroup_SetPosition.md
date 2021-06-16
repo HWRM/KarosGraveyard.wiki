@@ -24,6 +24,10 @@ SobGroup_SetPosition("my-group", pos);
 |--------------|----------|------------------------------------------------------------------------------------|
 | `sGroup`     | `string` | The group to reposition.                                                           |
 | `tPosition`  | `string` | The new position for `sGroup`. Ships will be stacked into this exact space.        |
+
+#### Returns
+
+_`nil`_
   
 #### Related Pages
 
