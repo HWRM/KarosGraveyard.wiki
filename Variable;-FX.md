@@ -69,6 +69,13 @@ Blending determines the kind of transparency that the particles will render with
     property_13 = { name = "Arc", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }   
     property_14 = { name = "LengthEpsilon", type = "VARTYPE_FLOAT", value = 0.30000, }  
     property_15 = { name = "WidthEpsilon", type = "VARTYPE_FLOAT", value = 0.15000, }  
+    property_15 = { name = "LightCurve", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2.50000, 1, 2.50000, }, },
+    property_04 = { name = "CastLight", type = "VARTYPE_BOOL", value = 0, },
+    property_05 = { name = "NonVisible",type = "VARTYPE_BOOL", value = 0, },
+    property_13 = { name = "Light", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 0.52830, 0.69125,1, 1, }, entry_01 = {
+.52830, 0.69125, 1, 1, }, }, },
+    property_14 = { name = "LightWidth", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 5, 1, 5, }, },
+    property_20 = { name = "LineDistance", type = "VARTYPE_FLOAT", value = -1, },
 
 ***
 
