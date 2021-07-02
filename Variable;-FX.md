@@ -76,6 +76,7 @@ Blending determines the kind of transparency that the particles will render with
     property_14 = { name = "LightWidth", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 5, 1, 5, }, },
     property_20 = { name = "LineDistance", type = "VARTYPE_FLOAT", value = -1, },
     property_17 = { name = "LightBoost", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, },
+    property_14 = { name = "LightTrim", type = "VARTYPE_FLOAT", value = 0, },
 
 ***
 
