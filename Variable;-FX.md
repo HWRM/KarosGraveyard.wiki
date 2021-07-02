@@ -72,10 +72,10 @@ Blending determines the kind of transparency that the particles will render with
     property_15 = { name = "LightCurve", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 2.50000, 1, 2.50000, }, },
     property_04 = { name = "CastLight", type = "VARTYPE_BOOL", value = 0, },
     property_05 = { name = "NonVisible",type = "VARTYPE_BOOL", value = 0, },
-    property_13 = { name = "Light", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 0.52830, 0.69125,1, 1, }, entry_01 = {
-.52830, 0.69125, 1, 1, }, }, },
+    property_13 = { name = "Light", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_00 = { 0, 0.52830, 0.69125,1, 1, }, entry_01 = { .52830, 0.69125, 1, 1, }, }, },
     property_14 = { name = "LightWidth", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 5, 1, 5, }, },
     property_20 = { name = "LineDistance", type = "VARTYPE_FLOAT", value = -1, },
+    property_17 = { name = "LightBoost", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 1, 1, 1, }, },
 
 ***
 
