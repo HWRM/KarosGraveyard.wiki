@@ -1,4 +1,4 @@
-**SobGroup_AbilityActivate(\<sSobGroupName\>, \<iAbilityIndex\>, \<bActivate\>)**  
+**SobGroup_AbilityActivate(\<sSobGroupName\>, [\<iAbilityIndex\>](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Abilities), \<bActivate\>)**  
   
 #### Description
 
@@ -24,6 +24,8 @@ Note: only works if the ship has the ability.
 
   
 #### Related Pages
+
+[Ability Code List](Variable;-Abilities)
 
 [Function Reference](Function-Reference)
 
