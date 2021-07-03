@@ -34,7 +34,7 @@ SobGroup_AbilityActivate("my-sobgroup", AB_Dock, 0);
 | `AB_SpecialAttack`                   | `18`  | Such as heavy vette burst                                                                             |
 | `AB_Retire`                          | `19`  |                                                                                                       |
 | `AB_DefenseField`                    | `20`  |                                                                                                       |
-| `AB_DefenseShield`                   | `21`  | Ambient effects for ships within the shield, such as radiation shielding.                             |
+| `AB_DefenseFieldShield`              | `21`  | Ambient effects for ships within the shield, such as radiation shielding.                             |
 | `AB_HyperspaceInhibitor`             | `22`  |                                                                                                       |
 | `AB_Salvage`                         | `23`  | Unknown whether this refers to salcap or ru salvaging.                                                |
 | `AB_Scuttle`                         | `24`  |                                                                                                       |
