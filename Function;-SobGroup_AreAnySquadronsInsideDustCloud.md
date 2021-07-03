@@ -1,8 +1,8 @@
-**SobGroup_AreAnySquadronsInsideDustCloud(\<sSobGroupName\>, \<sDustCloudName\>)**  
+**SobGroup_AreAnySquadronsInsideDustCloud(\<sSobGroupName\>, \<sDustCloudList\>)**  
   
 #### Description
 
-Returns true if any squadron from \<sSobGroupName\> is inside \<sDustCloudName\>.
+Returns true if any squadron from \<sSobGroupName\> is inside any cloud found in \<sDustCloudList\>.
 
   
 #### Example
@@ -13,7 +13,7 @@ Returns true if any squadron from \<sSobGroupName\> is inside \<sDustCloudName\>
 #### Arguments
 
 **\<sSobGroupName\>:** the name of the sobgroup.  
-**\<sDustCloudName\>:** the name of the dustcloud.
+**\<sDustCloudList\>:** a comma seperated string list of dust cloud types to check
 
   
 #### Related Pages
