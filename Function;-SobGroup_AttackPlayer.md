@@ -8,7 +8,7 @@ Makes \<sSobGroupName\> attack Player \<iPlayerIndex\>.
 #### Example
 
 ```lua
---- Makes all ships in `"my-group"` attack any ships belonging to player `0`.
+--- Makes all ships in `"my-group"` attack any ships belonging to player `0`:
 SobGroup_AttackPlayer("my-group", 0);
 ```
 
