@@ -7,7 +7,10 @@ Makes \<sSobGroupName\> attack Player \<iPlayerIndex\>.
   
 #### Example
 
-`SobGroup_AttackPlayer("Mover_1", 0)`
+```lua
+--- Makes all ships in `"my-group"` attack any ships belonging to player `0`.
+SobGroup_AttackPlayer("my-group", 0);
+```
 
   
 #### Arguments
