@@ -19,11 +19,11 @@ SobGroup_SetDamageMultiplier("my-group", 3);
 
 Since this function works with running totals, if the above call was run within a ship's `update` customcode hook, the ship's damage would have `base * (3 - 1)` damage added every time the hook was called. If we start with `100` base damage we get: `100 -> 300 -> 500 -> 700 -> ...`
 
-| Call # | Base | Current | `base * (fMultiplier - 1)` | Result |
-|--------|------|---------|----------------------------|--------|
-| 1      | 100  | 100     | `100 * (3 - 1) = 200`      | 300    |
-| 2      | 100  | 300     | `100 * (3 - 1) = 200`      | 500    |
-| 3      | 100  | 500     | `100 * (3 - 1) = 200`      | 700    |
+| Call # | Base | Current | `base * (fMultiplier - 1)` | Result             |
+|--------|------|---------|----------------------------|--------------------|
+| 1      | 100  | 100     | `100 * (3 - 1) = 200`      | 100 + 200 = 300    |
+| 2      | 100  | 300     | `100 * (3 - 1) = 200`      | 300 + 200 = 500    |
+| 3      | 100  | 500     | `100 * (3 - 1) = 200`      | 500 + 200 = 700    |
 
 This has the consequence that it's a little tricky to change this value back later:
 
