@@ -32,6 +32,7 @@ This has the consequence that it's a little tricky to change this value back lat
 -- here, c = b
 SobGroup_SetDamageMultiplier("my-group", 3); -- c = c + (b * (3 - 1)) = c + 2b = 3b
 -- but here, c is now 3b
+-- so we need to figure out which value will produce -2b
 SobGroup_SetDamageMultiplier("my-group", -1); -- c = c + (b * (-1 - 1)) = c + -2b = b
 ```
 
