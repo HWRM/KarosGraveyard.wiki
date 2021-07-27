@@ -1,20 +1,27 @@
-**SobGroup_SetROE(\<sSobGroupName\>, \<iRoE\>)**  
+**SobGroup_SetROE(\<sSobGroupName\>, \<[iROE](Variable;-ROE)\>)**  
   
 #### Description
-- Set RoE stance for a SobGroup.
+- Set ROE (Rules Of Engagement, referred to ingame as 'tactics') for a group.
 
 #### Example
 ```lua
-SobGroup_SetROE(CustomGroup, PassiveROE)
+-- Sets all ships in CustomGroup to passive ROE
+SobGroup_SetROE(CustomGroup, PassiveROE);
 ```
 #### Arguments
-**\<sSobGroupName\>:** the name of the sobgroup.  
-**\<iRoE\>:** integer from 0-2 or formatted as PassiveROE.
+
+
+| **Param**       | **Type** | **Description**                                                                      |
+|-----------------|----------|--------------------------------------------------------------------------------------|
+| `sSobGroupName` | `string` | The group who's ROE will be modified                                             |
+| `iROE`   | [`ROE (integer)`](Variable;-ROE) | `0` to `2`, or better use the [global variables](Variable;-ROE). |
 
 #### Scope
 - [Object](Scope;-Object)
 
 #### Related Pages
+
 - [Function Reference](Function-Reference)
+- [ROE](Variable;-ROE)
 
 ## Comments
