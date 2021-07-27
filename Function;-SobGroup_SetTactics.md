@@ -1,5 +1,7 @@
 ### This function no longer exists! Read [`Tactics`](Variable;-Tactics)
 
+---
+
 **SobGroup_SetTactics(\<sSobGroupName\>, \<iTactics\>)**  
   
 #### Description
