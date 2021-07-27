@@ -22,7 +22,7 @@ You can interact with a sobgroup's ROE via [`SobGroup_SetROE`](Function;-SobGrou
 SobGroup_GetROE("my-group"); -- returns 0, 1, or 2 for offensive, defensive, or passive ROE respectively
 ```
 ```lua
-SobGroup_SetROE("my-group, DefensiveROE); -- sets "my-group"s ROE to defensive
+SobGroup_SetROE("my-group", DefensiveROE); -- sets "my-group"s ROE to defensive
 ```
 
 **Players:**
