@@ -17,7 +17,9 @@ SobGroup_SetROE(CustomGroup, PassiveROE);
 | `iROE`   | [`ROE (integer)`](Variable;-ROE) | `0` to `2`, or better use the [global variables](Variable;-ROE). |
 
 #### Scope
+
 - [Object](Scope;-Object)
+- [Ship](Scope;-Ship)
 
 #### Related Pages
 
