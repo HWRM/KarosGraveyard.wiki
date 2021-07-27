@@ -2,8 +2,6 @@
 
 Rules Of Engagement define a ship's behavior in different situations regarding enemy actions.
 
-A ship may also have its base stats altered on the fly by its ROE (and its Stance) as defined in it's `.ship` file via [`setTacticsMults`](Function;-setTacticsMults).
-
 **Note: HWRM has no such thing as 'tactics' anymore; this concept was split between ROE and Stances (behavior toward enemies vs. formation spacing and multipliers).**
 
 There are three ROE:
@@ -38,7 +36,6 @@ Player_SetGlobalROE(1, OffensiveROE); -- all ships belonging to player 1 are set
 #### Related Pages
 
 - [Variable Reference](Variable-Reference)
-- [`setTacticsMults`](Function;-setTacticsMults)
 - [`SobGroup_SetROE`](Function;-SobGroup_SetROE)
 - [`SobGroup_GetROE`](Function;-SobGroup_GetROE)
 - [`Player_SetGlobalROE`](Function;Player-SetGlobalROE)
