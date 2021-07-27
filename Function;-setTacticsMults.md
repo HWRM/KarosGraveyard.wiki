@@ -1,7 +1,11 @@
 **setTacticsMults(\<rShipTable\>, \<sModifier\>, \<fAggressive\>, \<fEvasive\> \<fNeutral\>)**
 
 #### Description
-Modifies stated value according to Aggressive, Evasive, or Neutral stance.
+Modifies stated value according to Aggressive, Evasive, or Neutral [`Stance`](Varaible;-Stance).
+
+Note that the role of 'tactics' is split instead between [`ROE`](Variable;ROE) and [`Stance`](Varaible;-Stance).
+
+**See [`Tactics`](Variable;-Tactics).**
 
 #### Example
 ```lua
@@ -24,6 +28,7 @@ setTacticsMults(NewShipType, "MAXSPEED", 1.0, 1.10, 1.0)
 
 #### Related Pages
 - [Function Reference](Function-Reference)
+- [`Tactics`](Variable;-Tactics)
 
 ## Comments
 
