@@ -1,6 +1,8 @@
 #### Description
 
-A list of 'commands', or the type of actions a SobGroup may be performing. Seemingly only usable with the function [`SobGroup_GetCommandTargets`](Function;-SobGroup_GetCommandTargets). May be related to [`SobGroup_CustomCommand`](Function;-SobGroup_CustomCommand) or [`SobGroup_CustomCommandTargets`](Function;-SobGroup_CustomCommandTargets).
+A list of 'commands', or the type of actions a SobGroup may be performing. Functions [`SobGroup_GetCommandTargets`](Function;-SobGroup_GetCommandTargets) and [`SobGroup_GetCurrentOrder`](Function;-SobGroup_GetCurrentOrder) both deal with commands.
+
+May be related to [`SobGroup_CustomCommand`](Function;-SobGroup_CustomCommand) or [`SobGroup_CustomCommandTargets`](Function;-SobGroup_CustomCommandTargets).
 
 #### Examples
 
@@ -39,6 +41,7 @@ SobGroup_GetCommandTargets("output-group", "source-group", COMMAND_Attack);
 
 #### Related Pages
 [Variable Reference](Variable-Reference)  
+[SobGroup_GetCurrentOrder](Function;-SobGroup_GetCurrentOrder)
 [SobGroup_GetCommandTargets](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_GetCommandTargets)
 
 ## Comments
