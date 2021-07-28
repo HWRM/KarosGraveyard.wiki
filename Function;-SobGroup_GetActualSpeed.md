@@ -24,8 +24,9 @@ print(sqrt(speed_sq)); -- returns 487, which is the max speed as defined in `kus
 
   
 #### Scope
-  
-  
+
+[Ship](Scope;-Ship)  
+
 #### Related Pages
 
 - [Function Reference](Function-Reference)
