@@ -72,10 +72,10 @@ printTbl(t, "cool table");
   
 #### Arguments
 
-| **Param**     | **Type** | **Description**                                                    |
-|---------------|----------|--------------------------------------------------------------------|
-| `tbl`  | `table` | The table who's values will be printed. |
-| `label` | `string?` | Optional header for printed output. |
+| **Param** | **Type** | **Description**                         |
+|-----------|----------|-----------------------------------------|
+| `tbl`     | `table`  | The table who's values will be printed. |
+| `label`   | `string?`| Optional header for printed output.     |
   
 #### Related Functions
 
