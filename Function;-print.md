@@ -1,4 +1,4 @@
-**print (\<[Element1](Element1)\>, \<[Element2](Element2)\>, ...)**  
+**print (\<Element1\>, \<Element2\>, ..., \<ElementN\>)**  
   
 #### Description
 *(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*:
@@ -27,6 +27,7 @@ if (random() < 0.5) then -- 50/50 chance
 end
 print("val is: " .. val); -- will error if val is `nil`
 print("val is: " .. (val or "nil")); -- ok
+```
   
 #### Arguments
 
