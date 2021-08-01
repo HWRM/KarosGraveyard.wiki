@@ -6,7 +6,8 @@
 
 > "Returns the current table of globals. If the argument \<tTable\> is given, then it also sets this table as the table of globals."
 
-  
+This global table contains every available stock function for the scope in which you ran `globals`. As such it can be used to discover undocumented functions (for example a number were found already for [sobgroups](https://gist.github.com/Novaras/1e533fb71b97d677fbac36b9355c413f)).
+
 #### Example
 
 We can print this entire table using [`printTbl`](UserFunction;-printTbl):
