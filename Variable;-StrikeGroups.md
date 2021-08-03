@@ -1,5 +1,6 @@
 Strikegroup files can be found in the "data\scripts\strike groups\" directory.  
   
+**Note: This reference is almost useless in its current state and needs definitions added for k-v pairs in a strikegroup definition.**
 
 -----
 
