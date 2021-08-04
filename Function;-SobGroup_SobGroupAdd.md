@@ -1,31 +1,30 @@
-**SobGroup_SobGroupAdd(\<sSobGroupName1\>, \<sSobGroupName2\>)**  
+### `SobGroup_SobGroupAdd(target_group, source_group)`
   
 #### Description
 
-Adds the contents of \<sSobGroupName2\> to \<sSobGroupName1\>.
+Adds all the ships in `source_group` to `target_group`. Both groups must exist before being passed to this function.
 
-  
 #### Example
 
-`SobGroup_SobGroupAdd("g_Players_Ships_Docked", "g_Players_Ships_Hyperspace")`
+```lua
+-- Adds all ships in "source-group" to "target-group". Does not overwrite "target-group"s current contents.
+SobGroup_SobGroupAdd("target-group", "source-group");
+```
 
-  
 #### Arguments
 
-**\<sSobGroupName2\>, \<sSobGroupName1\>**: the names of the sobgroups.
-
+| **Param**       | **Type** | **Description**                              |
+|-----------------|----------|----------------------------------------------|
+| `target-group`  | `string` | The group which will have ships added to it. |
+| `source-group`  | `string` | The group containing ships to add.           |
   
 #### Scope
-  
-  
+
+[Object](Scope;-Object)
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
+- [Function Reference](Function-Reference)
+- [SCAR (SCripting at Relic) Reference](SCAR)
 
 ## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
