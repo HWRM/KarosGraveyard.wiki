@@ -1,8 +1,8 @@
-**SobGroup_CreateIfNotExist(\<sSobGroupName\>)**  
+### `SobGroup_CreateIfNotExist(group_name)` 
   
 #### Description
 
-Creates an new, empty SobGroup referenced by `sSobGroupName` if it doesn't already exist.
+Creates an new, empty SobGroup referenced by `group_name`, if it doesn't already exist.
 
 This function is presumably identical to [`SobGroup_Create`](Function;-Sobgroup_Create).
 
@@ -16,7 +16,7 @@ SobGroup_Create("my-group"); -- Creates a new group referenced by the string "my
 
 | **Param**       | **Type** | **Description**                          |
 |-----------------|----------|------------------------------------------|
-| `sSobGroupName` | `string` | The name of the (potentially new) group. |
+| `group_name`    | `string` | The name of the (potentially new) group. |
 
 #### Returns
 
@@ -26,6 +26,7 @@ _`nil`_
 
 - [Function Reference](Function-Reference)
 - [SCAR (SCripting at Relic) Reference](SCAR)
+- [`SobGroup_Create`](Function;-SobGroup_Create)
 
 ## Comments
 
