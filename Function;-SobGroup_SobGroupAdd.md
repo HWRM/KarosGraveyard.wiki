@@ -18,7 +18,9 @@ SobGroup_SobGroupAdd("target-group", "source-group");
 | `target-group`  | `string` | The group which will have ships added to it. |
 | `source-group`  | `string` | The group containing ships to add.           |
   
-#### Scope
+#### Returns
+
+_`nil`_
 
 #### Related Pages
 
