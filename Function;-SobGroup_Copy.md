@@ -6,6 +6,16 @@ Fills `target_group` with all ships in `original_group` (copying it). Both group
 
 Note that although this function is _similar_ to [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd), `SobGroup_Copy` will _overwrite_ the contents of `target_group` instead of just adding to it.
 
+These are therefore equivalent:
+
+```lua
+SobGroup_Clear("my-group");
+SobGroup_SobGroupAdd("my-group", "source-group");
+```
+```lua
+SobGroup_Copy("my-group", "source-group");
+```
+
 #### Example
 
 ```lua
