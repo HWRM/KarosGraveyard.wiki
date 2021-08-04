@@ -1,4 +1,4 @@
-### `SobGroup_Clone(sSourceGroup, sOutputGroup)`
+### `SobGroup_Clone(original_group, new_group_name)`
 
 By [Novaras (Fear)](https://github.com/Novaras)
 
@@ -8,14 +8,14 @@ By [Novaras (Fear)](https://github.com/Novaras)
   
 #### Description
 
-Creates and clears a new SobGroup named by `sOutputGroup` if provided (using [SobGroup_Fresh](UserFunction;-SobGroup_Fresh)). Otherwise, it will be named the same as `sSourceGroup`, but with `"-clone"` appended.
+**Creates and clears a new SobGroup** named by `new_group_name`, if provided (using [SobGroup_Fresh](UserFunction;-SobGroup_Fresh)). Otherwise, it will be named the same as `original_group`, but with `"-clone"` appended.
 
 This new group contains all the members of the original group.
 
 #### Example
 
 ```lua
--- string "cloned-group" is returned, and that SobGroup is equivalent to "original-group", but either can be modified independently
+-- string "cloned-group" is returned, and that SobGroup contains all the ships of "original-group"
 SobGroup_Clone("original-group", "cloned-group");
 
 -- string "original-group-clone" is returned by default
