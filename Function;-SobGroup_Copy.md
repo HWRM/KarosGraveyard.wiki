@@ -4,7 +4,7 @@
 
 Fills `target_group` with all ships in `original_group` (copying it). Both groups must exist before being passed to this function.
 
-Note that this is a fairly redundant function, as you can do the exact same with [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd).
+Note that although this function is _similar_ to [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd), `SobGroup_Copy` will _overwrite_ the contents of `target_group` instead of just adding to it.
 
 #### Example
 
