@@ -3,10 +3,11 @@
 #### Description
 
 Creates a \<sSquadronName\> in \<sSobGroupName\> and returns a runtime [SobGroup](Dictionary;-SobGroup) containing the squadron.  
-The squadron will exit the shiphold or hyperspace in, depending on its normal build behavior, as set in ship tuning.  
-Note: this works only, if the original sobgroup contains a builder, e.g. a Mothership, Carrier or Shipyard. -Age2uN  
-Note: if the sobgroup doesn't contain a builder, use **[SobGroup_SpawnNewShipInSobGroup()](Function;-SobGroup_SpawnNewShipInSobGroup)** instead. -Mikali
+The squadron will exit the shiphold or hyperspace in, depending on its normal build behavior, as set in ship tuning.
+  
+**Importantly**, this function only works if the spawner group contains a ship with a shiphold. In the case where a shiphold is present, but can't accomodate the type of ship(s) being spawned, the ship will simply appear instantly in the next available default parade position.
 
+Note: if the sobgroup doesn't contain a builder, use **[SobGroup_SpawnNewShipInSobGroup()](Function;-SobGroup_SpawnNewShipInSobGroup)** instead.
   
 #### Example
 
