@@ -20,8 +20,6 @@ SobGroup_SobGroupAdd("target-group", "source-group");
   
 #### Scope
 
-[Object](Scope;-Object)
-
 #### Related Pages
 
 - [Function Reference](Function-Reference)
