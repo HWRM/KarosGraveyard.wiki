@@ -1,4 +1,4 @@
-**`SobGroup_SetInherentVisibility(target_group, target_player, visibility)`**  
+**`SobGroup_SetInherentVisibility(target_group, target_player, [visibility](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Visibility)`**  
   
 #### Description
 
