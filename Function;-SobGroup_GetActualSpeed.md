@@ -1,4 +1,4 @@
-**SobGroup_GetActualSpeed(\<sGroupName\>)**  
+**`SobGroup_GetActualSpeed(sGroupName)`**  
   
 #### Description
 
