@@ -7,6 +7,8 @@ Sets the 'inherent' visibility of all ships in `target_group`, according to the 
 'Inherent' refers to the group's visibility in the _absence of any friendly sensors_ which may reveal the ship. Sensors will reveal a ship who's inherent visibility is 'none', for example.
 
 **Note:** If a group's inherent visibility is set to 'secondary' or 'full', it will appear to the target player according to those vision rules even if the group is cloaked or otherwise hidden. Use `VisNone` to return to normal detection behavior.
+
+**Note:** There is no associated getter function for this value - if you need to recall a group's assigned visibility rule, you will need to store it yourself.
   
 #### Example
 
