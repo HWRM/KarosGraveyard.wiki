@@ -11,7 +11,7 @@ In other words, fills `sTargetGroup` with all the ships targeted by `sSourceGrou
 
 ```lua
 -- fill "output-group" with all the ships targeted for attack by "source-group":
-SobGroup_GetCommandTarget("output-group", "source-group", COMMAND_Attack);
+SobGroup_GetCommandTargets("output-group", "source-group", COMMAND_Attack);
 ```
 
   
