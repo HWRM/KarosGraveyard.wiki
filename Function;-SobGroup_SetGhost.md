@@ -13,7 +13,6 @@ SobGroup_SetGhost("my-group", 0);
 -- ... and later, maybe we want to re-enable collision:
 SobGroup_SetGhost("my-group", 1);
 ```
-
   
 #### Arguments
 
@@ -21,6 +20,10 @@ SobGroup_SetGhost("my-group", 1);
 |----------------|----------------|------------------------------------------------------------------------------------|
 | `target_group` | `string`       | The group who's ships will have their 'ghosted' status enabled or disabled.        |
 | `enabled`      | `number (int)` | Either `0` for no-ghost, or `1` to enable ghosting.                                |
+
+#### Returns
+
+_`nil`_
   
 #### Related Pages
 
