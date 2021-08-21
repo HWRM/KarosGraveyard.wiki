@@ -8,10 +8,10 @@ Causes ships in `target_group` to become _'ghosted'_, which is pretty much akin 
 
 ```lua
 -- ships in "my-group" will ignore collision
-SobGroup_SetGhost("my-group", 0);
+SobGroup_SetGhost("my-group", 1);
 
 -- ... and later, maybe we want to re-enable collision:
-SobGroup_SetGhost("my-group", 1);
+SobGroup_SetGhost("my-group", 0);
 ```
   
 #### Arguments
@@ -19,7 +19,7 @@ SobGroup_SetGhost("my-group", 1);
 | **Param**      | **Type**       | **Description**                                                                    |
 |----------------|----------------|------------------------------------------------------------------------------------|
 | `target_group` | `string`       | The group who's ships will have their 'ghosted' status enabled or disabled.        |
-| `enabled`      | `number (int)` | Either `0` for no-ghost, or `1` to enable ghosting.                                |
+| `enabled`      | `number (int)` | Either `0` for no-ghost (collisions enabled), or `1` to enable ghosting.           |
 
 #### Returns
 
