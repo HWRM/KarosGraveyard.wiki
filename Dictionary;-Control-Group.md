@@ -6,4 +6,4 @@ A Control Group is a group that you assign ships to, while playing the game, usi
 
 ## Page Status
 Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated for HWRM? Initial 
