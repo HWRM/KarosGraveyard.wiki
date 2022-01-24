@@ -24,7 +24,7 @@ The wiki mirrors below have a static copy of the information as of September 200
 ## Credits
 ### Contributors
 If you've contributed to this wiki on GitHub, please add your name below:  
-[Cloaked](https://github.com/cloaked2222), [Mikali](https://github.com/mjhorvath), [Sastrei](https://github.com/Sastrei), [EatThePath](https://github.com/EatThePath), [Corodius](https://github.com/Corodius)  
+[Cloaked](https://github.com/cloaked2222), [Mikali](https://github.com/mjhorvath), [Sastrei](https://github.com/Sastrei), [EatThePath](https://github.com/EatThePath), [Corodius](https://github.com/Corodius), [Fear](https://github.com/Novaras), [Bings](https://github.com/joshua-bouv), [HWLover](https://github.com/HWLover), [Dom2](https://github.com/Dom222)  
 
 ### Original Contributors
 Huge thanks to all the original Karos Graveyard contributors from 2003-2007!  
