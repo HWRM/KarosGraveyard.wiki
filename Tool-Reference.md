@@ -1,10 +1,11 @@
 Modding tools and utilities for Homeworld Remastered.
 
 #### Tool Collections
-- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools. Need to copy these links to Karos Graveyard.
-- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) The largest collection of modding tools on ModDB (abbreviated HWU Tools)
+- [Homeworld Universe Mod Tools collection](https://www.moddb.com/games/homeworld/downloads/homeworld-universe-mod-tools) A large collection of modding tools (abbreviated HWU Tools).
+- [gilligan_f's HW1/HW2/HWRM Tool Collection](https://digibitonline.com/homeworld/) A massive collection of modding tools, files must be downloaded individually.
 - [Homeworld 2 Mod Tools](https://www.moddb.com/games/homeworld-2/downloads/homeworld2-classic-mod-tools) A small collection of HW2 modding tools.
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) HW2 modding tools compiled as a single archive.
+- [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools, which are also listed below.
 - [RelicNews List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
 - [RelicNews List of Open Source Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25158.html)
 - [RDN Tools](Tool;-RDN-Tools) Modding tools released by Relic Entertainment.
