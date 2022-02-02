@@ -28,4 +28,5 @@ _`nil`_
   
 #### Related Pages
 
-[Function Reference](Function-Reference)
+- [Function Reference](Function-Reference)
+- [UI_SetElementVisible](Function;-UI_SetElementVisible)
