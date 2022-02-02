@@ -1,28 +1,32 @@
-**UI_SetElementVisible(\<sScreenName\>, \<sElementName\>, \<bVisibility\>)**  
+### `UI_SetElementVisible(stylesheet_name, element_name, visible)`
   
 #### Description
 
-Sets the visibility of the named screen element on the named screen.
+Shows or hides the named UI element belonging to the named stylesheet.
 
-  
+The named sheet should be defined in ui/newui/ (see newmainmenu as an example).
+
 #### Example
 
-`UI_SetElementVisible("MissionSelect", "frmgr1mmapbtga", 1)`
-
+```lua
+-- 'MyCoolSheet' is a UI stylesheet defined somewhere in `ui/newui`,
+-- 'NeatButton' is an element defined in that sheet
+UI_SetElementVisible("MyCoolSheet", "NeatButton", 1);
+```
   
 #### Arguments
 
-**\<sScreenName\>:** the name of a screen.  
-**\<sElementName\>:** the name of a screen element.  
-**\<bVisibility\>:** boolian (0 = invisible, 1 = visible).
+| **Param**      | **Type**       | **Description**                                                                    |
+|----------------|----------------|------------------------------------------------------------------------------------|
+| `stylesheet_name` | `string`       | A stylesheet (somewhere in `ui/newui`).        |
+| `element_name` | `string` | A UI element defined in the given stylesheet. |
+| `enabled`      | `number` | Either `0` or `1`          |
 
+#### Returns
+
+_`nil`_
   
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Function Reference](Function-Reference)
+- [UI_SetElementEnabled](Function;-UI_SetElementEnabled)
