@@ -4,7 +4,7 @@
 
 Enables or disables the named UI element belonging to the named 'screen'.
 
-The named screen should be defined in ui/newui/ (see newmainmenu as an example).
+The named screen should be defined somewhere and loaded in ui/newui/uisettings.lua (see newmainmenu as an example).
 
 **Note:** A 'screen' is simply a collection of UI elements, not necessarily a screen-covering page as you might imagine.
 
