@@ -1,24 +1,26 @@
-### `UI_SetElementEnabled(stylesheet_name, element_name, enabled)`
+### `UI_SetElementEnabled(screen_name, element_name, enabled)`
   
 #### Description
 
-Enables or disables the named UI element belonging to the named stylesheet.
+Enables or disables the named UI element belonging to the named 'screen'.
 
-The named sheet should be defined in ui/newui/ (see newmainmenu as an example).
+The named screen should be defined in ui/newui/ (see newmainmenu as an example).
+
+**Note:** A 'screen' is simply a collection of UI elements, not necessarily a screen-covering page as you might imagine.
 
 #### Example
 
 ```lua
--- 'MyCoolSheet' is a UI stylesheet defined somewhere in `ui/newui`,
+-- 'MyCoolSheet' is a UI screen defined somewhere in `ui/newui`,
 -- 'NeatButton' is an element defined in that sheet
-UI_SetElementEnabled("MyCoolSheet", "NeatButton", 1);
+UI_SetElementEnabled("MyCoolScreen", "NeatButton", 1);
 ```
   
 #### Arguments
 
 | **Param**      | **Type**       | **Description**                                                                    |
 |----------------|----------------|------------------------------------------------------------------------------------|
-| `stylesheet_name` | `string`       | A stylesheet (somewhere in `ui/newui`).        |
+| `screen_name` | `string`       | A screen (somewhere in `ui/newui`).        |
 | `element_name` | `string` | A UI element defined in the given stylesheet. |
 | `enabled`      | `number` | Either `0` or `1`          |
 
