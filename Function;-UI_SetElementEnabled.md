@@ -1,28 +1,31 @@
-**UI_SetElementEnabled(\<sScreenName\>, \<sElementName\>, \<bEnable\>)**  
+### `UI_SetElementEnabled(stylesheet_name, element_name, enabled)`
   
 #### Description
 
-Enables/disables an element of the given UI screen (i.e the research menu).
+Enables or disables the named UI element belonging to the named stylesheet.
 
-  
+The named sheet should be defined in ui/newui/ (see newmainmenu as an example).
+
 #### Example
 
-`UI_SetElementEnabled("NewLaunchMenu", "launchButton", 0)`
-
+```lua
+-- 'MyCoolSheet' is a UI stylesheet defined somewhere in `ui/newui`,
+-- 'NeatButton' is an element defined in that sheet
+UI_SetElementEnabled("MyCoolSheet", "NeatButton", 1);
+```
   
 #### Arguments
 
-**\<sScreenName\>:** the name of the screen.  
-**\<sButtonName\>:** the name of the button or screen element; the name must be given in the appropriate UI file.  
-**\<bEnable\>:** 0 = disable, 1 = enable.
+| **Param**      | **Type**       | **Description**                                                                    |
+|----------------|----------------|------------------------------------------------------------------------------------|
+| `stylesheet_name` | `string`       | A stylesheet (somewhere in `ui/newui`).        |
+| `element_name` | `string` | A UI element defined in the given stylesheet. |
+| `enabled`      | `number` | Either `0` or `1`          |
 
+#### Returns
+
+_`nil`_
   
 #### Related Pages
 
 [Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
