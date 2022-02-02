@@ -1,15 +1,17 @@
-### `UI_SetElementVisible(stylesheet_name, element_name, visible)`
+### `UI_SetElementVisible(screen_name, element_name, visible)`
   
 #### Description
 
-Shows or hides the named UI element belonging to the named stylesheet.
+Shows or hides the named UI element belonging to the named screen.
 
 The named sheet should be defined in ui/newui/ (see newmainmenu as an example).
+
+**Note:** A 'screen' is simply a collection of UI elements, not necessarily a screen-covering page as you might imagine.
 
 #### Example
 
 ```lua
--- 'MyCoolSheet' is a UI stylesheet defined somewhere in `ui/newui`,
+-- 'MyCoolSheet' is a UI screen defined somewhere in `ui/newui`,
 -- 'NeatButton' is an element defined in that sheet
 UI_SetElementVisible("MyCoolSheet", "NeatButton", 1);
 ```
@@ -18,8 +20,8 @@ UI_SetElementVisible("MyCoolSheet", "NeatButton", 1);
 
 | **Param**      | **Type**       | **Description**                                                                    |
 |----------------|----------------|------------------------------------------------------------------------------------|
-| `stylesheet_name` | `string`       | A stylesheet (somewhere in `ui/newui`).        |
-| `element_name` | `string` | A UI element defined in the given stylesheet. |
+| `screen_name` | `string`       | A screen (somewhere in `ui/newui`).        |
+| `element_name` | `string` | A UI element defined in the given screen. |
 | `enabled`      | `number` | Either `0` or `1`          |
 
 #### Returns
