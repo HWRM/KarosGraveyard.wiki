@@ -1,8 +1,8 @@
-**UI_SetElementEnabled(\<sScreenName\>, \<sButtonName\>, \<bEnable\>)**  
+**UI_SetElementEnabled(\<sScreenName\>, \<sElementName\>, \<bEnable\>)**  
   
 #### Description
 
-Enables/disables a button of a UI screen.
+Enables/disables an element of the given UI screen (i.e the research menu).
 
   
 #### Example
