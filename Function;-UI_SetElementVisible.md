@@ -4,7 +4,7 @@
 
 Shows or hides the named UI element belonging to the named screen.
 
-The named sheet should be defined in ui/newui/ (see newmainmenu as an example).
+The named sheet should be defined somewhere and loaded in `ui/newui/uisettings.lua` (see newmainmenu as an example).
 
 **Note:** A 'screen' is simply a collection of UI elements, not necessarily a screen-covering page as you might imagine.
 
@@ -20,7 +20,7 @@ UI_SetElementVisible("MyCoolSheet", "NeatButton", 1);
 
 | **Param**      | **Type**       | **Description**                                                                    |
 |----------------|----------------|------------------------------------------------------------------------------------|
-| `screen_name` | `string`       | A screen (somewhere in `ui/newui`).        |
+| `screen_name` | `string`       | A screen.        |
 | `element_name` | `string` | A UI element defined in the given screen. |
 | `enabled`      | `number` | Either `0` or `1`          |
 
