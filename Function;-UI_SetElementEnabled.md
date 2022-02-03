@@ -11,7 +11,7 @@ The named screen should be defined somewhere and loaded in ui/newui/uisettings.l
 #### Example
 
 ```lua
--- 'MyCoolSheet' is a UI screen defined somewhere in `ui/newui`,
+-- 'MyCoolScreen' is a UI screen defined somewhere in `ui/newui`,
 -- 'NeatButton' is an element defined in that sheet
 UI_SetElementEnabled("MyCoolScreen", "NeatButton", 1);
 ```
