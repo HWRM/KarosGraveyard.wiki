@@ -26,7 +26,7 @@ You can interact with a sobgroup's Stance via [`SobGroup_SetStance`](Function;-S
 SobGroup_GetStance("my-group"); -- returns 0, 1, or 2 for aggressive, neutral, or evasive stance respectively
 ```
 ```lua
-SobGroup_SetStance("my-group, NeutralStance); -- sets "my-group"s Stance to Neutral
+SobGroup_SetStance("my-group", NeutralStance); -- sets "my-group"s Stance to Neutral
 ```
 
 **Players:**
