@@ -16,9 +16,9 @@ SobGroup_GetHealth("example-group"); -- fraction such as '0.5', if at half healt
 
 ```lua
 --- Gets the current HP of the group (as a fraction, ala SobGroup_SetHealth).
----@param group [string] The SobGroup who's health to check.
----@return [number] The current health as a fraction of the total.
-function SobGroup_GetHealth(group)
+---@param group string
+---@return number
+function SobGroup_GetHealth(group_name)
 	local max_health = SobGroup_MaxHealthTotal(group);
 	local current_health = SobGroup_CurrentHealthTotal(group);
 	return (current_health / max_health);
@@ -29,7 +29,7 @@ end
 
 | **Param**       | **Type** | **Description**                                      |
 |-----------------|----------|------------------------------------------------------|
-| `sSobGroupName` | `string` | The SobGroup who's health fraction will be returned. |
+| `group_name`    | `string` | The SobGroup who's health fraction will be returned. |
 
 #### Returns
 
