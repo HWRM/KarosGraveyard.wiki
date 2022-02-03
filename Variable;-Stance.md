@@ -20,7 +20,7 @@ There are three Stances:
 
 **SobGroups:**
 
-You can interact with a sobgroup's ROE via [`SobGroup_SetStance`](Function;-SobGroup_SetStance) and [`SobGroup_GetStance`](Function;-SobGroup_GetStance).
+You can interact with a sobgroup's Stance via [`SobGroup_SetStance`](Function;-SobGroup_SetStance) and [`SobGroup_GetStance`](Function;-SobGroup_GetStance).
 
 ```lua
 SobGroup_GetStance("my-group"); -- returns 0, 1, or 2 for aggressive, neutral, or evasive stance respectively
