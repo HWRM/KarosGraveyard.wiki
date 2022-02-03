@@ -1,3 +1,7 @@
+### This function no longer exists! Read [`Tactics`](Variable;-Tactics)
+
+---
+
 **SobGroup_GetTactics(\<sSobGroupName\>)**  
   
 #### Description
