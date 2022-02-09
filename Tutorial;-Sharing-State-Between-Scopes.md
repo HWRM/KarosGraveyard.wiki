@@ -109,7 +109,7 @@ state({ a = "foo", b = 10 });
 dofilepath("data:scripts/state_scope.lua");
 
 local state = makeStateHandle("my_screen", "my_dropdown_el");
--- prints:
+-- if called after above script has run, prints:
 -- a: foo
 -- b: 10
 for k, v in state() do
@@ -118,3 +118,5 @@ end
 ```
 
 You can get and set the state from _any_ runtime scope (any scope with access to `UI_` calls).
+
+Remember that global state can get messy quickly since many parts of your code may potentially modify it. Additionally, we are writing and reading from this 'superglobal' table _asynchronously_, meaning someone may edit the table in-between us setting and reading!
