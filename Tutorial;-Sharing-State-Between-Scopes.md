@@ -4,7 +4,18 @@ There is no way to share any variables or state with other Lua scopes which may 
 
 For exmaple, a script running the mission rules will be running during gametime, and so will ship customcode scripts, _but they have no way to communicate with eachother!_.
 
-This is because they run in different _'scopes'_, meaning their Lua environments are seperate.
+This is because they run in different _'scopes'_, meaning their Lua environments are seperate:
+
+```lua
+-- scope_a_script.lua
+
+SOME_GLOBAL = 10;
+```
+```
+-- elsewhere.lua
+
+print(SOME_GLOBAL); -- nil
+```
 
 **In order to overcome this, we can write to the UI in a _very specific_ way and keep a string representation of a lua table there!**
 
