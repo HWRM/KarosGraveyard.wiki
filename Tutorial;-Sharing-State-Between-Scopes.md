@@ -11,7 +11,7 @@ This is because they run in different _'scopes'_, meaning their Lua environments
 
 SOME_GLOBAL = 10;
 ```
-```
+```lua
 -- elsewhere.lua
 
 print(SOME_GLOBAL); -- nil
