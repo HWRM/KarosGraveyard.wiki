@@ -99,7 +99,7 @@ You also need to register the screen in `uisettings.lua` (which is a stock file,
 dofilepath("data:scripts/state_scope.lua");
 
 local state = makeStateHandle("my_screen", "my_dropdown_el");
-state({ a = "foo", b = 10 });
+state({ a = "foo", b = 10, c = { d });
 ```
 
 ```lua
@@ -109,12 +109,14 @@ state({ a = "foo", b = 10 });
 dofilepath("data:scripts/state_scope.lua");
 
 local state = makeStateHandle("my_screen", "my_dropdown_el");
--- if called after above script has run (in gametime!), prints:
--- a: foo
--- b: 10
-for k, v in state() do
-    print(k .. ": " .. tostring(v);
-end
+
+-- if this code runs after the code in the above script (in terms of gametime), we can access the state we wrote:
+local s = state();
+
+print(s.a); -- 'foo'
+print(s.b); -- '10'
+print(tostring(s.c); -- table: <table hash>
+print(s.c.d); -- '1'
 ```
 
 You can get and set the state from _any_ runtime scope (any scope with access to `UI_` calls).
