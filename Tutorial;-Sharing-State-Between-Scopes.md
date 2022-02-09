@@ -16,9 +16,6 @@ This is because they run in different _'scopes'_, meaning their Lua environments
 tbl_util = {};
 
 function tbl_util:merge(tbl_a, tbl_b, merger)
-    if (self.merge == nil) then
-        print("\n[modkit] Error: table:merge must be called as a method (table:merge vs table.merge)");
-    end
     merger = merger or function (a, b)
         if (type(a) == "table" and type(b) == "table") then
             return %self:merge(a, b);
