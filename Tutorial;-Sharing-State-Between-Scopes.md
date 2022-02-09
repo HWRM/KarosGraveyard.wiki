@@ -12,48 +12,48 @@ For exmaple, a script running the mission rules will be running during gametime,
 -- scripts/state_scope.lua
 
 function makeStateHandle(screen_name, dropdown_host_el)
-	screen_name = screen_name or "DefaultStateScreen";
-	dropdown_host_el = dropdown_host_el or "host_dropdown";
+    screen_name = screen_name or "DefaultStateScreen";
+    dropdown_host_el = dropdown_host_el or "host_dropdown";
 
-	if (UI_GetElementCustomData(screen_name, dropdown_host_el) ~= 1) then
-		UI_AddDropDownListboxItem(screen_name, dropdown_host_el, "_", "", 0, "{}");
-		UI_SetElementCustomData(screen_name, dropdown_host_el, 1); -- 1 = init
-	end
+    if (UI_GetElementCustomData(screen_name, dropdown_host_el) ~= 1) then
+        UI_AddDropDownListboxItem(screen_name, dropdown_host_el, "_", "", 0, "{}");
+        UI_SetElementCustomData(screen_name, dropdown_host_el, 1); -- 1 = init
+    end
 
-	return function(new_state, overwrite)
-		UI_SelectDropDownListboxItemIndex(%screen_name, %dropdown_host_el, 0);
-		local current_state = dostring("return " .. (UI_GetDropdownListBoxSelectedCustomDataString(%screen_name, %dropdown_host_el) or "{}"));
+    return function(new_state, overwrite)
+        UI_SelectDropDownListboxItemIndex(%screen_name, %dropdown_host_el, 0);
+        local current_state = dostring("return " .. (UI_GetDropdownListBoxSelectedCustomDataString(%screen_name, %dropdown_host_el) or "{}"));
 
-		if (new_state) then
-			UI_ClearDropDownListbox(%screen_name, %dropdown_host_el);
+        if (new_state) then
+            UI_ClearDropDownListbox(%screen_name, %dropdown_host_el);
 
-			if (overwrite) then
-				current_state = new_state;
-			else
-				current_state = modkit.table:merge(current_state, new_state);
-			end
+            if (overwrite) then
+                current_state = new_state;
+            else
+                current_state = modkit.table:merge(current_state, new_state);
+            end
 
-			local asStr = function (v, tblParser)
-				if (type(v) == "table") then
-					local out = "{";
-					for k, v in v do
-						out = out .. k .. "=" .. tblParser(v) .. ",";
-					end
-					out = out .. "}";
-					return out;
-				elseif (type(v) == "string") then
-					return "\"" .. v .. "\"";
-				else
-					return tostring(v);
-				end
-			end
+            local asStr = function (v, tblParser)
+                if (type(v) == "table") then
+                    local out = "{";
+                    for k, v in v do
+                        out = out .. k .. "=" .. tblParser(v) .. ",";
+                    end
+                    out = out .. "}";
+                    return out;
+                elseif (type(v) == "string") then
+                    return "\"" .. v .. "\"";
+                else
+                    return tostring(v);
+                end
+            end
 
-			local state_str = asStr(current_state, asStr);
-			UI_AddDropDownListboxItem(%screen_name, %dropdown_host_el, "_", "", 0, state_str);
-		end
+            local state_str = asStr(current_state, asStr);
+            UI_AddDropDownListboxItem(%screen_name, %dropdown_host_el, "_", "", 0, state_str);
+        end
 
-		return current_state;
-	end
+        return current_state;
+    end
 end
 ```
 
@@ -65,30 +65,30 @@ The host screen:
 dofilepath("data:ui/newui/Styles/HWRM_Style/HWRMDefines.lua");
 
 DefaultStateScreen = {
-	size = { 0, 0, 0, 0 },
-	stylesheet = "HW2StyleSheet"
-	;
-	{
-		type = "Frame"
-		;
-		{
-			type = "DropDownListBox",
-			name  = "host_dropdown",
-			dropDownListBoxStyle = "IGDropDownListBoxStyle",
-			autosize = 1,
-			ListBox = {
-				type = "ListBox",
-				name = "host_dropdown_listbox",
-				ItemToClone = {
-					type = "TextListBoxItem",
-					resizeToListBox = 1,
-					Text = {
-						text = ""
-					}
-				},
-			}
-		}
-	}
+    size = { 0, 0, 0, 0 },
+    stylesheet = "HW2StyleSheet"
+    ;
+    {
+        type = "Frame"
+        ;
+        {
+            type = "DropDownListBox",
+            name  = "host_dropdown",
+            dropDownListBoxStyle = "IGDropDownListBoxStyle",
+            autosize = 1,
+            ListBox = {
+                type = "ListBox",
+                name = "host_dropdown_listbox",
+                ItemToClone = {
+                    type = "TextListBoxItem",
+                    resizeToListBox = 1,
+                    Text = {
+                        text = ""
+                    }
+                },
+            }
+        }
+    }
 };
 ```
 
