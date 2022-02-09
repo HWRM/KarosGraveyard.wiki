@@ -109,7 +109,7 @@ state({ a = "foo", b = 10 });
 dofilepath("data:scripts/state_scope.lua");
 
 local state = makeStateHandle("my_screen", "my_dropdown_el");
--- if called after above script has run, prints:
+-- if called after above script has run (in gametime!), prints:
 -- a: foo
 -- b: 10
 for k, v in state() do
