@@ -7,7 +7,7 @@ For exmaple, a script running the mission rules will be running during gametime,
 This is because they run in different _'scopes'_, meaning their Lua environments are seperate:
 
 ```lua
--- scope_a_script.lua
+-- my_level_script.lua
 
 SOME_GLOBAL = 10;
 ```
