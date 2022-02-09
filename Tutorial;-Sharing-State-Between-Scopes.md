@@ -64,31 +64,17 @@ The host screen:
 ```lua
 -- ui/newui/defaultstatescreen.lua
 
-dofilepath("data:ui/newui/Styles/HWRM_Style/HWRMDefines.lua");
-
 DefaultStateScreen = {
-    size = { 0, 0, 0, 0 },
-    stylesheet = "HW2StyleSheet"
+    size = { 0, 0, 0, 0 }
     ;
     {
-        type = "Frame"
-        ;
-        {
-            type = "DropDownListBox",
-            name  = "host_dropdown",
-            dropDownListBoxStyle = "IGDropDownListBoxStyle",
-            autosize = 1,
-            ListBox = {
-                type = "ListBox",
-                name = "host_dropdown_listbox",
-                ItemToClone = {
-                    type = "TextListBoxItem",
-                    resizeToListBox = 1,
-                    Text = {
-                        text = ""
-                    }
-                },
-            }
+        type = "DropDownListBox",
+        name  = "host_dropdown",
+        ListBox = {
+            type = "ListBox",
+            ItemToClone = {
+                type = "TextListBoxItem"
+            },
         }
     }
 };
