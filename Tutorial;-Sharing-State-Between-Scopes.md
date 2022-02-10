@@ -143,7 +143,7 @@ You also need to register the screen in `uisettings.lua` (which is a stock file,
 dofilepath("data:scripts/state_scope.lua");
 
 local state = makeStateHandle("my_screen", "my_dropdown_el");
-state({ a = "foo", b = 10, c = { d = 1 });
+state({ a = "foo", b = 10, c = { d = 1 }});
 ```
 
 ```lua
