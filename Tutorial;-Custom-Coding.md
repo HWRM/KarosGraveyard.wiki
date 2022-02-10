@@ -33,7 +33,7 @@ Player_FillShipsByType("player_mothership", 0, "hgn_mothership");
 
 Even in this _most basic_ case, just selecting a ship is only possible _indirectly_ through filtering by some property that ship might have. In this case, we filter all the player 0 (human player) ships by their type property.
 
-As you try to perform more complex selections, everything starts to fall apart. Let's say I want any repair corvettes alive right now to search within 2000m of themselves (as _indiviudals_) and to repair any damaged ships in that radius.
+As you try to perform more complex selections, everything starts to fall apart. Let's say I want any repair corvettes alive right now to search within 2000 units of themselves (as _indiviudals_) and to repair any damaged ships in that radius.
 
 We might try:
 
@@ -41,9 +41,9 @@ We might try:
 -- creates a new sobgroup called 'player_repairs'
 SobGroup_Create("player_repairs");
 -- fill group 'player_repairs' with ships from player '0', of type 'kus_repaircorvette'
-Player_FillShipsByType("player_repairs", 0, "hgn_mothership");
+Player_FillShipsByType("player_repairs", 0, "kus_repaircorvette");
 
--- get player ships within 2000m of 'player_repairs'
+-- get player ships within 2000 units of 'player_repairs'
 Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 -- give them the repair command (they will start repairing any damaged ships)
 SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
@@ -51,9 +51,13 @@ SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
 
 Sounds good on paper, but there is a fatal flaw: we selected _all_ the player repair vettes, and put them into a 'SobGroup'. Sobgroups are simply collections ('groups') of ships which you can only indirectly manipulate via the available `SobGroup_` functions.
 
-The flaw was this: `Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);`.
+The flaw was this:
 
-This function will return damaged player ships in a 2000m radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind.
+```lua
+Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
+```
+
+This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind.
 
 Since individuals cannot be selected reliably, customcode allows us to interact with the host ship individually, which is a unique perk.
 
