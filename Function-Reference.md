@@ -1,5 +1,13 @@
 List of functions regardless of scope (the environment) for Homeworld Remastered.
 
+**Please note that this list is NOT EXHAUSTIVE!** For a list of _all_ globals for a given scope, run the code:
+
+```lua
+for k, v in globals() do
+  print(k .. ":\t" .. tostring(v));
+end
+```
+
 #### \#
 - [_ALERT](Function;-_ALERT)  
 - [_ERRORMESSAGE](Function;-_ERRORMESSAGE)
