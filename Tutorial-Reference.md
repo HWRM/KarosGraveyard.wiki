@@ -24,6 +24,7 @@ Modding tutorials for Homeworld Remastered.
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) (RelicNews) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html) (RelicNews)
 - [Lua 5 Tutorial](http://lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HWRM uses Lua version 4; but, this tutorial may still be somewhat useful.]
+- [How to share global state between scopes!](Tutorial;-Sharing-State-Between-Scopes)
 
 #### Mapping
 - [How to make maps for HWRM](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751) (GearBox)
