@@ -135,9 +135,10 @@ end
 
 Now we are correctly searching for player ships in 2000 units of _this_ repair vette.
 
-### SobGroups and Players
+### Functions, SobGroups, and Players
 
 There are two main entities to understand when coding mission scripts or customcode, and those are [SobGroups](Dictionary;-SobGroup) and Players.
 
+Interacting with these objects is achieved through the large stock library of functions, _the majority_ of which are documented here on Karos (use the search panel on the right side).
 
-
+Note that Karos is not _exhaustive_ in its coverage. See the full list of `SobGroup_` functions [here](https://gist.github.com/Novaras/1e533fb71b97d677fbac36b9355c413f), for example.
