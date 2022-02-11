@@ -11,8 +11,6 @@ Just type 'Function' in, and you'll get a better version of the below list 🔍
 
 List of functions regardless of scope (the environment) for Homeworld Remastered.
 
----
-
 **Please note that this list is NOT EXHAUSTIVE!** For a list of _all_ globals for a given scope, run the code:
 
 ```lua
