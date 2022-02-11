@@ -1,5 +1,10 @@
 # Custom Code
 
+- [Unique Advantages of Customcode](#unique-advantages)
+- [Using Customcode](#using-customcode)
+- [Example](#example-auto-repair-vettes)
+- [Resources](#functions-sobgroups-and-players)
+
 Custom code refers to scripts which are invoked by _ships_ during gametime.
 
 Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function:
@@ -125,15 +130,33 @@ If you read the first section, we tried to create a script from a more ambiguous
 However now we can talk to the repair vettes individually, we can do this easily:
 
 ```lua
--- hgn_torpedofrigate.lua
+-- ship/hgn_torpedofrigate/hgn_torpedofrigate.lua
 
 function update(group, player_index, ship_id)
   Player_FillProximitySobGroup("closeby_player_ships", 0, group, 2000);
   SobGroup_RepairSobGroup(group, "closeby_player_ships");
 end
 ```
+```lua
+-- ship/hgn_torpedofrigate/hgn_torpedofrigate.ship
+
+addCustomCode("data:ship/hgn_torpedofrigate.lua", "", "", "update", "", "hgn_torpedofrigate", 1);
+```
 
 Now we are correctly searching for player ships in 2000 units of _this_ repair vette.
+
+You'll notice we don't need to provide all the hooks if we don't plan to use them. We can also name the hooks and the sobgroup anything we like:
+
+```lua
+function myUpdateFunction()
+  -- ...
+end
+```
+```lua
+addCustomCode("data:ship/hgn_torpedofrigate.lua", "", "", "myUpdateFunction", "", "hgn_torpfrig", 1);
+```
+
+The casing _does_ matter!
 
 ### Functions, SobGroups, and Players
 
