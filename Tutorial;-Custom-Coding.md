@@ -207,17 +207,22 @@ All customcode scripts _share the same scope_, and _state is persisted between `
 State persistance is extremely useful:
 
 ```lua
-previous_update_hp = 1; -- 1 on creation (100%)
+previous_hp = 1; -- 1 on creation (100%)
 
 function update(group, player_index, ship_id)
-  -- if last update, we had MORE health than this update...
-  if (previous_update_hp > SobGroup_GetHealth(group)) then
+  -- get the current HP of this ship
+  local current_hp = SobGroup_GetHealth(group);
+  -- if we have less health this update than last time...
+  if (current_hp < previous_hp) then
     -- if we aren't currently cloaked...
     if (SobGroup_IsCloaked(group) ~= 1) then
       -- cloak!
       SobGroup_CloakToggle(group);
     end
   end
+
+  -- update the value each update
+  previous_hp = current_hp;
 end
 ```
 
