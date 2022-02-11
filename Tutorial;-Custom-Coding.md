@@ -64,7 +64,7 @@ All of this is set up in the `hgn_torpedofrigate.ship` file:
 ```lua
 -- stuff...
 
-addCustomCode("data:ship/hgn_interceptor/hgn_torpedofrigate.lua", "load", "create", "update", "destroy", "hgn_torpedofrigate", 1);
+addCustomCode("data:ship/hgn_torpedofrigate/hgn_torpedofrigate.lua", "load", "create", "update", "destroy", "hgn_torpedofrigate", 1);
 ```
 > See [addCustomCode](Function;-addCustomCode)
 
