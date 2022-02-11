@@ -1,8 +1,8 @@
 # Custom Code
 
-- [Unique Advantages of Customcode](#unique-advantages)
 - [Using Customcode](#using-customcode)
 - [Example](#example-auto-repair-vettes)
+- [Unique Advantages of Customcode](#unique-advantages)
 - [Resources](#functions-sobgroups-and-players)
 
 Custom code refers to scripts which are invoked by _ships_ during gametime.
@@ -14,57 +14,6 @@ addCustomCode
 ```
 
 To avoid being ambiguous, I'll just call it 'customcode' all one-word.
-
-## Unique advantages
-
-Customcode is _extremely_ useful! Most of the reason is that it lives in a _gametime_ scope, meaning any code we run in here will have access to the current state of the game in that moment.
-
-Customcode is not unique here, any mission scripts (where mission 'rules' are defined) are also runtime scripts, although these two types can't directly communicate with eachother. This is because they belong to different _'Scopes'_.
-
-> A workaround for this can be found [here](Tutorial;-Sharing-State-Between-Scopes), however.
-
-Customcode's _unique_ benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.
-
-For example, the 'rules' scope is able to pick out an individual if there is only one of that ship on the map:
-
-```lua
--- creates a new sobgroup called 'player_mothership'
-SobGroup_Create("player_mothership");
--- fill group 'player_mothership' with ships from player '0', of type 'hgn_mothership'
-Player_FillShipsByType("player_mothership", 0, "hgn_mothership");
-```
-
-> Bear with the 'SobGroup' stuff for now, it's explained in just a second!
-
-Even in this _most basic_ case, just selecting a ship is only possible _indirectly_ through filtering by some property that ship might have. In this case, we filter all the player 0 (human player) ships by their type property.
-
-As you try to perform more complex selections, everything starts to fall apart. Let's say I want any repair corvettes alive right now to search within 2000 units of themselves (as _indiviudals_) and to repair any damaged ships in that radius.
-
-We might try:
-
-```lua
--- creates a new sobgroup called 'player_repairs'
-SobGroup_Create("player_repairs");
--- fill group 'player_repairs' with ships from player '0', of type 'kus_repaircorvette'
-Player_FillShipsByType("player_repairs", 0, "kus_repaircorvette");
-
--- get player ships within 2000 units of 'player_repairs'
-Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
--- give them the repair command (they will start repairing any damaged ships)
-SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
-```
-
-Sounds good on paper, but there is a fatal flaw: we selected _all_ the player repair vettes, and put them into a 'SobGroup'. Sobgroups are simply collections ('groups') of ships which you can only indirectly manipulate via the available `SobGroup_` functions.
-
-The flaw was this:
-
-```lua
-Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
-```
-
-This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind.
-
-Since individuals cannot be selected reliably, customcode allows us to interact with the host ship individually, which is a unique perk.
 
 ## Using customcode
 
@@ -123,14 +72,14 @@ In order, we pass the script location, the four hook functions, the string name 
 
 ### Example: auto-repair vettes
 
-If you read the first section, we tried to create a script from a more ambiguous scope, and were unable to implement the following:
+If you read the [next section](#unique-advantages), we will try to create a script from a more ambiguous scope, and will be unable to implement the following:
 
 - **Repair vettes which automatically repair any nearyby player ships in 2000 units radius**
 
-However now we can talk to the repair vettes individually, we can do this easily:
+With customcode however, we can do this easily:
 
 ```lua
--- ship/hgn_torpedofrigate/hgn_torpedofrigate.lua
+-- ship/kus_repaircorvette/kus_repaircorvette.lua
 
 function update(group, player_index, ship_id)
   Player_FillProximitySobGroup("closeby_player_ships", 0, group, 2000);
@@ -138,25 +87,76 @@ function update(group, player_index, ship_id)
 end
 ```
 ```lua
--- ship/hgn_torpedofrigate/hgn_torpedofrigate.ship
+-- ship/kus_repaircorvette/kus_repaircorvette.ship
 
-addCustomCode("data:ship/hgn_torpedofrigate.lua", "", "", "update", "", "hgn_torpedofrigate", 1);
+addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "update", "", "kus_repaircorvette", 1);
 ```
-
-Now we are correctly searching for player ships in 2000 units of _this_ repair vette.
 
 You'll notice we don't need to provide all the hooks if we don't plan to use them. We can also name the hooks and the sobgroup anything we like:
 
 ```lua
+-- ship/kus_repaircorvette/kus_repaircorvette.lua
+
 function myUpdateFunction()
   -- ...
 end
 ```
 ```lua
-addCustomCode("data:ship/hgn_torpedofrigate.lua", "", "", "myUpdateFunction", "", "hgn_torpfrig", 1);
+-- ship/kus_repaircorvette/kus_repaircorvette.ship
+
+addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "myUpdateFunction", "", "kus_repvette", 1);
 ```
 
 The casing _does_ matter!
+
+## Unique advantages
+
+Customcode is _extremely_ useful! Most of the reason is that it lives in a _gametime_ scope, meaning any code we run in here will have access to the current state of the game in the moment it's run, which happens on events like ship creation, but most commonly through periodically invoked functions we can pass to the game.
+
+Customcode is not unique here, any mission scripts (where mission 'rules' are defined) are also runtime scripts, although these two types can't directly communicate with eachother. This is because they belong to different _'Scopes'_.
+
+> A workaround for this can be found [here](Tutorial;-Sharing-State-Between-Scopes), however.
+
+Customcode's _unique_ benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.
+
+For example, the 'rules' scope is able to pick out an individual if there is only one of that ship on the map:
+
+```lua
+-- creates a new sobgroup called 'player_mothership'
+SobGroup_Create("player_mothership");
+-- fill group 'player_mothership' with ships from player '0', of type 'hgn_mothership'
+Player_FillShipsByType("player_mothership", 0, "hgn_mothership");
+```
+
+Even in this _most basic_ case, just selecting a ship is only possible _indirectly_ through filtering by some property that ship might have. In this case, we filter all the player 0 (human player) ships by their type property.
+
+As you try to perform more complex selections, everything starts to fall apart. Let's say I want any repair corvettes alive right now to search within 2000 units of themselves (as _indiviudals_) and to repair any damaged ships in that radius.
+
+We might try:
+
+```lua
+-- creates a new sobgroup called 'player_repairs'
+SobGroup_Create("player_repairs");
+-- fill group 'player_repairs' with ships from player '0', of type 'kus_repaircorvette'
+Player_FillShipsByType("player_repairs", 0, "kus_repaircorvette");
+
+-- get player ships within 2000 units of 'player_repairs'
+Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
+-- give them the repair command (they will start repairing any damaged ships)
+SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
+```
+
+Sounds good on paper, but there is a fatal flaw: we selected _all_ the player repair vettes, and put them into a 'SobGroup'. Sobgroups are simply collections ('groups') of ships which you can only indirectly manipulate via the available `SobGroup_` functions.
+
+The flaw was this:
+
+```lua
+Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
+```
+
+This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
+
+Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, which is a unique perk. See this problem solved with customcode [above](#example-auto-repair-vettes).
 
 ### Functions, SobGroups, and Players
 
