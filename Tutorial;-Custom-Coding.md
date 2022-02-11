@@ -156,7 +156,9 @@ Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 
 This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
 
-Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, which is a unique perk. See this problem solved with customcode [above](#example-auto-repair-vettes).
+Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, is is a unique perk.
+
+See this problem solved with customcode [above](#example-auto-repair-vettes).
 
 ### Functions, SobGroups, and Players
 
