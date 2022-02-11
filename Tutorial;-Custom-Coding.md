@@ -3,7 +3,7 @@
 - [Using Customcode](#using-customcode)
 - [Example](#example-auto-repair-vettes)
 - [Unique Advantages of Customcode](#unique-advantages)
-- [Resources](#functions-sobgroups-and-players)
+- [SobGroups & Players](#functions-sobgroups-and-players)
 
 Custom code refers to scripts which are invoked by _ships_ during gametime.
 
@@ -14,6 +14,8 @@ addCustomCode
 ```
 
 To avoid being ambiguous, I'll just call it 'customcode' all one-word.
+
+**If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld Remastered Patch Beta\HomeworldRM\Bin\Release\HwRM.log`.
 
 ## Using customcode
 
@@ -160,10 +162,97 @@ Since individuals cannot be selected reliably normally, and customcode allows us
 
 See this problem solved with customcode [above](#example-auto-repair-vettes).
 
-### Functions, SobGroups, and Players
+## Functions, SobGroups, and Players
 
 There are two main entities to understand when coding mission scripts or customcode, and those are [SobGroups](Dictionary;-SobGroup) and Players.
 
 Interacting with these objects is achieved through the large stock library of functions, _the majority_ of which are documented here on Karos (use the search panel on the right side).
 
 Note that Karos is not _exhaustive_ in its coverage. See the full list of `SobGroup_` functions [here](https://gist.github.com/Novaras/1e533fb71b97d677fbac36b9355c413f), for example.
+
+### SobGroups
+
+A **SobGroup** (or just 'sobgroup'), is an in-engine collection of ships. As a modder, you cannot interact _directly_ with ships, only sobgroups. As such, most functions which can manipulate ships during gametime are prefixed with `SobGroup_`. (A full list can be found [here](https://gist.github.com/Novaras/1e533fb71b97d677fbac36b9355c413f).) In reality you never truly interact with sobgroups _either_; all we really get is a string with the _name_ of the group:
+
+```lua
+SobGroup_Create("my-sobgroup");
+```
+
+Here we named a new group, 'my-sobgroup'. Further sobgroup calls will need this name in order to know which group they need to interact with.
+
+```lua
+-- its useful to store a name in a variable so we can reuse it without typing it out exactly:
+local name = "my-sobgroup";
+
+SobGroup_Create(name); -- make the new group
+SobGroup_FillShipsByType(name, "Player_Ships0", "hgn_torpedofrigate"); -- fill it with player 0 ships of this type
+SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.1 (10% health)
+-- etc..
+```
+
+Note that these functions are extremely picky about their arguments: if you pass too few, or the wrong types, the whole script will crash on that line (the game will continue running normally). To detect stuff like this, make sure to use the `-luatrace` launch option.
+
+Trying to use a group which doesn't exist will naturally also not work.
+
+Groups can be created in different places:
+
+- in `.level` files using [`createSOBGroup`](Function;-createSOBGroup) (before the game sim is running)
+- in mission scripts using [`SobGroup_Create`](Function;-SobGroup_Create) (during game sim)
+- in ship scripts (customcode) using [`SobGroup_Create`](Function;-SobGroup_Create) (during game sim)
+
+**You should note**, however, that mission scope is able to access groups defined in the `.level`, but customcode is NOT able to access these groups! In fact, customcode and mission (/level) are isolated environments.
+
+All customcode scripts _share the same scope_, and _state is persisted between `update` calls._
+
+State persistance is extremely useful:
+
+```lua
+previous_update_hp = 1; -- 1 on creation (100%)
+
+function update(group, player_index, ship_id)
+  -- if last update, we had MORE health than this update...
+  if (previous_update_hp > SobGroup_GetHealth(group)) then
+    -- if we aren't currently cloaked...
+    if (SobGroup_IsCloaked(group) ~= 1) then
+      -- cloak!
+      SobGroup_CloakToggle(group);
+    end
+  end
+end
+```
+
+There is a _lot_ more to be said about sobgroups and scripting, but I'll cover those in a different tutorial.
+
+### Players
+
+Players are a predefined list, as set out in the `.level` file.
+
+Player `0` will _always_ be 'Player One', i.e
+
+- the human player during campaign missions
+- the host of a multiplayer game
+
+Just as with sobgroups, you can only interact with players indirectly using their _player index_ (or player id).
+
+```lua
+Player_GrantAllResearch(0); -- grants all unrestricted research items to player 0
+```
+
+Unlike sobgroups, there is no way to manually create or destroy players, although killing all a players ships is easy:
+
+```lua
+Player_Kill(0); -- 'kills' player 0, and all their ships
+```
+
+This player still exists, but is considered 'dead'.
+
+There is significant overlap between player and sobgroup when it comes to ship selection etc:
+
+```lua
+function update(group, player_index, ship_id)
+  local player_torps = "torps-group";
+
+  SobGroup_Create(player_torps);
+  Player_FillShipsByType(player_torps, 0, "hgn_torpedofrigate");
+end
+```
