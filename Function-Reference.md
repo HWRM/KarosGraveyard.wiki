@@ -1,3 +1,14 @@
+
+## This list is not being updated.
+
+You should use the search functionality (on the right under 'Pages') to see an an automatically updated list of pages:
+
+![image](https://user-images.githubusercontent.com/17747768/153517475-327b2589-f9d4-4717-8c59-9a0f41fdea48.png)
+
+Just type 'Function' in, and you'll get a better version of the below list 🔍 
+
+---
+
 List of functions regardless of scope (the environment) for Homeworld Remastered.
 
 ---
