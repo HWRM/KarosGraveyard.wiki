@@ -17,7 +17,8 @@ Modding tutorials for Homeworld Remastered.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) (RelicNews) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 
 #### Scripting
-- [Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
+- [Tutorial: Custom Code](Tutorial;-Custom-Coding)
+- (old)[Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
 - [How to make a torpedo launching ship](https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
 - [How to make defense fields work without MAD animations](https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
 - [How to Retrieve Values from within Different Files](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-How-to-Retrieve-Values-from-Within-Different-Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
