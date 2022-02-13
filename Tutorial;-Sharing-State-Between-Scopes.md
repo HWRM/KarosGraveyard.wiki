@@ -83,7 +83,11 @@ function makeStateHandle(screen_name, dropdown_host_el)
                 if (type(v) == "table") then
                     local out = "{";
                     for k, v in v do
-                        out = out .. k .. "=" .. tblParser(v, tblParser) .. ",";
+                        local i = tostring(k);
+                        if (type(k) == "number") then
+                            i = "[" .. k .. "]";
+                        end
+                        out = out .. i .. "=" .. tblParser(v, tblParser) .. ",";
                     end
                     out = out .. "}";
                     return out;
