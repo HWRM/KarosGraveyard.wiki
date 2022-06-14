@@ -27,6 +27,7 @@ Documentation and analysis for Homeworld Remastered.
 - [Big List of Error Messages](Error-Messages) An incomplete list of all libraries, functions, variables and error messages. [Needs work. -Mikali]
 - [Modifiable Values](Modifiable-Values)
 - [.ship File Order](Ship-Order)
+- [AI Overview by Novaras](https://github.com/HWRM/KarosGraveyard/wiki/The-AI,-default.lua-(1-7))
 
 #### Graphics
 - [UI](UI)
