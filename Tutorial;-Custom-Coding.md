@@ -5,17 +5,13 @@
 - [Unique Advantages of Customcode](#unique-advantages)
 - [SobGroups & Players](#functions-sobgroups-and-players)
 
-Custom code refers to scripts which are invoked by _ships_ during gametime.
+Custom code refers to scripts which are invoked for _ships_ during gametime.
 
-Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function:
+Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function [`addCustomCode`](Function;-addCustomCode)
 
-```lua
-addCustomCode
-```
+To avoid being ambiguous, I'll just call it 'customcode', all one-word.
 
-To avoid being ambiguous, I'll just call it 'customcode' all one-word.
-
-**If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld Remastered Patch Beta\HomeworldRM\Bin\Release\HwRM.log`.
+**💡 If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld Remastered Patch Beta\HomeworldRM\Bin\Release\HwRM.log`.
 
 ## Using customcode
 
@@ -52,10 +48,10 @@ In order:
 
 - `load`: Generally not so useful, load accepts no parameters and appears to run during the loading screen. The best we can do here is to create a sobgroup or something.
 - `create`: The first of the big three, `create` is called when a level finishes loading and a ship is spawned, or when a ship is constructed, or is manually spawned in through a script.
-- `update`: Possibly the most useful of all, `update` is called periodically (with a period we can set), and recieves the same parameters
-- `destroy`: Finally, `destroy` is called only when a ship dies
+- `update`: Possibly the most useful of all, `update` is called periodically (with an interval we can configure in the `.ship` file), and recieves the same parameters as `create`
+- `destroy`: Finally, `destroy` is called only when a ship dies, and again receives the same params.
 
-The parameters these functions recieve are where the magic happens:
+The parameters these functions recieve are what allows us to interact with a single ship/squad:
 
 1. `group`: usually called `CustomGroup` in the stock files, this group contains only the callee ship (and its squadron mates)
 2. `player_index`: or `playerIndex` in the stock files, is the player index of the owner of this ship
@@ -74,16 +70,17 @@ In order, we pass the script location, the four hook functions, the string name 
 
 ### Example: auto-repair vettes
 
-If you read the [next section](#unique-advantages), we will try to create a script from a more ambiguous scope, and will be unable to implement the following:
+If you read the [next section](#unique-advantages), we will try to create a script from a more ambiguous scope, and will be _unable_ to implement the following:
 
 - **Repair vettes which automatically repair any nearyby player ships in 2000 units radius**
 
-With customcode however, we can do this easily:
+**With customcode however, we can do this easily:**
 
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.lua
 
 function update(group, player_index, ship_id)
+  SobGroup_CreateIfNotExist("closeby_player_ships");
   Player_FillProximitySobGroup("closeby_player_ships", 0, group, 2000);
   SobGroup_RepairSobGroup(group, "closeby_player_ships");
 end
@@ -115,11 +112,11 @@ The casing _does_ matter!
 
 Customcode is _extremely_ useful! Most of the reason is that it lives in a _gametime_ scope, meaning any code we run in here will have access to the current state of the game in the moment it's run, which happens on events like ship creation, but most commonly through periodically invoked functions we can pass to the game.
 
-Customcode is not unique here, any mission scripts (where mission 'rules' are defined) are also runtime scripts, although these two types can't directly communicate with eachother. This is because they belong to different _'Scopes'_.
+Customcode is not unique here; any mission scripts (where mission 'rules' are defined) are also gametime scripts, although these two types can't directly communicate with eachother. This is because they belong to different _'Scopes'_.
 
 > A workaround for this can be found [here](Tutorial;-Sharing-State-Between-Scopes), however.
 
-Customcode's _unique_ benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.
+**💡 Customcode's _unique_ benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.**
 
 For example, the 'rules' scope is able to pick out an individual if there is only one of that ship on the map:
 
@@ -142,7 +139,9 @@ SobGroup_Create("player_repairs");
 -- fill group 'player_repairs' with ships from player '0', of type 'kus_repaircorvette'
 Player_FillShipsByType("player_repairs", 0, "kus_repaircorvette");
 
--- get player ships within 2000 units of 'player_repairs'
+-- creates a new sobgroup called 'closeby_player_ships'
+SobGroup_Create("closeby_player_ships");
+-- get player ships within 2000 units of 'player_repairs', store them in 'closeby_player_ships'
 Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 -- give them the repair command (they will start repairing any damaged ships)
 SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
@@ -157,6 +156,8 @@ Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 ```
 
 This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
+
+![image](https://user-images.githubusercontent.com/17747768/174634795-9e827ba6-2667-4efc-a4f1-339cf8b2cfe1.png)
 
 Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, it is a unique perk.
 
@@ -201,6 +202,8 @@ Groups can be created in different places:
 - in ship scripts (customcode) using [`SobGroup_Create`](Function;-SobGroup_Create) (during game sim)
 
 **You should note**, however, that mission scope is able to access groups defined in the `.level`, but customcode is NOT able to access these groups! In fact, customcode and mission (/level) are isolated environments.
+
+#### Persistent State
 
 All customcode scripts _share the same scope_, and _state is persisted between `update` calls._
 
@@ -257,7 +260,8 @@ There is significant overlap between player and sobgroup when it comes to ship s
 function update(group, player_index, ship_id)
   local player_torps = "torps-group";
 
-  SobGroup_Create(player_torps);
+  SobGroup_CreateIfNotExist(player_torps);
+  SobGroup_Clear(player_torps);
   Player_FillShipsByType(player_torps, 0, "hgn_torpedofrigate");
 end
 ```
