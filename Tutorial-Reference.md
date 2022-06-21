@@ -19,6 +19,7 @@ Modding tutorials for Homeworld Remastered.
 #### Scripting
 - [Tutorial: Custom Code](Tutorial;-Custom-Coding)
 - [Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)
+- [Lua 4 Sandbox](Tutorial;-Creating-a-Lua-4-sandbox-environment)
 - (old)[Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
 - [How to make a torpedo launching ship](https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
 - [How to make defense fields work without MAD animations](https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
