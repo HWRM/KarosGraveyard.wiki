@@ -1,7 +1,8 @@
 **print (\<Element1\>, \<Element2\>, ..., \<ElementN\>)**  
   
 #### Description
-*(from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*:
+*(previously from [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1))*\
+*now at https://www.lua.org/manual/4.0/manual.html#print*:
 
 > "Receives any number of arguments, and prints their values using the strings returned by [tostring](Function;-tostring). This function is not intended for formatted output, but only as a quick way to show a value, for instance for debugging. See Section 6.4 for functions for formatted output."
 
