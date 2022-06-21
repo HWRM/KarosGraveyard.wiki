@@ -7,6 +7,8 @@
 > "Receives any number of arguments, and prints their values using the strings returned by [tostring](Function;-tostring). This function is not intended for formatted output, but only as a quick way to show a value, for instance for debugging. See Section 6.4 for functions for formatted output."
 
 Note that although print can handle any type of argument, Lua string concatenation cannot.
+
+💡 **The output from this function can be found in `Homeworld/Bin/Release/HwRM.log`.**
   
 #### Example
 
