@@ -21,11 +21,11 @@ table: 0x559de0441ed0   10      hey
 String concatenation will not work with values such as nil, so be careful when constructing strings to print:
 
 ```lua
-local val; -- val = nil
-if (random() < 0.5) then -- 50/50 chance
-  val = 1;
-end
-print("val is: " .. val); -- will error if val is `nil`
+local val = nil;
+print("val is: " .. val); -- will error since val is `nil`
+```
+```lua
+local val = "ten!";
 print("val is: " .. (val or "nil")); -- ok
 ```
   
