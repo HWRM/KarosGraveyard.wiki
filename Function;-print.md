@@ -26,7 +26,7 @@ local val = nil;
 print("val is: " .. val); -- will error since val is `nil`
 ```
 ```lua
-local val = "ten!";
+local val = nil;
 print("val is: " .. (val or "nil")); -- ok
 ```
   
