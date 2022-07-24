@@ -56,7 +56,7 @@ It usually works best when a ship is moving and/or engaging as otherwise all inc
 
 It also has a script which is required to shift damage from the ship's hull (which is essentially the shield) over to the shield subsystem whilst keeping the ship HP at 100%, as well as to activate an effect. It doesn't need to do it vice-versa however as damage to subsystem is passed to the ship when it is at 0HP by the game.
 
-![https://i.gyazo.com/627dd396e9abb5eda601cf08c97ca2de.gif](https://i.gyazo.com/627dd396e9abb5eda601cf08c97ca2de.gif)
+https://i.gyazo.com/627dd396e9abb5eda601cf08c97ca2de.gif
 
 -----------------------------------------------
 
