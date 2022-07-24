@@ -56,6 +56,7 @@ Modding tutorials for Homeworld Remastered.
 - [Defining ship stats via subsystems](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-39232.html) (RelicNews)
 - [New Fighter Production Subsystem?](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-82787.html) (RelicNews) The response made to this post by Deionarra explains what Display and Build Families are used for.
 - [How to build the same subsystem more than once](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-92297.html) (RelicNews)
+- [Guide on ways of making shields](https://github.com/HWRM/KarosGraveyard/wiki/Shields-in-HWRM)
 
 #### Weapon
 - [Complete .wepn file info](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-20820.html) (RelicNews)
