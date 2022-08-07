@@ -10,9 +10,9 @@ The Discourse Forums were live from February 2015 to July 2022. These forums wer
 
 ### vBulletin Forums - Archive.org Links
 The vBulletin Forums were live from approximately 2013 to February 2015. These forums were also partially backed up on web.archive.org, but its unknown what percent of the content was backed up. The vBulletin forums are not included in the HTTrack archive.
-- [Homeworld](https://web.archive.org/web/20150209032837/http://forums.gearboxsoftware.com/forumdisplay.php?f=186)
-- [Homeworld News](https://web.archive.org/web/20141009115510/http://forums.gearboxsoftware.com/forumdisplay.php?f=187)
-- [Homeworld Discussion](https://web.archive.org/web/20150210073201/http://forums.gearboxsoftware.com/forumdisplay.php?f=188)
+- [Homeworld](https://web.archive.org/web/20150308064915/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=186)
+- [Homeworld News](https://web.archive.org/web/20150308065337/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=187)
+- [Homeworld Discussion](https://web.archive.org/web/20150308065343/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=188)
 
 ### Archive.org Tips
 For using web.archive.org to view backups of the Gearbox Software Forums.
