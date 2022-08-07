@@ -13,6 +13,7 @@ Definitions and information on modding terminology for Homeworld Remastered.
 
 #### G
 - [game rule](Dictionary;-GameRule)
+- [Gearbox Software Forums](Dictionary;-Gearbox-Software-Forums)
 
 #### H
 - [handedness](Dictionary;-Handedness)
