@@ -1,7 +1,7 @@
 Gearbox Software Forums was a popular Homeworld community site, which included Homeworld Remastered and Homeworld: Deserts of Kharak forums. Notably, it was the central modding forum for Homeworld Remastered and it contained lots of useful modding information. In July 2022 the forums were converted to read only to be taken offline. However a complete and fully functional HTML archive was created with HTTrack.
 
 ### Gearbox Forums Homeworld Archive
-- [Download Archive](Link Comming Soon!) Download the complete archive of the Homeworld Remastered and Homeworld: Deserts of Kharak forums. This HTML archive includes the Discourse forums that were live from February 2015 to July 2022.
+- [Download Archive](https://www.moddb.com/games/homeworld-remastered/downloads/gearbox-forums-homeworld-archive) Download the complete archive of the Homeworld Remastered and Homeworld: Deserts of Kharak forums. This HTML archive includes the Discourse forums that were live from February 2015 to July 2022.
 
 ### Discourse Forums - Archive.org Links
 The Discourse Forums were live from February 2015 to July 2022. These forums were also partially backed up on web.archive.org, but most of the navigation links are broken and its unknown what percent of the content was backed up.
