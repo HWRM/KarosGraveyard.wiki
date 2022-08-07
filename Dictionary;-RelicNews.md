@@ -45,16 +45,14 @@ If you have a link in the bad format, just take the thread id (like t-74824), an
 - Be sure to use the "good" link format above, and Try checking an older backup of the page from an earlier date.
 
 #### Timeline vs Latest
-Links like this take you to the backup page history timeline/calendar:
-- http://web.archive.org/*/
-Links like this take you to the latest backup of the page:
-- http://web.archive.org/web/
+- Links like this take you to the backup page history timeline/calendar: http://web.archive.org/*/
+- Links like this take you to the latest backup of the page: http://web.archive.org/web/
 
 
 ## Comments
 
 ## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+Updated Formatting? Yes  
+Updated for HWRM? Yes  
 
 
