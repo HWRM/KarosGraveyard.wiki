@@ -9,7 +9,7 @@ The Discourse Forums were live from February 2015 to July 2022. These forums wer
 - [Homeworld: Deserts of Kharak](https://web.archive.org/web/20220721130121/https://forums.gearboxsoftware.com/c/homeworld-dok/137)
 
 ### vBulletin Forums - Archive.org Links
-The vBulletin Forums were live from approximately 2013 to February 2015. These forums were also partially backed up on web.archive.org, but its unknown what percent of the content was backed up. The vBulletin forums are not included in the HTTrack archive.
+The vBulletin Forums were live from approximately 2013 to February 2015. These forums were backed up on web.archive.org, and after spot checking it appears to be a complete back up.
 - [Homeworld](https://web.archive.org/web/20150308064915/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=186)
 - [Homeworld News](https://web.archive.org/web/20150308065337/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=187)
 - [Homeworld Discussion](https://web.archive.org/web/20150308065343/http://oldforums.gearboxsoftware.com/forumdisplay.php?f=188)
