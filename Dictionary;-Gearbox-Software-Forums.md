@@ -24,10 +24,8 @@ For using web.archive.org to view backups of the Gearbox Software Forums.
 - Try checking an older backup of the page from an earlier date.
 
 #### Archive.org Timeline vs Latest
-Links like this take you to the backup page history timeline/calendar:
-- http://web.archive.org/*/
-Links like this take you to the latest backup of the page:
-- http://web.archive.org/web/
+- Links like this take you to the backup page history timeline/calendar: http://web.archive.org/*/
+- Links like this take you to the latest backup of the page: http://web.archive.org/web/
 
 
 ## Comments
