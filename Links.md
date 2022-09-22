@@ -2,7 +2,7 @@ Links to other useful websites for Homeworld Remastered.
 
 #### Community
 - [Homeworld Discord](https://discordapp.com/invite/homeworld) Official chat server
-- [Gearbox Forums](https://forums.gearboxsoftware.com/c/homeworld/57) Developer forums
+- [Gearbox Forums](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-Gearbox-Software-Forums) Developer forums
 - [Steam Forums](https://steamcommunity.com/app/244160/discussions/0/)
 - [GOG Forums](https://www.gog.com/forum/homeworld_remastered_collection#1591887394)
 
@@ -22,7 +22,7 @@ Links to other useful websites for Homeworld Remastered.
 
 #### Modding
 - [Homeworld Discord #hwrm-modding](https://discordapp.com/invite/homeworld) Official chat server, modding channel
-- [Gearbox Forums - Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) Developer forums, modding sub-forum
+- [Gearbox Forums - Modding](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-Gearbox-Software-Forums) Developer forums, modding sub-forum
 - [RelicNews Forums - About](Dictionary;-RelicNews) Note: Updated tips as of 2020 --Cloaked
 - [Relic Developer's Network](http://web.archive.org/*/www.relic.com/rdn/index.php) Developers of Homeworld 2.
 - [Lua Website](https://www.lua.org/) the programming language
