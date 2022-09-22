@@ -15,3 +15,6 @@ The Homeworld Remastered Karos Graveyard is the largest modding wiki for Homewor
 - [Scopes](Scope-Reference)
 - [Variables](Variable-Reference)
 - [Dumps](Dump-Reference)
+
+### News
+2022-09-22: Gearbox forums were recently taken offline, however an archive is available [here](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-Gearbox-Software-Forums). --Cloaked
