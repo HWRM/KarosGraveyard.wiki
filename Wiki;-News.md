@@ -1,3 +1,5 @@
+2022-09-22: Gearbox forums were recently taken offline, however an archive is available [here](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-Gearbox-Software-Forums). --Cloaked
+
 2020-07-14: Announced the wiki on Gearbox Forums [here](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/1). --Cloaked
 
 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub. Huge thanks to all the original contributors! --Cloaked
