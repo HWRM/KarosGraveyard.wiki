@@ -24,9 +24,9 @@ StartWeaponConfig(NewWeaponType, "Gimble", "Bullet", "Improved_Plasma_Bomb", "Sp
 12. **\<iMaxEffectsSpawned\>:** Maximum number of hit effects to spawn over the life-time of the weapon. If **\<fWeaponFireLifetime\>** is 0, then 1 effect will be spawned.
 13. **\<iUseVelocityPred\>:** If enabled, the weapon will lead the target. Otherwise, it fires directly at the target.
 14. **\<iCheckLineOfFire\>:** If enabled, the weapon checks for friendlies in the way before firing.
-15. **\<fFireTime\>:** Delay between shots, in seconds. Note: If <fFireTime\>=0.2,<fBurstFireTime\>=0.7, <fBurstWaitTime\>=0.5, to calculate the DPS, we should multiple bulletDamage with (3/1.2) instead of (4/1.2) or (3.5/1.2), that's how "firepower" in UnitSelectionPanel calculated! - SutchAwson
+15. **\<fFireTime\>:** Delay between shots, in seconds. 
 16. **\<fBurstFireTime\>:** Duration of a burst, in seconds. Divide this value by **\<iFireTime\>** to determine how many shots are fired per burst.
-17. **\<fBurstWaitTime\>:** Delay between bursts, in seconds.
+17. **\<fBurstWaitTime\>:** Delay between bursts, in seconds. Note: If <fFireTime\>=0.2,<fBurstFireTime\>=0.7, <fBurstWaitTime\>=0.5, to calculate the DPS, we should multiple bulletDamage with (3/1.2) instead of (4/1.2) or (3.5/1.2), that's how "firepower" in UnitSelectionPanel calculated! - SutchAwson
 18. **\<iShootAtSecondaries\>:** If enabled, when the weapon cannot shoot the main target, it will try to shoot secondary targets. See mecha's "30th Sep 03" post [here](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-17737.html) on Band Box/Drag Attack.
 19. **\<iShootAtSurroundings\>:** If enabled, when the weapon cannot shoot any of the given targets, it will scan for nearby enemies (**SLOW!**).
 20. **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
