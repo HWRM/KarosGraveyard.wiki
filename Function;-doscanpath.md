@@ -1,4 +1,4 @@
-**dofilepath(directory, _pattern_)**  
+### **doscanpath(directory, _pattern_)**  
 
 Similar to `dofilepath`, but instead takes a `directory` as its first argument and a `pattern` to match against the files within that directory.
 Files matching the `pattern` are executed similar to `dofilepath`.
