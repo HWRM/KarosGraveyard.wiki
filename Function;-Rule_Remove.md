@@ -1,26 +1,32 @@
-**Rule_Remove(\<sRuleName\>)**  
+### `Rule_Remove(<function_name>)`
   
 #### Description
 
-Deactivates a rule.
+Removes a registered named function previously added via [`Rule_AddInterval`](Function'-Rule_AddInterval).
 
-  
-#### Example
-
-`Rule_Remove("Animate_MothershipDoorOpen")`
-
-  
 #### Arguments
 
-**\<sRuleName\>**: the name of a rule (e.g., a name of a function).
-
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `function_name` | `string` | The name of a function. Casing DOES matter.    |
   
+#### Example
+```lua
+function updateTimer()
+ -- your code here...
+end
+
+print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 0 before the call to `Rule_AddInterval`
+Rule_AddInterval("updateTimer", 1); -- calls our 'updateTimer' function every 1s:
+print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 1 after the call to `Rule_AddInterval` & before the call to "Rule_Remove`
+Rule_Remove("updateTimer");
+print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 0 after the call to `Rule_Remove`
+
+```
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Rule_Add](Function;-Rule_Add)
+- [Rule_AddInterval](Function;-Rule_AddInterval)
+- [Rule_Exists](Function;-Rule_Exists)
+- [Function Reference](Function-Reference)
