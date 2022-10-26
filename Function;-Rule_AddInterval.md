@@ -21,6 +21,7 @@ function updateTimer()
 end
 
 -- elsewhere...
+-- calls our 'updateTimer' function every 1 second:
 Rule_AddInterval("updateTimer", 1);
 ```
 
