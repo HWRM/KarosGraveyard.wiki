@@ -1,29 +1,30 @@
-**Rule_AddInterval(\<sRuleName\>, \<iFrameInterval\>)**  
+### `Rule_AddInterval(function_name, interval)`
   
 #### Description
 
-Call the function \<sRuleName\> every \<iFrameInterval\> seconds.  
-Note: the docs say once every 10 \* \<iFrameInterval\> game frames (variable between \~.1 and .3 seconds) -- which is wrong.
+Calls a named function periodically. The name of the function is case-sensitive.
+
+⚠️ This function needs to be globally defined in the same scope as the code using `Rule_AddInterval`. The easiest ways to do this are to just write these functions in the same file as the usage of `Rule_AddInterval`, or to seperate them into other files and import them via [`dofilepath`](https://github.com/HWRM/KarosGraveyard/wiki/Function;-dofilepath)/[`doscanpath`](Function;-doscanpath).
+
+#### Arguments
+
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `function_name` | `string` | The name of a function. This function needs to be globally available. Casing DOES matter. |
+| `interval`      | `string` | A UI element defined in the given stylesheet.  |
 
   
 #### Example
 ```lua
 function updateTimer()
-...code...
+ -- your code here...
 end
 
-Rule_AddInterval("updateTimer", 1)
+-- elsewhere...
+Rule_AddInterval("updateTimer", 1);
 ```
-  
-  
+
 #### Related Pages
 
-[Rule_Add](Function;-Rule_Add)
-
-[Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Rule_Add](Function;-Rule_Add)
+- [Function Reference](Function-Reference)
