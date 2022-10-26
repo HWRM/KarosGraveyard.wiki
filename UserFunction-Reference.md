@@ -1,6 +1,12 @@
-> **⚠️ Note:** you can quickly discover any user functions on Karos by expanding the 'Pages' dropdown on the right, and searching using the search bar. Some functions in the wiki may not have been added to this list by accident.
+List of user created functions for Homeworld Remastered. If you've created any functions that you feel are useful, and would like to share them, please list them here.
 
-List of user created functions for Homeworld Remastered. If you've created any functions that you feel are useful, and would like to share them, please list them here.  
+---
+
+## ⚠️ This list is not being updated.
+
+You should use the search functionality to see an up-to-date list of pages! Please read [Tutorial; Navigating Karos Graveyard](Tutorial;-Navigating-Karos-Wiki-(Search)).
+
+---
 
 #### AI Functions
 - [Custom AI Script](https://forums.gearboxsoftware.com/t/tool-custom-ai-script/1640215) Script to easily make your own AI.
