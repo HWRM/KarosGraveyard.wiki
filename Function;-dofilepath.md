@@ -15,9 +15,9 @@
   
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[Global LUA Functions](Scope;-GlobalLUA)
+- [`doscanpath`](Function;-doscanpath)
+- [Function Reference](Function-Reference)
+- [Global LUA Functions](Scope;-GlobalLUA)
 
 ## Comments
 
