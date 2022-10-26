@@ -1,4 +1,4 @@
-#### The Problem
+### The Problem
 
 When telling a function such as [`dofilepath`](Function;-dofilepath)/[`doscanpath`](Function;-doscanpath), the function needs to know the exact location of the file.
 
@@ -12,7 +12,7 @@ C:\Program Files (x86)\Steam\steamapps\common\Homeworld\HomeworldRM\Data\my-file
 
 However, the _root_ directory to begin looking from is not guaranteed to be the same in all contexts. For example, Homeworld will actually begin most directory searches from the `C:\Program Files (x86)\Steam\steamapps\common\Homeworld\` directory rather than `C:` (but not _always_).
 
-#### The Solution
+### The Solution
 
 Because of how much overhead could go into managing file path roots, most tools have some form of support for **relative paths**. Relative paths might look like this (in Homeworld):
 
@@ -42,9 +42,18 @@ The following is a table of availble path aliases (the root directory is always 
 
 ⚠️ This list may be incomplete!
 
-#### Examples
+### Examples
 
 We can use the aliases to ensure we're loading the correct file, with no worry about root directories:
+
+```
+my-cool-mod/
+| - scripts/
+  | - my-custom-file.lua
+| some-other-file.lua
+```
+
+We want to load `my-custom-file` into our `some-other-file` script, we can do that with [`dofilepath`](Function;-dofilepath):
 
 ```lua
 dofilepath("data:scripts/my-custom-file.lua"); -- from \Data\scripts\my-custom-file.lua
