@@ -1,5 +1,7 @@
 Modding tutorials for Homeworld Remastered.
 
+
+
 #### General
 - **[First Steps](Tutorial;-First-Steps) to start modding. Read this first.**
 - [How to upload to Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527) (Steam)
@@ -17,7 +19,8 @@ Modding tutorials for Homeworld Remastered.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) (RelicNews) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
 
 #### Scripting
-- [Tutorial: Custom Code](Tutorial;-Custom-Coding)
+- [Tutorial; Relative File Paths](Tutorial;-Relative-File-Paths)
+- [Tutorial; Custom Code](Tutorial;-Custom-Coding)
 - [Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)
 - [Lua 4 Sandbox](Tutorial;-Creating-a-Lua-4-sandbox-environment)
 - (old)[Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
