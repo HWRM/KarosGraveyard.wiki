@@ -1,5 +1,11 @@
 Definitions and information on modding terminology for Homeworld Remastered.
 
+## ⚠️ This list is not being updated.
+
+You should use the search functionality to see an up-to-date list of pages! Please read [Tutorial; Navigating Karos Graveyard](Tutorial;-Navigating-Karos-Wiki-(Search)).
+
+---
+
 #### A
 - [alias](Dictionary;-Alias)
 
