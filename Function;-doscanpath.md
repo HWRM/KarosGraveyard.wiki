@@ -9,7 +9,7 @@ Note that this function does not include directories within the search directory
 
 | **Param**       | **Type** | **Description**                                                               |
 |-----------------|----------|-------------------------------------------------------------------------------|
-| `directory`     | `string` | The path of the directory to be searched. Usually a relative path such as `"data:my-script.lua"`. See [Tutorial; Relative Paths](Tutorial;-Relative-File-Paths) |
+| `directory`     | `string` | The path of the directory to be searched. Usually a relative path such as `"data:my-script.lua"`. See [Tutorial; Relative File Paths](Tutorial;-Relative-File-Paths) |
 | `pattern`       | `string` | A regex-like pattern to match filenames. The exact syntax is not fully known. |
 
 #### Example
