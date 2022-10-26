@@ -4,7 +4,7 @@
 
 Calls a named function periodically. The name of the function is case-sensitive.
 
-⚠️ This function needs to be globally defined in the same scope as the code using `Rule_AddInterval`. The easiest ways to do this are to just write these functions in the same file as the usage of `Rule_AddInterval`, or to seperate them into other files and import them via [`dofilepath`](https://github.com/HWRM/KarosGraveyard/wiki/Function;-dofilepath)/[`doscanpath`](Function;-doscanpath).
+⚠️ The named function needs to be globally defined in the same scope as the code using `Rule_AddInterval`. The easiest ways to do this are to just write these functions in the same file as the usage of `Rule_AddInterval`, or to seperate them into other files and import them via [`dofilepath`](https://github.com/HWRM/KarosGraveyard/wiki/Function;-dofilepath)/[`doscanpath`](Function;-doscanpath).
 
 #### Arguments
 
