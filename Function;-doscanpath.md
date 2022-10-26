@@ -1,7 +1,7 @@
-### **doscanpath(directory, _pattern_)**  
+### `doscanpath(<directory>, <pattern>)`
 
 Similar to `dofilepath`, but instead takes a `directory` as its first argument and a `pattern` to match against the files within that directory.
-Files matching the `pattern` are executed similar to `dofilepath`.
+Files matching the `pattern` are executed the same `dofilepath`.
 
 Note that this function does not include directories within the search directory, so is _not_ recursive.
 
