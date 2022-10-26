@@ -1,26 +1,35 @@
-**Rule_Exists(\<sRuleName\>)**  
+### `Rule_Exists(<function_name>)`
   
 #### Description
 
-Returns true if the named rule is currently active.
+Checks to see whether the named rule function has been registered as a rule via [`Rule_AddInterval`](Function'-Rule_AddInterval).
 
-  
-#### Example
-
-`Rule_Exists("attack_now_timer")`
-
-  
 #### Arguments
 
-**\<sRuleName\>**: the name of a rule (e.g., the name of a function).
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `function_name` | `string` | The name of a function. Casing DOES matter.    |
 
+#### Returns
+
+| **Type** | **Description** |
+|----------|-----------------|
+| `number (boolean)` | Returns `1` in the case the rule is registered. Returns `0` otherwise.  |
   
+#### Example
+```lua
+function updateTimer()
+ -- your code here...
+end
+
+print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 0 before the call to `Rule_AddInterval`
+Rule_AddInterval("updateTimer", 1); -- calls our 'updateTimer' function every 1s:
+print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 1 after the call to `Rule_AddInterval`
+```
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Rule_Add](Function;-Rule_Add)
+- [Rule_AddInterval](Function;-Rule_AddInterval)
+- [Rule_Remove](Function;-Rule_Remove)
+- [Function Reference](Function-Reference)
