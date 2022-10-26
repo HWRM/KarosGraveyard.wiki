@@ -1,34 +1,32 @@
-**Rule_Add(\<sRuleName\>)**  
+### `Rule_Add(<function_name>)`
   
 #### Description
 
-Execute function \<sRuleName\> every game frame.
+Calls a named function every game tick. The name of the function is case-sensitive.
+
+`Rule_Add` should probably not be used, see [`Rule_AddInterval`](Function;-Rule_AddInterval) instead.
+
+⚠️ The named function needs to be globally defined in the same scope as the code using `Rule_Add`. The easiest ways to do this are to just write these functions in the same file as the usage of `Rule_Add`, or to seperate them into other files and import them via [`dofilepath`](https://github.com/HWRM/KarosGraveyard/wiki/Function;-dofilepath)/[`doscanpath`](Function;-doscanpath).
+
+#### Arguments
+
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `function_name` | `string` | The name of a function. This function needs to be globally available. Casing DOES matter. |
 
   
 #### Example
-
-`function foo()`
-
-...code...  
-
+```lua
+function updateTimer()
+ -- your code here...
 end
 
-  
+-- elsewhere...
+-- calls our 'updateTimer' function every game tick:
+Rule_Add("updateTimer");
+```
 
-Rule_Add("foo")
-
-  
-#### Arguments
-
-**\<sRuleName\>:** the name of the function as a string.
-
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Rule_AddInterval](Function;-Rule_AddInterval)
+- [Function Reference](Function-Reference)
