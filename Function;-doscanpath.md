@@ -26,3 +26,4 @@ doscanpath("data:scripts/races/hiigaran/scripts/research", "*.lua");
 
 - [`dofilepath`](Function;-dofilepath)
 - [Function Reference](Function-Reference)
+- [Global LUA Functions](Scope;-GlobalLUA)
