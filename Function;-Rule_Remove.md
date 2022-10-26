@@ -2,7 +2,7 @@
   
 #### Description
 
-Removes a registered named function previously added via [`Rule_AddInterval`](Function'-Rule_AddInterval).
+Removes a registered named function previously added via [`Rule_AddInterval`](Function;-Rule_AddInterval).
 
 #### Arguments
 
