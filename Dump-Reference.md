@@ -1,4 +1,12 @@
-List of dumps for Homeworld Remastered. These are the foundation for the function, scope, and variable lists. Create new Dump pages with [ThoughtDump](ThoughtDump).  
+List of dumps for Homeworld Remastered. These are the foundation for the function, scope, and variable lists. Create new Dump pages with [ThoughtDump](ThoughtDump).
+
+---
+
+## ⚠️ This list is not being updated.
+
+You should use the search functionality to see an up-to-date list of pages! Please read [Tutorial; Navigating Karos Graveyard](Tutorial;-Navigating-Karos-Wiki-(Search)).
+
+---
 
 #### Exe Strings
 - [Executable Strings](Dump;-Exe-Strings) All strings from the HWRM executable.
