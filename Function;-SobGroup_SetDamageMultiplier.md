@@ -1,4 +1,4 @@
-**SobGroup_SetDamageMultiplier(\<sSobGroupName\>, \<fMultiplier\>)**
+### `SobGroup_SetDamageMultiplier(<sSobGroupName>, <fMultiplier>)`
 
 #### Description
 
