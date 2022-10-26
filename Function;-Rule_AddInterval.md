@@ -1,4 +1,4 @@
-### `Rule_AddInterval(function_name, interval)`
+### `Rule_AddInterval(<function_name>, <interval>)`
   
 #### Description
 
