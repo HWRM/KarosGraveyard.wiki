@@ -5,6 +5,7 @@
 ### Reference
 - **[Wiki](Wiki-Reference)**
 - **[Tutorials](Tutorial-Reference)**
+  - [First Steps](Tutorial;-First-Steps)
 - **[Documentation](Documentation-Reference)**
 - **[Dictionary](Dictionary-Reference)**
 - **[Resources](Resource-Reference)**
