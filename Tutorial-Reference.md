@@ -1,6 +1,12 @@
 Modding tutorials for Homeworld Remastered.
 
+---
 
+## ⚠️ This list is not being updated.
+
+You should use the search functionality to see an up-to-date list of pages! Please read [Tutorial; Navigating Karos Graveyard](Tutorial;-Navigating-Karos-Wiki-(Search)).
+
+---
 
 #### General
 - **[First Steps](Tutorial;-First-Steps) to start modding. Read this first.**
