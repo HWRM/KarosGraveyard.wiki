@@ -11,7 +11,7 @@ Calls a named function periodically. The name of the function is case-sensitive.
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
 | `function_name` | `string` | The name of a function. This function needs to be globally available. Casing DOES matter. |
-| `interval`      | `string` | A UI element defined in the given stylesheet.  |
+| `interval`      | `string` | The interval (in seconds) between calls to the named function.  |
 
   
 #### Example
