@@ -1,4 +1,4 @@
-### `Player_AddLocalChatMessage(<template_string>, ..<args>)`
+### `Player_AddLocalChatMessage(<template_string>, <w_string>)`
 
 #### Description
 
