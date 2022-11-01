@@ -1,10 +1,10 @@
-### `Player_AddLocalChatMessage(<template_string>, <w_string>)`
+### `Player_AddLocalChatMessage(<template_string>, ..<args>)`
 
 #### Description
 
-Adds a local chat message for the current player. The first parameter should be a string template to be filled in (according to [`printf`](https://cplusplus.com/reference/cstdio/printf/) rules), and the second parameter is a [wide-char](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) (as [userdata](https://www.lua.org/manual/4.0/manual.html#userdata)).
+Adds a local chat message for the current player. 
 
-In stock files, the first parameter is usually an index to a line contained in a `.dat` file, which are done in the form `"$<index>"`, i.e `$1234` would load the line labelled `1234` somewhere in a `.dat` file.
+The first parameter should be a _template string_, which is a string with **one** replacement symbol. Replacements follow the same rules as ([`printf`](https://cplusplus.com/reference/cstdio/printf/), e.g: `"my wide char string is: %ls"`. The second parameter is a value to replace the replacement symbol (we would get `"my wide char string is: Fear"` with `Player_AddLocalChatMessage("my wide char string is: %ls", Player_GetName(0));` if a player called `"Fear"` was running this script).
 
 #### Arguments
 
