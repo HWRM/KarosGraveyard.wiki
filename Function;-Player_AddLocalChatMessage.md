@@ -4,13 +4,13 @@
 
 Adds a local chat message for the current player. 
 
-The first parameter should be a _template string_, which is a string with **one** replacement symbol. Replacements follow the same rules as ([`printf`](https://cplusplus.com/reference/cstdio/printf/), e.g: `"my wide char string is: %ls"`. The second parameter is a value to replace the replacement symbol (we would get `"my wide char string is: Fear"` with `Player_AddLocalChatMessage("my wide char string is: %ls", Player_GetName(0));` if a player called `"Fear"` was running this script)).
+The first parameter should be a _template string_, with **one** replacement symbol. Replacements follow the same rules as ([`printf`](https://cplusplus.com/reference/cstdio/printf/), e.g: `"my string is: %s"`. The second parameter is a value to replace the replacement symbol (we would get `"my wide char string is: Fear"` with `Player_AddLocalChatMessage("my string is: %ls", "my cool string");`).
 
 #### Arguments
 
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
-| `template_string`   | `string` | A string template which follows [`printf`](https://cplusplus.com/reference/cstdio/printf/) formatting rules. In stock files, this is normally an index to a template string in a `.dat` file, such as `"$1231"` (found in `engine.dat`). |
+| `template_string`   | `string` | A string template which follows [`printf`](https://cplusplus.com/reference/cstdio/printf/) formatting rules. In stock files, this is normally an index to a template string in a `.dat` file, such as `"$1231"` (found in `engine.dat`). Expects _one_ replacement. |
 | `replacement`  | `<various>` | A replacement for the symbol contained in `template_string`. The type of value passed should match the symbol type in the string, see [`printf`](https://cplusplus.com/reference/cstdio/printf/). |
 
 #### Example
