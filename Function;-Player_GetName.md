@@ -1,32 +1,31 @@
-**Player_GetName(\<iPlayerIndex\>)**  
+### `Player_GetName(<player_index>)`
   
 #### Description
 
-Returns the name of the player in wide string (userdata??) format.  
-Note: this appears to be unusable for anything except ATI_AddWString().
+Returns a [userdata](https://www.lua.org/manual/4.0/manual.html#userdata) type, which is presumably a [`wchar_t*`](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) string.
+
+Wide char userdata is only usable with certain other stock functions:
+
+- [`Subtitle_Messagew`](Function;-Subtitle_Messagew)
+- [`Message_FormatF<arg_types>`](Function;-Message_Format)
+
+It appears that there is no way to convert this data into a normal Lua string.
+
+#### Arguments
+
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `player_index`  | `number` | The index of the player who's wchar name we want. Player 0 is always the 'human' player, or the host in the case of a multiplayer game. |
 
   
 #### Example
+```lua
+local player_name_wchar = Player_GetName(0);
+Subtitle_Messagew(player_name_wchar, 5);
+```
 
-`  `
-
-  
-#### Arguments
-
-**\<iPlayerIndex\>:** the index number of the player.
-
-  
-#### Scope
-  
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [`Subtitle_Messagew`](Function;-Subtitle_Messagew)
+- [`Message_FormatF<arg_types>`](Function;-Message_Format)
+- [Function Reference](Function-Reference)
