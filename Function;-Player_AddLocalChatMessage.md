@@ -2,7 +2,9 @@
 
 #### Description
 
-Adds a local chat message for the current player. The first parameter should be the index to a template string in a `.dat` file, and the second parameter is a [wide-char](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) (as [userdata](https://www.lua.org/manual/4.0/manual.html#userdata).
+Adds a local chat message for the current player. The first parameter should be a string template to be filled in (according to [`printf`](https://cplusplus.com/reference/cstdio/printf/) rules), and the second parameter is a [wide-char](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) (as [userdata](https://www.lua.org/manual/4.0/manual.html#userdata).
+
+In stock files, the first parameter is usually an index to a line contained in a `.dat` file, which are done in the form `"$<index>"`, i.e `$1234` would load the line labelled `1234` somewhere in a `.dat` file.
 
 #### Arguments
 
