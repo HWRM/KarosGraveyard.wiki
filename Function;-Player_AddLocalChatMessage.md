@@ -1,4 +1,4 @@
-### `Player_AddLocalChatMessage(<data_string>, <w_string>)`
+### `Player_AddLocalChatMessage(<template_string>, <w_string>)`
 
 #### Description
 
@@ -8,7 +8,7 @@ Adds a local chat message for the current player. The first parameter should be 
 
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
-| `data_string`   | `string` | An index to a template string in a `.dat` file, such as `"$1231"` (found in `engine.dat`). |
+| `template_string`   | `string` | A string template which follows [`printf`](https://cplusplus.com/reference/cstdio/printf/) formatting rules. In stock files, this is normally an index to a template string in a `.dat` file, such as `"$1231"` (found in `engine.dat`). |
 | `w_string`  | [`userdata`](https://www.lua.org/manual/4.0/manual.html#userdata) | A userdata value containing a [wide-char](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) string.  |
 
 #### Example
