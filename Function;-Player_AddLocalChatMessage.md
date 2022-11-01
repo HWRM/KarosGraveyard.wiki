@@ -49,6 +49,6 @@ We send a chat message to every player who is not the dying player, the contents
 #### Related Pages
 
 - [`Player_GetName`](Function;-Player_GetName)
-- [`Message_FormatF<arg_types>`](`Function;-Message_FormatF`)
+- [`Message_FormatF<arg_types>`](Function;-Message_FormatF)
 - [`Subtitle_Message_Handlerw`](Function;-Subtitle_Message_Handlerw)
 - [Function Reference](Function-Reference)
