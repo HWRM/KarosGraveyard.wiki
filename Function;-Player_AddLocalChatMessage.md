@@ -1,4 +1,4 @@
-### `Player_AddLocalChatMessage(<template_string>, <w_string>)`
+### `Player_AddLocalChatMessage(<template_string>, <replacement>)`
 
 #### Description
 
@@ -11,7 +11,7 @@ The first parameter should be a _template string_, which is a string with **one*
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
 | `template_string`   | `string` | A string template which follows [`printf`](https://cplusplus.com/reference/cstdio/printf/) formatting rules. In stock files, this is normally an index to a template string in a `.dat` file, such as `"$1231"` (found in `engine.dat`). |
-| `w_string`  | [`userdata`](https://www.lua.org/manual/4.0/manual.html#userdata) | A userdata value containing a [wide-char](https://stackoverflow.com/questions/11287213/what-is-a-wide-character-string-in-c-language) string.  |
+| `replacement`  | `<various>` | A replacement for the symbol contained in `template_string`. The type of value passed should match the symbol type in the string, see [`printf`](https://cplusplus.com/reference/cstdio/printf/). |
 
 #### Example
 
