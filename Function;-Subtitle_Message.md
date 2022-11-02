@@ -1,34 +1,30 @@
-**Subtitle_Message(\<sText\>, \<fTime\>)**  
+### `Subtitle_Message(<message>, <duration>)`
   
 #### Description
 
-Displays a text at the centre top of the screen during a given time.
+Displays the given message in the center of the screen for the specified duration. This only happens for the player who ran the script (or the human player in singleplayer).
 
-  
-#### Example
-
-`Subtitle_Message("$3651", 3)`
-
-  
 #### Arguments
 
-**\<sText\>**: the text to display; it can be either a quoted string or the index of a localised string.  
-**\<fTime\>**: in seconds.
+| **Param**  | **Type** | **Description**                                      |
+|------------|----------|------------------------------------------------------|
+| `message`  | `string` | A string to display.                                 |
+| `duration` | `number` | The duration to display the message for, in seconds. |
 
-  
-#### Scope
+#### Examples
 
-- [Gamerule](Scope;-GameType)
+```lua
+Subtitle_Message("This message displays for three seconds!", 3);
+```
 
-  
+```lua
+-- only display the message for player 1:
+if (Universe_CurrentPlayer() == 1) then
+  Subtitle_Message("Hello player 1", 5);
+end
+```
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [`Subtitle_Message_Handler`](Function;-Subtitle_Message_Handler)
+- [`Subtitle_Messagew`](Function;-Subtitle_Messagew)
