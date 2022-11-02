@@ -4,7 +4,7 @@
 
 Adds a local chat message for the current player. 
 
-The first parameter should be a _template string_, with **one** replacement symbol. Replacements follow the same rules as ([`printf`](https://cplusplus.com/reference/cstdio/printf/), e.g: `"my string is: %s"`. The second parameter is a value to replace the replacement symbol (we would get `"my wide char string is: Fear"` with `Player_AddLocalChatMessage("my string is: %ls", "my cool string");`).
+The first parameter should be a _template string_, with **one** replacement symbol. Replacements follow the same rules as ([`printf`](https://cplusplus.com/reference/cstdio/printf/), e.g: `"my string is: %s"`. The second parameter is a value to replace the replacement symbol (we would get `"my wide char string is: my cool string"` with `Player_AddLocalChatMessage("my string is: %s", "my cool string");`).
 
 #### Arguments
 
