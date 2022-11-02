@@ -29,7 +29,7 @@ Then, we call [`Subtitle_Messagew`](Function;-Subtitle_Messagew) to display the 
 #### Example
 
 ```lua
--- `Message_FormatF` functions fill in a template string found in a `.dat` file with the args supplied to it
+-- Fill in a template string found in a `.dat` file with the args supplied to it
 -- and return a wide char string as userdata
 local subtitleMessage = Message_FormatFs("$14782", localizedShipName)
 
