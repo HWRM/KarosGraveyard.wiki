@@ -7,4 +7,5 @@ To search the full contents of this wiki, click "Search" on the right side or bo
 
 ### Page Names Only
 To search page names only, click "Pages" on the right side of the screen (for mobile users, this will be on the bottom of the screen). Page name categories include Wiki, Tutorials, Documentation, Dictionary, Resources, Tools, Dumps, Functions, User Functions, Scopes, and Variables. For example, type in 'Function' and you'll see a list of all the documented functions that can be used in a mod.
+
 ![image](https://user-images.githubusercontent.com/17747768/153517475-327b2589-f9d4-4717-8c59-9a0f41fdea48.png)
