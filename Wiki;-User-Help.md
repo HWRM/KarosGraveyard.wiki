@@ -1,5 +1,9 @@
 ## Discussion
-To discuss the wiki, use the [Gearbox Forums Thread](https://forums.gearboxsoftware.com/t/homeworld-remastered-karos-graveyard/4541584/1) or chat in the #hwrm-modding channel of the official [Homeworld Discord](https://discordapp.com/invite/homeworld) chat server.
+To search the contents of this wiki, click the Search button on the right side or bottom of each page.
+
+
+## Discussion
+To discuss the wiki, chat in the #hwrm-modding channel of the official [Homeworld Discord](https://discordapp.com/invite/homeworld) chat server.
 
 
 ## Add a Page Comment
