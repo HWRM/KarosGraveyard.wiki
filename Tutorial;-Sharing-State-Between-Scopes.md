@@ -146,7 +146,7 @@ You also need to register the screen in `uisettings.lua` (which is a stock file,
 
 dofilepath("data:scripts/state_scope.lua");
 
-local state = makeStateHandle("my_screen", "my_dropdown_el");
+local state = makeStateHandle();
 state({ a = "foo", b = 10, c = { d = 1 }});
 ```
 
@@ -156,7 +156,7 @@ state({ a = "foo", b = 10, c = { d = 1 }});
 
 dofilepath("data:scripts/state_scope.lua");
 
-local state = makeStateHandle("my_screen", "my_dropdown_el");
+local state = makeStateHandle();
 
 -- if this code runs after the code in the above script (in terms of gametime), we can access the state we wrote:
 local s = state();
