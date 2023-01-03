@@ -5,6 +5,7 @@ Modding tools and utilities for Homeworld Remastered.
 - [gilligan_f's HW1/HW2/HWRM Tool Collection](https://digibitonline.com/homeworld/) A massive collection of modding tools, files must be downloaded individually.
 - [Homeworld 2 Mod Tools](https://www.moddb.com/games/homeworld-2/downloads/homeworld2-classic-mod-tools) A small collection of HW2 modding tools.
 - [HW2 Modding Tools Archive](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-85037.html) HW2 modding tools compiled as a single archive.
+- [DLLs for Tools](https://www.dropbox.com/s/bg76qh7m2zownz7/DLL.zip?dl=0) These DLLs may be needed for some older tools.
 - [Gearbox Modding Tutorials Master Thread](https://forums.gearboxsoftware.com/t/modding-tutorials-master-thread/694826/1) Contains links to many HWRM tools, which are also listed below.
 - [RelicNews List of Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25632.html) A stickied thread at [RelicNews](Dictionary;-RelicNews).
 - [RelicNews List of Open Source Tools](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-25158.html)
