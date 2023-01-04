@@ -3,6 +3,10 @@ List of methods to balance test HWRM.
 #### Over LAN
 - Start HWR twice and use LAN with MaxedStartingfleets.zip https://github.com/HW-PlayersPatch/File_Share/tree/master/Resources/Testing
 
+#### Console Mod
+
+A recently released mod which add an ingame console capable of spawning ships, also capable of running scripts ingame (you can write test files and run them as-you-like from the console): https://steamcommunity.com/sharedfiles/filedetails/?id=2894486483
+
 #### Gearbox Balance Screen
 - This is the best way to test balance and ship vs ship combat. Spawn x ships vs y ships and watch them battle. Currently only available in the internal developer version of the game, but a team is working to enhance it and enable it for the public version of the game too: https://github.com/HW-PlayersPatch/balance-screen
 
