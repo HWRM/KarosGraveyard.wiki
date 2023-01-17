@@ -36,9 +36,10 @@ The following is a table of availble path aliases (the root directory is always 
 | `bin:`          | `HomeworldRM\Bin`  | This directory contains a bunch, including the actual game binary, player profiles, and a screenshots directory. The `Release` directory is particularly useful as it houses the `HwRM.log` file used by [`print`](Function;-print) calls, as well as `autoexec.lua`. |
 | `profiles:`     | `HomeworldRM\Bin\Profiles`  | Containing all player profile data folders `Profile<n>`, which include save data and stats. |
 | `player:`       | `HomeworldRM\Bin\Profiles\Player<n>`  | Corresponds to the profile directory for the currently loaded profile (from the main menu). |
-| `locale:`       | `Homeworld\Data\Locale`  | Localisation data which is used for movies & most of the text ingame. Since this is a subdirectory of the `data` directory, this means you can write your own locale dictionaries. Extract any of the `<language>.big` archives to see examples. |
+| `locale:`       | `HomeworldRM\Data\Locale`  | Localisation data which is used for movies & most of the text ingame. Since this is a subdirectory of the `data` directory, this means you can write your own locale dictionaries. Extract any of the `<language>.big` archives to see examples. |
 | `builtin:`     | _unknown_  | _unknown_ |
 | `gamerules:`     | Presumably `HomeworldRM\Data\scripts\rules`  | Files containing the rule functions & configs for various game modes. |
+| `speech:`     | `HomeworldRM\Data\Sound\Speech` | Contains subdirectories for the various speech files by context, typically in `.wav` format. Also used by [`Sound_SpeechSubtitlePath`](Function;-Sound_SpeechSubtitlePath). |
 
 ⚠️ This list may be incomplete!
 
