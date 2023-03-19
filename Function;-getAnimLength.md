@@ -2,7 +2,7 @@
 
 **Description**
 
-Queries the total time of the animation.
+Queries the total time of the animation.  
 Returns float Time (seconds).
 
 **Example**
@@ -14,7 +14,7 @@ Returns float Time (seconds).
 
 **Arguments**
 
-<**sShipname**>: the name of the ship file (minus the extension).
+<**sShipname**>: the name of the ship file (minus the extension).  
 <**sAnimName**>: string Name of mesh animation from ".mad" file.
 
 **Scope**
