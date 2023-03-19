@@ -1,4 +1,4 @@
-**getAnimLength(<sShipName>, <sAnimName>)**
+**getAnimLength(\<sShipName\>, \<sAnimName\>)**
 
 **Description**
 
