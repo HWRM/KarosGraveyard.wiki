@@ -19,7 +19,7 @@ Returns float Time (seconds).
 
 **Scope**
 
-    * [Madstate](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-Madstate)
+    [Madstate](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-Madstate)
 
 **Related Pages**
 
