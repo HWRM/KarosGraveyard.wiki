@@ -7,10 +7,10 @@ Returns float Time (seconds).
 
 **Example**
 
-`if (isAnimRunning(ship, "turnEnd") ~= 0) then   `
-        `startTime = **getAnimLength(ship, "turnEnd")** - getTime(ship, "turnEnd")`
-        `stopAnim(ship, "turnEnd")`
-`end`
+> `if (isAnimRunning(ship, "turnEnd") ~= 0) then`
+>         `startTime = **getAnimLength(ship, "turnEnd")** - getTime(ship, "turnEnd")`
+>         `stopAnim(ship, "turnEnd")``
+> `end`
 
 **Arguments**
 
