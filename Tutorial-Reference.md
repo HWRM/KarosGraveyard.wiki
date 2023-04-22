@@ -23,6 +23,7 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [Making the Keeper a playable race](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-73876.html) (RelicNews) by Moe.
 - [How to Add the HW2 Root Parameter to Windows 9X](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22850.html) (RelicNews) by ZeroSF.
 - [Adding HW2_ROOT permanently, in 2K/XP](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-43845.html) (RelicNews) by Multiplicity. (The HW2 Root Parameter allows the [RDN Tools](Tool;-RDN-Tools) and other modding utilities to know which directory Homeworld 2 is installed in.)
+- [Flight Maneuvers Classic Remastered](https://github.com/HWRM/KarosGraveyard/wiki/Flight-Maneuvers---Classic----Remastered) by Bings. A brief overview in the flight Maneuvers changes between classic and remastered
 
 #### Scripting
 - [Tutorial; Relative File Paths](Tutorial;-Relative-File-Paths)
