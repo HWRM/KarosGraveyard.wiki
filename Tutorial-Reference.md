@@ -11,9 +11,9 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 #### General
 - **[First Steps](Tutorial;-First-Steps) to start modding. Read this first.**
 - [How to upload to Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=398897438&tscn=1483049527) (Steam)
-- [How to make the Progenitor a playable race](https://forums.gearboxsoftware.com/t/tutorial-making-the-progenitor-a-playable-race/1558522) (GearBox)
+- [How to make the Progenitor a playable race](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-making-the-progenitor-a-playable-race/1558522) (GearBox)
 - [Download pre-2.0 .big files.](Tutorial;-Download-Old-Big)
-- [The Art of Modding](https://forums.gearboxsoftware.com/t/the-art-of-modding/1150064) (GearBox)
+- [The Art of Modding](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/the-art-of-modding/1150064) (GearBox)
 - [The Newbie Guide to HW2 Editing](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18633.html) (RelicNews) This is a thread on the Relic Forums that contains all the information you need to get started modding the game.
 - [Tutorials by evillejedi](http://web.archive.org/*/warlords.swrebellion.com/tut.php) (SWRebellion)
 - [Tutorials by FleetCommand](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-83788.html) (RelicNews)
@@ -30,9 +30,9 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [Tutorial; Custom Code](Tutorial;-Custom-Coding)
 - [Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)
 - [Lua 4 Sandbox](Tutorial;-Creating-a-Lua-4-sandbox-environment)
-- (old)[Tutorial: Custom Code](https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
-- [How to make a torpedo launching ship](https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
-- [How to make defense fields work without MAD animations](https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
+- (old)[Tutorial: Custom Code](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
+- [How to make a torpedo launching ship](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
+- [How to make defense fields work without MAD animations](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
 - [How to Retrieve Values from within Different Files](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-How-to-Retrieve-Values-from-Within-Different-Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) (RelicNews) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html) (RelicNews)
@@ -40,7 +40,7 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [How to share global state between scopes!](Tutorial;-Sharing-State-Between-Scopes)
 
 #### Mapping
-- [How to make maps for HWRM](http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751) (GearBox)
+- [How to make maps for HWRM](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/how-to-create-maps-for-homeworld-remastered/580751) (GearBox)
 - [How to Make Maps for Homeworld 2](Tutorial;-Mapping) by Malignus. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19221.html) (RelicNews)
 - [Guidelines for Map Development](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-52050.html) (RelicNews)
 - [How to Create Multiplayer Level Thumbnails](Tutorial;-LevelThumbnails) by UberJumper. This tutorial describes an alternate method than the one in Malignus's mapping tutorial.
@@ -50,8 +50,8 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [HW1 to HW2 Map Conversion](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-HW1-to-HW2-Map-Conversion) by Mikali.
 
 #### Ship/SubSystem
-- [Basic ship creation. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
-- [Making of the REARM Vaygr Cruiser](http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292) (GearBox)
+- [Basic ship creation. Note: images missing.](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
+- [Making of the REARM Vaygr Cruiser](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292) (GearBox)
 - [How to Create a New Ship](Tutorial;-NewShip) by Hiigaran|SF (BlueTech on Relic Forums). [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-18466.html) (RelicNews)
 - [Adding the Kpr_Sajuuk to the player's fleet](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-92767.html) (RelicNews)
 - [How to edit ships - the quick and dirty guide](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-76627.html) (RelicNews) by Moe.
@@ -76,14 +76,14 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [How to Create a New Missile Type](Tutorial;-NewMissileType) by [Ranger](RangerHW). [Discussion](Discussion)
 - [How to Create a New Weapon Subsystem (kinetic, ion, etc)](Tutorial;-NewIonTurretSS) by MultiPlicity. [Discussion](Discussion)
 - [How to Make a Ramming Frigate/Attractor Beam](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19339.html) (RelicNews)
-- [How to make a turret. Note: images missing.](http://forums.gearboxsoftware.com/t/tutorial-turrets/338095)
+- [How to make a turret. Note: images missing.](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-turrets/338095)
 
 #### Research
 - [How to Create a New Research Item](Tutorial;-NewResearchItem) by [Ranger](RangerHW). [Discussion](Discussion)
 
 #### Campaign
 - [How to Create a Singleplayer Campaign](Tutorial;-Campaign) by Wyvern. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-21997.html) (RelicNews)
-- [Single player mission](https://forums.gearboxsoftware.com/t/tutorial-single-player-mission/1639822) (GearBox)
+- [Single player mission](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-single-player-mission/1639822) (GearBox)
 - [How to Add Reference and Reactive Fleets in Singleplayer](Tutorial;-ReferenceFleets)
 - [How to Bind an Event to a Key](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-61049.html) (RelicNews)
 - [Scripting Movement Using Waypoints](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54833.html) (RelicNews)
@@ -101,35 +101,35 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [A Simple Way to Display Text on the Screen](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-57608.html) (RelicNews)
 - [How to Display Text on Screen Using ATI Templates](Tutorial;-ATITextTemplate) by SunTzu
 - [Skinning the UI](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-79123.html) (RelicNews) by iostream.
-- [Custom Tactical Icons Tutorial](http://forums.gearboxsoftware.com/t/custom-tactical-icons-tutorial/1508462) (GearBox)
+- [Custom Tactical Icons Tutorial](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/custom-tactical-icons-tutorial/1508462) (GearBox)
 - [How to Display Custom Ship Icons in Game](Tutorial;-DisplayIconsInGame) by SunTzu
 - [How to Add New Icons for Ships](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22771.html) (RelicNews)
 - [How to Add New Icons for Build and Research](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-22325.html) (RelicNews)
 - [How to Create a New UI Screen and Main Menu Item](Tutorial;-NewUIScreen) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24345.html) (RelicNews)
 
 #### Graphics
-- [How to make badges](http://forums.gearboxsoftware.com/t/how-to-make-your-own-ship-badges-for-homeworld-remastered-video-tutorial/100042) (GearBox)
+- [How to make badges](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/how-to-make-your-own-ship-badges-for-homeworld-remastered-video-tutorial/100042) (GearBox)
 - [How to Create Custom Badges](Tutorial;-Badges) These tips can be applied to the creation of other game images, as well. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-15092.html) (RelicNews)
 - [How to Unlock Hidden Character Badges](Tutorial;-HiddenCharacters) by Mikali.
 
 #### Backgrounds
-- [How to make Background Hods](https://forums.gearboxsoftware.com/t/background-hods/128409/71) (GearBox)
-- [Tutorial: Blender - Basic Backgrounds](https://forums.gearboxsoftware.com/t/tutorial-blender-basic-backgrounds/1811552) (GearBox)
+- [How to make Background Hods](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/background-hods/128409/71) (GearBox)
+- [Tutorial: Blender - Basic Backgrounds](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-blender-basic-backgrounds/1811552) (GearBox)
 - [Homeworld 2 Background Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-67383.html) (RelicNews)
 - [Tips for Background Creation](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23078.html) (RelicNews) by Rob C.
 
 ### Ship Rigging (HODing)
-- [Ship patching](http://forums.gearboxsoftware.com/t/ship-patching-stage-one/1508817) (GearBox)
-- [Tutorial: Blender - Getting A Simple Ship In Game](https://forums.gearboxsoftware.com/t/tutorial-blender-getting-a-simple-ship-in-game/1584343) (GearBox)
-- [Tutorial: 3DSMax - Getting A Simple Ship In Game](http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
-- [Tutorial: 3DSMax - Turrets](http://forums.gearboxsoftware.com/t/tutorial-turrets/338095) (GearBox)
-- [Tutorial: 3DSMax - Dock Paths and Latch Points](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853) (GearBox)
-- [Tutorial: 3DSMax - Capital Ship Engines](http://forums.gearboxsoftware.com/t/tutorial-capital-ship-engines/618572) (GearBox)
-- [Blender Ship Export for HWR Crash Course YouTube tutorial](https://www.youtube.com/watch?v=M9eMJQn9biA) (YouTube) (forum thread [here](http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) (GearBox))
-- [Tutorial: Old Hod to new HOD](http://forums.gearboxsoftware.com/t/tutorial-oldhod-to-nuhod-with-nathanius/1099827) (GearBox)
-- [How to rig a resource collector](https://forums.gearboxsoftware.com/t/solved-resource-collector-salvage-joint/1558066/6) (GearBox)
+- [Ship patching](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/ship-patching-stage-one/1508817) (GearBox)
+- [Tutorial: Blender - Getting A Simple Ship In Game](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-blender-getting-a-simple-ship-in-game/1584343) (GearBox)
+- [Tutorial: 3DSMax - Getting A Simple Ship In Game](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
+- [Tutorial: 3DSMax - Turrets](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-turrets/338095) (GearBox)
+- [Tutorial: 3DSMax - Dock Paths and Latch Points](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853) (GearBox)
+- [Tutorial: 3DSMax - Capital Ship Engines](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-capital-ship-engines/618572) (GearBox)
+- [Blender Ship Export for HWR Crash Course YouTube tutorial](https://www.youtube.com/watch?v=M9eMJQn9biA) (YouTube) (forum thread [here](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/blender-dae-compatibility-with-hodor/125078) (GearBox))
+- [Tutorial: Old Hod to new HOD](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-oldhod-to-nuhod-with-nathanius/1099827) (GearBox)
+- [How to rig a resource collector](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/solved-resource-collector-salvage-joint/1558066/6) (GearBox)
 - [Collision boxes and weapon targeting](http://forums.relicnews.com/showthread.php?256695-Tutorial-Collisions-Meshes-Spheres-Boxes-and-You) (RelicNews)
-- [How to create Dock and Latch paths](http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853) (GearBox)
+- [How to create Dock and Latch paths](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-dock-paths-and-latch-points/480853) (GearBox)
 - [Hardpoint Guide](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-71121.html) (RelicNews) by Tel'Quessir.
 - [How to Use HardEd](Tutorial;-HardEd) by fluffypuppy. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23651.html) (RelicNews)
 - [Text-based Dockpath/Hardpoint/Effects Marker Editor Documentation](Tool;-DockPathEditor)
@@ -140,10 +140,10 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [How to convert HW and HW:Cata models to HW2 format](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-132006.html) (RelicNews)
 
 #### Modeling & Texturing (artistic)
-- [The Making of the REARM Vaygr Cruiser](http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292) (GearBox)
-- [Quixel tutorial](http://forums.gearboxsoftware.com/t/tutorial-quixel-suite-2-0/1309192) (GearBox)
-- [Texturing tools & tips](http://forums.gearboxsoftware.com/t/texturing-tools-tips/1308736) (GearBox)
-- [Gearbox HW2C to HWRM texturing discussion. Note: images missing.](http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80) (GearBox)
+- [The Making of the REARM Vaygr Cruiser](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-making-of-the-rearm-vaygr-cruiser/670292) (GearBox)
+- [Quixel tutorial](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-quixel-suite-2-0/1309192) (GearBox)
+- [Texturing tools & tips](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/texturing-tools-tips/1308736) (GearBox)
+- [Gearbox HW2C to HWRM texturing discussion. Note: images missing.](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/rearm-v2-mod-wip-thread/127672/80) (GearBox)
 - ~[Maya Modeling Tutorials](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-23401.html) (RelicNews)~ all the links in this one seem to be dead
 - [maya import tutorial thread amoung other things](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-26105.html) (RelicNews) by evillejedi.
 - [MAYA3.0 - HW2- Step By step tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-28285.html) (RelicNews) by starfleet.
@@ -156,8 +156,8 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [A Simple Texturing Tutorial](http://web.archive.org/*/www.hard-light.net/forums/index.php/topic,43189.0) (Hard Light forums)
 
 #### Animations
-- [Tutorial: Blender - MAD Animations](https://forums.gearboxsoftware.com/t/tutorial-blender-mad-animations/1638473) (GearBox)
-- [Tutorial: 3DSMax - MAD Animations](http://forums.gearboxsoftware.com/t/tutorial-mad-animations/1496617) (GearBox)
+- [Tutorial: Blender - MAD Animations](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-blender-mad-animations/1638473) (GearBox)
+- [Tutorial: 3DSMax - MAD Animations](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-mad-animations/1496617) (GearBox)
 - [MAD Animation Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29230.html) (RelicNews) by Fokker
 - [Madstate Tutorial](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-55428.html) (RelicNews) by DeathWish.
 
