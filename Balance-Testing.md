@@ -1,7 +1,7 @@
 List of methods to balance test HWRM.
 
 #### Over LAN
-- Start HWR twice and use LAN with MaxedStartingfleets.zip https://github.com/HW-PlayersPatch/File_Share/tree/master/Resources/Testing
+- Start HWR twice on one PC and use LAN with MaxedStartingfleets.zip https://github.com/HW-PlayersPatch/File_Share/tree/master/Resources/Testing
 
 #### Console Mod
 
