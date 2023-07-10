@@ -32,7 +32,7 @@ StartWeaponConfig(NewWeaponType, "Gimble", "Bullet", "Improved_Plasma_Bomb", "Sp
 20. **\<fMaxAzimuthSpeed\>:** Horizontal tracking speed of the weapon.
 21. **\<fMaxDeclinationSpeed\>:** Vertical tracking speed of the weapon.
 22. **\<fSpeedMultiplierWhenPointingAtTarget\>:** When the weapon is over the target ship, its speed is modified by this. Use a value smaller than 1 to make beams sweep slowly over the target.
-23. **\<sWeaponShieldPenetration\>:** Possible values are "Normal", "Enhanced", or "Bypass". Determines how the weapon interacts with ships that have a "Bullet" shield type. "Normal" means damage is applied to the bullet shield only, and can only damage the hull if the shield is depleted. "Bypass" ignores the bullet shield entirely, passing the weapon's damage directly to the hull. "Enhanced" seems to transfer some amount of damage to the hull, though it's unclear if the bullet shield's HP is reduced. For defense field penetration, see: [setPenetration](Function;-setPenetration).
+23. **\<sWeaponShieldPenetration\>:** Possible values are "Normal", "Enhanced", or "Bypass" ("None" may also be valid). Determines how the weapon interacts with ships that have a "Bullet" shield type. See `scripts/armourandshields.lua` for exact multipliers. For defense field penetration, see: [setPenetration](Function;-setPenetration).
 24. **\<iTrackTargetsOutsideRange\>:** If enabled, the weapon tracks targets outside of its range.
 25. **\<fWaitUntillCodeRedState\>:** Animation hookup. With this set, the weapon cannot fire untill the Code Red Animation finishes. (See the Vaygr Missile Frigate.)
 26. **\<iInstantHitThreshold\>:** If the target has less than this health, the beam will go through the target ship.
