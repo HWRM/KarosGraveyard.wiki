@@ -2,14 +2,14 @@ Details of the patch changes in Homeworld Remastered are below. I've been helpin
 
 
 
-# 1.0 to 1.3 Patch Balance Changes
-## 1.0 to 1.3 Patch Summary -  February 25, 2015 to August 20th, 2015
-There were only bug fixes and minor balance changes between the release of 1.0 and the 1.3 Patch.
+# 1.0 to 1.3 Patch Changes
+### 1.0 to 1.3 Patch Summary -  February 25, 2015 to August 20th, 2015
+There were many bug fixes and minor balance changes between the release of 1.0 and the 1.3 Patch.
 
-## Non-Balance Changes (for all patches)
-Homeworld Remastered Collection Update Information is [here](https://steamcommunity.com/app/244160/announcements).
+### General Changes
+Details are [here](https://steamcommunity.com/app/244160/announcements).
 
-### All Races
+### Balance Changes: All Races
 __Corvettes__
 Fixed the major [corvette damage bug](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/videos-details-of-the-laser-missile-corvette-damage-bugs/236237/1). This bug was causing laser and missile corvettes to deal far too much damage, and pulsar corvettes to deal a bit too much as well. These units were never properly balanced from the 1.0 to 1.3 patch.
 
@@ -44,8 +44,8 @@ In addition to the changes listed above, many weapons were tweaked a bit. But th
 
 
 
-# 2.0 Patch Balance Changes
-## 2.0 Patch Summary - June 7th, 2016
+# 2.0 Patch Changes
+### 2.0 Patch Summary - June 7th, 2016
 Kushan and Taiidan have seen major changes to better reflect their Homeworld 1 Classic (hw1c) performance and for better balance against Hiigaran and Vaygr. Hiigaran and Vaygr are largely the same as in Homeworld 2 Classic (hw2c), but with several improvements and many tweaks for better balance vs hw1 races.
 
 Several features from hw1c have been brought back and added to all the races. Aggressive/Neutral/Evasive Stance's to boost damage or speed. Formation's have small damage/accuracy/speed modifiers for different ships. Balistic/simulation features, for example idle ships are generally a lot easier to hit than moving ships now. Useful scuttle blast damage for most ships. This all adds a lot of depth to the game.
@@ -53,12 +53,12 @@ Several features from hw1c have been brought back and added to all the races. Ag
 Harvesting for all races has been balanced. Hiigaran has stayed the same, Vaygr has been brought up to par (was about 5+% lower), Kushan is now closer Hiig, and Taiidan has been brought up to par with Kushan.
 
 
-## Non-Balance Changes (for all patches)
-Homeworld Remastered Collection Update Information is [here](https://steamcommunity.com/app/244160/announcements).
+### General Changes
+Details are [here](https://steamcommunity.com/app/244160/announcements).
 and [here](https://gearboxsoftware.zendesk.com/hc/en-us/articles/205281840-Homeworld-Remastered-Collection-Update-Information).
 
 
-### Hiigaran and Vaygr 
+### Balance Changes: Hiigaran and Vaygr 
 I'll quote Scole on by far the biggest change: "Single tiered upgrades. Yes, there was a definite strategy between the original HW2 races that is lost but now there are two races without upgrades who must remain a viable play option. HW2 base stats for ships are higher than Classic and when upgraded ships usually fall close to where they would have been at the level 2 upgrade. For HW2 races this frees up Resources that can be used elsewhere. Vaygr, with their particularly expensive family-wide upgrades benefit from this."
 
 Fire Control Tower/Vaygr Command Corvette damage and accuracy boost lowered from 15% to 7%. Maximum damage/accuracy stack lowered from 40% to 20%. This was done to balance the late game vs hw1 races which don't have these.
@@ -457,11 +457,14 @@ Note: For ship health I've provided the actual effective health, what's displaye
 
 
 
-# 2.1 Patch Balance Changes
-## 2.1 Patch Summary - June 10th, 2016
+# 2.1 Patch Changes
+### 2.1 Patch Summary - June 10th, 2016
 This was a minor patch, released a few days after the massive 2.0 Patch.
 
-### Hiigaran and Vaygr
+### General Changes
+Details are [here](https://steamcommunity.com/app/244160/announcements).
+
+### Balance Changes: Hiigaran and Vaygr
 Fixed an attack style issue for battlecruisers vs frigates.
 
 ### Hiigaran
@@ -501,10 +504,20 @@ Build Time 25->22 seconds
 
 
 # 2.205 Patch Changes
-## 2.205 Patch Summary - July 5th, 2016
+### 2.205 Patch Summary - July 5th, 2016
 Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved most of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
 
-### Hiigaran and Vaygr 
+
+### General Changes
+Fixed Hiigaran Mothership visual errors, mainly the badge being cut off.
+Fixed the Turanic Carrier Engine missing icon.
+Enhanced modding support for Ship Patching and traceHODs.
+Fixed: Ship Patching requires edit to existing Joint for additions to occur.
+Added: Ship Patching supports ‘subs’ nodes for structured HPs.
+Added: traceHODs covers more HOD load types, all except Backgrounds.
+
+
+### Balance Changes: Hiigaran and Vaygr 
 __Gunplats__
 Damage vs fighters +100% (A typo gave them less damage than intended)
 Damage vs hw2 resource collectors -43%
@@ -671,29 +684,17 @@ __Cloak Generators__
 Speed +45%
 
 
-## Bug Fixes
-Fixed Hiigaran Mothership visual errors, mainly the badge being cut off.
-Fixed the Turanic Carrier Engine missing icon.
-
-
-## Modding Support
-Enhanced modding support for Ship Patching and traceHODs.
-FIXED: Ship Patching requires edit to existing Joint for additions to occur.
-ADDED: Ship Patching supports ‘subs’ nodes for structured HPs.
-ADDED: traceHODs covers more HOD load types, all except Backgrounds.
-
-
 
 
 # 2.3 Patch Changes
-## 2.3 Patch Summary - July 26, 2023
+### 2.3 Patch Summary - July 26, 2023
 After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This includes all the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta. It also enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has also been included in the game's files for modders leverage in their mods.
 
 
 
 
 # 2.3 Players Patch Changes
-## 2.3 Players Patch Summary
+### 2.3 Players Patch Summary
 The community created Homeworld Remastered 2.3 Players Patch resolves many bugs, exploits, and balance issues from the 2.1 Patch. It includes the changes from Gearbox’s unfinished 2.205 Patch Preview, plus many additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, UI/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
 
 Gearbox's last patch was in 2016, so this is being released by the community for the players and fans. Credits: Gearbox, Cloaked, Fear, Trebic, NoOne, Echo, Stuart, QuadS, Kadeshi, and all the other contributors, testers, and players providing feedback. A full change list is [here](https://github.com/HW-PlayersPatch/File_Share/blob/master/ChangeLists/2.3%20Players%20Patch%20-%20Full%20Change%20List.md).
