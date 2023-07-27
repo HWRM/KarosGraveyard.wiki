@@ -505,7 +505,7 @@ Build Time 25->22 seconds
 
 # 2.205 Patch Changes
 ### 2.205 Patch Summary - July 5th, 2016
-Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved most of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
+Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved many of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
 
 
 ### General Changes
@@ -688,7 +688,7 @@ Speed +45%
 
 # 2.3 Patch Changes
 ### 2.3 Patch Summary - July 26, 2023
-After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This includes all the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta. It also enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has also been included in the game's files for modders leverage in their mods.
+After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has been included in the game's files for modders leverage in their mods. This also includes the bug fixes and balance changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta.
 
 
 
