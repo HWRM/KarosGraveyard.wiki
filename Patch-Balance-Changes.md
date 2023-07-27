@@ -679,6 +679,13 @@ Fixed the Turanic Carrier Engine missing icon.
 
 
 
+# 2.3 Patch Changes
+## 2.3 Patch Summary - July 26, 2023
+After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This includes all the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta. It also enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has also been included in the game's files for modders leverage in their mods.
+
+
+
+
 # 2.3 Players Patch Changes
 ## 2.3 Players Patch Summary
 The community created Homeworld Remastered 2.3 Players Patch resolves many bugs, exploits, and balance issues from the 2.1 Patch. It includes the changes from Gearbox’s unfinished 2.205 Patch Preview, plus many additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, UI/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
