@@ -677,6 +677,13 @@ Fixed Hiigaran Mothership visual errors, mainly the badge being cut off.
 Fixed the Turanic Carrier Engine missing icon.
 
 
+## Modding Support
+Enhanced modding support for Ship Patching and traceHODs.
+FIXED: Ship Patching requires edit to existing Joint for additions to occur.
+ADDED: Ship Patching supports ‘subs’ nodes for structured HPs.
+ADDED: traceHODs covers more HOD load types, all except Backgrounds.
+
+
 
 
 # 2.3 Patch Changes
