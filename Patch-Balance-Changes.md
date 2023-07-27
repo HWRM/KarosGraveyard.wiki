@@ -1,4 +1,4 @@
-Here's the details of the patch changes in Homeworld Remastered. I've been helping Gearbox balance these patches from June 2015 through July 2016 with several other people here. Hope you guys like the patches!
+Details of the patch changes in Homeworld Remastered are below. I've been helping Gearbox balance these patches from June 2015 through July 2016 with several other people here. Hope you guys like the patches! -Cloaked
 
 
 
