@@ -33,7 +33,7 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - (old)[Tutorial: Custom Code](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/tutorial-simple-custom-code/1837121) (GearBox)
 - [How to make a torpedo launching ship](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/a-torpedo-attacker-script/1639824) (GearBox)
 - [How to make defense fields work without MAD animations](https://web.archive.org/web/https://forums.gearboxsoftware.com/t/solved-defense-and-magnetic-fields-not-visible/1561241/15) (GearBox)
-- [How to Retrieve Values from within Different Files](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-How-to-Retrieve-Values-from-Within-Different-Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
+- [How to Retrieve Values from within Different Files](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-How-to-Retrieve-Values-from-Within-Different-Files) by Mikali. [Discussion](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-24344.html) (RelicNews)
 - [Reading and Writing to Files](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-29676.html) (RelicNews) by Appollyon470.
 - [How to Introduce a Delay Between Running Scripts/Events](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-54872.html) (RelicNews)
 - [Lua 5 Tutorial](http://lua-users.org/wiki/TutorialDirectory) Online tutorial for Lua version 5. [Note: HWRM uses Lua version 4; but, this tutorial may still be somewhat useful.]
@@ -47,7 +47,7 @@ You should use the search functionality to see an up-to-date list of pages! Plea
 - [Making Maps Programmatically -- Part 2](Tutorial;-MappingProgrammatic2)
 - [Making maps programatically](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19265.html) (RelicNews) Some tips on using Lua scripting to your advantage when making maps.
 - [Do-it-your-self RandomMap code here! -Copy & Paste-](http://web.archive.org/web/http://forums.relicnews.com/archive/index.php?t-19454.html) (RelicNews) Directions on how to use random functions in your maps.
-- [HW1 to HW2 Map Conversion](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial:-HW1-to-HW2-Map-Conversion) by Mikali.
+- [HW1 to HW2 Map Conversion](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-HW1-to-HW2-Map-Conversion) by Mikali.
 
 #### Ship/SubSystem
 - [Basic ship creation. Note: images missing.](https://web.archive.org/web/http://forums.gearboxsoftware.com/t/tutorial-getting-a-simple-ship-in-game/145235) (GearBox)
