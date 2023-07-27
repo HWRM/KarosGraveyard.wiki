@@ -505,7 +505,7 @@ Build Time 25->22 seconds
 
 # 2.205 Patch Changes
 ### 2.205 Patch Summary - July 5th, 2016
-Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved many of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
+Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved many of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview was only available as an optional Steam beta.
 
 
 ### General Changes
