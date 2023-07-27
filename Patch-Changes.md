@@ -688,16 +688,16 @@ Speed +45%
 
 # 2.3 Patch Changes
 ### 2.3 Patch Summary - July 26, 2023
-After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has been included in the game's files for modders leverage in their mods. This also includes the bug fixes and balance changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta.
+After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has been included in the game's files for modders leverage in their mods. This also includes the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta.
 
 
 
 
-# 2.3 Players Patch Changes
-### 2.3 Players Patch Summary
-The community created Homeworld Remastered 2.3 Players Patch resolves many bugs, exploits, and balance issues from the 2.1 Patch. It includes the changes from Gearbox’s unfinished 2.205 Patch Preview, plus many additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, UI/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
+# Players Patch Changes
+### Players Patch Summary
+The community created Homeworld Remastered Players Patch resolves many bugs, exploits, and balance issues. It includes the changes from Gearbox’s 2016 2.205 Patch Preview (which was just released in 2023 as the 2.3 Patch), plus hundreds of additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, user interface/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
 
-Gearbox's last patch was in 2016, so this is being released by the community for the players and fans. Credits: Gearbox, Cloaked, Fear, Trebic, NoOne, Echo, Stuart, QuadS, Kadeshi, and all the other contributors, testers, and players providing feedback. A full change list is [here](https://github.com/HW-PlayersPatch/File_Share/blob/master/ChangeLists/2.3%20Players%20Patch%20-%20Full%20Change%20List.md).
+This is being released by the community for the players and fans. Credits: Gearbox, Cloaked, Fear, Trebic, NoOne, Echo, Stuart, QuadS, Kadeshi, and all the other contributors, testers, and players providing feedback. A full change list is [here](https://github.com/HW-PlayersPatch/File_Share/blob/master/ChangeLists/2.3%20Players%20Patch%20-%20Full%20Change%20List.md).
 
 [Subscribe on Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1190476337)
 
