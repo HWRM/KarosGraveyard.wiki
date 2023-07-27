@@ -6,13 +6,16 @@ Details of the patch changes in Homeworld Remastered are below. I've been helpin
 ## 1.0 to 1.3 Patch Summary -  February 25, 2015 to August 20th, 2015
 There were only bug fixes and minor balance changes between the release of 1.0 and the 1.3 Patch.
 
+## Non-Balance Changes (for all patches)
+Homeworld Remastered Collection Update Information is [here](https://steamcommunity.com/app/244160/announcements).
+
 ### All Races
 __Corvettes__
-Fixed the major [corvette damage bug](https://forums.gearboxsoftware.com/t/videos-details-of-the-laser-missile-corvette-damage-bugs/236237/1). This bug was causing laser and missile corvettes to deal far too much damage, and pulsar corvettes to deal a bit too much as well. These units were never properly balanced from the 1.0 to 1.3 patch.
+Fixed the major [corvette damage bug](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/videos-details-of-the-laser-missile-corvette-damage-bugs/236237/1). This bug was causing laser and missile corvettes to deal far too much damage, and pulsar corvettes to deal a bit too much as well. These units were never properly balanced from the 1.0 to 1.3 patch.
 
 Fixed a hyperspace issue, where ships would over jump their destination and hit an inhibitor in the distance.
 
-Fixed a [special ability timer issue](https://forums.gearboxsoftware.com/t/marine-infiltrator-cloak-generator-issue/283966/1), where abilities would deplete and recharge twice as fast as they were supposed to.
+Fixed a [special ability timer issue](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/marine-infiltrator-cloak-generator-issue/283966/1), where abilities would deplete and recharge twice as fast as they were supposed to.
 
 ### Vaygr
 __Assault Craft__
@@ -38,9 +41,6 @@ Health +6%
 __Note:__
 In addition to the changes listed above, many weapons were tweaked a bit. But these didn't really do much to improve the balance problems in v1.0 to v1.3. After the 1.3 patch, Gearbox released several versions of the Official Gearbox Balance Mod from August to September 2015. This was later replaced by the 2.0 Patch.
 
-## Non-Balance Changes (for all patches)
-Homeworld Remastered Collection Update Information is [here](https://steamcommunity.com/app/244160/announcements).
-
 
 
 
@@ -53,6 +53,9 @@ Several features from hw1c have been brought back and added to all the races. Ag
 Harvesting for all races has been balanced. Hiigaran has stayed the same, Vaygr has been brought up to par (was about 5+% lower), Kushan is now closer Hiig, and Taiidan has been brought up to par with Kushan.
 
 
+## Non-Balance Changes (for all patches)
+Homeworld Remastered Collection Update Information is [here](https://steamcommunity.com/app/244160/announcements).
+and [here](https://gearboxsoftware.zendesk.com/hc/en-us/articles/205281840-Homeworld-Remastered-Collection-Update-Information).
 
 
 ### Hiigaran and Vaygr 
@@ -452,10 +455,6 @@ Now always reduce enemy accuracy within their inner ring. Basically the opposite
 Note: For ship health I've provided the actual effective health, what's displayed in game can be off by 20% sometimes due to armor damage modifiers.
 
 
-## Non-Balance Changes (for all patches)
-Homeworld Remastered Collection Update Information is [here](https://gearboxsoftware.zendesk.com/hc/en-us/articles/205281840-Homeworld-Remastered-Collection-Update-Information).
-
-
 
 
 # 2.1 Patch Balance Changes
@@ -503,7 +502,7 @@ Build Time 25->22 seconds
 
 # 2.205 Patch Changes
 ## 2.205 Patch Summary - July 5th, 2016
-Gearbox's 2.205 [Patch Preview](http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved most of the [2.1 Patch Balance Issues](https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
+Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearboxsoftware.com/t/announcement-public-patch-preview/1512431/1) resolved most of the [2.1 Patch Balance Issues](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/2-1-patch-balance-issues/1512184/1). Unfortunately Gearbox halted updates for HWR prior to rolling this out as a full patch. The 2.205 Patch Preview can be opted into on Steam as a beta, or downloaded as part of the 2.3 Players Patch.
 
 ### Hiigaran and Vaygr 
 __Gunplats__
