@@ -602,7 +602,7 @@ Fixed a bug with the attack script where laser corvettes would start doing evasi
 __Assault Frigates__
 Cost 500->650 (was 650 in hw2c)
 Research Time +12% (to same as hw2c)
-Damage vs Hiig/Vaygr fighters -50% (results in a small nerf)
+Damage vs Hiig/Vaygr fighters +85% (results in a decent buff)
 Damage vs hw1 fighters +400% (results in a decent buff)
 
 __Battlecruisers__
