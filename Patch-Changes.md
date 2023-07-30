@@ -7,36 +7,34 @@ Details of the patch changes in Homeworld Remastered are below. I've been helpin
 There were many bug fixes and minor balance changes between the release of 1.0 and the 1.3 Patch.
 
 ### General Changes
-Details are [here](https://steamcommunity.com/app/244160/announcements).
+* Details are [here](https://steamcommunity.com/app/244160/announcements).
 
 ### Balance Changes: All Races
 __Corvettes__
-Fixed the major [corvette damage bug](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/videos-details-of-the-laser-missile-corvette-damage-bugs/236237/1). This bug was causing laser and missile corvettes to deal far too much damage, and pulsar corvettes to deal a bit too much as well. These units were never properly balanced from the 1.0 to 1.3 patch.
-
-Fixed a hyperspace issue, where ships would over jump their destination and hit an inhibitor in the distance.
-
-Fixed a [special ability timer issue](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/marine-infiltrator-cloak-generator-issue/283966/1), where abilities would deplete and recharge twice as fast as they were supposed to.
+* Fixed the major [corvette damage bug](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/videos-details-of-the-laser-missile-corvette-damage-bugs/236237/1). This bug was causing laser and missile corvettes to deal far too much damage, and pulsar corvettes to deal a bit too much as well. These units were never properly balanced from the 1.0 to 1.3 patch.
+* Fixed a hyperspace issue, where ships would over jump their destination and hit an inhibitor in the distance.
+* Fixed a [special ability timer issue](http://web.archive.org/web/https://forums.gearboxsoftware.com/t/marine-infiltrator-cloak-generator-issue/283966/1), where abilities would deplete and recharge twice as fast as they were supposed to.
 
 ### Vaygr
 __Assault Craft__
-Kamikaze damage -92% (to fix an exploit, and be in line with similar ships)
+* Kamikaze damage -92% (to fix an exploit, and be in line with similar ships)
 
 __Missile Corvettes and Laser Corvettes__
-Fixed a bug where they were not affected by Gravity Well Generators.
+* Fixed a bug where they were not affected by Gravity Well Generators.
 
 ### Kushan and Taiidan
 __Repair Corvettes__
-Health -50%
+* Health -50%
 
 __Support Frigates__
-Speed +17%
-Health -9%
+* Speed +17%
+* Health -9%
 
 __Destroyers__
-Health +6%
+* Health +6%
 
 __Missile Destroyers__
-Health +6%
+* Health +6%
 
 __Note:__
 In addition to the changes listed above, many weapons were tweaked a bit. But these didn't really do much to improve the balance problems in v1.0 to v1.3. After the 1.3 patch, Gearbox released several versions of the Official Gearbox Balance Mod from August to September 2015. This was later replaced by the 2.0 Patch.
