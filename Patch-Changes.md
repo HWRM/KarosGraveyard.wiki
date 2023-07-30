@@ -36,8 +36,7 @@ __Destroyers__
 __Missile Destroyers__
 * Health +6%
 
-__Note:__
-In addition to the changes listed above, many weapons were tweaked a bit. But these didn't really do much to improve the balance problems in v1.0 to v1.3. After the 1.3 patch, Gearbox released several versions of the Official Gearbox Balance Mod from August to September 2015. This was later replaced by the 2.0 Patch.
+Note: In addition to the changes listed above, many weapons were tweaked a bit. But these didn't really do much to improve the balance problems in v1.0 to v1.3. After the 1.3 patch, Gearbox released several versions of the Official Gearbox Balance Mod from August to September 2015. This was later replaced by the 2.0 Patch.
 
 
 
@@ -52,70 +51,67 @@ Harvesting for all races has been balanced. Hiigaran has stayed the same, Vaygr 
 
 
 ### General Changes
-Details are [here](https://steamcommunity.com/app/244160/announcements).
+* Details are [here](https://steamcommunity.com/app/244160/announcements).
 and [here](https://gearboxsoftware.zendesk.com/hc/en-us/articles/205281840-Homeworld-Remastered-Collection-Update-Information).
 
 
 ### Balance Changes: Hiigaran and Vaygr 
-I'll quote Scole on by far the biggest change: "Single tiered upgrades. Yes, there was a definite strategy between the original HW2 races that is lost but now there are two races without upgrades who must remain a viable play option. HW2 base stats for ships are higher than Classic and when upgraded ships usually fall close to where they would have been at the level 2 upgrade. For HW2 races this frees up Resources that can be used elsewhere. Vaygr, with their particularly expensive family-wide upgrades benefit from this."
-
-Fire Control Tower/Vaygr Command Corvette damage and accuracy boost lowered from 15% to 7%. Maximum damage/accuracy stack lowered from 40% to 20%. This was done to balance the late game vs hw1 races which don't have these.
-
-The new unit cap system counts fighters and corvettes by individual ship rather than by squad for consistency across all 4 races. This is a silent buff to ships with small squad sizes including: scouts, minelayers, and command corvettes.
-
-Below I've listed anything notable that's changed more than 5%. Health/Speed changes are for fully upgraded ships. The move to single tiered upgrades caused many ship's health and speed to change by small percentages such as 1%-15%, and that's just how things shook out.
+* I'll quote Scole on by far the biggest change: "Single tiered upgrades. Yes, there was a definite strategy between the original HW2 races that is lost but now there are two races without upgrades who must remain a viable play option. HW2 base stats for ships are higher than Classic and when upgraded ships usually fall close to where they would have been at the level 2 upgrade. For HW2 races this frees up Resources that can be used elsewhere. Vaygr, with their particularly expensive family-wide upgrades benefit from this."
+* Fire Control Tower/Vaygr Command Corvette damage and accuracy boost lowered from 15% to 7%. Maximum damage/accuracy stack lowered from 40% to 20%. This was done to balance the late game vs hw1 races which don't have these.
+* The new unit cap system counts fighters and corvettes by individual ship rather than by squad for consistency across all 4 races. This is a silent buff to ships with small squad sizes including: scouts, minelayers, and command corvettes.
+* Below I've listed anything notable that's changed more than 5%. Health/Speed changes are for fully upgraded ships. The move to single tiered upgrades caused many ship's health and speed to change by small percentages such as 1%-15%, and that's just how things shook out.
 
 __Hyperspace Inhibitors__
-Cost 1500->1000 to balance vs hw1 races that can hyperspace from the start of the game
+* Cost 1500->1000 to balance vs hw1 races that can hyperspace from the start of the game
 
 __Carrier Fighter/Corvette/Frigate Facilities__
-Health +40% to be closer to the mothership facilities health. This was to balance vs hw1 races which do not have subsystems.
+* Health +40% to be closer to the mothership facilities health. This was to balance vs hw1 races which do not have subsystems.
 
 __Capital Ship Facilities__
-Health +30% to make them stronger than fighter/corvette/frigate facilities and to balance vs hw1 races which do not have subsystems.
+* Health +30% to make them stronger than fighter/corvette/frigate facilities and to balance vs hw1 races which do not have subsystems.
 
 __Resource Collectors__
-Health +25% to balance vs hw1 collectors which start with far more health. Interceptor damage vs collectors was also increased to keep the early game hw2c balance.
+* Health +25% to balance vs hw1 collectors which start with far more health. Interceptor damage vs collectors was also increased to keep the early game hw2c balance.
 
 __Fighters__
-The health of each hw2 fighter has gone up from 30 to 90, but the attack of their counters has also gone up to match. They have been balanced close to their prior performance. This was done to better balance the new features including formations and stances, and to improve battle outcome consistency. Balancing 30 hp one shot kill fighters became a fools errand with the new features.
+* The health of each hw2 fighter has gone up from 30 to 90, but the attack of their counters has also gone up to match. They have been balanced close to their prior performance. This was done to better balance the new features including formations and stances, and to improve battle outcome consistency. Balancing 30 hp one shot kill fighters became a fools errand with the new features.
 
 __Scouts__
-Cost: 350->300 was one of the final tweaks to balance vs hw1 races
-now unit capped at 18 (6 squads). Was necessary since they take up way less space in the new unit cap system.
-EMP duration 35->20 seconds. Idle ships now take way more damage, so EMP had to be adjusted.
+* Cost: 350->300 was one of the final tweaks to balance vs hw1 races
+* now unit capped at 18 (6 squads). Was necessary since they take up way less space in the new unit cap system.
+* EMP duration 35->20 seconds. Idle ships now take way more damage, so EMP had to be adjusted.
 
 __Interceptors/Assault Craft__
-Cost: 500->450 was one of the final tweaks to balance vs hw1 races
+* Cost: 500->450 was one of the final tweaks to balance vs hw1 races
 
 __Bombers__
-Health: up 50% more than interceptors are now, to improve survive-ability.
-Got a sizable attack buff. They should now be a better capital ship counter.
+* Health: up 50% more than interceptors are now, to improve survive-ability.
+* Got a sizable attack buff. They should now be a better capital ship counter.
 
 __Pulsar, Gunship, Missile and Laser Corvettes__
-Health +12%
+* Health +12%
 
 __Shipyards__
-Speed +25%
+* Speed +25%
 
 __Destroyers__
-Health -18%
-Health regen improved 28%
-Attack +5% vs frigates
-Reduced the size of the engine subsystems to minimize a hw2c issue where destroyers broadsiding each other would often absorb a lot of bullet damage with their engines.
-Unit cap: 7->5 (was 5 in hw2c)
+* Health -18%
+* Health regen improved 28%
+* Attack +5% vs frigates
+* Reduced the size of the engine subsystems to minimize a hw2c issue where destroyers broadsiding each other would often absorb a lot of bullet damage with their engines.
+* Unit cap: 7->5 (was 5 in hw2c)
 
 __Battlecruisers__
-Speed +6%
-Health -22%
-Damage -28%
-Unit cap: 3->2
+* Speed +6%
+* Health -22%
+* Damage -28%
+* Unit cap: 3->2
 
 __Probes__
-Cost 150->70
+* Cost 150->70
 
 __Proximity Sensors__
-Cost 250->150
+* Cost 250->150
 
 
 
@@ -123,97 +119,97 @@ Cost 250->150
 ### Hiigaran
 
 __Resource Collectors__
-Health Upgrade Costs 1200->800
+* Health Upgrade Costs 1200->800
 
 __Resource Controllers__
-Health Upgrade Costs 1500->400
+* Health Upgrade Costs 1500->400
 
 __Gun Platforms__
-Health Upgrade Costs 1300->700
-Speed -20%
-Health -7%
+* Health Upgrade Costs 1300->700
+* Speed -20%
+* Health -7%
 
 __Ion Platforms__
-Health Upgrade Costs 1300->1200
-Speed -20%
-Health -7%
+* Health Upgrade Costs 1300->1200
+* Speed -20%
+* Health -7%
 
 __Scouts__
-Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. This ship didn't have upgrades, so their base stats received a bump.
+* Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. This ship didn't have upgrades, so their base stats received a bump.
 Speed 460->512 (was 480 in hw2c)
 
 __Interceptors__
-Speed Upgrades Costs are still 800 (maybe the only upgrade that didn't change in price)
+* Speed Upgrades Costs are still 800 (maybe the only upgrade that didn't change in price)
 
 __Bombers__
-Speed Upgrade Costs 800->600
+* Speed Upgrade Costs 800->600
 
 __Gunship Corvettes__
-Speed Upgrade Costs 800->400
-Health Upgrade Costs 1250->800
-Attack buffed, this ship was under-powered.
+* Speed Upgrade Costs 800->400
+* Health Upgrade Costs 1250->800
+* Attack buffed, this ship was under-powered.
 
 __Pulsar Corvettes__
-Speed Upgrade Costs 1050->600
-Health Upgrade Costs 1150->1200
-Attack balanced against Vaygr missile corvettes (corvettes had balance issues since release due to several bugs, and bug fixes)
+* Speed Upgrade Costs 1050->600
+* Health Upgrade Costs 1150->1200
+* Attack balanced against Vaygr missile corvettes (corvettes had balance issues since release due to several bugs, and bug fixes)
 
 __Minelayers__
-Health 400->900 Before they were easy to snipe since they weren't a squad of 3.
+* Health 400->900 Before they were easy to snipe since they weren't a squad of 3.
 
 __Torpedo Frigates__
-Speed Upgrade Costs 1250->600
-Health Upgrade Costs 2200->1000
-Attack lowered vs fighters.
+* Speed Upgrade Costs 1250->600
+* Health Upgrade Costs 2200->1000
+* Attack lowered vs fighters.
 
 __Flak Frigates__
-Speed Upgrade Costs 1250->600
-Health Upgrade Costs 2200->1000
+* Speed Upgrade Costs 1250->600
+* Health Upgrade Costs 2200->1000
 
 __Ion Frigates__
-Speed Upgrade Costs 1250->600
-Health Upgrade Costs 2200->1000
-Is now better able to shoot idle corvettes, like salvage corvettes.
+* Speed Upgrade Costs 1250->600
+* Health Upgrade Costs 2200->1000
+* Is now better able to shoot idle corvettes, like salvage corvettes.
 
 __Marines__
-Fixed a hw2c oversight where every ship in the game had 100% accuracy vs marine/infiltrator frigates. Now they are treated as a regular frigates for accuracy calculations, which is a silent buff.
+* Fixed a hw2c oversight where every ship in the game had 100% accuracy vs marine/infiltrator frigates. Now they are treated as a regular frigates for accuracy calculations, which is a silent buff.
 Unit cap 5->6
 
 __Defense Field Frigates__
-Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. This ship didn't have upgrades, so their base stats received a bump.
-Speed +9%
-Health +11%
-Unit cap 4->2. It was 2 in hw2c, and stacking 4 DFF can be quite overpowered.
+* Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. This ship didn't have upgrades, so their base stats received a bump.
+* Speed +9%
+* Health +11%
+* Unit cap 4->2. It was 2 in hw2c, and stacking 4 DFF can be quite overpowered.
 The following changes incentivize more usage:
-Cost 1250->1000
-Build Speed 70->60 seconds
-Ability Duration 20->32 seconds
+* Cost 1250->1000
+* Build Speed 70->60 seconds
+* Ability Duration 20->32 seconds
 
 __Motherships__
-Speed Upgrade Costs 1250->600
-Health Upgrade Costs 1250->1000
-Speed -7%
-Health -33% (+5% from hw2c)
+* Speed Upgrade Costs 1250->600
+* Health Upgrade Costs 1250->1000
+* Speed -7%
+* Health -33% (+5% from hw2c)
 
 __Carriers__
-Speed Upgrade Costs 1500->600
-Health Upgrade Costs 1750->1000
-Health +9%
+* Speed Upgrade Costs 1500->600
+* Health Upgrade Costs 1750->1000
+* Health +9%
 
 __Shipyards__
-Speed Upgrade Costs 2000->600
-Health Upgrade Costs 2250->1000
-Health -34% (now about the same as hw2c)
-Fixed a hw2c bug with their cloak module
+* Speed Upgrade Costs 2000->600
+* Health Upgrade Costs 2250->1000
+* Health -34% (now about the same as hw2c)
+* Fixed a hw2c bug with their cloak module
 
 __Destroyers__
-Speed Upgrade Costs: 2500->600
-Health Upgrade Costs: 2500->1500
-Attack -30% vs resource collectors.
+* Speed Upgrade Costs: 2500->600
+* Health Upgrade Costs: 2500->1500
+* Attack -30% vs resource collectors.
 
 __Battlecruisers__
-Speed Upgrade Costs: 2500->600
-Health Upgrade Costs: 5000->1500
+* Speed Upgrade Costs: 2500->600
+* Health Upgrade Costs: 5000->1500
 
 
 
@@ -221,234 +217,231 @@ Health Upgrade Costs: 5000->1500
 ### Vaygr
 
 __Utility Ships__
-Health Upgrade Costs 3600->1200
+* Health Upgrade Costs 3600->1200
 
 __Resource Collectors__
-RU load per trip 200->208
-Speed +1.4%
-Now start with 7 collectors instead of 6 (Yes the Vaygr mothership is that bad at harvesting).
+* RU load per trip 200->208
+* Speed +1.4%
+* Now start with 7 collectors instead of 6 (Yes the Vaygr mothership is that bad at harvesting).
 
 __Platforms__
-Health Upgrade Costs 2600->1500
+* Health Upgrade Costs 2600->1500
 
 __Gun and Missile Platforms__
-Speed -20%
-Health -12%
+* Speed -20%
+* Health -12%
 
 __Hyperspace Platforms__
-Speed +8%
-Cost 750->375
-Has a minor sensors distortion probe effect for itself only, to incentivize its use.
+* Speed +8%
+* Cost 750->375
+* Has a minor sensors distortion probe effect for itself only, to incentivize its use.
 
 __Fighter Unit Cap__
-In HWR Public it was 15 squads, but in hw2c it was 18 squads. Now its set to 108 individual fighters to target the hw2c balance. Build possibilities:
-4 scout squads (3 per squad) + 14 interceptor squads (7 per squad)
-16 interceptor squads (7 per squad)
-18 bomber squads (6 per squad)
-18 lance squads (5 per squad) + 3 interceptor squads (7 per squad)
+* In HWR Public it was 15 squads, but in hw2c it was 18 squads. Now its set to 108 individual fighters to target the hw2c balance. Build possibilities:
+    * 4 scout squads (3 per squad) + 14 interceptor squads (7 per squad)
+    * 16 interceptor squads (7 per squad)
+    * 18 bomber squads (6 per squad)
+    * 18 lance squads (5 per squad) + 3 interceptor squads (7 per squad)
 
 __Fighters__
-Speed Upgrade Costs 1600->1200
+* Speed Upgrade Costs 1600->1200
 
 __Scouts__
-Cost 350->300
-Speed -7%
-EMP research cost 1000->1500 To balance the reduction of fighter speed upgrade costs and scout costs.
+* Cost 350->300
+* Speed -7%
+* EMP research cost 1000->1500 To balance the reduction of fighter speed upgrade costs and scout costs.
 
 __Bombers__
-Vaygr bomber damage has been improved to be closer to Hiig (longstanding hw2c issue)
+* Vaygr bomber damage has been improved to be closer to Hiig (longstanding hw2c issue)
 
 __Lance Fighters__
-Attack buffed, was under-powered and very niche
+* Attack buffed, was under-powered and very niche
 
 __Corvettes__
-Speed Upgrade Costs 2400->1000
-Health Upgrade Costs 2700->1600
+* Speed Upgrade Costs 2400->1000
+* Health Upgrade Costs 2700->1600
 
 __Missile Corvettes__
-Attack balanced against Hiigaran pulsar corvettes. (corvettes had balance issues since release due to several bugs, and bug fixes)
+* Attack balanced against Hiigaran pulsar corvettes. (corvettes had balance issues since release due to several bugs, and bug fixes)
 
 __Laser Corvettes__
-Attack balanced close to hw2c performance vs frigs and capital ships. (corvettes had balance issues since release due to several bugs, and bug fixes)
-Fixed a bug where they lose DPS when corvette speed was upgraded.
+* Attack balanced close to hw2c performance vs frigs and capital ships. (corvettes had balance issues since release due to several bugs, and bug fixes)
+* Fixed a bug where they lose DPS when corvette speed was upgraded.
 
 __Minelayer Corvettes__
-Base Health 400->900
-Upgraded Health 640->1,350
-Before they were easy to snipe since they weren't a squad of 3.
+* Base Health 400->900
+* Upgraded Health 640->1,350
+* Before they were easy to snipe since they weren't a squad of 3.
 
 __Command Corvettes__
-Ping ability added, doesn't require any additional research
-Health increased 40% to match minelayer change
-Now flies around in battle instead of siting idle so they aren't such easy targets.
-Unit capped at 2. The new unit cap system is a silent buff to these, and too many command corvettes would have been quite unbalanced for the other races. Also now that battlecruisers are unit capped at 2, Hiigaran is unlikely to have more than 2 FCT's in a battle.
+* Ping ability added, doesn't require any additional research
+* Health increased 40% to match minelayer change
+* Now flies around in battle instead of siting idle so they aren't such easy targets.
+* Unit capped at 2. The new unit cap system is a silent buff to these, and too many command corvettes would have been quite unbalanced for the other races. Also now that battlecruisers are unit capped at 2, Hiigaran is unlikely to have more than 2 FCT's in a battle.
 
 __Frigates__
-Speed Upgrade Costs 2500->1200
-Health Upgrade Costs 4400->2000
+* Speed Upgrade Costs 2500->1200
+* Health Upgrade Costs 4400->2000
 
 __Assault Frigates__
-Assault frigate research cost 650->500
-Health -7%
-Attack buffed, this ship was under-powered
+* Assault frigate research cost 650->500
+* Health -7%
+* Attack buffed, this ship was under-powered
 
 __Heavy Missile Frigates__
-Is now better able to shoot idle corvettes, like salvage corvettes.
-Range +14% to prevent Hiig Ion frigates from kitting them.
+* Is now better able to shoot idle corvettes, like salvage corvettes.
+* Range +14% to prevent Hiig Ion frigates from kitting them.
 
 __Infiltrator Frigates__
-Fixed a hw2c oversight where every ship in the game had 100% accuracy vs marine/infiltrator frigates. Now they are treated as a regular frigates for accuracy calculations, which is a silent buff.
-Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. However due to the above, Hiig marine frigates and Vaygr Infiltrator frigates didn't received any base speed/health changes. Since there's only one teir of upgrades now, this means the fully upgraded Vaygr infiltrator frigate is a bit lower than before:
-Speed -7%
-Health -12%
+* Fixed a hw2c oversight where every ship in the game had 100% accuracy vs marine/infiltrator frigates. Now they are treated as a regular frigates for accuracy calculations, which is a silent buff.
+* Generally all ship's base hull and speed increased, while fully upgraded stats stayed the same. However due to the above, Hiig marine frigates and Vaygr Infiltrator frigates didn't received any base speed/health changes. Since there's only one teir of upgrades now, this means the fully upgraded Vaygr infiltrator frigate is a bit lower than before:
+* Speed -7%
+* Health -12%
 
 __Capital Ships__
-Speed Upgrade Costs: 8,500->1,500
-Health Upgrade Costs: 10,000->3,000
+* Speed Upgrade Costs: 8,500->1,500
+* Health Upgrade Costs: 10,000->3,000
 
 __Flagships__
-Speed -7%
-Health -35% (+9% from hw2c)
+* Speed -7%
+* Health -35% (+9% from hw2c)
 
 __Carriers__
-Cost 1700->1900
-Health +29%
-Bombers got buffed, so we wanted to make sure fragile Vaygr carriers wouldn't go poof early game. Costs were notched up a bit since the health went up so much.
+* Cost 1700->1900
+* Health +29%
+* Bombers got buffed, so we wanted to make sure fragile Vaygr carriers wouldn't go poof early game. Costs were notched up a bit since the health went up so much.
 
 __Shipyards__
-Health -26% (now about the same as hw2c)
+* Health -26% (now about the same as hw2c)
 
 __Destroyers__
-See above, upgrades are now 14,000ru cheaper
+* See above, upgrades are now 14,000ru cheaper
 
 __Battlecruisers__
-Range now matches Hiig battlecruiser to prevent kitting
-See above, upgrades are now 14,000ru cheaper
+* Range now matches Hiig battlecruiser to prevent kitting
+* See above, upgrades are now 14,000ru cheaper
 
 
 
 
 ### Kushan and Taiidan
-I'll quote Scole again here: "The [patch] contains edits to [hundreds of] files. The complexity of the interactions the changes have on the game would make itemizing every change lunacy so instead we will speak to some of the general changes... ...It will not and can not be an exhaustive, comprehensive list. You will have to play to really feel it out."
-
-Generally speaking, Kushan and Taiidan ships perform a lot closer to hw1c while being better balanced against Hiigaran and Vaygr. Below I've noted some of the more important changes, and provided some ship role/performance information.
-
-Research costs/times adjusted to allow a hw1 player to choose to start at either fighters, corvettes or frigates and to be better balanced vs hw2 races.
-
-Fighters and corvettes have received big speed buffs, to match upgraded hw2 ships.
+* I'll quote Scole again here: "The [patch] contains edits to [hundreds of] files. The complexity of the interactions the changes have on the game would make itemizing every change lunacy so instead we will speak to some of the general changes... ...It will not and can not be an exhaustive, comprehensive list. You will have to play to really feel it out."
+* Generally speaking, Kushan and Taiidan ships perform a lot closer to hw1c while being better balanced against Hiigaran and Vaygr. Below I've noted some of the more important changes, and provided some ship role/performance information.
+* Research costs/times adjusted to allow a hw1 player to choose to start at either fighters, corvettes or frigates and to be better balanced vs hw2 races.
+* Fighters and corvettes have received big speed buffs, to match upgraded hw2 ships.
 
 __Resource Collectors__
-Built Time 60->50 seconds
-Health -17%
-Can now hyperspace
+* Built Time 60->50 seconds
+* Health -17%
+* Can now hyperspace
 
 __Resource Controllers__
-No longer requires any research.
-Can now support 8 resource collectors, and is much closer to the performance of their hw2 equivalents.
+* No longer requires any research.
+* Can now support 8 resource collectors, and is much closer to the performance of their hw2 equivalents.
 
 __Scouts__
-Cheap anti-fighter, not quite as strong as interceptors.
+* Cheap anti-fighter, not quite as strong as interceptors.
 
 __Interceptors__
-Balanced against hw2 interceptors when in formations. Tip: small formations like a Claw or X of about 5 ships, are going to perform better than lose ships not in a formation.
+* Balanced against hw2 interceptors when in formations. Tip: small formations like a Claw or X of about 5 ships, are going to perform better than lose ships not in a formation.
 
 __Defenders__
-Unit capped at 20
+* Unit capped at 20
 
 __Bombers__
-Better at countering capital ships than before.
-No longer require plasma bomb research in multiplayer.
+* Better at countering capital ships than before.
+* No longer require plasma bomb research in multiplayer.
 
 __Kushan Cloaked Fighters__
-Anti-fighter, and good vs utility ships
-Unit capped at 20
+* Anti-fighter, and good vs utility ships
+* Unit capped at 20
 
 __Taiidan Defense Fighters__
-Still good at killing missiles, but not so overpowered vs Vaygr anymore.
-Unit capped at 10
+* Still good at killing missiles, but not so overpowered vs Vaygr anymore.
+* Unit capped at 10
 
 __Repair Corvettes__
-Repair is much better than before.
-No longer require any research like in hw1c.
+* Repair is much better than before.
+* No longer require any research like in hw1c.
 
 __Salvage Corvettes__
-Speed increased 150->255
+* Speed increased 150->255
 
 __Light Corvettes__
-Cheap anti fighter
-Just require corvette drive research like in hw1c.
+* Cheap anti fighter
+* Just require corvette drive research like in hw1c.
 
 __Multigun Corvettes__
-Better anti-fighter
+* Better anti-fighter
 
 __Heavy Corvettes__
-Anti-corvette balanced against pulsar corvettes and missile corvettes. Also pretty good vs frigates and capital ships.
+* Anti-corvette balanced against pulsar corvettes and missile corvettes. Also pretty good vs frigates and capital ships.
 
 __Minelayer Corvettes__
-Health increased like hw2 minelayers were
+* Health increased like hw2 minelayers were
 
 __Support Frigate__
-Repair is much better than before, your going to want to use these.
+* Repair is much better than before, your going to want to use these.
 
 __Assault Frigates__
-Anti-corvette, not very good vs fighters unless they are trapped in a gravity well. Pretty good vs frigates too.
-Health and speed changed closer to upgraded Hiig/Vaygr frigates:
-Speed +47%
-Health +72%
+* Anti-corvette, not very good vs fighters unless they are trapped in a gravity well. Pretty good vs frigates too.
+* Health and speed changed closer to upgraded Hiig/Vaygr frigates:
+* Speed +47%
+* Health +72%
 
 __Ion Frigates__
-Health and speed changed closer to upgraded Hiig/Vaygr frigates:
-Speed +27%
-Health +53%
-Attack: balanced against Hiig ion frigates
+* Health and speed changed closer to upgraded Hiig/Vaygr frigates:
+* Speed +27%
+* Health +53%
+* Attack: balanced against Hiig ion frigates
 
 __Kushan Drone Frigates__
-Shreds interceptors pretty fast, pretty good vs corvettes too.
-Drone duration greatly increased.
+* Shreds interceptors pretty fast, pretty good vs corvettes too.
+* Drone duration greatly increased.
 
 __Taiidan Field Frigate__
-Now equipped with a new field that's always on.
-Unit capped at 2, as 2 of these stacked stops 95+% of bullets. Like in hw1c, these don't block ions or missiles.
+* Now equipped with a new field that's always on.
+* Unit capped at 2, as 2 of these stacked stops 95+% of bullets. Like in hw1c, these don't block ions or missiles.
 
 __Motherships__
-Hyperspace costs increased from 500base/1300max to 1000base/1500max. This better balances hw1's ability to hyperspace from the very start of the game.
+* Hyperspace costs increased from 500base/1300max to 1000base/1500max. This better balances hw1's ability to hyperspace from the very start of the game.
 
 __Carriers__
-Health +37%
-No longer requires super heavy chassis research. This gives players more flexibility in choosing their next upgrade path, and provides better balance vs hw2 races.
+* Health +37%
+* No longer requires super heavy chassis research. This gives players more flexibility in choosing their next upgrade path, and provides better balance vs hw2 races.
 
 __Destroyers__
-Now requires Ion Cannon research due to their Ion based weaponry, like in hw1c.
-Now requires Super Heavy Chassis (carriers and destroyers were swapped in the tech tree)
-Built Time 178->160 seconds (between hw2 destroyers with and without improved manufacturing research)
-Speed +41%
-Health +10%
-Health regen improved 42%
-Unit capped at 5
-Attack balanced against hw2 destroyers. 
+* Now requires Ion Cannon research due to their Ion based weaponry, like in hw1c.
+* Now requires Super Heavy Chassis (carriers and destroyers were swapped in the tech tree)
+* Built Time 178->160 seconds (between hw2 destroyers with and without improved manufacturing research)
+* Speed +41%
+* Health +10%
+* Health regen improved 42%
+* Unit capped at 5
+* Attack balanced against hw2 destroyers. 
 
 __Missile Destroyers__
-Good vs fighters and corvettes now
-Unit capped at 2
+* Good vs fighters and corvettes now
+* Unit capped at 2
 
 __Heavy Cruisers__
-Now requires Ion Cannon research due to their Ion based weaponry, like in hw1c.
-Cost 3600->4500
-Built Time 293->250 seconds (between hw2 cruisers with and without improved manufacturing research)
-Speed +27%
-Health +20%
-Health regen improved 20%
-Unit capped at 2
-Balanced to be a bit weaker than hw2 battlecruisers. However these are very strong when combined with repair units.
+* Now requires Ion Cannon research due to their Ion based weaponry, like in hw1c.
+* Cost 3600->4500
+* Built Time 293->250 seconds (between hw2 cruisers with and without improved manufacturing research)
+* Speed +27%
+* Health +20%
+* Health regen improved 20%
+* Unit capped at 2
+* Balanced to be a bit weaker than hw2 battlecruisers. However these are very strong when combined with repair units.
 
 __Gravity Wells__
-Research cost 700->500
-Health +33%
-Hyperspace inhibitor effect range increased to be closer to the hw2 hyperspace inhibitor range
-Gravity well ability range reduced to more closely match the hw1c range.
-Ability duration 90->45 seconds (Idle ships now take way more damage)
-No recharge like in hw1c, however the ability can be turned on/off at any time.
-Now always reduce enemy accuracy within their inner ring. Basically the opposite of a fire control tower for accuracy, due to the gravity distortion.
+* Research cost 700->500
+* Health +33%
+* Hyperspace inhibitor effect range increased to be closer to the hw2 hyperspace inhibitor range
+* Gravity well ability range reduced to more closely match the hw1c range.
+* Ability duration 90->45 seconds (Idle ships now take way more damage)
+* No recharge like in hw1c, however the ability can be turned on/off at any time.
+* Now always reduce enemy accuracy within their inner ring. Basically the opposite of a fire control tower for accuracy, due to the gravity distortion.
 
 Note: For ship health I've provided the actual effective health, what's displayed in game can be off by 20% sometimes due to armor damage modifiers.
 
