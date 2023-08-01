@@ -563,129 +563,129 @@ __Battlecruisers__
 * Fixed an issue where the hiigaran battlecruiser would sometimes sit pointed 10 degrees up or down vs a target on the same vertical level - causing the nose of the ship to block one ion turret from attacking.
 
 __Motherships__
-Speed Upgrade Cost 600->400
-Health Upgrade Cost 1000->800
+* Speed Upgrade Cost 600->400
+* Health Upgrade Cost 1000->800
 
 __Carriers__
-Speed Upgrade Cost 600->400
-Health Upgrade Cost 1000->800
+* Speed Upgrade Cost 600->400
+* Health Upgrade Cost 1000->800
 
 __Shipyards__
-Build Time 85->75 seconds (was 75 in hw2c)
-Speed Upgrade Cost 600->400
-Health Upgrade Cost 1000->800
-Health Upgrade Research Time -50%
+* Build Time 85->75 seconds (was 75 in hw2c)
+* Speed Upgrade Cost 600->400
+* Health Upgrade Cost 1000->800
+* Health Upgrade Research Time -50%
 
 
 
 
 ### Vaygr
-Re-balanced the Vaygr unit caps, to allow for fair transferring between players of different races. Interceptors/Bombers now count as 5 supply, and Missle/Laser Corvettes count now as 3 supply. Unit caps have been updated appropriately.
+* Re-balanced the Vaygr unit caps, to allow for fair transferring between players of different races. Interceptors/Bombers now count as 5 supply, and Missle/Laser Corvettes count now as 3 supply. Unit caps have been updated appropriately.
 
 __Missile Corvettes__
-Damage vs fighters -55% (they now perform closer to hw2c)
-Fixed a bug where they would deal zero damage to probes
+* Damage vs fighters -55% (they now perform closer to hw2c)
+* Fixed a bug where they would deal zero damage to probes
 
 __Laser Corvettes__
-Fixed a bug with the attack script where laser corvettes would start doing evasive maneuvers and rarely attacking. This bug fix makes laser corvettes much more effective.
+* Fixed a bug with the attack script where laser corvettes would start doing evasive maneuvers and rarely attacking. This bug fix makes laser corvettes much more effective.
 
 __Assault Frigates__
-Cost 500->650 (was 650 in hw2c)
-Research Time +12% (to same as hw2c)
-Damage vs Hiig/Vaygr fighters +85% (results in a small buff)
-Damage vs hw1 fighters +400% (results in a decent buff)
+* Cost 500->650 (was 650 in hw2c)
+* Research Time +12% (to same as hw2c)
+* Damage vs Hiig/Vaygr fighters +85% (results in a small buff)
+* Damage vs hw1 fighters +400% (results in a decent buff)
 
 __Battlecruisers__
-Trinity Cannon Range +1%
-Damage vs capital-ships -6% (with no micro, makes 1 hiigaran cruiser vs 1 vaygr cruiser consistently come out even like in hw2c. With micro, vaygr can slightly out-range hiigaran and win.)
+* Trinity Cannon Range +1%
+* Damage vs capital-ships -6% (with no micro, makes 1 hiigaran cruiser vs 1 vaygr cruiser consistently come out even like in hw2c. With micro, vaygr can slightly out-range hiigaran and win.)
 
 __Carriers__
-Cost 1900->2100
+* Cost 1900->2100
 
 __Capital Ship Health Upgrade__
-Cost 3000->4000 (to balance vs Hiig)
-Research Time +5%
+* Cost 3000->4000 (to balance vs Hiig)
+* Research Time +5%
 
 __Capital Ship Speed Upgrade__
-Cost 1500->2000 (to balance vs Hiig)
-Research Time +33%
+* Cost 1500->2000 (to balance vs Hiig)
+* Research Time +33%
 
 ### Kushan and Taiidan
 __Scouts__
-Damage vs fighters -50% (A typo gave them twice their intended damage, causing major balance issues)
-Damage vs corvettes -31%
-Damage vs frigates and capital-ships -50%
+* Damage vs fighters -50% (A typo gave them twice their intended damage, causing major balance issues)
+* Damage vs corvettes -31%
+* Damage vs frigates and capital-ships -50%
 
 __Interceptors__
-Damage vs corvettes -31%
-Damage vs frigates and capital-ships -50%
-Damage vs subsystems +40%
+* Damage vs corvettes -31%
+* Damage vs frigates and capital-ships -50%
+* Damage vs subsystems +40%
 
 __Bombers__
-Accuracy vs corvettes 80%->20%
-Damage vs frigates +40%
+* Accuracy vs corvettes 80%->20%
+* Damage vs frigates +40%
 
 __Defenders__
-Speed +53%
+* Speed +53%
 
 __Corvettes__
-Now move around a little more in combat.
+* Now move around a little more in combat.
 
 __Light Corvettes__
-Damage vs fighters +20%
+* Damage vs fighters +20%
 
 __Multi-Gun Corvettes__
-Damage vs fighters +38%
+* Damage vs fighters +38%
 
 __Heavy Corvettes__
-Cost 315->285
-Damage vs hw2 corvettes -9%
+* Cost 315->285
+* Damage vs hw2 corvettes -9%
 
 __Assault Frigates__
-Capital Ship Chassis Research Time down 113->85 (allows hw1 to get assault frigates faster)
-Damage vs corvettes -50%
-Damage vs hw2 resource collectors -25%
+* Capital Ship Chassis Research Time down 113->85 (allows hw1 to get assault frigates faster)
+* Damage vs corvettes -50%
+* Damage vs hw2 resource collectors -25%
 
 __Ion Frigates__
-Ion Cannon Research Time up 35->64 (same timing, considering the capital ship chassis research buff)
-Damage vs frigates -24% (they still beat hw2 ion frigates with 10% health left. This was a big oversight in balance testing the 2.0 patch.)
+* Ion Cannon Research Time up 35->64 (same timing, considering the capital ship chassis research buff)
+* Damage vs frigates -24% (they still beat hw2 ion frigates with 10% health left. This was a big oversight in balance testing the 2.0 patch.)
 
 __Motherships__
-Damage vs fighters +25%
-Can now target any ship (previously couldn't target some ships)
+* Damage vs fighters +25%
+* Can now target any ship (previously couldn't target some ships)
 
 __Carriers__
-Damage vs fighters +25%
-Damage vs hw2 resource collectors -45%
-Can now target any ship (previously couldn't target some ships)
+* Damage vs fighters +25%
+* Damage vs hw2 resource collectors -45%
+* Can now target any ship (previously couldn't target some ships)
 
 __Destroyers__
-Cost 1800->2500 (to balance vs hw2 destroyer ship and upgrade costs)
-Health +7%
-Normal Unit Caps 5->6
+* Cost 1800->2500 (to balance vs hw2 destroyer ship and upgrade costs)
+* Health +7%
+* Normal Unit Caps 5->6
 
 __Gravity Wells__
-Now uses frigate armour (this is generally a health buff)
-Research Time down 71->35 (to allow hw1 to get hyperspace inhibitors faster)
-Ability Duration 45->30 seconds
-Ability Range -20%
+* Now uses frigate armour (this is generally a health buff)
+* Research Time down 71->35 (to allow hw1 to get hyperspace inhibitors faster)
+* Ability Duration 45->30 seconds
+* Ability Range -20%
 
 __Cloak Generators__
-Speed +45%
+* Speed +45%
 
 
 
 
 # 2.3 Patch Changes
 ### 2.3 Patch Summary - July 26, 2023
-After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. The Kushan Banana Mothership model has been included in the game's files for modders leverage in their mods. This also includes the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta.
+After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. It adds a Banana Mothership mod. This also includes the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta. 
 
 
 
 
 # Players Patch Changes
 ### Players Patch Summary
-The community created Homeworld Remastered Players Patch resolves many bugs, exploits, and balance issues. It includes the changes from Gearbox’s 2016 2.205 Patch Preview (which was just released in 2023 as the 2.3 Patch), plus hundreds of additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, user interface/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
+The community created Homeworld Remastered Players Patch resolves many bugs, exploits, and balance issues. It includes the changes from Gearbox’s 2.205/2.3 Patches, plus hundreds of additional improvements. It enhances singleplayer and multiplayer while respecting the look, sound, and feel of Relic’s classics. Notably it fixes the 666 Formation Bug, the Cross Race Docking Bug, and is authored by the players who helped Gearbox balance Homeworld Remastered. It also features additional gameplay options including a campaign difficulty adjuster, user interface/camera adjusters, dual command mode, observer mode, vast unit caps, and much more.
 
 This is being released by the community for the players and fans. Credits: Gearbox, Cloaked, Fear, Trebic, NoOne, Echo, Stuart, QuadS, Kadeshi, and all the other contributors, testers, and players providing feedback. A full change list is [here](https://github.com/HW-PlayersPatch/File_Share/blob/master/ChangeLists/Players%20Patch%20-%20Full%20Change%20List.md).
 
