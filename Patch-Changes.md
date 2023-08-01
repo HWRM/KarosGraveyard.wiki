@@ -181,7 +181,7 @@ __Defense Field Frigates__
 * Speed +9%
 * Health +11%
 * Unit cap 4->2. It was 2 in hw2c, and stacking 4 DFF can be quite overpowered.
-The following changes incentivize more usage:
+* The following three changes incentivize more usage:
 * Cost 1250->1000
 * Build Speed 70->60 seconds
 * Ability Duration 20->32 seconds
