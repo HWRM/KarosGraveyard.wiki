@@ -59,7 +59,8 @@ and [here](https://gearboxsoftware.zendesk.com/hc/en-us/articles/205281840-Homew
 * I'll quote Scole on by far the biggest change: "Single tiered upgrades. Yes, there was a definite strategy between the original HW2 races that is lost but now there are two races without upgrades who must remain a viable play option. HW2 base stats for ships are higher than Classic and when upgraded ships usually fall close to where they would have been at the level 2 upgrade. For HW2 races this frees up Resources that can be used elsewhere. Vaygr, with their particularly expensive family-wide upgrades benefit from this."
 * Fire Control Tower/Vaygr Command Corvette damage and accuracy boost lowered from 15% to 7%. Maximum damage/accuracy stack lowered from 40% to 20%. This was done to balance the late game vs hw1 races which don't have these.
 * The new unit cap system counts fighters and corvettes by individual ship rather than by squad for consistency across all 4 races. This is a silent buff to ships with small squad sizes including: scouts, minelayers, and command corvettes.
-* Below I've listed anything notable that's changed more than 5%. Health/Speed changes are for fully upgraded ships. The move to single tiered upgrades caused many ship's health and speed to change by small percentages such as 1%-15%, and that's just how things shook out.
+* Below I've listed anything notable that's changed more than 5%. Health/Speed changes are for fully upgraded ships. The move to single tiered upgrades caused many ship's health and speed to change by small percentages such as 1%-15%, and that's just how things shook out. For ship health I've provided the actual effective health, what's displayed in game can be off by 20% sometimes due to armor damage modifiers.
+
 
 __Hyperspace Inhibitors__
 * Cost 1500->1000 to balance vs hw1 races that can hyperspace from the start of the game
@@ -443,8 +444,6 @@ __Gravity Wells__
 * No recharge like in hw1c, however the ability can be turned on/off at any time.
 * Now always reduce enemy accuracy within their inner ring. Basically the opposite of a fire control tower for accuracy, due to the gravity distortion.
 
-Note: For ship health I've provided the actual effective health, what's displayed in game can be off by 20% sometimes due to armor damage modifiers.
-
 
 
 
@@ -453,43 +452,43 @@ Note: For ship health I've provided the actual effective health, what's displaye
 This was a minor patch, released a few days after the massive 2.0 Patch.
 
 ### General Changes
-Details are [here](https://steamcommunity.com/app/244160/announcements).
+* Details are [here](https://steamcommunity.com/app/244160/announcements).
 
 ### Balance Changes: Hiigaran and Vaygr
-Fixed an attack style issue for battlecruisers vs frigates.
+* Fixed an attack style issue for battlecruisers vs frigates.
 
 ### Hiigaran
-The following minor tweaks better balance Hiigaran upgrades against Vaygr upgrades.
+* The following minor tweaks better balance Hiigaran upgrades against Vaygr upgrades.
 
 __Gun Platforms__
-Health Upgrade Costs 700->800
+* Health Upgrade Costs 700->800
 
 __Ion Platforms__
-Health Upgrade Costs 1200->800
+* Health Upgrade Costs 1200->800
 
 __Pulsar Corvettes__
-Health Upgrade Costs 1200->1000
+* Health Upgrade Costs 1200->1000
 
 ### Kushan and Taiidan
 __Research Ship__
-Health +50% (to match time to kill a homeworld 2 research module with interceptors. Note: This change only affected Kushan by mistake)
+* Health +50% (to match time to kill a homeworld 2 research module with interceptors. Note: This change only affected Kushan by mistake)
 
 __Kushan Cloaked Fighters__
-Research Time -50%
-Build Time 10->15 seconds
+* Research Time -50%
+* Build Time 10->15 seconds
 
 __Taiidan Defense Fighters__
-Research Time -50%
-Build Time 12->18 seconds
-Speed +13% (to match interceptors)
+* Research Time -50%
+* Build Time 12->18 seconds
+* Speed +13% (to match interceptors)
 
 __Multigun Corvettes__
-Research Time -33%
-Build Time 25->22 seconds
+* Research Time -33%
+* Build Time 25->22 seconds
 
 __Heavy Corvettes__
-Research Time -45%
-Build Time 25->22 seconds
+* Research Time -45%
+* Build Time 25->22 seconds
 
 
 
@@ -500,68 +499,68 @@ Gearbox's 2.205 [Patch Preview](http://web.archive.org/web/http://forums.gearbox
 
 
 ### General Changes
-Fixed Hiigaran Mothership visual errors, mainly the badge being cut off.
-Fixed the Turanic Carrier Engine missing icon.
-Enhanced modding support for Ship Patching and traceHODs.
-Fixed: Ship Patching requires edit to existing Joint for additions to occur.
-Added: Ship Patching supports ‘subs’ nodes for structured HPs.
-Added: traceHODs covers more HOD load types, all except Backgrounds.
+* Fixed Hiigaran Mothership visual errors, mainly the badge being cut off.
+* Fixed the Turanic Carrier Engine missing icon.
+* Enhanced modding support for Ship Patching and traceHODs.
+* Fixed: Ship Patching requires edit to existing Joint for additions to occur.
+* Added: Ship Patching supports ‘subs’ nodes for structured HPs.
+* Added: traceHODs covers more HOD load types, all except Backgrounds.
 
 
 ### Balance Changes: Hiigaran and Vaygr 
 __Gunplats__
-Damage vs fighters +100% (A typo gave them less damage than intended)
-Damage vs hw2 resource collectors -43%
-Accuracy vs frigates and capital-ships 40%->80%
+* Damage vs fighters +100% (A typo gave them less damage than intended)
+* Damage vs hw2 resource collectors -43%
+* Accuracy vs frigates and capital-ships 40%->80%
 
 __Interceptors/Assault Craft__
-Damage vs corvettes -31%
-Damage vs frigs and capital-ships -60%
-Damage vs subsystems +40%
+* Damage vs corvettes -31%
+* Damage vs frigs and capital-ships -60%
+* Damage vs subsystems +40%
 
 __Bombers__
-Accuracy vs corvettes 80%->20%
-Damage vs frigates +40%
+* Accuracy vs corvettes 80%->20%
+* Damage vs frigates +40%
 
 __Destroyers__
-Health +6%
-Normal Unit Caps 5->6
+* Health +6%
+* Normal Unit Caps 5->6
 
 __Battlecruisers__
-Health +13%
+* Health +13%
 
 __Platform Modules on carriers__
-Health +25%
+* Health +25%
 
 __Fighter, Corvette, and Frigate Modules on carriers__
-Health -11%
+* Health -11%
 
 __Motherships/Carriers/Shipyards/Resource Controllers__
-Damage vs hw2 resource collectors -45%
+* Damage vs hw2 resource collectors -45%
 
 
 
 
 ### Hiigaran
 __Ion Platforms__
-Damage vs idle fighters/probes increased a lot
+* Damage vs idle fighters/probes increased a lot
 
 __Gunship Corvettes__
-Damage vs fighters +13%
+* Damage vs fighters +13%
 
 __Pulsar Corvettes__
-Damage vs fighters/probes increased 100%
+* Damage vs fighters/probes increased 100%
 
 __Torpedo Frigates__
-Damage vs hw2 resource collectors increased 30% (only helps vs upgraded hw2 collectors)
-Damage vs fighters/probes increased 100%
+* Damage vs hw2 resource collectors increased 30% (only helps vs upgraded hw2 collectors)
+* Damage vs fighters/probes increased 100%
 
 __Flak Frigates__
-Damage vs hw1 fighters increased 64% (results in a decent buff)
+* Damage vs hw1 fighters increased 64% (results in a decent buff)
 
 __Battlecruisers__
-Range +3%
-Fixed an issue where the hiigaran battlecruiser would sometimes sit pointed 10 degrees up or down vs a target on the same vertical level - causing the nose of the ship to block one ion turret from attacking.
+* Range +3%
+* Fixed an issue where the hiigaran battlecruiser would sometimes sit pointed 10 degrees up or down vs a target on the same vertical level - causing the nose of the ship to block one ion turret from attacking.
 
 __Motherships__
 Speed Upgrade Cost 600->400
