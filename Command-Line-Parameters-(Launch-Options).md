@@ -218,6 +218,7 @@ Note, demo's do not work. These are legacy parameters:
 - -testnisscript NIS testing using the SCRIPT files
 - -luaplayer_console
 - -skeletonShip
+- -showCasts Shows UI raycast markers, likely for debugging ship selection.
 
 ### Testing
 - **-load \<mapname\>** - Loads the game directly into a map. See [here](https://forums.gearboxsoftware.com/t/update-and-a-bit-of-a-tease/1203614/133) for more info.
@@ -256,6 +257,8 @@ Note, demo's do not work. These are legacy parameters:
 - -forcekatmai Use KNI
 - -noShadowBatch
 - -bgSim Unknown.
+- -deathshake Aggressively shakes the camera when a ship dies.
+- -lawnmower Seems to make the game world not render. UI still appears.
 
 ### Developer
 These features are available only on the developer/internal beta versions of HWR:
