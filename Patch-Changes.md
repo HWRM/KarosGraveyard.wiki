@@ -676,9 +676,22 @@ __Cloak Generators__
 
 
 
-# 2.3 Patch Changes
-### 2.3 Patch Summary - July 26, 2023
+# 2.300 Patch Changes
+### 2.300 Patch Summary - July 26, 2023
 After seven years, Gearbox has updated Homeworld Remastered from 2016's 2.1 Patch to 2023's 2.3 Patch. This enables multiplayer between Steam and the Epic Games Store. It adds a Banana Mothership mod. This also includes the changes from Gearbox's 2016 2.205 Patch Preview, which was previously only available as an optional Steam beta. 
+
+
+
+
+# 2.301 Patch Changes
+### 2.301 Patch Summary - August 3, 2023
+This minor patch includes the following:
+* Fixed instances of lag occurring during some online matches
+* Fixed issue where Spark would fail user authentication check
+* Restored option to disable automatic lobby refreshing
+* Fixed localization not displaying in launcher
+* Fixed localization bug in Classic non-English games
+* Updated game credits to include additional departments and individuals from Gearbox who contributed to the game
 
 
 
