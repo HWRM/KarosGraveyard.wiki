@@ -11,7 +11,7 @@ Any mod code is by definition 'custom code', but these ship-scripts in particula
 
 To avoid being ambiguous, I'll just call it 'customcode', all one-word.
 
-**💡 If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld Remastered Patch Beta\HomeworldRM\Bin\Release\HwRM.log`.
+**💡 If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld\HomeworldRM\Bin\Release\HwRM.log`.
 
 ## Using customcode
 
