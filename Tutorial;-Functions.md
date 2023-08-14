@@ -37,7 +37,7 @@ Tables have a special syntax for functions which are considered 'methods' of the
 
 ```lua
 my_thing = {
-  ["val"] = 10,
+  val = 10,
 };
 
 function my_thing:doSomething()
