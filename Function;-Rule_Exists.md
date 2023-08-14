@@ -32,4 +32,3 @@ print("rule exists?: " .. tostring(Rule_Exists("updateTimer")); -- should be 1 a
 - [Rule_Add](Function;-Rule_Add)
 - [Rule_AddInterval](Function;-Rule_AddInterval)
 - [Rule_Remove](Function;-Rule_Remove)
-- [Function Reference](Function-Reference)
