@@ -68,11 +68,6 @@ addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "my
 | `update_interval`      | `number` | The interval (in seconds) between `update_fn` calls. The lowest value this can be is `0.1`.         |
   
 #### Scope
+
 - [Object](Scope;-Object)
 - [Ship](Scope;-Ship)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
