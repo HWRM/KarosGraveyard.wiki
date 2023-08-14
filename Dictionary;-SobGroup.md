@@ -19,4 +19,4 @@ SobGroup_FillShipsByType(name, "Player_Ships0", "hgn_torpedofrigate"); -- fill i
 SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.1 (10% health)
 -- etc..
 ```
-> See the magic groups 
+> 💡 `"Player_Ships0"` is a [predefined group](Dictionary;-Player_Ships)
