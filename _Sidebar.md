@@ -9,6 +9,8 @@
   - **[Local Lua 4 Environment](Tutorial;-Creating-a-Lua-4-sandbox-environment)**
 - **[Custom Coding](Tutorial;-Custom-Coding)**
 - **[GameRule](Dictionary;-GameRule)**
+- **[SobGroups](Dictionary;-SobGroup)**
+- **[Players](Dictionary;-Player)**
 - **[Functions](Tutorial;-Functions)**
 
 ### Reference
