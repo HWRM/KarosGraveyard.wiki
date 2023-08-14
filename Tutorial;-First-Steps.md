@@ -1,6 +1,6 @@
 [Original by Fear](https://www.balcora-gate.com/#/guide/fear-modding)
 
-Getting into modding can be pretty daunting. Many guides are out of date, or use outdated tools. This is a very terse step-by-step which will work with HWRM v2.1 on Windows 10 with Gearbox-only tooling.
+Getting into modding can be pretty daunting. Many guides are out of date, or use outdated tools. This is a very terse step-by-step which will work with HWRM v2.1 on Windows 10/11 with Gearbox-only tooling.
 
 ### Homeworld Remastered Toolkit
 Go to `Steam -> Library -> Tools` and install the Homeworld Remastered Toolkit. This package includes all the tooling necessary to begin modding, as well as some extra stuff.
