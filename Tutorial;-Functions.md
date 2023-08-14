@@ -31,6 +31,8 @@ end
 myFunction(10, "hello"); -- '10, hello' will appear in `HwRM.log`
 ```
 
+### Methods
+
 Tables have a special syntax for functions which are considered 'methods' of the table:
 
 ```lua
