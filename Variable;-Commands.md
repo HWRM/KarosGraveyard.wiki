@@ -40,9 +40,9 @@ SobGroup_GetCommandTargets("output-group", "source-group", COMMAND_Attack);
 | `COMMAND_NumCommands`        | `25`      | No idea what happened to `22 - 24`.                                             |
 
 #### Related Pages
-[Variable Reference](Variable-Reference)  
-[SobGroup_GetCurrentOrder](Function;-SobGroup_GetCurrentOrder)
-[SobGroup_GetCommandTargets](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_GetCommandTargets)
+
+- [SobGroup_GetCurrentOrder](Function;-SobGroup_GetCurrentOrder)
+- [SobGroup_GetCommandTargets](https://github.com/HWRM/KarosGraveyard/wiki/Function;-SobGroup_GetCommandTargets)
 
 ## Comments
 
