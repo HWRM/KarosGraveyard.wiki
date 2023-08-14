@@ -31,4 +31,3 @@ Rule_Add("updateTimer");
 - [Rule_AddInterval](Function;-Rule_AddInterval)
 - [Rule_Exists](Function;-Rule_Exists)
 - [Rule_Remove](Function;-Rule_Remove)
-- [Function Reference](Function-Reference)
