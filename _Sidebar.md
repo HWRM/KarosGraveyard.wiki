@@ -2,7 +2,7 @@
 - **[Home](Home)**
 - **[First Steps](Tutorial;-First-Steps)**
 - **[Search](https://github.com/HWRM/KarosGraveyard/search?q=Help&type=Wikis)**
-- **[Navigation Tutorial](Tutorial;-Navigating-Karos-Wiki-(Search))**
+- **[Karos Navigation Tutorial](Tutorial;-Navigating-Karos-Wiki-(Search))**
 
 ### Scripting
 - **[Lua](Tutorial;-Lua)**
