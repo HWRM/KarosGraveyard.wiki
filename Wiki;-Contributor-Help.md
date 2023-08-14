@@ -72,6 +72,7 @@ To automatically generate a table of contents at the top of a long page, use one
 
 
 ## Image Uploading
+
 Upload images directly to github. This ensures images don't break when third party hosting sites go down.
 1. Go to [this](https://github.com/HW-PlayersPatch/Balance_Screen/issues) page. Or visit any GitHub repository's issues page.
 2. Click the **New issue** button.
@@ -82,6 +83,11 @@ Upload images directly to github. This ensures images don't break when third par
 
 
 ## Page Content
+
+Please do not containue to use or make references to the various Reference pages, i.e [Function Reference](Function-Reference). These are unweildy and impossible to keep up-to-date. Instead, the wiki comes with a page search as well as content search (or you can search locally however if you pulled the repo to your machine).
+
+Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think it's necessary, but reference pages are deprecated.
+
 ### Pages Names
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
 - Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addCamera" and it will display as "Function; addCamera" on GitHub.
@@ -89,32 +95,27 @@ Upload images directly to github. This ensures images don't break when third par
   - Note: This will create a fresh page with no prior revision history.
 
 ### Page Categories
+
 - Page categories include: [Wiki](Wiki-Reference), [Tutorials](Tutorial-Reference), [Documentation](Documentation-Reference), [Dictionary](Dictionary-Reference), [Resources](Resource-Reference), [Tools](Tool-Reference), [Dumps](Dump-Reference), [Functions](Function-Reference), [User Functions](UserFunction-Reference), [Scopes](Scope-Reference), and [Variables](Variable-Reference).
 - Most all new pages should fall under one of these categories. Documentation is basically the catch all category, so "Documentation;" should not be included in the page name.
-- After creating a page in one of these categories, add a link to it on the category's reference page to ensure its easy to find.
 
 ### Function Pages
-- Add a link to the function in the [Function Reference](Function-Reference) page.
-- Format function pages like the [addCamera](Function;-addCamera) page.
+
+- Format function pages like the [SobGroup_SetInherentVisibility](Function;-SobGroup_SetInherentVisibility) page.
   - At the bottom of the page, list all scopes that include the function.
-- Add a link to the function in each applicable [Scope](Scope-Reference) page.
 
 ### Variable Pages
-- Format new [Variable](Variable-Reference) pages using one of two styles of formatting:
-  - Like the [Build](Variable;-Build) page.
-  - Or like the [Effects](Variable;-Effects) page. This is similar to the source files themselves. Variable keys are listed by themsleves, followed by a description. Unindexed sub-tables are denoted using the "[" and "]" characters. Unindexed table entries are denoted using "[n]", where **n** is the position of the entry within the table.
+
+- Format new Variable pages using formatting similar to [here](Variable;-Commands)
 
 ### Placeholders
-Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders begin with a lower-case letter indicating the type of variable. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:
-- **ThingToBuild = \<sUnitName\>**
-- **ThingToBuild** has a value of \<sUnitName\>, where \<sUnitName\> can be "Hgn_IonTurret" or "Hgn_Intercepter".
-- Variable types examples:
-  - \<sString\>
-  - \<iInteger\>
-  - \<fFloat\>
-  - \<bBoolean\>
-  - \<tTable\>
-  - \<oFunction\>
+
+Placeholders are used when a variable or value can take many names or values. A placeholder represents a possible value. Placeholders should be surrounded by angle brackets: `<` and `>`. For example:
+
+- `Some_Function(<arg1>, <arg2>)`
+- `"Player_Ships<index>"`
+
+Many pages still use hungarian notation; instead please enumerate variable types clearly (i.e a table for a functions params like [this](Function;-SobGroup_SetInherentVisibility#arguments).
 
 ### General Guidelines
 - Notes and tips should be preceded by "Note:" or "Tip:".
@@ -126,9 +127,3 @@ Placeholders are used when a variable or value can take many names or values. A 
 
 ## Related Pages
 - [Road Map](Wiki;-Road-Map)
-
-## Comments
-
-## Page Status
-Updated Formatting? Yes  
-Updated for HWRM? Yes  
