@@ -6,6 +6,7 @@
 
 ### Scripting
 - **[Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)**
+  - **[Local Lua 4 Environment](Tutorial;-Creating-a-Lua-4-sandbox-environment)**
 - **[Custom Coding](Tutorial;-Custom-Coding)**
 - **[GameRule](Dictionary;-GameRule)**
 - **[Functions](Tutorial;-Functions)**
