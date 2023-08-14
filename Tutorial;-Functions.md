@@ -12,6 +12,7 @@ There are maaany such functions, most of which are prefixed indicating their usa
 
 - `SobGroup_` functions deal with [SobGroups](Dictionary;-SobGroup)
 - `Player_` functions deal with [Players](Dictionary;-Player)
+- Several others, such as `Selection_` or `MainUI_`
 
 Also included are a significant amount of Lua functions, such as `print`, `random`, `tostring`, and so on.
 
