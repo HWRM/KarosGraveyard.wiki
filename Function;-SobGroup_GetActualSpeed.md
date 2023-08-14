@@ -12,8 +12,9 @@ To get a more intuitive value, take the [`sqrt`](Function;-sqrt) of this functio
 
 ```lua
 -- `"my-kus-interceptor"` being a single kushan interceptor travelling at max speed:
-local speed_sq = SobGroup_GetActualSpeed("my-kus-interceptor"); -- returns ~237169
-print(sqrt(speed_sq)); -- returns 487, which is the max speed as defined in `kus_interceptor.ship`
+local speed_sq = SobGroup_GetActualSpeed("my-kus-interceptor");
+print(speed_sq); -- ~237169
+print(sqrt(speed_sq)); -- 487, which is the max speed as defined in `kus_interceptor.ship`
 ```
   
 #### Arguments
@@ -29,14 +30,7 @@ print(sqrt(speed_sq)); -- returns 487, which is the max speed as defined in `kus
 
 #### Related Pages
 
-- [Function Reference](Function-Reference)
 - [`SobGroup_GetSpeed`](Function;-GetSpeed)
 - [`SobGroup_SetSpeed`](Function;-SetSpeed)
 - [`SobGroup_SetMaxSpeed`](Function;-SetMaxSpeed)
 - [`SobGroup_SetMaxSpeedMultiplier`](Function;-SetMaxSpeedMultiplier)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
