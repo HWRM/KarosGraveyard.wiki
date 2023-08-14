@@ -1,4 +1,4 @@
-**SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, [\<iCommand\>](Variable;-Commands))**  
+### **SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, [\<iCommand\>](Variable;-Commands))**  
   
 #### Description
 
