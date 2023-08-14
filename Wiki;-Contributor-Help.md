@@ -89,6 +89,7 @@ Upload images directly to github. This ensures images don't break when third par
 Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think it's necessary, but reference pages are deprecated.
 
 ### Pages Names
+
 - New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
 - Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addCamera" and it will display as "Function; addCamera" on GitHub.
 - Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Run a mass find a replace like so: ](OldPageName) to ](NewPageName)
@@ -115,14 +116,18 @@ Placeholders are used when a variable or value can take many names or values. A 
 - `Some_Function(<arg1>, <arg2>)`
 - `"Player_Ships<index>"`
 
-Many pages still use hungarian notation; instead please enumerate variable types clearly (i.e a table for a functions params like [this](Function;-SobGroup_SetInherentVisibility#arguments).
+### Variable Types and Descriptions
+
+Many pages still use hungarian notation; instead please enumerate variable types clearly (i.e a table for a functions params like [this](Function;-SobGroup_SetInherentVisibility#arguments)). Hungarian is usually used very poorly and makes variable names (somewhat) harder to read. As a reference tool, pages on Karos should be as clear and unambiguous as possible. Hungarian is also not well suited for type declaration, and is intended to indicate a variable's _semantic_ meaning. [Here is an excellent piece](https://ericlippert.com/2003/09/12/whats-up-with-hungarian-notation/) on the use and misuse of Hungarian.
 
 ### General Guidelines
+
 - Notes and tips should be preceded by "Note:" or "Tip:".
 - You can add relevent discussion forum links at the end of each page in the **Related Pages** section.
 - Update broken links to use archive.org like so: `[Link Text](http://web.archive.org/*/relicnews.com)`
 
 ### Deprecated Information
+
 - Some information, links, or tools may no longer be useful or valid for Homeworld Remastered. You can ~~strike-through~~ the text like this `~~strike-through~~`, or delete/replace the information and any related links to it.
 
 ## Related Pages
