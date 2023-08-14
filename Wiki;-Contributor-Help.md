@@ -84,7 +84,7 @@ Upload images directly to github. This ensures images don't break when third par
 
 ## Page Content
 
-Please do not containue to use or make references to the various Reference pages, i.e [Function Reference](Function-Reference). These are unweildy and impossible to keep up-to-date. Instead, the wiki comes with a page search as well as content search (or you can search locally however if you pulled the repo to your machine).
+**⚠️ Please do not continue to use or make references to the various Reference pages, i.e [Function Reference](Function-Reference). These are unweildy and impossible to keep up-to-date. Instead, the wiki comes with a page search as well as content search (or you can search locally however if you pulled the repo to your machine).**
 
 Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think it's necessary, but reference pages are deprecated.
 
