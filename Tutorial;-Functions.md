@@ -17,6 +17,19 @@ Also included are a significant amount of Lua functions, such as `print`, `rando
 
 If you pass the wrong amount of arguments to a function, or they are of the wrong type(s), the running script will crash (the game will keep running just fine, only the script will break).
 
+You can write your own functions of course:
+
+```lua
+-- custom function taking two arguments
+function myFunction(arg1, arg2)
+  -- using stock functions 'print' (to print to log) and 'tostring' (to convert args to strings if they arent already)
+  print(tostring(arg1) .. ", " .. tostring(arg2));
+end
+
+-- call it
+myFunction(10, "hello"); -- '10, hello' will appear in `HwRM.log`
+```
+
 #### See Also
 
 - [First Steps](Tutorial;-First-Steps) for an introduction to modding in general.
