@@ -1,5 +1,7 @@
 [Original by Fear](https://www.balcora-gate.com/#/guide/fear-modding)
 
+Also see a [video version](https://www.youtube.com/watch?v=i4GoCwTalxw) of the same topic.
+
 Getting into modding can be pretty daunting. Many guides are out of date, or use outdated tools. This is a very terse step-by-step which will work with HWRM v2.1 on Windows 10/11 with Gearbox-only tooling.
 
 ### Homeworld Remastered Toolkit
