@@ -26,4 +26,3 @@ Using [Rule_Add](Function;-Rule_Add) can be expensive, and you will rarely need 
 - [Rule_AddInterval](Function;-Rule_AddInterval)
 - [Rule_Exists](Function;-Rule_Exists)
 - [Rule_Remove](Function;-Rule_Remove)
-- [Function Reference](Function-Reference)
