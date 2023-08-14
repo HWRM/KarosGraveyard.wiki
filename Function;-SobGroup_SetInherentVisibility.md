@@ -1,4 +1,4 @@
-**`SobGroup_SetInherentVisibility(target_group, target_player, visibility)`**  
+### `SobGroup_SetInherentVisibility(target_group, target_player, visibility)`
   
 #### Description
 
@@ -14,7 +14,7 @@ Sets the 'inherent' visibility of all ships in `target_group`, according to the 
 
 ```lua
 -- sets the inherent visibility to 'full' for ships in `"my-group"` for player 0 (the host if multiplayer, or the human if singleplayer)
--- the value 'VisFull' is globally defined as `2`
+-- the value 'VisFull' is globally predefined
 SobGroup_SetInherentVisibility("my-group", 0, VisFull);
 -- equivalent:
 SobGroup_SetInherentVisibility("my-group", 0, 2);
@@ -34,14 +34,7 @@ _`nil`_
 
 #### Related Pages
 
-- [Function Reference](Function-Reference)
 - [`SobGroup_GetSpeed`](Function;-GetSpeed)
 - [`SobGroup_SetSpeed`](Function;-SetSpeed)
 - [`SobGroup_SetMaxSpeed`](Function;-SetMaxSpeed)
 - [`SobGroup_SetMaxSpeedMultiplier`](Function;-SetMaxSpeedMultiplier)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
