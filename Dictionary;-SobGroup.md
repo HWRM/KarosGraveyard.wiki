@@ -20,3 +20,22 @@ SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.
 -- etc..
 ```
 > 💡 `"Player_Ships0"` is a [predefined group](Dictionary;-Player_Ships)
+
+### Trying to select a ship instead of a group
+
+**❌ There is [no way to select an individual ship](Tutorial;-Custom-Coding#unique-advantages) unless you can filter for it exactly**
+
+In general, you are expected to only perform group actions on the members of a SobGroup. Given a group with ships inside, there is **no way to iterate over them**, nor is there any way to, say, pick the 'first' of these ships. Such a thing is not possible:
+
+```lua
+-- say we have a group 'my-group' with some ships inside
+
+for _, ship in SobGroup_Members('my-group') do -- this function doesn't exist :(
+  -- ...
+end
+```
+
+Many solutions have been cooked up by modders:
+- One of the oldest is [`SobGroup_SplitGroup`](UserFunction;-SobGroup_SplitGroup)
+- A framework like [`modkit`](https://github.com/Novaras/modkit/tree/master)
+  - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and therefore can organise ships in-memory by recording them as they're created
