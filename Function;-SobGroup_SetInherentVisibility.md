@@ -2,7 +2,7 @@
   
 #### Description
 
-Sets the 'inherent' visibility of all ships in `target_group`, according to the third parameter `visibility`, _for the specified `target_player`_.
+Sets the 'inherent' [visibility](Variable;-Visibility) of all ships in `target_group`, according to the third parameter `visibility`, _for the specified `target_player`_.
 
 'Inherent' refers to the group's visibility in the _absence of any friendly sensors_ which may reveal the ship. Sensors will reveal a ship who's inherent visibility is 'none', for example.
 
