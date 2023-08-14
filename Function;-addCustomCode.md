@@ -1,5 +1,7 @@
 ### `addCustomCode`
 
+> 💡 Also see [this tutorial on custom scripting](Tutorial;-Custom-Coding)
+
 ```
 addCustomCode(<ship_type>, <path_to_script>, <load_fn>, <create_fn>, <update_fn>, <destroy_fn>, <custom_group_name>, <update_interval>)
 ```
