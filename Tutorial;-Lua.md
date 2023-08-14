@@ -1,5 +1,21 @@
 # Lua
 
+- [Lua](#lua)
+	- [Sandbox](#sandbox)
+	- [Language](#language)
+		- [Variables](#variables)
+			- [Upvalues](#upvalues)
+		- [Types](#types)
+			- [`string`](#string)
+			- [`number`](#number)
+			- [`table`](#table)
+			- [`function`](#function)
+			- [`nil`](#nil)
+			- [`userdata`](#userdata)
+	- [Importing Scripts](#importing-scripts)
+	- [Scripting for HWRM](#scripting-for-hwrm)
+
+
 **Scripts for HWRM are written in [Lua 4.1](https://www.lua.org/manual/4.0/manual.html).**
 
 💡 One of the main headaches is that the majority of Lua documentation online today is for Lua 5.x, and even the scant few Lua 4.x resources out there will be slightly inaccurate as HWRM does not allow you to use every part of the Lua language, just a subset.
