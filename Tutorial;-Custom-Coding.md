@@ -5,7 +5,7 @@
 - [Unique Advantages of Customcode](#unique-advantages)
 - [SobGroups & Players](#functions-sobgroups-and-players)
 
-Custom code refers to scripts which are invoked for _ships_ during gametime.
+Custom code refers to scripts which are invoked for _ships_ during gametime. This is an extremely powerful tool which allows you have a ship call any arbitary script at various points in its lifetime.
 
 Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function [`addCustomCode`](Function;-addCustomCode)
 
