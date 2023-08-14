@@ -38,4 +38,4 @@ end
 Many solutions have been cooked up by modders:
 - One of the oldest is [`SobGroup_SplitGroup`](UserFunction;-SobGroup_SplitGroup)
 - A framework like [`modkit`](https://github.com/Novaras/modkit/tree/master)
-  - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and therefore can organise ships in-memory by recording them as they're created
+  - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and keeps a global record of these ships, allowing them to be selected and modified as individuals
