@@ -1,19 +1,15 @@
 ### Karos Graveyard
 - **[Home](Home)**
+- **[First Steps](Tutorial;-First-Steps)**
 - **[Search](https://github.com/HWRM/KarosGraveyard/search?q=Help&type=Wikis)**
+- **[Navigation Tutorial](Tutorial;-Navigating-Karos-Wiki-(Search))**
 
 ### Reference
-- **[Wiki](Wiki-Reference)**
-- **[Tutorials](Tutorial-Reference)**
-- **[Documentation](Documentation-Reference)**
-- **[Dictionary](Dictionary-Reference)**
-- **[Resources](Resource-Reference)**
 - **[Tools](Tool-Reference)**
 - **[Links](Links)**
 
 ### Scripting
-- **[Functions](Function-Reference)**
-- **[User Functions](UserFunction-Reference)**
-- **[Scopes](Scope-Reference)**
-- **[Variables](Variable-Reference)**
-- **[Dumps](Dump-Reference)**
+- **[Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)**
+- **[Custom Coding](Tutorial;-Custom-Coding)**
+- **[Functions](Tutorial;-Functions)**
+- **[Homeworld Discord](https://discord.gg/homeworld) (see `#hwrm-modding`)**
