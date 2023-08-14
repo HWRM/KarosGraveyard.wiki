@@ -11,6 +11,8 @@ addCustomCode(NewShipType, "path/to/script.lua", "onLoad", "onCreate", "onUpdate
 
 Allows custom Lua code to be run when certain lifecycle hooks are triggered for a given ship type.
 
+`addCustomCode` is called in a `.ship` file, `kus_dronefrigate.ship` contains an example of this.
+
 These are:
 - `load`: Generally not so useful, load accepts no parameters and appears to run during the loading screen. The best we can do here is to create a sobgroup or something.
 - `create`: The first of the big three, `create` is called when a level finishes loading and a ship is spawned, or when a ship is constructed, or is manually spawned in through a script, etc.
