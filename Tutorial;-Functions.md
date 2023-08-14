@@ -31,6 +31,39 @@ end
 myFunction(10, "hello"); -- '10, hello' will appear in `HwRM.log`
 ```
 
+Functions are especially relevant to perform tasks which will appear many times in your code:
+
+```lua
+function add(a, b)
+  return a + b;
+end
+
+add(1, 4); -- 5
+add(7, -3); -- 4
+add(add(1, 2), 5); -- 8
+```
+
+### Returning
+
+The `return` keyword is used to exit a function at a specific point. A function may return nothing (`nil`), or one or more values (like our `add` function returns a number).
+
+```lua
+function foo()
+  local rand = random(); -- random value between 0 and 1
+  if (rand < 0.5) then
+     return "a", "b", 10;
+  end
+end
+
+-- either "a", "b", 10
+-- or nil, nil, nil
+a, b, c = foo();
+```
+
+In the above case, the function `foo` has a 50% chance to return three values (`"a"` `"b"` and `10`). If this chance doesn't occur, it implicitly returns `nil` (which is what any function with no explicit `return` statement returns on its last line).
+
+### Function Variables
+
 Functions are 'first class' entities in Lua, meaning you can store them in variables and pass them around:
 
 ```lua
