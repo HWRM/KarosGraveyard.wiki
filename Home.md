@@ -3,20 +3,14 @@ The Homeworld Remastered Karos Graveyard is the largest modding wiki for Homewor
 Make sure to use the Search feature (read [this short guide](Tutorial;-Navigating-Karos-Wiki-(Search))), it is automatically kept up-to-date and comprehensive, whereas the reference pages below are not guaranteed to be up-to-date.
 
 ### Reference
-- [Wiki](Wiki-Reference)
-- [Tutorials](Tutorial-Reference)
-- [Documentation](Documentation-Reference)
-- [Dictionary](Dictionary-Reference)
-- [Resources](Resource-Reference)
-- [Tools](Tool-Reference)
-- [Links](Links)
+- **[Tools](Tool-Reference)**
+- **[Links](Links)**
 
 ### Scripting
-- [Functions](Function-Reference)
-- [User Functions](UserFunction-Reference)
-- [Scopes](Scope-Reference)
-- [Variables](Variable-Reference)
-- [Dumps](Dump-Reference)
+- **[Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html)**
+- **[Custom Coding](Tutorial;-Custom-Coding)**
+- **[Functions](Tutorial;-Functions)**
+- **[Homeworld Discord](https://discord.gg/homeworld) (see `#hwrm-modding`)**
 
 ### News
 2022-09-22: Gearbox forums were recently taken offline, however an archive is available [here](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-Gearbox-Software-Forums). --Cloaked
