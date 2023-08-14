@@ -31,6 +31,60 @@ end
 myFunction(10, "hello"); -- '10, hello' will appear in `HwRM.log`
 ```
 
+Tables have a special syntax for functions which are considered 'methods' of the table:
+
+```lua
+my_thing = {
+  ["val"] = 10,
+};
+
+function my_thing:doSomething()
+  print("table val is " .. tostring(self.val));
+end
+
+my_thing:doSomething();
+```
+
+A method is defined and invoked using the colon access operator (`:`) as opposed to the regular dot (`.`).
+
+A table _method_ always has an implicit first parameter, `self`. This is just the table which hosts the method being called.
+
+If you call a method with normal dot syntax, the `self` parameter is not supplied:
+
+```lua
+my_thing = {
+  ["val"] = 10,
+};
+
+-- there is an invisible first parameter, 'self', which is typically the host table ('my_thing' in this case)
+function my_thing:doSomething()
+  print("table val is " .. tostring(self.val));
+end
+
+my_thing:doSomething(); -- prints as expected
+my_thing.doSomething(); -- error, 'self' is nil
+my_thing.doSomething(my_thing); -- same as the first call using colon syntax
+
+my_other_thing = {};
+my_thing.doSomething(my_other_thing); -- we can get rather arcane and start redefining the semantic meaning of 'self', but its almost always not a good idea
+```
+
+You can write this without the fancy syntax of course:
+
+```lua
+my_thing = {
+  ["val"] = 10,
+};
+
+function doSomething(tbl)
+  print("table val is " .. tostring(tbl.val));
+end
+
+doSomething(my_thing);
+```
+
+This just means the function is 'free', as in it is not associated with any particular table. Calling a method with dot syntax instead of a colon is a way to disassociate the method with its host table (`self` will be nil).
+
 #### See Also
 
 - [First Steps](Tutorial;-First-Steps) for an introduction to modding in general.
