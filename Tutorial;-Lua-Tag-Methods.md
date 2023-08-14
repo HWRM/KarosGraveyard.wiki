@@ -1,4 +1,4 @@
-# Tags
+# Tag Methods
 
 Lua 4's tag sytem is fairly arcane, and [the manual](https://www.lua.org/manual/4.0/manual.html#4.8) is (in my opinion), really not helpful at all.
 
