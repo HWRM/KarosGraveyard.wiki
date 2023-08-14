@@ -20,7 +20,5 @@ SobGroup_SetInherentVisibility("my-group", 0, VisFull);
 | `VisFull`        | `2`       | The group is fully visible always. |
 
 #### Related Pages
-- [Variable Reference](Variable-Reference)  
+ 
 - [`SobGroup_SetInherentVisibility`](Function;-SobGroup_SetInherentVisibility)
-
-## Comments
