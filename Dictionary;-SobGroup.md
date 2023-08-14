@@ -23,7 +23,9 @@ SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.
 
 ### Trying to select a ship instead of a group
 
-**❌ There is [no way to select an individual ship](Tutorial;-Custom-Coding#unique-advantages) unless you can filter for it exactly**
+**❌ There is [no way to select an individual ship](Tutorial;-Custom-Coding#unique-advantages) unless you can filter for it exactly.**
+
+The exception will be when using customcode, as the hook functions first argument will be a group with only the callee ship inside (_unless_ that ship is in a squadron i.e Hiigaran interceptors).
 
 In general, you are expected to only perform group actions on the members of a SobGroup. Given a group with ships inside, there is **no way to iterate over them**, nor is there any way to, say, pick the 'first' of these ships. Such a thing is not possible:
 
