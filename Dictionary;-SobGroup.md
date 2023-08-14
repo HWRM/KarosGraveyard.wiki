@@ -21,4 +21,5 @@ SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.
 ```
 
 `"Player_Ships<index>"` is the (hardcoded) name of the sobgroup containing all *active* ships belonging to a player, where `<index>` is the index number of a player, i.e `"Player_Ships0"` would contain all active ships of player 0.
+
 Note: `"Player_Ships<index>"` does not contain ships that are docked or in hyperspace.
