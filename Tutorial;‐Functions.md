@@ -6,7 +6,7 @@ Functions are "self contained" modules of code that accomplish a specific task. 
 
 Scripts for HWRM need to make use of the predefined stock functions to do anything.
 
-**💡 Make good use of the [wiki's search features](Tutorial;-Navigating-Karos-Wiki-(Search)). Avoid the 'reference' pages, as these are not being maintained.**
+**💡 Make good use of the [wiki's search features](Tutorial;-Navigating-Karos-Wiki-(Search)) to find functions. Avoid the 'reference' pages, as these are not being maintained.**
 
 There are maaany such functions, most of which are prefixed indicating their usage:
 
