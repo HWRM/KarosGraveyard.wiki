@@ -31,6 +31,18 @@ end
 myFunction(10, "hello"); -- '10, hello' will appear in `HwRM.log`
 ```
 
+Functions are 'first class' entities in Lua, meaning you can store them in variables and pass them around:
+
+```lua
+-- store the function reference in 'my_fn'
+local my_fn = function()
+end
+
+doSomethingElseThenCall(my_fn);
+```
+
+Keep in mind that the value stored in `my_fn` is the _memory address_ of the function, not the function itself. As such, functions are also 'reference types', along with tables and userdata.
+
 ### Methods
 
 Tables have a special syntax for functions which are considered 'methods' of the table:
