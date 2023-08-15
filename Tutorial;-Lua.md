@@ -227,17 +227,23 @@ We can use tables primarily to store key-value pairs:
 
 ```lua
 -- the syntax for key-value pairs in a table is
--- 'key = value,', i.e 'x = 10,'
+-- 1.: 'key = value,', i.e 'x = 10,'
+-- 2.: [<stringifyable>] = value
 
 t = {
-  x = 10,
+  x = 10, -- 'x' is a string
   y = 20,
-  z = "hi" -- you can omit the final comma if you wish
+  z = "hi",
+  ['hello!'] = 100,
+  [9 + 10] = "twenty one", -- the number result of 9+10 can be cast to a string automatically
+  t = {} -- you can omit the final comma if you wish
 };
 
 t['x']; -- 10
 t['z']; -- 'hi'
 t['a']; -- nil
+t[19]; -- 'twenty one'
+t['t']; -- 'Table: <memory address>'
 ```
 
 You can access a table's **string** keys with 'dot notation' too:
@@ -302,12 +308,9 @@ t = {
 t['x'] = 1000;
 
 getn(t); -- 3, the 'x' key is not 'indexed'
-
--- getn also modifies the table...
-t['n']; -- 3
 ```
 
-This function is pretty messy as it literally modifies the table to add an 'n' field (which is the length it calcuated). You might define your own length calc function to avoid this odd design choice on Lua's part:
+This function is fine, but not including keyed values in the 'length' of a table is somewhat confusing. You might define your own length calc function to avoid this odd design choice on Lua's part:
 
 ```lua
 function tblLength(tbl)
@@ -365,11 +368,11 @@ print(t1); -- something like 'table: 0x55b8a7287f80'
 
 t2 = {};
 -- so using a table as another table's key:
-t1[t2] = 10;
+t1[t2] = 10; -- use this empty table as a key to the value 10
 -- is the same as
 t1["table: 0x55b8a7287f80"] = 10;
 
--- hence, this is nil (even though t2 is an empty table too):
+-- hence, this is nil (even though t2 is an empty table, so we might expect it to index the value 10):
 t1[{}];
 ```
 
