@@ -55,7 +55,7 @@ t = {
   45,
   50
 };
-t['x'] = 10; -- can't mix keyed and unkeyed in the same assignment
+t['x'] = 10; -- can't mix keyed and unkeyed in the same assignment (no discernable reason)
 
 t['x']; -- 10
 t[0]; -- nil
@@ -64,13 +64,43 @@ t[2]; -- 45
 t[3]; -- 50
 ```
 
+Tables with _only_ indexes and no keys are referred to sometimes as 'arrays', although this is a rather misleading name, as most of the traditional properties of 'array' types from other languages.
+
 **💡 Keep in mind that Lua tables begin their indexing at `1`, rather than `0` as seen is almost any other language.**
 
-Tables with _only_ indexes and no keys are referred to sometimes as 'arrays', although this is rather misleading.
+Tables as arrays are generally used with the three functions [`getn`](Function;-getn), [`tinsert`](Function;-tinsert), and [`tremove`](Function;-tremove):
+
+```lua
+arr = {};
+
+tinsert(arr, 10);
+tinsert(arr, "world");
+
+getn(arr); -- 2 ({ [1] = 10, [2] = "world", n = 2 })
+
+-- call with 3 args:
+tinsert(arr, 2, "hello"); -- ({ [1] = 10, [2] = "hello", [3] = "world", n = 3 })
+
+tremove(arr, 2); -- ({ [1] = 10, [2] = "world", n = 2 })
+```
+
+Note that [`tinsert`](Function;-tinsert) and [`tremove`](Function;-tremove) both add a key to the table, `"n"`, which is used to track the length of the array (aka the number of indices). [`getn`](Function;-getn) is just a getter for this key (and creates it if it doesn't exist).
+
+Since [`getn`](Function;-getn) only provides the length of the 'array' portion of a table, we are left to our own devices to make a function which can measure the 'entire' length of the table, keys and all:
+
+```lua
+function tblLength(tbl)
+  local len = 0;
+  for _, _ in tbl do
+    len = len + 1;
+  end
+  return len;
+end
+```
 
 ### Looping Over a Table
 
-Iterating (looping) over a table's contents can be done in Lua 4 using the `for` syntax like so:
+Iterating (looping) over a table's contents can be done in Lua 4 using the `for` syntax like so (or using [`foreach`](Function;-foreach)):
 
 ```lua
 t = {
@@ -81,11 +111,16 @@ t = {
 t['x'] = 10;
 
 for key, value in t do
-  -- stuff...
+  print("[" .. key .. "]: " .. tostring(value));
 end
+
+-- you can also use the `foreach` function:
+foreach(t, function (key, value)
+  print("[" .. key .. "]: " .. tostring(value));
+end);
 ```
 
-You can get the length of a table's _indexed_ keys using the [`getn`](Function;-getn) function:
+Iterating over an array's indices (and excluding any other keys which may exist on the table) is done with a range based loop and [`getn`](Function;-getn) (or [`foreach`](Function;-foreach)):
 
 ```lua
 t = {
@@ -95,10 +130,18 @@ t = {
 };
 t['x'] = 1000;
 
-getn(t); -- 3, the 'x' key is not 'indexed'
+for idx = 1, getn(t) do
+  local value = t[idx];
+  print("[" .. idx .. "]: " .. tostring(value));
+end
+
+-- you can also use the `foreachi` function:
+foreachi(t, function (idx, value)
+  print("[" .. idx .. "]: " .. tostring(value));
+end);
 ```
 
-This function is fine, but not including keyed values in the 'length' of a table is somewhat confusing. You might define your own length calc function to avoid this odd design choice on Lua's part:
+This is fine, but not including keyed values in the 'length' of a table is somewhat confusing. You might define your own length calc function to avoid this odd design choice on Lua's part:
 
 ```lua
 function tblLength(tbl)
