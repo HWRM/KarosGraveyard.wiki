@@ -62,7 +62,7 @@ a, b, c = foo();
 
 In the above case, the function `foo` has a 50% chance to return three values (`"a"` `"b"` and `10`). If this chance doesn't occur, it implicitly returns `nil` (which is what any function with no explicit `return` statement returns on its last line).
 
-### Function Variables
+### Functions As Variables
 
 Functions are 'first class' entities in Lua, meaning you can store them in variables and pass them around:
 
@@ -75,6 +75,44 @@ doSomethingElseThenCall(my_fn);
 ```
 
 Keep in mind that the value stored in `my_fn` is the _memory address_ of the function, not the function itself. As such, functions are also 'reference types', along with tables and userdata.
+
+### `arg` and Variadic Functions
+
+**A _variadic_ function is a function with a _variable amount of arguments_.**
+
+Usually, a function statement defines the function's parameter list literally. However, there is a special syntax `...`, which acts as a 'catch all' parameter:
+
+```lua
+fixed = function (a, b)
+  -- this function with two defined params, and no more
+end
+
+variadic = function (a, b, ...)
+ -- this function with two defined params, and one OR MORE extra arguments
+end
+```
+
+The unbounded list of arguments which are caught by the `...` are stored in an implicit parameter, `arg`:
+
+```lua
+-- f is a function which prints the number of 'extra' arguments it received
+f = function (a, b, ...)
+  print(getn(arg));
+end
+
+f(); -- prints nil
+f(1, 2); -- stil nil, a and b are fixed arguments so not included in `arg`
+f(1, 2, 3); -- 1
+f(1, 2, 3, 4, 5, 6); -- 4
+```
+
+A function can have only extra arguments and no fixed ones:
+
+```lua
+function (...)
+  -- arguments on `arg`
+end
+```
 
 ### Methods
 
@@ -130,9 +168,11 @@ end
 doSomething(my_thing);
 ```
 
-This just means the function is 'free', as in it is not associated with any particular table. Calling a method with dot syntax instead of a colon is a way to disassociate the method with its host table (`self` will be nil).
+This just means the function is 'free', as in it is not associated with any particular table.
 
-#### See Also
+
+
+### See Also
 
 - [First Steps](Tutorial;-First-Steps) for an introduction to modding in general.
 - [Custom Coding](Tutorial;-Custom-Coding) for an introduction to custom scripting for ships
