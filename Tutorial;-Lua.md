@@ -267,6 +267,15 @@ Also of note is the [`doscanpath`](Function;-doscanpath) function, which will lo
 
 **❌ As previously noted, most other Lua resources will tell you to load files using functions like `dofile`, `require`, and others. None of these exist for HWRM's Lua 4 (except `dofile` which is occasionally available).**
 
+**💡 [HWRM provides 'relative' file pathing](Tutorial;-Relative-File-Paths), which is essential for importing files!**
+
 ## Scripting for HWRM
 
-In general, the most time-consuming scripting will be non-trivial (i.e not something like simply defining a ship as seen in a `.ship` file). Perhaps you are writing [Rules](Dictionary;-GameRule) for a campaign script, or doing some fancy custom behavior for a ship using [customcode](Function;-addCustomCode). In all these cases, the primary concepts to understand are [Rules](Dictionary;-GameRule), [SobGroups](Dictionary;-SobGroup), [Players](Dictionary;-Player), and the stock function library (explore it here on Karos using the [search functionality](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-Navigating-Karos-Wiki-(Search))).
+In general, the most time-consuming scripting will be non-trivial (i.e not something like simply defining a ship as seen in a `.ship` file).
+
+Perhaps you are writing [Rules](Dictionary;-GameRule) for a campaign script, or doing some fancy custom behavior for a ship using [customcode](Function;-addCustomCode). In all these cases, the primary concepts to understand are:
+- [Rules](Dictionary;-GameRule)
+- [SobGroups](Dictionary;-SobGroup)
+- [Players](Dictionary;-Player)
+
+And the **stock function library** (explore it here on Karos using the [search functionality](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-Navigating-Karos-Wiki-(Search))).
