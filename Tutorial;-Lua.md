@@ -246,7 +246,7 @@ t[19]; -- 'twenty one'
 t['t']; -- 'Table: <memory address>'
 ```
 
-You can access a table's **string** keys with 'dot notation' too:
+You can access a table's keys with 'dot notation' too:
 
 ```lua
 t = {
@@ -260,25 +260,9 @@ t.hello; -- 20
 t.20; -- error: illegal syntax
 ```
 
-You can cast values into strings if you want to use them as table keys:
+💡 Note that you may only use dot notation with keys which could otherwise be a valid 'identifier', which just means you could otherwise have used it as a variable name.
 
-```lua
-n = 50;
-
-t = {
-  x = 10,
-  ['y'] = 20,
-  [n] = 30
-};
-
-t.x; -- 10
-t.y; -- 20
-t[50]; -- 30 (the value of n, 50, was used as the table key)
-t[n]; -- 30
-t.n; -- nil, the string 'n' is not used as the key
-```
-
-Table values may also be _unkeyed_, which causes Lua to automatically assign the value to an _index_ key instead:
+Table values may also be _unkeyed_, which causes Lua to automatically assign the value to an _index_ instead:
 
 ```lua
 t = {
@@ -296,6 +280,23 @@ t[3]; -- 50
 ```
 
 💡 Keep in mind that Lua tables begin their indexing at `1`, rather than `0` as seen is almost any other language.
+
+Tables with _only_ indexes and no keys are referred to sometimes as 'arrays', although this is rather misleading.
+
+Iterating (looping) over a table's contents can be done in Lua 4 using the `for` syntax like so:
+
+```lua
+t = {
+  "hello",
+  45,
+  50
+};
+t['x'] = 10;
+
+for key, value in t do
+  -- stuff...
+end
+```
 
 You can get the length of a table's _indexed_ keys using the [`getn`](Function;-getn) function:
 
@@ -342,21 +343,6 @@ t['1'] = 500;
 
 t[1]; -- 10
 t['1']; -- 500
-```
-
-Iterating (looping) over a table's contents can be done in Lua 4 using the `for` syntax like so:
-
-```lua
-t = {
-  "hello",
-  45,
-  50
-};
-t['x'] = 10;
-
-for key, value in t do
-  -- stuff...
-end
 ```
 
 When a table is used as a value, Lua instead returns the memory address of the table. This can be a little surprising:
