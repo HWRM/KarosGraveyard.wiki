@@ -120,7 +120,7 @@ foreach(t, function (key, value)
 end);
 ```
 
-Iterating over an array's indices (and excluding any other keys which may exist on the table) is done with a range based loop and [`getn`](Function;-getn) (or [`foreach`](Function;-foreach)):
+Iterating over an array's indices (and excluding any other keys which may exist on the table) is done with a range based loop and [`getn`](Function;-getn) (or [`foreachi`](Function;-foreachi)):
 
 ```lua
 t = {
