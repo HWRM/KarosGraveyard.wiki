@@ -221,7 +221,7 @@ n = tonumber("11", 12); -- 13, as 11 in base 12 is 13 in base 10
 
 Tables are Lua's only data structure, and are just [associate arrays](https://brilliant.org/wiki/associative-arrays/) (key-value pairs).
 
-See more about tables [here](Tutorial;-Tables).
+See a guide on tables [here](Tutorial;-Tables).
 
 #### `function`
 
