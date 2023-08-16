@@ -1,6 +1,6 @@
-# Player
-
 💡 This definition is pulled from a larger [tutorial](Tutorial;-Custom-Coding#players).
+
+**In the scripts, we only talk about a player's _index_, which is a `number` type.**
 
 Players are a predefined list, as set out in the `.level` file (although not all of the available player slots need be filled).
 
