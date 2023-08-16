@@ -25,7 +25,7 @@ SobGroup_SetInherentVisibility("my-group", 0, 2);
 | **Param**       | **Type**       | **Description**                                                             |
 |-----------------|----------------|-----------------------------------------------------------------------------|
 | `target_group`  | `string`       | The sobgroup who's inherent visibility will be changed for `target_player`. |
-| `target_player` | [`Player`](Dictionary;-Player) (`number`) | The index of the player who will have their inherent vision of `target_group` changed.   |
+| `target_player` | [`Player`](Dictionary;-Player) (`number`)    | The index of the player who will have their inherent vision of `target_group` changed.   |
 | `visibility`    | [`Visibility`](Variable;-Visibility) (`number`) | The visibility rules to apply to the `target_group` for the `target_player`. |
 
 #### Returns
