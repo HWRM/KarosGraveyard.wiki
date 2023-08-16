@@ -1,8 +1,8 @@
-### **SobGroup_SetInherentVisibility(\<target_group\>, \<target_player\>, [\<visibility\>](Variable;-Visibility))**
+### **SobGroup_SetInherentVisibility(\<target_group\>, [\<target_player\>](Dictionary;-Player), [\<visibility\>](Variable;-Visibility))**
   
 #### Description
 
-Sets the 'inherent' [visibility](Variable;-Visibility) of all ships in `target_group`, according to the third parameter `visibility`, _for the specified `target_player`_.
+Sets the 'inherent' [visibility](Variable;-Visibility) of all ships in `target_group`, according to the third parameter `visibility`, _for the specified [`target_player`](Dictionary;-Player)_.
 
 'Inherent' refers to the group's visibility in the _absence of any friendly sensors_ which may reveal the ship. Sensors will reveal a ship who's inherent visibility is 'none', for example.
 
@@ -25,7 +25,7 @@ SobGroup_SetInherentVisibility("my-group", 0, 2);
 | **Param**       | **Type**       | **Description**                                                             |
 |-----------------|----------------|-----------------------------------------------------------------------------|
 | `target_group`  | `string`       | The sobgroup who's inherent visibility will be changed for `target_player`. |
-| `target_player` | `number`       | The index of the player who will have their inherent vision of `target_group` changed.   |
+| `target_player` | [`Player`](Dictionary;-Player) (`number`) | The index of the player who will have their inherent vision of `target_group` changed.   |
 | `visibility`    | [`Visibility`](Variable;-Visibility) (`number`) | The visibility rules to apply to the `target_group` for the `target_player`. |
 
 #### Returns
