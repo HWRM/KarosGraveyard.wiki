@@ -1,6 +1,6 @@
 ### The Problem
 
-When telling a function such as [`dofilepath`](Function;-dofilepath)/[`doscanpath`](Function;-doscanpath), the function needs to know the exact location of the file.
+When calling a function such as [`dofilepath`](Function;-dofilepath)/[`doscanpath`](Function;-doscanpath), the function needs to know the exact location of the file.
 
 This is _usually_ allowed to be an **"absolute file path"**, which begins at the system's root. Absolute paths might look like:
 
