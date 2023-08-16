@@ -90,9 +90,9 @@ Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think i
 
 ### Pages Names
 
-- New pages should be named like similar existing pages. The typical format is "Category;-Page-Name".
-- Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page "Function;-addCamera" and it will display as "Function; addCamera" on GitHub.
-- Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Run a mass find a replace like so: ](OldPageName) to ](NewPageName)
+- New pages should be named like similar existing pages. The typical format is `"Category;-Page-Name"`.
+- Use dashes rather than spaces. The GitHub site will then display the dashes as spaces. For example name a page `"Function;-addCamera"` and it will display as `"Function; addCamera"` on GitHub.
+- Renaming a page will break links to that page. So to rename an established page, edit the wiki locally with git. Then use a text editor to update links to the page. Run a mass find a replace like so: `](OldPageName)` to `](NewPageName)`
   - Note: This will create a fresh page with no prior revision history.
 
 ### Page Categories
@@ -102,12 +102,12 @@ Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think i
 
 ### Function Pages
 
-- Format function pages like the [SobGroup_SetInherentVisibility](Function;-SobGroup_SetInherentVisibility) page.
+- Format function pages like the [`SobGroup_SetInherentVisibility`](Function;-SobGroup_SetInherentVisibility) or [`doscanpath`](Function;-doscanpath) pages.
   - At the bottom of the page, list all scopes that include the function.
 
 ### Variable Pages
 
-- Format new Variable pages using formatting similar to [here](Variable;-Commands)
+- Format new Variable pages using formatting similar to [Visibility](Variable;-Visibility) or [Commands](Variable;-Commands)
 
 ### Placeholders
 
