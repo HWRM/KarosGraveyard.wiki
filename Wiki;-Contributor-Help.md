@@ -1,20 +1,33 @@
 
 ## Editing Pages
+
 ### On the Website
+
 First Sign up for a GitHub account. Then you can click Edit in the upper right of any page.
 
 ### In GitHub Desktop
-Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.  
-URL: https://github.com/HWRM/KarosGraveyard.wiki.git  
+
+Download the [GitHub Desktop](https://desktop.github.com/) GUI application. Click File, Clone repository, select the URL tab, paste the following URL, and click Clone.
+
+- URL: `https://github.com/HWRM/KarosGraveyard.wiki.git`
+
+  
 All the wiki pages will be downloaded to your hard drive. You can open them up in any text editor such as [VS Code](https://code.visualstudio.com/) or Notepad++ to make changes. Once your ready to upload your changes, open GitHub Desktop. Click Fetch origin and Pull any changes from other contributors. Then click Commit to master and Push your changes to the site.
-Note: [VS Code](https://code.visualstudio.com/) allows you to click internal page links to open them in the text editor. If you haven't tried it, its a big upgrade from older text editors like Notepad++.
+
+**💡 Note: [VS Code](https://code.visualstudio.com/) allows you to click internal page links to open them in the text editor. If you haven't tried it, its a big upgrade from older text editors like Notepad++.**
 
 ### In Another Git Application
+
 The wiki itself is a git repository. So you can clone it with any git application, edit the text files locally/offline, and push it back to the website.  
-Git Command: $ git clone https://github.com/HWRM/KarosGraveyard.wiki.git
+
+Git Command:
+```
+git clone https://github.com/HWRM/KarosGraveyard.wiki.git
+```
 
 
 ## GitHub Formatting
+
 This wiki uses GitHub's Markdown syntax, which is very simple and easy to use.
 - [Markdown Basics](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 - [Markdown Details](https://guides.github.com/features/mastering-markdown/)
@@ -35,13 +48,17 @@ addCamera("camera2", { -5347.623, 0, -5815.865, } , { -3735.116, 2199.638, -3459
 ````
 produces:
 
-```
+```lua
 addCamera("camera2", { -5347.623, 0, -5815.865, } , { -3735.116, 2199.638, -3459.261, })
 ```
 
 ### Line Breaks
-In Markdown, two spaces must be added at the end of a line to create a line break. Otherwise back to back text lines are combined into one line when rendered. Please do not use the HTML `<br>` tag on this wiki.  
-Note: Its recommended to enable "render whitespace characters" in your text editor.  
+
+In Markdown, two spaces must be added at the end of a line to create a line break. Otherwise back to back text lines are combined into one line when rendered.
+
+**❌ Please do not use the HTML `<br>` tag on this wiki!**
+
+**💡 Note: Its recommended to enable "render whitespace characters" in your text editor.**
 ```
 Hello
 World
@@ -69,6 +86,7 @@ Hello
 World
 
 ### Table of Contents
+
 To automatically generate a table of contents at the top of a long page, use one of these text editor solutions:
 - VS Code: https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
 - Vim: https://github.com/mzlogin/vim-markdown-toc
@@ -123,11 +141,19 @@ Placeholders are used when a variable or value can take many names or values. A 
 
 ### Variable Types and Descriptions
 
-Many pages still use hungarian notation; instead please enumerate variable types clearly (i.e a table for a functions params like [this](Function;-SobGroup_SetInherentVisibility#arguments)). Hungarian is usually used very poorly and makes variable names (somewhat) harder to read. As a reference tool, pages on Karos should be as clear and unambiguous as possible. Hungarian is also not well suited for type declaration, and is intended to indicate a variable's _semantic_ meaning. [Here is an excellent piece](https://ericlippert.com/2003/09/12/whats-up-with-hungarian-notation/) on the use and misuse of Hungarian.
+Many pages still use hungarian notation; this is fairly harmless but also pretty unecessary. We want to be enumerating params or varibles clearly with tables with **name**, **type**, and **description** headers, or something to that effect. See pages like [`SobGroup_SetInherentVisibility`](Function;-SobGroup_SetInherentVisibility), [`Variable; Visibility`](Variable;-Visibility), or [`Variable; Commands`](Variable;-Commands).
 
 ### General Guidelines
 
 - Notes and tips should be preceded by "Note:" or "Tip:".
+  - use emojis veery sparsely, but something like `**💡 Note: ...**` is nice for this purpose:
+
+**💡 Note: This is pretty noticeable!**
+
+**❌ Warning: This function totally doesn't work!**
+
+etc..
+
 - You can add relevent discussion forum links at the end of each page in the **Related Pages** section.
 - Update broken links to use archive.org like so: `[Link Text](http://web.archive.org/*/relicnews.com)`
 
