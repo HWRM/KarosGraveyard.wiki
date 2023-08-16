@@ -26,7 +26,7 @@ player:PLAYERCFG.lua
 
 These paths begin with a _prefix_, which is always in the form `<location>:` (with a colon). These locations are aliases for absolute paths, and are also guaranteed to work the same way regardless of where in the filesystem your code is running.
 
-💡 When used by modded files, the `data:` alias (any any subdirectory aliases such as `locale:`) refers to the **root directory of your mod**. This makes `data:` extremely useful when using [`dofilepath`](Function;-dofilepath)/[`doscanpath`](Function;-doscanpath) to load other files from the stock library of files or from your own custom modded files.
+**💡 When used by modded files, the `data:` alias (and any subdirectory aliases such as `locale:`) refers to the **root directory of your mod**. This makes `data:` extremely useful when using [`dofilepath`](Function;-dofilepath)/[`doscanpath`](Function;-doscanpath) to load other files from the stock library of files or from your own custom modded files.**
 
 The following is a table of availble path aliases (the root directory is always the `Homeworld` directory).
 
