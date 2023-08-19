@@ -163,7 +163,7 @@ local s = state();
 
 print(s.a); -- 'foo'
 print(s.b); -- '10'
-print(tostring(s.c)); -- table: <table hash>
+print(tostring(s.c)); -- table: <table address>
 print(s.c.d); -- '1'
 ```
 
