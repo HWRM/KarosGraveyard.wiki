@@ -68,6 +68,8 @@ addCustomCode("data:ship/hgn_torpedofrigate/hgn_torpedofrigate.lua", "load", "cr
 
 In order, we pass the script location, the four hook functions, the string name of the first param (`group`), and finally we pass the interval at which the `update` hook will be called (in seconds).
 
+**💡 When you hook a ship up with customcode, these functions will be run for _every ship of that type!_ If ten scouts are calling their `update` hook, your code will be executed ten times, once for each.**
+
 ### Example: auto-repair vettes
 
 If you read the [next section](#unique-advantages), we will try to create a script from a more ambiguous scope, and will be _unable_ to implement the following:
