@@ -39,7 +39,7 @@ end
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.ship
 
-addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "update", "", "kus_repaircorvette", 1);
+addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "update", "", "kus_repaircorvette", 1);
 ```
 
 You'll notice we don't need to provide all the hooks if we don't plan to use them. We can also name the hooks and the sobgroup anything we like:
