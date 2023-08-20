@@ -54,7 +54,7 @@ end
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.ship
 
-addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "myUpdateFunction", "", "kus_repvette", 1);
+addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "myUpdateFunction", "", "kus_repvette", 1);
 ```
 
 #### Arguments
