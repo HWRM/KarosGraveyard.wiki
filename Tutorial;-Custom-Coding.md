@@ -62,7 +62,7 @@ All of this is set up in the `hgn_torpedofrigate.ship` file:
 ```lua
 -- stuff...
 
-addCustomCode("data:ship/hgn_torpedofrigate/hgn_torpedofrigate.lua", "load", "create", "update", "destroy", "hgn_torpedofrigate", 1);
+addCustomCode(NewShipType, "data:ship/hgn_torpedofrigate/hgn_torpedofrigate.lua", "load", "create", "update", "destroy", "hgn_torpedofrigate", 1);
 ```
 > See [addCustomCode](Function;-addCustomCode)
 
@@ -90,7 +90,7 @@ end
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.ship
 
-addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "update", "", "kus_repaircorvette", 1);
+addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "update", "", "kus_repaircorvette", 1);
 ```
 
 You'll notice we don't need to provide all the hooks if we don't plan to use them. We can also name the hooks and the sobgroup anything we like:
@@ -105,7 +105,7 @@ end
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.ship
 
-addCustomCode("data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "myUpdateFunction", "", "kus_repvette", 1);
+addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua", "", "", "myUpdateFunction", "", "kus_repvette", 1);
 ```
 
 The casing _does_ matter!
