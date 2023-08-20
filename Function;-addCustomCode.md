@@ -63,7 +63,7 @@ addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua"
 | **Param**      | **Type**       | **Description**                                                                    |
 |----------------|----------------|------------------------------------------------------------------------------------|
 | `ship_type`    | `UserData`     | This should probably always be `NewShipType`.     |
-| `path_to_script` | `string` | A path to the Lua script containing the hook functions. Paths are like `"data:scripts/my-script.lua"`. |
+| `path_to_script` | `string` | A path to the Lua script containing the hook functions. Paths are like `"data:scripts/my-script.lua"`. See [this tutorial on file paths.](Tutorial;-Relative-File-Paths) |
 | `load_fn`      | `string` | The name of a function globally defined somewhere in the script referenced by `path_to_script`.         |
 | `create_fn`      | `string` | See `load_fn`. Additionally, this function will be passed three parameters: a custom [SobGroup](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-SobGroup) containing the newly created squadron of ships, the player index of the player who owns the new group, and the unique ship id used by the squad (squads usually only contain one ship, only HW2 strike break this rule).        |
 | `update_fn`      | `string` | Same as `create_fn`.          |
