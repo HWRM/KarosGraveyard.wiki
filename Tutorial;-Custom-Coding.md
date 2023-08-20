@@ -161,7 +161,7 @@ This function will return damaged player ships in a 2000 unit radius... of the _
 
 ![image](https://user-images.githubusercontent.com/17747768/174634795-9e827ba6-2667-4efc-a4f1-339cf8b2cfe1.png)
 
-Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, it is a unique perk.
+Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, it is a unique perk. [There are some workarounds](Dictionary;-SobGroup#trying-to-select-a-ship-instead-of-a-group), but customcode is certainly the cleanest solution.
 
 See this problem solved with customcode [above](#example-auto-repair-vettes).
 
