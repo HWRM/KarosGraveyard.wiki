@@ -23,21 +23,7 @@ SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.
 
 ### Trying to select a ship instead of a group
 
-**❌ There is [no way to select an individual ship](Tutorial;-Custom-Coding#unique-advantages) unless you can filter for it exactly.**
+You can use [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange) to split a group of ships into a table. Alternatively, the first argument in a call to [a customcode hook](Function;-addCustomCode) will contain the individual callee ship (_unless_ that ship is in a squadron i.e Hiigaran interceptors).
 
-The exception will be when using customcode, as the hook functions first argument will be a group with only the callee ship inside (_unless_ that ship is in a squadron i.e Hiigaran interceptors).
-
-In general, you are expected to only perform group actions on the members of a SobGroup. Given a group with ships inside, there is **no way to iterate over them**, nor is there any way to, say, pick the 'first' of these ships. Such a thing is not possible:
-
-```lua
--- say we have a group 'my-group' with some ships inside
-
-for _, ship in SobGroup_Members('my-group') do -- this function doesn't exist :(
-  -- ...
-end
-```
-
-Many solutions have been cooked up by modders:
-- One of the oldest is [`SobGroup_SplitGroup`](UserFunction;-SobGroup_SplitGroup)
 - A framework like [`modkit`](https://github.com/Novaras/modkit/tree/master)
-  - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and keeps a global record of these ships, allowing them to be selected and modified as individuals
+  - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and keeps a global record of these ships, removing the need to manually split sobgroups into ship tables
