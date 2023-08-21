@@ -27,6 +27,7 @@ You can use [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByInd
 
 - A framework like [`modkit`](https://github.com/Novaras/modkit/tree/master)
   - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and keeps a global record of these ships, removing the need to manually split sobgroups into ship tables
+  - modkit also extends the sobgroup library with very useful functions like `SobGroup_Split`, `SobGroup_ToShips`, and `SobGroup_FromShips`
 
 ## Common Pitfalls
 
