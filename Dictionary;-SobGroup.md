@@ -60,6 +60,6 @@ Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 
 This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
 
-![image](https://user-images.githubusercontent.com/17747768/174634795-9e827ba6-2667-4efc-a4f1-339cf8b2cfe1.png)
+![image](https://github.com/HWRM/KarosGraveyard/assets/17747768/d94fe556-11d5-4fc8-9df9-854bb55a822f)
 
 💡 You can use [Custom Code](Function;-addCustomCode) to run functions for individual ships, or you can split a group into a table using [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange).
