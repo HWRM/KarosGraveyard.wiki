@@ -23,8 +23,6 @@ These are:
 
 The script passed as the second argument should contain the functions referenced afterward.
 
-[This can be extremely useful!](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-Custom-Coding)
-
 #### Example
 
 ```lua
