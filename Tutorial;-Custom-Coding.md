@@ -118,52 +118,7 @@ Customcode is not unique here; any mission scripts (where mission 'rules' are de
 
 > A workaround for this can be found [here](Tutorial;-Sharing-State-Between-Scopes), however.
 
-**💡 Customcode's _unique_ benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.**
-
-For example, the 'rules' scope is able to pick out an individual if there is only one of that ship on the map:
-
-```lua
--- creates a new sobgroup called 'player_mothership'
-SobGroup_Create("player_mothership");
--- fill group 'player_mothership' with ships from player '0', of type 'hgn_mothership'
-Player_FillShipsByType("player_mothership", 0, "hgn_mothership");
-```
-
-Even in this _most basic_ case, just selecting a ship is only possible _indirectly_ through filtering by some property that ship might have. In this case, we filter all the player 0 (human player) ships by their type property.
-
-As you try to perform more complex selections, everything starts to fall apart. Let's say I want any repair corvettes alive right now to search within 2000 units of themselves (as _indiviudals_) and to repair any damaged ships in that radius.
-
-We might try:
-
-```lua
--- creates a new sobgroup called 'player_repairs'
-SobGroup_Create("player_repairs");
--- fill group 'player_repairs' with ships from player '0', of type 'kus_repaircorvette'
-Player_FillShipsByType("player_repairs", 0, "kus_repaircorvette");
-
--- creates a new sobgroup called 'closeby_player_ships'
-SobGroup_Create("closeby_player_ships");
--- get player ships within 2000 units of 'player_repairs', store them in 'closeby_player_ships'
-Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
--- give them the repair command (they will start repairing any damaged ships)
-SobGroup_RepairSobGroup("player_repairs", "closeby_player_ships");
-```
-
-Sounds good on paper, but there is a fatal flaw: we selected _all_ the player repair vettes, and put them into a 'SobGroup'. Sobgroups are simply collections ('groups') of ships which you can only indirectly manipulate via the available `SobGroup_` functions.
-
-The flaw was this:
-
-```lua
-Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
-```
-
-This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
-
-![image](https://user-images.githubusercontent.com/17747768/174634795-9e827ba6-2667-4efc-a4f1-339cf8b2cfe1.png)
-
-Since individuals cannot be selected reliably normally, and customcode allows us to interact with the host ship individually, it is a unique perk. [There are some workarounds](Dictionary;-SobGroup#trying-to-select-a-ship-instead-of-a-group), but customcode is certainly the cleanest solution.
-
-See this problem solved with customcode [above](#example-auto-repair-vettes).
+**💡 Customcode's benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.**
 
 ## Functions, SobGroups, and Players
 
