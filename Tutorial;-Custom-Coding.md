@@ -2,7 +2,6 @@
 
 - [Using Customcode](#using-customcode)
 - [Example](#example-auto-repair-vettes)
-- [Unique Advantages of Customcode](#unique-advantages)
 - [SobGroups & Players](#functions-sobgroups-and-players)
 
 Custom code refers to scripts which are invoked for _ships_ during gametime. This is an extremely powerful tool which allows you have a ship call any arbitary script at various points in its lifetime.
@@ -109,16 +108,6 @@ addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua"
 ```
 
 The casing _does_ matter!
-
-## Unique advantages
-
-Customcode is _extremely_ useful! Most of the reason is that it lives in a _gametime_ scope, meaning any code we run in here will have access to the current state of the game in the moment it's run, which happens on events like ship creation, but most commonly through periodically invoked functions we can pass to the game.
-
-Customcode is not unique here; any mission scripts (where mission 'rules' are defined) are also gametime scripts, although these two types can't directly communicate with eachother. This is because they belong to different _'Scopes'_.
-
-> A workaround for this can be found [here](Tutorial;-Sharing-State-Between-Scopes), however.
-
-**💡 Customcode's benefit is that it allows the script being called to interact with the callee ship directly (or as close as can be). This is _possible_ in other scopes, but not for every scenario.**
 
 ## Functions, SobGroups, and Players
 
