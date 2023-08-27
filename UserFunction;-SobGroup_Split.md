@@ -58,7 +58,7 @@ local subgroups = SobGroup_Split(original_group); -- granularity = 1, so subgrou
 local close_distance = 10000;
 for _, subgroup in subgroups do
   local close_enemies = SobGroup_Fresh();
-  for _, player_index in { -1, 0, 1, 2, 3, 4, 5, 6, 7 } do -- all possible player indices
+  for player_index = -1, 7 do -- all possible player indices
     if (player_index ~= this_player_index) then -- skip the player in question
       local close_player_ships = SobGroup_Fresh();
       Player_FillProximitySobGroup(close_player_ships, player_index, subgroup, close_distance);
