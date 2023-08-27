@@ -4,8 +4,8 @@ By [Novaras](https://github.com/Novaras) aka [Fear](discordapp.com/users/1590897
 
 #### Requires
 
-- [SobGroup_Fresh](UserFunction;-SobGroup_Fresh)
-- [SobGroup_Clone](UserFunction;-SobGroup_Clone)
+- [`SobGroup_Fresh`](UserFunction;-SobGroup_Fresh)
+- [`SobGroup_Clone`](UserFunction;-SobGroup_Clone)
 
 ### Description
 
@@ -44,7 +44,7 @@ function SobGroup_Split(group, granularity)
 end
 ```
 
-> 📚 See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh) and [SobGroup_Clone](UserFunction;-SobGroup_Clone)
+> 📚 See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh) and [`SobGroup_Clone`](UserFunction;-SobGroup_Clone)
 
 ### Example
 
