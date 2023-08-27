@@ -6,6 +6,8 @@ _Moves_ `selection_count` amount of ships from `source_group` to `target_group`,
 
 It is not possible to know ahead of time the ordering of a SobGroup, so `begin_at` is mostly used for things like selecting a ship at a random index.
 
+[`SobGroup_Split`](UserFunction;-SobGroup_Split) may be a somewhat friendlier function.
+
 #### Example
 
 (See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).)
