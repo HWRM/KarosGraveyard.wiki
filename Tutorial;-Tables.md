@@ -64,7 +64,7 @@ t[2]; -- 45
 t[3]; -- 50
 ```
 
-Tables with _only_ indexes and no keys are referred to sometimes as 'arrays', although this is a rather misleading name, as most of the traditional properties of 'array' types from other languages.
+Tables with _only_ indexes and no keys are referred to sometimes as 'arrays', although this is a rather misleading name.
 
 **💡 Keep in mind that Lua tables begin their indexing at `1`, rather than `0` as seen is almost any other language.**
 
