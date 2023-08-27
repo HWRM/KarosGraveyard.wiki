@@ -34,7 +34,7 @@ function SobGroup_Split(group, granularity)
 	---@type string[]
 	local subgroups = {};
 
-	for i = 0, SobGroup_Count(group) - 1, granularity do
+	for i = 0, SobGroup_Count(group), granularity do
 		local subgroup = SobGroup_Fresh();
 		SobGroup_FillShipsByIndexRange(subgroup, group, i, granularity);
 		subgroups[i + 1] = subgroup;
