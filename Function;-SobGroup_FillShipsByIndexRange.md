@@ -1,31 +1,42 @@
-**SobGroup_FillShipsByIndexRange(\<sSobGroupOutName\>, \<sSobGroupName\>, \<fIndexBegin\>, \<fNumberOfShips\>)**
+**SobGroup_FillShipsByIndexRange(\<target_group\>, \<source_group\>, \<begin_at\>, \<selection_count\>)**
 
 #### Description
-Grab \<fNumberOfShips\> from \<sSobGroupName\>, start from \<fIndexBegin\>, and put them into \<sSobGroupOutName\>.
+
+_Moves_ `selection_count` amount of ships from `source_group` to `target_group`, beginning at `begin_at`. **This consumes `source_group`!**.
+
+It is not possible to know ahead of time the ordering of a SobGroup, so `begin_at` is mostly used for things like selecting a ship at a random index.
 
 #### Example
+
+(See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).)
+
 ```lua
-local iShip=0
-SobGroup_FillShipsByIndexRange(outGroup, inGroup, 0, 1)
-while(SobGroup_Empty(outGroup)==0)do
-    --do your job with outGroup
-    SobGroup_Clear(outGroup)
-    iShip=iShip+1
-    SobGroup_FillShipsByIndexRange(outGroup, inGroup, iShip, 1)
+local supports_group = SobGroup_Fresh();
+Player_FillShipsByType(supports_group, 0, "kus_supportfrigate");
+
+local individual_frigates = {};
+local end_index = SobGroup_Count(supports_group) - 1;
+for i = 0, end_index do
+  local subgroup = SobGroup_Fresh();
+  SobGroup_FillShipsByIndexRange(subgroup, supports_group, i, 1);
+  individual_frigates[i + 1] = subgroup;
+end
+
+-- now we can interact with support frigates as individuals:
+for _, frigate in individual_frigates do
+ -- ...
 end
 ```
 
 #### Arguments
-- **\<sSobGroupOutName\>**: the sobgroup that will be filled with.
-- **\<sSobGroupName\>**: the sobgroup that will be grabbed from.  
-- **\<fIndexBegin\>**: the first ship that will be grabbed. 
-- **\<fNumberOfShips\>**: the number of ships that will be grabbed.
+
+| **Param**         | **Type** | **Description**                                            |
+|-------------------|----------|------------------------------------------------------------|
+| `target_group`    | `string` | The name of the SobGroup to move ships into.               |
+| `source_group`    | `number` | The name of the SobGroup to move ships out of.             |
+| `begin_at`        | `number` | Integer indicating the index to begin grabbing ships from. |
+| `selection_count` | `number` | The amount of ships to move out of `source_group`.         |
  
 #### Related Pages
-[Function Reference](Function-Reference)
 
-## Comments
-
-## Page Status
-Updated Formatting? Initial
-Updated for HWRM? Initial
+- [`SobGroup_Split`](UserFunction;-SobGroup_Split)
