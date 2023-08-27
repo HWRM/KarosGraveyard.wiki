@@ -12,7 +12,10 @@ Note: if the sobgroup doesn't contain a builder, use [`SobGroup_SpawnNewShipInSo
   
 #### Example
 
-`SobGroup_CreateShip("Player_Ships0", "vgr_lasercorvette")`  
+```lua
+SobGroup_CreateShip("Player_Ships0", "vgr_lasercorvette")
+```
+ 
 This would add a Vaygr Laser corvette to the first player in the game (player 0).
 
   
