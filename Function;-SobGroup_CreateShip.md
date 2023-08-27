@@ -2,7 +2,7 @@
   
 #### Description
 
-Creates a \<sSquadronName\> in \<sSobGroupName\> and returns a runtime [SobGroup](Dictionary;-SobGroup) containing the squadron.  
+Creates a \<sSquadronName\> in \<sSobGroupName\> and returns a [SobGroup](Dictionary;-SobGroup) containing the squadron.  
 The squadron will exit the shiphold or hyperspace in, depending on its normal build behavior, as set in ship tuning.
   
 **Importantly**, this function only works if the spawner group contains a ship with a shiphold. In the case where a shiphold is present, but can't accomodate the type of ship(s) being spawned, the ship will simply appear instantly in the next available default parade position.
