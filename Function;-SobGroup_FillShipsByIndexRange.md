@@ -10,8 +10,6 @@ It is not possible to know ahead of time the ordering of a SobGroup, so `begin_a
 
 #### Example
 
-(See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).)
-
 ```lua
 local supports_group = SobGroup_Fresh();
 Player_FillShipsByType(supports_group, 0, "kus_supportfrigate");
@@ -29,6 +27,8 @@ for _, frigate in individual_frigates do
  -- ...
 end
 ```
+
+> See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).
 
 #### Arguments
 
