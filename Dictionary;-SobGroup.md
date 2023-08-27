@@ -31,7 +31,7 @@ You can use [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByInd
 
 ## Common Pitfalls
 
-### Performing Actions on SobGroups
+### Performing actions on groups instead of individual ships:
 
 Let's say we want repair vettes to automatically repair allied units in a given radius around themselves.
 
