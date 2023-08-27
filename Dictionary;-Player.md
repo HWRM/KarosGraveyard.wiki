@@ -19,6 +19,6 @@ Unlike sobgroups, there is no way to manually create or destroy players. Killing
 
 There are **eight** possible players:
 
-- player `-1`, which owns 'map units', i.e any ships added to the `.level` itself
+- player `-1`; you can assign ships to player `-1` in the `.level`; this is especially useful when trying to add 'neutral' ships to a multiplayer map
 - players `0` through `7`, which are the standard human/CPU players
   - player `0` is always the human player (or the host of a multiplayer game)
