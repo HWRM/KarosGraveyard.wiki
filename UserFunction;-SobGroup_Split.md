@@ -1,4 +1,4 @@
-## **SobGroup_Split(<group>, <granularity>)**
+## **SobGroup_Split(\<group\>, \<granularity\>)**
 
 By [Novaras](https://github.com/Novaras) aka [Fear](discordapp.com/users/159089740874776576)
 
