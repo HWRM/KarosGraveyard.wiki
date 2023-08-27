@@ -63,6 +63,9 @@ for _, subgroup in subgroups do
       SobGroup_SobGroupAdd(close_enemies, close_player_ships);
     end
   end
+
+  -- tell ships in `subgroup` belonging to `this_player_idx` to attack ships in `close_enemies`
+  SobGroup_Attack(this_player_idx, subgroup, close_enemies);
 end
 ```
 
