@@ -1,4 +1,4 @@
-### **SobGroup_CreateShip(\<target_group\>, \<ship_type\>)**  
+### **SobGroup_CreateShip([\<target_group\>](Dictionary;-SobGroup), \<ship_type\>)**  
   
 #### Description
 
@@ -18,13 +18,9 @@ This would add a Vaygr Laser corvette to the first player in the game (player 0)
   
 #### Arguments
 
-**\<sSobGroupName\>**: the name of the sobgroup.  
-**\<sSquadronName\>**: the name of the squadron being created.
-
-
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
-| `target_group`  | `string` | The name of a SobGroup. The group should contain a ship with a shiphold. Otherwise, try using [`SobGroup_SpawnNewShipInSobGroup`](Function;-SobGroup_SpawnNewShipInSobGroup). |
+| `target_group`  | `string` | The name of a [SobGroup](Dictionary;-SobGroup). The group should contain a ship with a shiphold. Otherwise, try using [`SobGroup_SpawnNewShipInSobGroup`](Function;-SobGroup_SpawnNewShipInSobGroup). |
 | `ship_type`     | `string` | The type of ship to spawn. The ship will come out of the shiphold, or hyperspace in. The normal squad sizes will appear. |
   
 #### Related Pages
