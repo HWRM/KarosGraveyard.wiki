@@ -211,3 +211,7 @@ function update(group, player_index, ship_id)
   Player_FillShipsByType(player_torps, 0, "hgn_torpedofrigate");
 end
 ```
+
+---
+
+Original by [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
