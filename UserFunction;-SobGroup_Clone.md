@@ -1,6 +1,6 @@
 ### `SobGroup_Clone(original_group, new_group_name)`
 
-By [Novaras (Fear)](https://github.com/Novaras)
+By [Novaras](https://github.com/Novaras) aka [Fear](discordapp.com/users/159089740874776576)
 
 #### Requires
 
