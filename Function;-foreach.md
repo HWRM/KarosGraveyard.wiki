@@ -19,8 +19,19 @@
   
 #### Example
 
-`  `
+```lua
+tbl = {
+  x = 10,
+  foo = "bar",
+  hello = "world
+};
 
+print("printing: " .. tostring(tbl));
+foreach(tbl, function(index, value)
+  print("\t[" .. tostring(index) .. "]: " .. tostring(value));
+end);
+print("done!");
+```
   
 #### Arguments
 
