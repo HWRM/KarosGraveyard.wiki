@@ -211,7 +211,7 @@ function update(group, player_index, ship_id)
 end
 ```
 
-** Being able to track information over many script runs _for a specific ship by its unique ID_ is only possible with custom code.**
+**Being able to track information over many script runs _for a specific ship by its unique ID_ is only possible with custom code.**
 
 ---
 
