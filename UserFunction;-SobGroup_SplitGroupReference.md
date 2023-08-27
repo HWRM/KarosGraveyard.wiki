@@ -1,4 +1,6 @@
-**SobGroup_SplitGroupReference(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<sReferenceSobGroup\>, \<iNumberToSplit\>)**  
+**SobGroup_SplitGroupReference(\<sSobGroupOut\>, \<sSobGroupToSplit\>, \<sReferenceSobGroup\>, \<iNumberToSplit\>)**
+
+**❌ This function should perhaps be considered deprecated; see [`SobGroup_Split`](UserFunction;-SobGroup_Split), which uses a new function introduced in HWRM, removing the chance for groups containing irregular amounts of ships entirely.**
   
 #### Description
 
