@@ -19,3 +19,5 @@ SobGroup_SobGroupAdd(player_1_ships, "Player_Ships1");
 -- die
 SobGroup_MakeDead(player_1_ships);
 ```
+
+> See: [`Player_Ships`](Dictionary;-Player_Ships)
