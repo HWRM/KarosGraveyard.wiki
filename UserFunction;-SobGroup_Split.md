@@ -31,7 +31,6 @@ function SobGroup_Split(group, granularity)
 		return { [1] = subgroup };
 	end
 
-	---@type string[]
 	local subgroups = {};
 
 	for i = 0, SobGroup_Count(group), granularity do
