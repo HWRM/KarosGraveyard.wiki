@@ -36,8 +36,6 @@ _`nil`_
 
 #### Related Pages
 
-- [Function Reference](Function-Reference)
-- [SCAR (SCripting at Relic) Reference](SCAR)
 - [`SobGroup_Clone`](UserFunction;-SobGroup_Clone)
 - [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd)
 
