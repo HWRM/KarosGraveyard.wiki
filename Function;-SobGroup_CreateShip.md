@@ -1,4 +1,4 @@
-**SobGroup_CreateShip(\<target_group\>, \<ship_type\>)**  
+### **SobGroup_CreateShip(\<target_group\>, \<ship_type\>)**  
   
 #### Description
 
