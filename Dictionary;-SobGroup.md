@@ -61,6 +61,11 @@ Player_FillProximitySobGroup("closeby_player_ships", 0, "player_repairs", 2000);
 
 This function will return damaged player ships in a 2000 unit radius... of the _centerpoint of the whole sobgroup!_. This is likely somewhere totally unrelated to what you had in mind, or any individual repair vette.
 
-![image](https://github.com/HWRM/KarosGraveyard/assets/17747768/d94fe556-11d5-4fc8-9df9-854bb55a822f)
+![image](https://github.com/HWRM/KarosGraveyard/assets/17747768/943d9e70-ddd4-4307-86ca-12bc6484e9f8)
 
-💡 You can use [Custom Code](Function;-addCustomCode) to run functions for individual ships, or you can split a group into a table using [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange).
+There are a few methods of achieving the second situation:
+
+- You can use [Custom Code](Function;-addCustomCode) to run functions for individual ships
+  - Custom code is the only place you can grab a ship's ID; you will need to use it if you want to store information about a specific ship over multiple script calls
+- or you can split a group into a table using [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange)
+- or consider the friendlier [`SobGroup_Split`](UserFunction;-SobGroup_Split)
