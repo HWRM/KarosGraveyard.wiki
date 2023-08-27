@@ -2,7 +2,7 @@
 
 💡 This definition is pulled from a larger [tutorial](Tutorial;-Custom-Coding#sobgroups).
 
-A **SobGroup** (or just 'sobgroup'), is an in-engine collection of ships. As a modder, you cannot interact _directly_ with ships, only sobgroups. As such, most functions which can manipulate ships during gametime are prefixed with `SobGroup_`. (A full list can be found [here](https://gist.github.com/Novaras/1e533fb71b97d677fbac36b9355c413f).) In reality you never truly interact with sobgroups _either_; all we really get is a string with the _name_ of the group:
+A **SobGroup** (or just 'sobgroup'), is an in-engine collection of ships. As a modder, you cannot interact _directly_ with ships, only sobgroups. As such, most functions which can manipulate ships during gametime are prefixed with `SobGroup_`. In reality you never truly interact with sobgroups _either_; all we really get is a string with the _name_ of the group:
 
 ```lua
 SobGroup_Create("my-sobgroup");
