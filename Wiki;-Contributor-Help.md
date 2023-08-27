@@ -28,18 +28,17 @@ git clone https://github.com/HWRM/KarosGraveyard.wiki.git
 
 ## GitHub Formatting
 
-This wiki uses GitHub's Markdown syntax, which is very simple and easy to use.
-- [Markdown Basics](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
-- [Markdown Details](https://guides.github.com/features/mastering-markdown/)
-- [Markdown Examples](Wiki;-Markdown-Examples)
-- [Testing Sandbox](Wiki;-Sandbox)
+**This wiki uses GitHub's Markdown syntax, which is very simple and easy to use. See a tutorial [HERE](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).**
 
 ### Markdown Guidelines
+
 To ensure a consistent format accross the wiki, please follow these practices:
+
 - Leave 2 blank lines before each H1/H2 heading. This makes the source easier to view in a text editor.  
-- For emphasis use asterisks rather than underlines.
+- For _emphasis_ use underlines (`_`) rather than asterisks (`*`).
+  - This makes mixing bold and emphasised text much clearer.
 - For bullets use dashes rather than asterisks.
-- Use lua code highlighting like so:
+- Use lua code highlighting with the triple backtick blocks like so:
 
 ````
 ```lua  
@@ -85,7 +84,7 @@ Hello
 
 World
 
-### Table of Contents
+### Table of Contents Generators
 
 To automatically generate a table of contents at the top of a long page, use one of these text editor solutions:
 - VS Code: https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
@@ -126,7 +125,7 @@ Link to [this tutorial](Tutorial;-Navigating-Karos-Wiki-(Search)) if you think i
 ### Function Pages
 
 - Format function pages like the [`SobGroup_SetInherentVisibility`](Function;-SobGroup_SetInherentVisibility) or [`doscanpath`](Function;-doscanpath) pages.
-  - At the bottom of the page, list all scopes that include the function.
+  - At the bottom of the page, list all scopes that include the function if known.
 
 ### Variable Pages
 
