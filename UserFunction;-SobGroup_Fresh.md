@@ -1,6 +1,6 @@
 ### `SobGroup_Fresh(group_name)`
 
-By [Novaras (Fear)](https://github.com/Novaras)
+By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
   
 #### Description
 
