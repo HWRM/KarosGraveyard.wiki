@@ -24,7 +24,7 @@ function freeze(tbl)
 	local hook = function (tbl, key, value)
 		print("Cannot modify frozen table `" .. tostring(tbl) .. "`");
 		print("\tOccured while setting key " .. tostring(key) .. " to value " .. value);
-		print("\tExisting key/value: `" .. tostring(tbl[key]) .. "`: " .. tostring(value));
+		print("\tExisting key/value: `" .. tostring(key) .. "`: " .. tostring(tbl[key]));
 	end
 	settagmethod(t, "settable", hook);
 	settag(tbl, t);
