@@ -16,11 +16,11 @@ end
 Rule_AddInterval("myRuleFunction", 1); -- call it every 1 second
 ```
 
-**💡 Using [Rule_Add](Function;-Rule_Add) can be expensive, and you will rarely need to call a function as fast as possible; for this reason its generally preferred to use [Rule_AddInterval](Function;-Rule_AddInterval).**
+**💡 Using [`Rule_Add`](Function;-Rule_Add) can be expensive, and you will rarely need to call a function as fast as possible; for this reason its generally preferred to use [`Rule_AddInterval`](Function;-Rule_AddInterval).**
   
 ### Related Pages
 
-- [Rule_Add](Function;-Rule_Add)
-- [Rule_AddInterval](Function;-Rule_AddInterval)
-- [Rule_Exists](Function;-Rule_Exists)
-- [Rule_Remove](Function;-Rule_Remove)
+- [`Rule_Add`](Function;-Rule_Add)
+- [`Rule_AddInterval`](Function;-Rule_AddInterval)
+- [`Rule_Exists`](Function;-Rule_Exists)
+- [`Rule_Remove`](Function;-Rule_Remove)
