@@ -27,6 +27,6 @@ Rule_AddInterval("updateTimer", 1);
 
 #### Related Pages
 
-- [Rule_Add](Function;-Rule_Add)
-- [Rule_Exists](Function;-Rule_Exists)
-- [Rule_Remove](Function;-Rule_Remove)
+- [`Rule_Add`](Function;-Rule_Add)
+- [`Rule_Exists`](Function;-Rule_Exists)
+- [`Rule_Remove`](Function;-Rule_Remove)
