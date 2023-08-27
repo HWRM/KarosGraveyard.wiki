@@ -44,7 +44,7 @@ function SobGroup_Split(group, granularity)
 end
 ```
 
-> See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).
+> 📚 See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh) and [SobGroup_Clone](UserFunction;-SobGroup_Clone)
 
 ### Example
 
