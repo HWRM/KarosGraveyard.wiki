@@ -79,5 +79,5 @@ logAccess(t);
 local b = t.x; -- prints the table's address & the key-val pair
 ```
 
-A full list of available tag methods is in the [manual](https://www.lua.org/manual/4.0/manual.html#4.8).
+A full list of available tag methods (i.e `"getttable"` and `"settable"`) is in the [manual](https://www.lua.org/manual/4.0/manual.html#4.8).
 
