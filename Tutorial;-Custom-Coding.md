@@ -238,4 +238,6 @@ Without being able to store data about each ship by it's unique ID, you would no
 
 ---
 
+Check out [modkit](https://github.com/Novaras/modkit/tree/master).
+
 Original by [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
