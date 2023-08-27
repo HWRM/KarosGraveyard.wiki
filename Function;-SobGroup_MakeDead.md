@@ -1,0 +1,21 @@
+### **SobGroup_MakeDead(<group>)**
+
+#### Description
+
+Makes the ships in `group` dead. They die.
+
+#### Arguments
+
+| **Param**       | **Type** | **Description**                        |
+|-----------------|----------|----------------------------------------|
+| `function_name` | `string` | A SobGroup, who's ships will die.      |
+
+#### Example
+
+```lua
+local player_1_ships = SobGroup_Fresh();
+SobGroup_SobGroupAdd(player_1_ships, "Player_Ships1");
+
+-- die
+SobGroup_MakeDead(player_1_ships);
+```
