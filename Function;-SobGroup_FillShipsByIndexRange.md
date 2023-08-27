@@ -2,11 +2,11 @@
 
 #### Description
 
-_Moves_ `selection_count` amount of ships from `source_group` to `target_group`, beginning at `begin_at`. **This consumes `source_group`!**.
+Adds `selection_count` amount of ships from `source_group` to `target_group`, beginning at the index `begin_at`.
 
-It is not possible to know ahead of time the ordering of a SobGroup, so `begin_at` is mostly used for things like selecting a ship at a random index.
+It is not possible to know ahead of time the ordering of a SobGroup, so `begin_at` is mostly used for things like selecting a ship at a random index. There is a chance that ships defined in a `.level` can be accessed by a predictable index.
 
-[`SobGroup_Split`](UserFunction;-SobGroup_Split) may be a somewhat friendlier function.
+[`SobGroup_Split`](UserFunction;-SobGroup_Split) may be a somewhat friendlier function to use.
 
 #### Example
 
@@ -32,12 +32,12 @@ end
 
 #### Arguments
 
-| **Param**         | **Type** | **Description**                                            |
-|-------------------|----------|------------------------------------------------------------|
-| `target_group`    | `string` | The name of the SobGroup to move ships into.               |
-| `source_group`    | `number` | The name of the SobGroup to move ships out of.             |
-| `begin_at`        | `number` | Integer indicating the index to begin grabbing ships from. |
-| `selection_count` | `number` | The amount of ships to move out of `source_group`.         |
+| **Param**         | **Type** | **Description**                                             |
+|-------------------|----------|-------------------------------------------------------------|
+| `target_group`    | `string` | The name of the SobGroup to add  ships into.                |
+| `source_group`    | `number` | The name of the original, unsplit source group.             |
+| `begin_at`        | `number` | Integer indicating the index to begin adding ships from.    |
+| `selection_count` | `number` | The amount of ships to add from `source_group`.             |
  
 #### Related Pages
 
