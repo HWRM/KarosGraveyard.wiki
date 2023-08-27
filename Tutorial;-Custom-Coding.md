@@ -204,6 +204,7 @@ function SHIP_DATA:get(ship_id, group)
   return self[ship_id];
 end
 
+-- the update function to refer to in the `addCustomCode` call in the `.ship` file:
 function update(group, player_index, ship_id)
   local data = SHIP_DATA:get(ship_id, group);
 
