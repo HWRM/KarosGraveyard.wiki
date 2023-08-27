@@ -189,29 +189,51 @@ end
 
 All customcode scripts _share the same scope_, and _state is persisted between `update` calls._
 
-State persistance is extremely useful:
+**Being able to track information over many script runs _for a specific ship by its unique ID_ is only possible with custom code.**
+
+Here, we implement a custom behavior for ships which can cloak: The ship will cloak if it begins taking damage (from any source), and will uncloak if its cloak was previously triggered by this script and a certain amount of time has passed since the last instance of damage.
 
 ```lua
-previous_hp = 1; -- 1 on creation (100%)
+SHIP_DATA = {};
+
+DAMAGE_TIMEOUT = 5; -- in seconds
+
+--- Gets the ship data for the given `ship_id`, initialising it if it doesn't exist yet.
+function SHIP_DATA:get(ship_id, group)
+  self[ship_id] = self[ship_id] or { HP =  SobGroup_GetHealth(group), last_damaged = nil };
+  return self[ship_id];
+end
 
 function update(group, player_index, ship_id)
-  -- get the current HP of this ship
+  local data = SHIP_DATA:get(ship_id, group);
+
+  -- get the current HP of this ship:
   local current_hp = SobGroup_GetHealth(group);
-  -- if we have less health this update than last time...
+  -- get the recorded HP of this ship:
+  local previous_hp = data.HP;
+
+  -- if current HP is less than previous, we're taking damage! (the values will be equal on the first run)
   if (current_hp < previous_hp) then
     -- if we aren't currently cloaked...
-    if (SobGroup_IsCloaked(group) ~= 1) then
+    if (SobGroup_IsCloaked(group) == 0) then
       -- cloak!
       SobGroup_CloakToggle(group);
     end
+    data.last_damaged = Universe_GameTime();
+  elseif (SobGroup_IsCloaked(group) == 1 and data.last_damaged) then -- we're cloaked and it was due to this script (timeout was set)
+    -- if the current time - the recorded time of last damage is more than the timeout...
+    local timeout_expired = Universe_GameTime() - data.last_damaged > DAMAGE_TIMEOUT;
+    if (timeout_expired) then
+      SobGroup_CloakToggle(group); -- uncloak! no damage taken in `DAMAGE_TIMEOUT` seconds
+      data.last_damaged = nil;
+    end
   end
 
-  -- update the value each update
-  previous_hp = current_hp;
+  data.HP = SobGroup_GetHealth(group);
 end
 ```
 
-**Being able to track information over many script runs _for a specific ship by its unique ID_ is only possible with custom code.**
+Without being able to store data about each ship by it's unique ID, you would not be able to do things like 'wait for `DAMAGE_TIMEOUT` seconds to pass since this ship took damage before uncloaking).
 
 ---
 
