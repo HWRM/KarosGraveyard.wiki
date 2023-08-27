@@ -64,12 +64,14 @@ for _, subgroup in subgroups do
 
     if (not same_player and not allied) then -- except for this player & their allies since we won't attack those...
       local close_player_ships = SobGroup_Fresh();
+      -- put into `close_player_ships` any ships belonging to `player_index` which are within `close_distance` to `subgroup`:
       Player_FillProximitySobGroup(close_player_ships, player_index, subgroup, close_distance);
+      -- then add the contents of `close_player_ships` to the larger `close_enemies` group:
       SobGroup_SobGroupAdd(close_enemies, close_player_ships);
     end
   end
 
-  -- tell ships in `subgroup` belonging to `this_player_idx` to attack ships in `close_enemies`
+  -- finally tell ships in `subgroup` belonging to `this_player_idx` to attack ships in `close_enemies`
   SobGroup_Attack(this_player_idx, subgroup, close_enemies);
 end
 ```
