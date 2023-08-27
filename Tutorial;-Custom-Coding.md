@@ -6,8 +6,6 @@
 
 Custom code refers to scripts which are invoked for _ships_ during gametime. This is an extremely powerful tool which allows you have a ship call any arbitary script at various points in its lifetime.
 
-**Custom code hooks are also the only way to grab a ship's real ID, and so it is the only way to reliably persist information about a ship over many script runs.**
-
 Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function [`addCustomCode`](Function;-addCustomCode)
 
 To avoid being ambiguous, I'll just call it 'customcode', all one-word.
@@ -151,34 +149,6 @@ Groups can be created in different places:
 
 **You should note**, however, that mission scope is able to access groups defined in the `.level`, but customcode is NOT able to access these groups! In fact, customcode and mission (/level) are isolated environments.
 
-#### Persistent State
-
-All customcode scripts _share the same scope_, and _state is persisted between `update` calls._
-
-State persistance is extremely useful:
-
-```lua
-previous_hp = 1; -- 1 on creation (100%)
-
-function update(group, player_index, ship_id)
-  -- get the current HP of this ship
-  local current_hp = SobGroup_GetHealth(group);
-  -- if we have less health this update than last time...
-  if (current_hp < previous_hp) then
-    -- if we aren't currently cloaked...
-    if (SobGroup_IsCloaked(group) ~= 1) then
-      -- cloak!
-      SobGroup_CloakToggle(group);
-    end
-  end
-
-  -- update the value each update
-  previous_hp = current_hp;
-end
-```
-
-There is a _lot_ more to be said about sobgroups and scripting, but I'll cover those in a different tutorial.
-
 ### Players
 
 Players are a predefined list, as set out in the `.level` file.
@@ -211,6 +181,32 @@ function update(group, player_index, ship_id)
   SobGroup_CreateIfNotExist(player_torps);
   SobGroup_Clear(player_torps);
   Player_FillShipsByType(player_torps, 0, "hgn_torpedofrigate");
+end
+```
+
+### Persistent State
+
+All customcode scripts _share the same scope_, and _state is persisted between `update` calls._
+
+State persistance is extremely useful:
+
+```lua
+previous_hp = 1; -- 1 on creation (100%)
+
+function update(group, player_index, ship_id)
+  -- get the current HP of this ship
+  local current_hp = SobGroup_GetHealth(group);
+  -- if we have less health this update than last time...
+  if (current_hp < previous_hp) then
+    -- if we aren't currently cloaked...
+    if (SobGroup_IsCloaked(group) ~= 1) then
+      -- cloak!
+      SobGroup_CloakToggle(group);
+    end
+  end
+
+  -- update the value each update
+  previous_hp = current_hp;
 end
 ```
 
