@@ -3,6 +3,7 @@
 - [Using Customcode](#using-customcode)
 - [Example](#example-auto-repair-vettes)
 - [SobGroups & Players](#functions-sobgroups-and-players)
+- [Persistent State](#persistent-state)
 
 Custom code refers to scripts which are invoked for _ships_ during gametime. This is an extremely powerful tool which allows you have a ship call any arbitary script at various points in its lifetime.
 
