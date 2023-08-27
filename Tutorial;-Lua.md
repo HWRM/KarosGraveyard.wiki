@@ -279,3 +279,7 @@ Perhaps you are writing [Rules](Dictionary;-GameRule) for a campaign script, or 
 - [Players](Dictionary;-Player)
 
 And the **stock function library** (explore it here on Karos using the [search functionality](https://github.com/HWRM/KarosGraveyard/wiki/Tutorial;-Navigating-Karos-Wiki-(Search))).
+
+---
+
+By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
