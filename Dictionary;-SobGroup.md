@@ -67,5 +67,6 @@ There are a few methods of achieving the second situation:
 
 - You can use [Custom Code](Function;-addCustomCode) to run functions for individual ships
   - Custom code is the only place you can grab a ship's ID; you will need to use it if you want to store information about a specific ship over multiple script calls
-- or you can split a group into a table using [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange)
-- or consider the friendlier [`SobGroup_Split`](UserFunction;-SobGroup_Split)
+- You can split a group into a table using [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange)
+  - Or consider the friendlier [`SobGroup_Split`](UserFunction;-SobGroup_Split)
+- A framework like [modkit](https://github.com/Novaras/modkit/tree/master)
