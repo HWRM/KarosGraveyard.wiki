@@ -9,7 +9,7 @@ By [Novaras](https://github.com/Novaras) aka [Fear](discordapp.com/users/1590897
 
 ### Description
 
-_Splits_ a given `group` into a table of subgroups. The size of the subgroups is given by `granularity`.
+_Splits_ a given `group` into a table of subgroups. The size of the subgroups is optionally given by `granularity`.
 
 [**This is very useful for many situations!**](Dictionary;-SobGroup#common-pitfalls)
 
@@ -26,7 +26,7 @@ Makes use of [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIn
 function SobGroup_Split(group, granularity)
 	granularity = granularity or 1;
 
-	if (SobGroup_Count(group) <= granularity) then
+	if (SobGroup_Count(group) <= granularity) then -- fast return
 		local subgroup = SobGroup_Clone(group);
 		return { [1] = subgroup };
 	end
@@ -78,10 +78,10 @@ end
 
 #### Arguments
 
-| **Param**     | **Type** | **Description**                                       |
-|---------------|----------|-------------------------------------------------------|
-| `group`       | `string` | The name of the new group which will be copied to.    |
-| `granularity` | `number` | Integer indicating the amount of ships per subgroup.  |
+| **Param**     | **Type**  | **Description**                                                       |
+|---------------|-----------|-----------------------------------------------------------------------|
+| `group`       | `string`  | The name of the new group which will be copied to.                    |
+| `granularity` | `number?` | Integer indicating the amount of ships per subgroup. Defaults to `1`. |
 
 ### Returns
 
