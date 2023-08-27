@@ -16,13 +16,13 @@ Calls a named function periodically. The name of the function is case-sensitive.
   
 #### Example
 ```lua
-function updateTimer()
- -- your code here...
+function printTheTime()
+ print("current gametime: " .. tostring(Universe_GameTime()));
 end
 
 -- elsewhere...
--- calls our 'updateTimer' function every 1 second:
-Rule_AddInterval("updateTimer", 1);
+-- calls our 'printTheTime' function every 1.25 seconds:
+Rule_AddInterval("printTheTime", 1.25);
 ```
 
 #### Related Pages
