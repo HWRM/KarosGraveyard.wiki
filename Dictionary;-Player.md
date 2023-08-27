@@ -15,4 +15,10 @@ Just as with sobgroups, you can only interact with players indirectly using thei
 Player_GrantAllResearch(0); -- grants all unrestricted research items to player 0
 ```
 
-Unlike sobgroups, there is no way to manually create or destroy players.
+Unlike sobgroups, there is no way to manually create or destroy players. Killing all a player's ships with [`Player_Kill`](Function;-Player_Kill`) will destroy that player's ships, but you can easily spawn in more for them after this.
+
+There are **eight** possible players:
+
+- player `-1`, which owns 'map units', i.e any ships added to the `.level` itself
+- players `0` through `7`, which are the standard human/CPU players
+  - player `0` is always the human player (or the host of a multiplayer game)
