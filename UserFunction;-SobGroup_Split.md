@@ -44,6 +44,8 @@ function SobGroup_Split(group, granularity)
 end
 ```
 
+> See: [`Sobgroup_Fresh`](UserFunction;-SobGroup_Fresh).
+
 ### Example
 
 Here we can tell individual ships to look around themselves to a given search radius, and attack enemy ships in that radius. [This is not possible without some kind of sobgroup splitting function](Dictionary;-SobGroup#common-pitfalls), outside of ideal scenarios where you can be sure only one ship satisfies some selection predicate i.e 'ships of type `hgn_mothership` etc.
