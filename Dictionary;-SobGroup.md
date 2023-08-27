@@ -25,7 +25,7 @@ SobGroup_SetHealth(name, 0.1); -- set the health of all ships in the group to 0.
 
 You can use [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIndexRange) to split a group of ships into a table. Alternatively, the first argument in a call to [a customcode hook](Function;-addCustomCode) will contain the individual callee ship (_unless_ that ship is in a squadron i.e Hiigaran interceptors).
 
-- A framework like [`modkit`](https://github.com/Novaras/modkit/tree/master)
+- A framework like [modkit](https://github.com/Novaras/modkit/tree/master)
   - modkit works by forcing _every_ ship to have [customcode](Function;-addCustomCode) hooks, and keeps a global record of these ships, removing the need to manually split sobgroups into ship tables
   - modkit also extends the sobgroup library with very useful functions like `SobGroup_Split`, `SobGroup_ToShips`, and `SobGroup_FromShips`
 
