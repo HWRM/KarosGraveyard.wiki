@@ -170,3 +170,7 @@ print(s.c.d); -- '1'
 You can get and set the state from _any_ runtime scope (any scope with access to `UI_` calls).
 
 Remember that global state can get messy quickly since many parts of your code may potentially modify it. Additionally, we are writing and reading from this 'superglobal' table _asynchronously_, meaning someone may edit the table in-between us setting and reading!
+
+---
+
+By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
