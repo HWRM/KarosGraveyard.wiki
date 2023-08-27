@@ -59,7 +59,10 @@ local close_distance = 10000;
 for _, subgroup in subgroups do
   local close_enemies = SobGroup_Fresh();
   for player_index = -1, 7 do -- all possible player indices
-    if (player_index ~= this_player_index) then -- skip the player in question
+    local same_player = player_index == this_player_index;
+    local allied = AreAllied(player_index, this_player_index) == 1;
+
+    if (not same_player and not allied) then -- except for this player & their allies since we won't attack those...
       local close_player_ships = SobGroup_Fresh();
       Player_FillProximitySobGroup(close_player_ships, player_index, subgroup, close_distance);
       SobGroup_SobGroupAdd(close_enemies, close_player_ships);
