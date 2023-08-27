@@ -6,6 +6,8 @@
 
 Custom code refers to scripts which are invoked for _ships_ during gametime. This is an extremely powerful tool which allows you have a ship call any arbitary script at various points in its lifetime.
 
+**Custom code hooks are also the only way to grab a ship's real ID, and so it is the only way to reliably persist information about a ship over many script runs.**
+
 Any mod code is by definition 'custom code', but these ship-scripts in particular are known as custom code due to how the code and ship are linked, which is using the function [`addCustomCode`](Function;-addCustomCode)
 
 To avoid being ambiguous, I'll just call it 'customcode', all one-word.
