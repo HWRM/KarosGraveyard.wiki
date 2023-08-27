@@ -1,4 +1,4 @@
-### **SobGroup_MakeDead(<group>)**
+### **SobGroup_MakeDead(\<group\>)**
 
 #### Description
 
