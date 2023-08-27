@@ -8,7 +8,7 @@ Makes the ships in `group` dead. They die.
 
 | **Param**       | **Type** | **Description**                        |
 |-----------------|----------|----------------------------------------|
-| `group`         | `string` | A SobGroup, who's ships will die.      |
+| `group`         | `string` | A [SobGroup](Dictionary;-SobGroup), who's ships will die.      |
 
 #### Example
 
