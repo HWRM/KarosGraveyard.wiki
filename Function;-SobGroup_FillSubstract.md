@@ -4,7 +4,7 @@
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-For some reason, there is also [`SobGroup_Subtract`](Function;-SobGroup_Subtract).
+For some reason, there is also [`SobGroup_FillSubtract`](Function;-SobGroup_FillSubtract).
 
 Fills `output_group` with the remainder obtained after subtracting all members of `subtract_group` from `source_group` (e.g., if `source_group` contains A, B, and C, and `subtract_group` contains B, then `output_group` will contain only A and C).
   
@@ -27,5 +27,5 @@ SobGroup_FillSubstract("my_group", "Player_Ships0", "my-other-group")
 
 #### Related Pages
 
-- [`SobGroup_Subtract`](Function;-SobGroup_Subtract)
+- [`SobGroup_FillSubtract`](Function;-SobGroup_FillSubtract)
 
