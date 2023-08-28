@@ -1,10 +1,10 @@
-**SobGroup_FillSubstract(\<sSobGroupOut\>, \<sSourceGroup\>, \<sSubtractGroup\>)**  
+### **SobGroup_FillSubstract(\<output_group\>, \<source_group\>, \<subtract_group\>)**  
   
 #### Description
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-Fills `<sSobGroupOut>` with the remainder obtained after subtracting `<sSubstractGroup>` from `<sSourceGroup>` (e.g., if `<sSourceGroup>` contains A, B, and C, and `<sSubtractGroup>` contains B, then `<sSobGroupOut>` will contain only A and C).
+Fills `output_group` with the remainder obtained after subtracting all members of `subtract_group` from `source_group` (e.g., if `source_group` contains A, B, and C, and `subtract_group` contains B, then `output_group` will contain only A and C).
 
   
 #### Example
@@ -16,19 +16,15 @@ SobGroup_FillSubstract("my_group", "Player_Ships0", "my-other-group")
 
   
 #### Arguments
-  
-  
-#### Scope
-  
-  
+
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `output_group`  | `string` | A [SobGroup](Dictionary;-SobGroup). The group will contain ships from `source_group` sans those found in `subtract_group`. |
+| `source_group`     | `string` | A [SobGroup](Dictionary;-SobGroup). |
+| `subtract_group` | `string` | A [SobGroup](Dictionary;-SobGroup). |
+
+
 #### Related Pages
 
-[Function Reference](Function-Reference)
+- [`SobGroup_Subtract`](Function;-SobGroup_Subtract)
 
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
