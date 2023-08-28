@@ -4,7 +4,7 @@
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-For some reason, there is also [`SobGroup_FillSubtract`](Function;-SobGroup_FillSubtract).
+There is also [`SobGroup_FillSubtract`](Function;-SobGroup_FillSubtract) which is only usable from the scope of a [GameRule](Dictionary;-GameRule).
 
 Fills `output_group` with the remainder obtained after subtracting all members of `subtract_group` from `source_group` (e.g., if `source_group` contains A, B, and C, and `subtract_group` contains B, then `output_group` will contain only A and C).
   
