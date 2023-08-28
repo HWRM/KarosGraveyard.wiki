@@ -4,8 +4,9 @@
 
 Yes, by 'substract', they mean 'subtract'. 🤷
 
-Fills `output_group` with the remainder obtained after subtracting all members of `subtract_group` from `source_group` (e.g., if `source_group` contains A, B, and C, and `subtract_group` contains B, then `output_group` will contain only A and C).
+For some reason, there is also [`SobGroup_Subtract`](Function;-SobGroup_Subtract).
 
+Fills `output_group` with the remainder obtained after subtracting all members of `subtract_group` from `source_group` (e.g., if `source_group` contains A, B, and C, and `subtract_group` contains B, then `output_group` will contain only A and C).
   
 #### Example
 
