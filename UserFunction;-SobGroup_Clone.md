@@ -8,7 +8,7 @@ By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users
   
 #### Description
 
-**Creates and clears a new SobGroup** named by `new_group_name`, if provided (using [SobGroup_Fresh](UserFunction;-SobGroup_Fresh)). Otherwise, it will be named the same as `original_group`, but with `"-clone"` appended.
+**Creates and clears a new SobGroup** named by `new_group_name`, if provided (using [`SobGroup_Fresh`](UserFunction;-SobGroup_Fresh)). Otherwise, it will be named the same as `original_group`, but with `"-clone"` appended.
 
 This new group contains all the members of the original group.
 
@@ -23,8 +23,6 @@ SobGroup_Clone("original-group");
 ```
 
 #### Definition
-
-We could make use of [`SobGroup_Copy`](Function;-SobGroup_Copy), however for a fresh group it is equivalent to [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd). 🤷‍♂️ 
 
 ```lua
 --- Creates a new SobGroup, named with `new_name`, or '<original-name>-clone', if a new name is not provided for the group.
@@ -41,10 +39,10 @@ end
 
 #### Arguments
 
-| **Param**       | **Type** | **Description**               |
-|-----------------|----------|-------------------------------|
-| `sSourceGroup`  | `string` | The original SobGroup's name. |
-| `sOutputGroup`  | `string` | The new, cloned group         |
+| **Param**         | **Type** | **Description**                   |
+|-------------------|----------|-----------------------------------|
+| `original_group`  | `string` | The original SobGroup's name.     |
+| `new_group_name`  | `string` | The name of the new, cloned group |
 
 #### Returns
 
@@ -54,15 +52,7 @@ end
   
 #### Related Pages
 
-- [User-created Functions](UserFunction-Reference)
-- [Function Reference](Function-Reference)
+- [`SobGroup_Fresh`](UserFunction;-SobGroup_Fresh)
 - [`SobGroup_Create`](Function;-SobGroup_Create)
 - [`SobGroup_Copy`](Function;-SobGroup_Copy)
 - [`SobGroup_SobGroupAdd`](Function;-SobGroup_SobGroupAdd)
-- [`SobGroup_Fresh`](UserFunction;-SobGroup_Fresh)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
