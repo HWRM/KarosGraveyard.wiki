@@ -1,10 +1,10 @@
-### `SobGroup_Clone(original_group, new_group_name)`
+### **SobGroup_Clone(\<original_group\>, \<new_group_name\>)**
 
 By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users/159089740874776576)
 
 #### Requires
 
-- [SobGroup_Fresh](UserFunction;-SobGroup_Fresh)
+- [`SobGroup_Fresh`](UserFunction;-SobGroup_Fresh)
   
 #### Description
 
