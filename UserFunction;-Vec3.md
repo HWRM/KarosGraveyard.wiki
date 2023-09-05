@@ -4,7 +4,7 @@ By [Novaras](https://github.com/Novaras) aka [Fear](https://discordapp.com/users
 
 ---
 
-**📦 Get the Vec3 script from **[here](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/Novaras/Vec3.lua).****
+**📦 Get the Vec3 script from **[here](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/Novaras/Vec3.lua).**** Paste it /copy it somewhere into your mod.
 
 🧪 An accompanying script to test all the operations of `Vec3` is [here](https://github.com/HWRM/KarosGraveyard/blob/master/Resource/Scripts/Novaras/Vec3Tests.lua).
 
