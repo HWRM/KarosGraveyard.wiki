@@ -46,6 +46,9 @@ print("add our vecs: " .. v1 + v2);
 print("scalar * vector: " .. 10 * v1);
 print("cross product: " .. Vec3:cross(v1, v2));
 
+print("v1[2]: " .. v1[2]); -- 10
+print("v1.y: " .. v1.y); -- 10
+
 -- use with sobgroup functions:
 local pos_a = Vec3(SobGroup_GetPosition("group-a"));
 local pos_b = Vec3(SobGroup_GetPosition("group-b"));
