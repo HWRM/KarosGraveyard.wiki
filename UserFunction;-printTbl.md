@@ -1,4 +1,4 @@
-### **`printTbl(tbl, label)`**  
+### **`printTbl(\<tbl\>, \<label\>)`**  
   
 #### Description
 
@@ -79,12 +79,6 @@ printTbl(t, "cool table");
   
 #### Related Functions
 
-- [Function Reference](Function-Reference)
-- [print](Function;-print)
+- [`print`](Function;-print)
 - [LUA 4 Manual: 6.1 Basic Functions](http://web.archive.org/*/www.lua.org/manual/4.0/manual.html#6.1)
 
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
