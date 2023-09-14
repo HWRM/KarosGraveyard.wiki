@@ -2,14 +2,14 @@
   
 #### Description
 
-Rounds `num` to the `nearest_n`, which can be any number value including fractions. Negative 'nearest' targets are identical to passing their absolute values.
+Rounds `num` to the `nearest_n` (which is `1` by default), which can be any number value including fractions. Negative 'nearest' targets are identical to passing their absolute values.
 
 #### Arguments
 
 | **Param** | **Type** | **Description**                         |
 |-----------|----------|-----------------------------------------|
 | `num`     | `number` | The original number to be rounded.      |
-| `nearest_n` | `number?`| The value to round `num` 'to', i.e `round(17.62, 0.5) = 17.5`. |
+| `nearest_n` | `number?`| The value to round `num` 'to', i.e `round(17.62, 0.5) = 17.5`. Default `1`. |
 
 #### Example
 
