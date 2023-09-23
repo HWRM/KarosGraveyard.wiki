@@ -16,7 +16,7 @@
 
 ### Reference
 - **[Tools](Tool-Reference)**
-- **[Tutorials](Tutorial-Reference)
+- **[Tutorials](Tutorial-Reference)**
 - **[Links](Links)**
 
 ### Community
