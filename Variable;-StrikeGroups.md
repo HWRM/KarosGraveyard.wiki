@@ -48,7 +48,7 @@ StanceGroupingEv = "Subs"
 DeathDamage = 0.90  
 FriendlyFire = { 0.8, 0.0, 0.0 }       -- Base, Pop, PopSqrt  
 PopDecay = 0.01  
-	SpacingRange = 	 { 25, 2.85, 200, 1.1 }  
+	SpacingRange = 	 { 25, 2.85, 200, 1.1 }
 	SpacingRangeAg = { 25, 2.85, 200, 1.1 }  
 	SpacingRangeEv = { 25, 3.45,  200, 2.0 }  
 
@@ -201,6 +201,7 @@ strikegroup =
 	},
 }
 ```
+NOTE: SpacingRange is a linear interpolation based on parent collision sphere size ({minSize, minScale, maxSize, maxScale})
 
 ## Comments
 
