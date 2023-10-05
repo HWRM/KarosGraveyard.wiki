@@ -13,6 +13,7 @@
 - **[SobGroups](Dictionary;-SobGroup)**
 - **[Players](Dictionary;-Player)**
 - **[Functions](Tutorial;-Functions)**
+- **[Scopes](Scope-Reference)**
 
 ### Reference
 - **[Tools](Tool-Reference)**
