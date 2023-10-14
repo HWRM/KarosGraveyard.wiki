@@ -11,6 +11,8 @@ addCustomCode(NewShipType, "path/to/script.lua", "onLoad", "onCreate", "onUpdate
   
 #### Description
 
+**⚠️ This function may only be called once per `.ship` definition; In order to call multiple scripts, you will need to create a new script which uses [`dofilepath`](Function;-dofilepath) to import other scripts.**
+
 Allows custom Lua code to be run when certain lifecycle hooks are triggered for a given ship type.
 
 `addCustomCode` is called in a `.ship` file, `kus_dronefrigate.ship` contains an example of this.
