@@ -1,4 +1,4 @@
-### **SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, [\<iCommand\>](Variable;-Commands))**  
+### `SobGroup_GetCommandTargets(\<sTargetGroup\>, \<sSourceGroup\>, [\<iCommand\>](Variable;-Commands))`
   
 #### Description
 
@@ -24,9 +24,6 @@ SobGroup_GetCommandTargets("output-group", "source-group", COMMAND_Attack);
 | `iCommand`     | `number (int)` | A 'command'. One of the [`COMMAND_` globals](Variable;-Commands)                   |
   
 #### Related Pages
-
-[Function Reference](Function-Reference)
-
-## Comments
+- [Variable; Commands](Variable;-Commands)
 
 
