@@ -250,7 +250,8 @@ A complete list of variables can also be found in the [Objects Dump](http://web.
 - `NewShipType.explosiveScuttleDamageOnDeath=3302*3`
 - `NewShipType.maxFalloffForce=500*10`
 - `NewShipType.explosiveDamageOnDeath=660*3`
-- `NewShipType.radiusDamageEvadeMod=1.1`
+- `NewShipType.radiusDamageEvadeMod=1.1` Fear: radiusDamageEvadeMod is presumably a modifier on the distance a ship will interact with a scuttling ship, not sure if it means avoid distance or distance to move to
+
   
 #### Related Pages
 [StartShipConfig](Function;-StartShipConfig)  
