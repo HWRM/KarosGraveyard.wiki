@@ -119,6 +119,35 @@ Example:
 
 ## STYLE_BEAM 
 
+Variables:
+| Variable         | Description                                                                               |
+|------------------|-------------------------------------------------------------------------------------------|
+| Duration         | Emitter duration, in seconds                                                              |
+| ????             | (unable to determine in the .exe)                                                         |
+| Blending         | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                             |
+| Texture          |                                                                                           |
+| CastLight        | Cast beam light?                                                                          |
+| NonVisible       | Hide beam graphics?                                                                       |
+| Offset           |                                                                                           |
+| Length           | Scaled length of beam (0.0-1.0)                                                           |
+| Noise            |                                                                                           |
+| Segments         | Number of segments in beam (to be used with noise)                                        |
+| Texture_U_Offset |                                                                                           |
+| Texture_U_Repeat |                                                                                           |
+| Width            |                                                                                           |
+| Light            |                                                                                           |
+| LightTrim        | Push the light away from its origin by X                                                  |
+| LightWidth       | Scalar of width for light area of affect                                                  |
+| LightCurve       | Light attenuation curve                                                                   |
+| LightBoost       | Light color scale - allows for stronger beams                                             |
+| Colour           |                                                                                           |
+| ????             | (unable to determine in exr)                                                              |
+| LengthEpsilon    | Length random modifier (0.0-1.0)                                                          |
+| WidthEpsilon     | Width random modifier (0.0-1.0)                                                           |
+| LineDistance     | The distance from the camera at which the beam renders as a line (set to -1 for no lines) |
+
+Example:
+
     property_00 = { name = "Duration", type = "VARTYPE_FLOAT", value = 1.50000, }   
     property_01 = { name = "Loop", type = "VARTYPE_BOOL", value = 1, }   
     property_02 = { name = "Blending", type = "VARTYPE_INT", value = 2, }   
