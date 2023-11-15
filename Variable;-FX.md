@@ -72,6 +72,29 @@ List of example properties in each available FX style.
 
 ## STYLE_SPRAY 
 
+Variables:
+| Variable                | Description                                                                                                                  |
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------|
+| Emitter_Duration        | Emitter duration, in seconds                                                                                                 |
+| Emitter_Loop            |                                                                                                                              |
+| Emitter_ScaleSpeed      | Scale the speed of particles by the fx_scale parameter                                                                       |
+| Emitter_Direction       | 0: Normal, 1: World Up, 2: World Down                                                                                        |
+| Emitter_InheritVelocity | Percentage of parents velocity that is inherited by particles.  0.0 to 1.0                                                   |
+| Emitter_Drag            | Speed at which the velocity of a particle decays.  0.0 to 1.0                                                                |
+| Emitter_Rate            | Number of particles emitted in a second                                                                                      |
+| Emitter_Rate_LOD%       | Percentage of the rate that we can reduce emission to.                                                                       |
+| Emitter_Deviation       | Cone of emission, in degrees                                                                                                 |
+| Emitter_Volume          |                                                                                                                              |
+| Emitter_Offset          |                                                                                                                              |
+| Particle_Speed          |                                                                                                                              |
+| Emitter_RotRate         | Emitter rotation rate, in degrees / second                                                                                   |
+| Particle_Fx             | Name of fx to be used as a particle                                                                                          |
+| Particle_Dynamics       | 0:Forw, 1:Grav(Die), 2:Grav(Bounce) 3:Grav(Stick), 4:Wind, 5:Water, 6:Local, 7:Land, 8:Grav(Ign ore), 9:Surface, 10:Gravwell |
+| Gravwell_Strength       | The strength at which a Gravwell dynamic is applied                                                                          |
+| Particle_Scale          | Multiplies the scale of spawned fx depending on the age of the emitter                                                       |
+| Force_First             | Force a spawn of one particle the first frame                                                                                |
+
+Example:
     property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }   
     property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }   
     property_02 = { name = "Emitter_ScaleSpeed", type = "VARTYPE_BOOL", value = 0, }  
