@@ -272,6 +272,27 @@ Example:
 
 ## STYLE_HYPERSPACE   
 
+Variables:
+| Variable              | Description                                                   |
+|-----------------------|---------------------------------------------------------------|
+| Width                 |                                                               |
+| Height                |                                                               |
+| Offset                |                                                               |
+| LineWidth             | The width of the vector lines                                 |
+| EdgeTexture_U_Offset  |                                                               |
+| EdgeTexture_U_Repeat  |                                                               |
+| EdgeTexture2_U_Offset |                                                               |
+| EdgeTexture2_U_Repeat |                                                               |
+| Colour                |                                                               |
+| EdgeColour            |                                                               |
+| Duration              |                                                               |
+| Blending              | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha |
+| Texture               | Name of texture                                               |
+| EdgeTexture           | Name of edge texture                                          |
+| EdgeTexture2          | Name of edge texture                                          |
+
+Example:
+
     property_00 = { name = "Width", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 
     0,  0, 
     0.01734, 0, 
