@@ -247,6 +247,20 @@ Example
 
 ## STYLE_LIGHT  
  
+Variables:
+| Variable | Description                           |
+|----------|---------------------------------------|
+| Radius   |                                       |
+| Colour   |                                       |
+| Offset   |                                       |
+| ????     | (unable to determine in exe)          |
+| Duration |                                       |
+| Priority | 0 is high priority, 1 is low priority |
+| ????     | (unable to determine in exe)          |
+| Range    |                                       |
+
+Example:
+
     property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.08375, 102.94511, 0.14750, 0, 0.19000, 0, 0.19875, 60.05040, 0.23625, 2.13333, 0.28500, 101.71954, 0.36375, 0, 0.56375, 0, 0.61625, 72.30602, 0.68500, 0, 0.72625, 44.11808, 0.76375, 0, 0.80625, 0, 0.83875, 33.08801, 0.92000, 0, 1, 0, }, }, }  
     property_01 = { name = "Colour", type = "VARTYPE_ARRAY_TIMECOLOUR", value = { entry_02 = { 1, 0.55660, 0.23200, 0.03151, 1, }, entry_00 = { 0, 0.59434, 0.27515, 0.02803, 1, }, entry_01 = { 0.51642, 0.66038, 0.23900, 0.08099, 1, }, }, }  
     property_02 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 10, }, entry_01 = { 1, 0, 0, 10, }, }, }  
