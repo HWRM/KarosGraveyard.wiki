@@ -69,7 +69,7 @@ Variables:
 | Variable         | Description                                                                               |
 |------------------|-------------------------------------------------------------------------------------------|
 | Duration         | Emitter duration, in seconds                                                              |
-| ????             | (unable to determine in the .exe)                                                         |
+| Loop             |                                                                                           |
 | Blending         | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                             |
 | Texture          |                                                                                           |
 | CastLight        | Cast beam light?                                                                          |
@@ -202,7 +202,7 @@ Variables:
 | ????     | (unable to determine in exe)          |
 | Duration |                                       |
 | Priority | 0 is high priority, 1 is low priority |
-| ????     | (unable to determine in exe)          |
+| Loop     |                                       |
 | Range    |                                       |
 
 Example:
