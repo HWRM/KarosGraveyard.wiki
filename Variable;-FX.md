@@ -62,9 +62,110 @@ Length random modifier (0.0-1.0)
 
 Width random modifier (0.0-1.0)
 
-## WidthEpsilon
+## SpinX
 
-The distance from the camera at which the beam renders as a line (set to -1 for no lines
+Spin around X axis in Degrees
+
+## SpinY
+
+Spin around Y axis in Degrees
+
+## SpinZ
+
+Spin around Z axis in Degrees (used for billboards)
+
+## RadiusEpsilon
+
+Radius random modifier (0.0-1.0)
+
+## RateEpsilon
+
+Rate random modifier (0.0-1.0)
+
+## SpinEpsilonX
+
+Spin random modifier in X (0.0-1.0)
+
+## SpinEpsilonY
+
+Spin random modifier in Y (0.0-1.0)
+
+## SpinEpsilonZ
+
+Spin random modifier in Z (0.0-1.0)
+
+## BeamScale
+
+When not zero, sets the off-axis scale used with beam length to stretch...
+
+## SpinRandom
+
+Spin random direction
+
+## UseMesh
+
+Set to true to use a mesh instead of a texture
+
+## UseDepthTest
+
+Set to true to allow depth sorting of mesh
+
+## UseDepthSort
+
+Depth Sort the particles of this type
+
+## AlternateFOV
+
+Use the alternate FOV (for rendering FX on the background)
+
+## Texture
+
+Name of texture
+
+## ????
+
+Name of mesh
+
+## Spawn_Fx
+
+Name of fx that will be spawned when this one dies
+
+## BirthSpawn_Fx
+
+Name of fx that will be spawned when this one is created, attached to it
+
+## RandomBitmap
+
+Choose one frame from the animated texture to use
+
+## SortOrder
+
+If not zero this value will be used to determine rendering order
+
+## DepthOffset
+
+For billboards this will adjust the depth of the ring, in the viewing direction
+
+## PointDistance
+
+The distance from the camera at which the ring renders as a point (set to -1 for no points)
+
+
+(incomplete list of) Variables with no descriptions
+- Duration
+- Offset
+- Noise
+- Texture_U_Offset
+- Texture_U_Repeat
+- Width
+- Light
+- Colour
+- Radius
+- Priority
+- Range
+- Billboard
+- SelfIlluminated
+
 
 ***
 
