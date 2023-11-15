@@ -379,6 +379,26 @@ Example:
 
 ***
 
+Variables:
+| Variable        | Description                                                                               |
+|-----------------|-------------------------------------------------------------------------------------------|
+| Length          | Length, in seconds                                                                        |
+| Width           |                                                                                           |
+| Blending        | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                             |
+| Texture         |                                                                                           |
+| ColourHead      |                                                                                           |
+| ColourTail      |                                                                                           |
+| Billboard       |                                                                                           |
+| DeathRate       |                                                                                           |
+| FadeOutTime     | Time, in seconds                                                                          |
+| Duration        | Duration, in seconds                                                                      |
+| LengthEpsilon   | Length random modifier (0.0-1.0)                                                          |
+| DurationEpsilon | Duration random modifier (0.0-1.0)                                                        |
+| WidthEpsilon    | Width random modifier (0.0-1.0)                                                           |
+| LineDistance    | The distance from the camera at which the beam renders as a line (set to -1 for no lines) |
+
+Example:
+
 ## STYLE_TRAIL 
 
     property_00 = { name = "Length", type = "VARTYPE_FLOAT", value = 1, }   
