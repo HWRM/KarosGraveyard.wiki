@@ -177,6 +177,42 @@ Example:
 
 ## STYLE_RING 
 
+Variables:
+| Variable        | Description                                                                                 |
+|-----------------|---------------------------------------------------------------------------------------------|
+| Radius          |                                                                                             |
+| Offset          |                                                                                             |
+| SpinX           | Spin around X axis in Degrees                                                               |
+| SpinY           | Spin around Y axis in Degrees                                                               |
+| SpinZ           | Spin around Z axis in Degrees (used for billboards)                                         |
+| Colour          |                                                                                             |
+| RadiusEpsilon   | Radius random modifier (0.0-1.0)                                                            |
+| RateEpsilon     | Rate random modifier (0.0-1.0)                                                              |
+| SpinEpsilonX    | Spin random modifier in X (0.0-1.0)                                                         |
+| SpinEpsilonY    | Spin random modifier in Y (0.0-1.0)                                                         |
+| SpinEpsilonZ    | Spin random modifier in Z (0.0-1.0)                                                         |
+| BeamScale       | When not zero, sets the off-axis scale used with beam length to stretch...                  |
+| SpinRandom      | Spin random direction                                                                       |
+| Duration        |                                                                                             |
+| UseMesh         | Set to true to use a mesh instead of a texture                                              |
+| UseDepthTest    | Set to true to allow depth sorting of mesh                                                  |
+| UseDepthSort    | Depth Sort the particles of this type                                                       |
+| ????            | (unable to determine in exe)                                                                |
+| AlternateFOV    | Use the alternate FOV (for rendering FX on the background)                                  |
+| Billboard       |                                                                                             |
+| SelfIlluminated |                                                                                             |
+| Blending        | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                               |
+| Texture         | Name of texture                                                                             |
+| ????            | Name of mesh                                                                                |
+| Spawn_Fx        | Name of fx that will be spawned when this one dies                                          |
+| BirthSpawn_Fx   | Name of fx that will be spawned when this one is created, attached to it                    |
+| RandomBitmap    | Choose one frame from the animated texture to use                                           |
+| SortOrder       | If not zero this value will be used to determine rendering order                            |
+| DepthOffset     | For billboards this will adjust the depth of the ring, in the viewing direction             |
+| PointDistance   | The distance from the camera at which the ring renders as a point (set to -1 for no points) |
+
+Example
+
     property_00 = { name = "Radius", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 0.05046, 1.71332, 0.09047, 2.30685, 0.15866, 2.92545, 0.20625, 7.91304, 0.24875, 8.74203, 0.31000, 9.25217, 0.48625, 9.76232, 0.90125, 10.27246, 1, 10.80000, }, }, 
     property_01 = { name = "Offset", type = "VARTYPE_ARRAY_TIMEVECTOR3", value = { entry_00 = { 0, 0, 0, 0, }, entry_01 = { 1, 0, 0, 0, }, }, }  
     property_02 = { name = "SpinX", type = "VARTYPE_ARRAY_TIMEFLOAT", value = { 0, 0, 1, 0, }, }  
