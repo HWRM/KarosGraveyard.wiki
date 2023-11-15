@@ -95,6 +95,7 @@ Variables:
 | Force_First             | Force a spawn of one particle the first frame                                                                                |
 
 Example:
+
     property_00 = { name = "Emitter_Duration", type = "VARTYPE_FLOAT", value = 5, }   
     property_01 = { name = "Emitter_Loop", type = "VARTYPE_BOOL", value = 1, }   
     property_02 = { name = "Emitter_ScaleSpeed", type = "VARTYPE_BOOL", value = 0, }  
