@@ -26,6 +26,46 @@ Blending determines the kind of transparency that the particles will render with
 3 Multiply blend  
 4 AdditiveAlpha (used for beam fx(antialiasing)  
 
+## CastLight
+
+Cast beam light?
+
+## NonVisible
+
+Hide beam graphics?
+
+## Length
+
+Scaled length of beam (0.0-1.0)
+
+## LightTrim
+
+Push the light away from its origin by X
+
+## LightWidth
+
+Scalar of width for light area of affect
+
+## LightCurve
+
+Light attenuation curve
+
+## LightBoost
+
+Light color scale - allows for stronger beams
+
+## LengthEpsilon
+
+Length random modifier (0.0-1.0)
+
+## WidthEpsilon
+
+Width random modifier (0.0-1.0)
+
+## WidthEpsilon
+
+The distance from the camera at which the beam renders as a line (set to -1 for no lines
+
 ***
 
 ## STYLE_SPRAY 
