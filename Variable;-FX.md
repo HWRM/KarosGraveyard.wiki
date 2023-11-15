@@ -69,7 +69,7 @@ Variables:
 | Variable         | Description                                                                               |
 |------------------|-------------------------------------------------------------------------------------------|
 | Duration         | Emitter duration, in seconds                                                              |
-| ????             |                                                                                           |
+| Loop             |                                                                                           |
 | Blending         | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                             |
 | Texture          |                                                                                           |
 | CastLight        | Cast beam light?                                                                          |
@@ -87,7 +87,7 @@ Variables:
 | LightCurve       | Light attenuation curve                                                                   |
 | LightBoost       | Light color scale - allows for stronger beams                                             |
 | Colour           |                                                                                           |
-| ????             | (unable to determine in exr)                                                              |
+| Arc              |                                                                                           |
 | LengthEpsilon    | Length random modifier (0.0-1.0)                                                          |
 | WidthEpsilon     | Width random modifier (0.0-1.0)                                                           |
 | LineDistance     | The distance from the camera at which the beam renders as a line (set to -1 for no lines) |
@@ -143,13 +143,13 @@ Variables:
 | UseMesh         | Set to true to use a mesh instead of a texture                                              |
 | UseDepthTest    | Set to true to allow depth sorting of mesh                                                  |
 | UseDepthSort    | Depth Sort the particles of this type                                                       |
-| ????            |                                                                                             |
+| Loop            |                                                                                             |
 | AlternateFOV    | Use the alternate FOV (for rendering FX on the background)                                  |
 | Billboard       |                                                                                             |
 | SelfIlluminated |                                                                                             |
 | Blending        | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                               |
 | Texture         | Name of texture                                                                             |
-| ????            | Name of mesh                                                                                |
+| ????            | Name of mesh - related to HardDot, SoftDot, FOWDot, Invisible for SMRepresentation in .ship |
 | Spawn_Fx        | Name of fx that will be spawned when this one dies                                          |
 | BirthSpawn_Fx   | Name of fx that will be spawned when this one is created, attached to it                    |
 | RandomBitmap    | Choose one frame from the animated texture to use                                           |
@@ -199,10 +199,10 @@ Variables:
 | Radius   |                                       |
 | Colour   |                                       |
 | Offset   |                                       |
-| ????     | (unable to determine in exe)          |
+| Loop     |                                       |
 | Duration |                                       |
 | Priority | 0 is high priority, 1 is low priority |
-| ????     |                                       |
+| ????     | (unable to determine in exe)          |
 | Range    |                                       |
 
 Example:
