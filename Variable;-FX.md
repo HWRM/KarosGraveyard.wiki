@@ -143,7 +143,7 @@ Variables:
 | UseMesh         | Set to true to use a mesh instead of a texture                                              |
 | UseDepthTest    | Set to true to allow depth sorting of mesh                                                  |
 | UseDepthSort    | Depth Sort the particles of this type                                                       |
-| ????            | (unable to determine in exe)                                                                |
+| Loop            |                                                                                             |
 | AlternateFOV    | Use the alternate FOV (for rendering FX on the background)                                  |
 | Billboard       |                                                                                             |
 | SelfIlluminated |                                                                                             |
