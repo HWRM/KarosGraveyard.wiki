@@ -149,7 +149,7 @@ Variables:
 | SelfIlluminated |                                                                                             |
 | Blending        | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                               |
 | Texture         | Name of texture                                                                             |
-| ????            | Name of mesh - related to HardDot, SoftDot, FOWDot, Invisible for SMRepresentation in .ship |
+| Mesh            | Name of mesh - related to HardDot, SoftDot, FOWDot, Invisible for SMRepresentation in .ship |
 | Spawn_Fx        | Name of fx that will be spawned when this one dies                                          |
 | BirthSpawn_Fx   | Name of fx that will be spawned when this one is created, attached to it                    |
 | RandomBitmap    | Choose one frame from the animated texture to use                                           |
