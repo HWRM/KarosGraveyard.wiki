@@ -69,7 +69,7 @@ Variables:
 | Variable         | Description                                                                               |
 |------------------|-------------------------------------------------------------------------------------------|
 | Duration         | Emitter duration, in seconds                                                              |
-| Loop             |                                                                                           |
+| ????             |                                                                                           |
 | Blending         | 0: None, 1: Alpha, 2: Additive, 3: Multiply, 4: AdditiveAlpha                             |
 | Texture          |                                                                                           |
 | CastLight        | Cast beam light?                                                                          |
@@ -143,7 +143,7 @@ Variables:
 | UseMesh         | Set to true to use a mesh instead of a texture                                              |
 | UseDepthTest    | Set to true to allow depth sorting of mesh                                                  |
 | UseDepthSort    | Depth Sort the particles of this type                                                       |
-| Loop            |                                                                                             |
+| ????            |                                                                                             |
 | AlternateFOV    | Use the alternate FOV (for rendering FX on the background)                                  |
 | Billboard       |                                                                                             |
 | SelfIlluminated |                                                                                             |
@@ -202,7 +202,7 @@ Variables:
 | ????     | (unable to determine in exe)          |
 | Duration |                                       |
 | Priority | 0 is high priority, 1 is low priority |
-| Loop     |                                       |
+| ????     |                                       |
 | Range    |                                       |
 
 Example:
