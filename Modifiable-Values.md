@@ -5,6 +5,56 @@
 
 Note: the maximum cumulative factors are given in "tuning.lua".  
 
+From engine:
+
+| Variable               |
+|------------------------|
+| MAXHEALTH              |
+| SPEED                  |
+| BUILDSPEED             |
+| SHIPHOLDREPAIRSPEED    |
+| HEALTHREGENERATIONRATE |
+| WEAPONACCURACY         |
+| WEAPONDAMAGE           |
+| SHIELDREGENERATIONRATE |
+| MAXSHIELD              |
+| HYPERSPACERECOVERYTIME |
+| HYPERSPACETIME         |
+| HYPERSPACECOST         |
+| HYPERSPACEABORTDAMAGE  |
+| CAPTURE                |
+| SENSORDISTORTION       |
+| CLOAKINGTIME           |
+| CLOAKINGSTRENGTH       |
+| CLOAKDETECTION         |
+| MAXSPEED               |
+| VISUALRANGE            |
+| PRIMARYSENSORSRANGE    |
+| SECONDARYSENSORSRANGE  |
+| DUSTCLOUDSENSITIVITY   |
+| NEBULASENSITIVITY      |
+| RESOURCECOLLECTIONRATE |
+| RESOURCEDROPOFFRATE    |
+| RESOURCECAPACITY       |
+| DEFENSEFIELDTIME       |
+| ROTATION               |
+| ROTATIONACCEL          |
+| ROTATIONBRAKE          |
+| THRUSTER               |
+| THRUSTERACCEL          |
+| THRUSTERBRAKE          |
+| ENGINEACCEL            |
+| ENGINEBRAKE            |
+| WEAPONCONE             |
+| BULLETSPEED            |
+| TURRETSPEED            |
+| DAMAGEAPPLIED          |
+| ACCURACYAPPLIED        |
+| FLIGHTPERF             |
+| EXPIRETIME             |
+| FIRERATE               |
+| CUSTOMCOMMANDTIME      |
+
 - MaxHealth This is a bit buggy; look at Relic Forums. (-komninosm)
 - Speed
 - MaxSpeed MaxSpeed seems to apply to thruster movement as well (unconfirmed, own observations -TheBlind)
