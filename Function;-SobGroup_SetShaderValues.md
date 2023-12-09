@@ -8,13 +8,15 @@ SobGroup_SetShaderValues("Player_Ships0",0,1,"*",0,1.0,1.0,power,0.25)
 ```
   
 #### Arguments
-**\<sSobGroupName\>:** the name of the sobgroup.  
-**\<iScope\>:** integer from 0-15.
-**\<iEnable\>:** 0/1 is enabled by default.
-**\<sSubystemFilter\>:** "" for no subystems, "*" for all, "xxx" for named subsystem.
-**\<iBaseChannel\>:** starting channel.
-**\<fBaseChannelValue\>:** value for channel.
-**\<fBaseChannel+1Value\>:** value for next channel.
+| Arg | Arg Name            | Description                                               | Engine Description                            |
+|-----|---------------------|-----------------------------------------------------------|-----------------------------------------------|
+| 1   | sSobGroupName       | the name of the sobgroup                                  | Sobgroup name                                 |
+| 2   | iScope              | integer from 0-15                                         | Immediate (16+) vs Network Player (player id) |
+| 3   | iEnable             | 0/1 is enabled by default                                 | Affect ships                                  |
+| 4   | sSubystemFilter     | for no subystems, "*" for all, "xxx" for named subsystem. | Subsystem mask name                           |
+| 5   | iBaseChannel        | starting channel                                          | Base Channel                                  |
+| 6   | fBaseChannelValue   | value for channel                                         | Channel data                                  |
+| 7+  | fBaseChannel+1Value | value for next channel                                    |                                               |
 
 #### Scope
 - [Object](Scope;-Object)
