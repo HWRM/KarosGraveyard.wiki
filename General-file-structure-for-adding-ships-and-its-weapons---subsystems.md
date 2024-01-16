@@ -74,3 +74,35 @@ soundscripts/ (These can be modified if you want custom chatter for your ships)
         commands.lua
         status.lua
 ```
+
+## Quick reference to scripts:
+
+.ship
+ > [variables](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Ship)
+
+ > [functions](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-Ship)
+
+.subs
+ > [variables](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Subsystem)
+
+ > [functions](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-SubSystem)
+
+.wepn
+ > variables (not used)
+
+ > [functions](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-Weapon)
+
+.miss
+ > [variables](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Missile)
+
+ > [functions](https://github.com/HWRM/KarosGraveyard/wiki/Scope;-Missile)
+
+.wf
+ > [variables](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-WeaponFire)
+
+ > functions (not used)
+
+sound_effect.lua
+ > [variables](https://github.com/HWRM/KarosGraveyard/wiki/Variable;-Sound)
+
+ > functions (not used)
