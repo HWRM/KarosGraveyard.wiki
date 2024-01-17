@@ -6,6 +6,8 @@ when adding a ship to your mod, there are two basic files that are necessary:
 - ship_name.hod
 - ship_name.ship
 
+Additional to editing the `def_build.lua` file that is contained in `scripts/races/race_name/scripts/` in order to enable a race to build your ship.
+
 These must be placed within a `ship_name` directory inside `ship`, they must be all named the same.
 
 When you want to create a new weapon or subsystem for the ship, there are additional files and scripts that can be added, all depending on the resources that the ship uses (i.e. weapon scripts, sound and visusal effects, missiles, etc.)
@@ -41,6 +43,10 @@ missile/
         missile_name.events (assign animations, events)
 
 scripts/
+    races/
+        race_name/
+             scripts/
+                   def_build.lua ESSENTIAL (Edit this file to add your ship to the race that can build it)
     weaponfire/
         weapon_name.wf (script that indicates the audio and visual effects of a weapon/missile/projectile. Note that the variables that are placed here depend on the type of fire effect, such as projectile, missile, blast, etc.)
     familylist.lua (if your ship belongs to a special family or race, you might want to add its family here, like a build family so that this ship can only be made by a certain race)
