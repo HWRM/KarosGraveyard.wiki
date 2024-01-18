@@ -65,9 +65,7 @@ When you're happy with your mod and want others to be able to subscribe to it on
 
 This was a quickstart guide to modding. In reality, to bring something to life, you'll need to be ready to spend quite a bit of time learning how modding for this game works. Depending on the feature, you might need to change a few lines, or hundreds - it's also possible that what you want is impossible!
 
-[Karos](https://github.com/HWRM/KarosGraveyard/wiki) is an **invaluable** resource, containing many tutorials and importantly documentation on available functions. Make sure to utilise the search function:
-
-![image](https://user-images.githubusercontent.com/17747768/158846128-fab34b92-fdfd-4915-9df8-e1b641f9fb42.png)
+[Karos](https://github.com/HWRM/KarosGraveyard/wiki) is an **invaluable** resource, containing many tutorials and importantly documentation on available functions.
 
 Don't forget you can decompile other people's mods using `Archive.exe` to see how they work.
 
