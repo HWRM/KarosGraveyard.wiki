@@ -70,10 +70,8 @@ This was a quickstart guide to modding. In reality, to bring something to life, 
 Don't forget you can decompile other people's mods using `Archive.exe` to see how they work.
 
 With that said, it's dangerous to go alone, take these:
-- [Tutorials](Tutorial-Reference)
 - [Lua 4 Manual](https://www.lua.org/manual/4.0/manual.html) (HWRM use Lua 4)
-- [Homeworld Discord](https://discord.gg/homeworld) Check out the `#hwrm-modding` channel to chat about modding.
-- [Gearbox Forums: Homeworld Modding](https://forums.gearboxsoftware.com/c/homeworld/homeworld-modding/122) forum to discuss modding homeworld.
+- [Homeworld Discord](https://discord.gg/homeworld)
 
 Finally, good luck!
 
