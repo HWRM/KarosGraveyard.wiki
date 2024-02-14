@@ -29,7 +29,7 @@ Update your path to the animatic to `filenameV = "data:../../../../workshop/cont
 
 Update it again....
 
-Next get steamcmd. In my case, I created a folder called steamcmd at C:/
+Next get steamcmd. In my case, I created a folder called steamcmd at C:/ and put in in there
 
 Then create a file called `example_file_name.vdf`
 
