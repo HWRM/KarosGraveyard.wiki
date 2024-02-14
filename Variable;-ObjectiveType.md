@@ -18,4 +18,4 @@ Objective_Add("my-objective", OT_Primary);
 
 ### Related Pages
  
-- [`SobGroup_SetInherentVisibility`](Function;-SobGroup_SetInherentVisibility)
+- [`Objective_Add`](Function;-Objective_Add)
