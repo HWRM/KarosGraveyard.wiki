@@ -19,3 +19,4 @@ Objective_Add("my-objective", OT_Primary);
 ### Related Pages
  
 - [`Objective_Add`](Function;-Objective_Add)
+- [`ObjectiveState`](Variable;-ObjectiveState)
