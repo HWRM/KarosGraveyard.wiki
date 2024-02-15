@@ -4,7 +4,8 @@
 
 Adds a new [objective](Dictionary;-Objective). Returns the ID of the newly created objective.
 
-There is an associated [`Objective_Addw`](Function;-Objective_Addw) for naming an objective with a 'wide string'.
+- To create an object with a predefined ID, use [`Objective_AddPresetID`](Function;-Objective_AddPresetID).
+- There is an associated [`Objective_Addw`](Function;-Objective_Addw) for naming an objective with a 'wide string'.
 
 💡 Objectives begin in the `OS_Incomplete` [`ObjectiveState`](Variable;-ObjectiveState), which displays them immediately in the 'OBJECTIVES' pane. To hide an objective, set its state to `OS_Off` using [`Objective_SetState`](Function;-Objective_SetState).
 
