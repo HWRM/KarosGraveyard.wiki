@@ -4,7 +4,7 @@ An objective is just that; it represents some mission or action with associated 
 
 Objectives are displayed in the 'OBJECTIVES' pane, and are usually used to help a player track their goals and progress in a mission.
 
-Objectives are just a pairing of an _objective id_ (a `number`) with its associated [`ObjectiveState`](Variable;-ObjectiveState).
+Objectives are just a pairing of an _objective id_ (a `number`) with its associated [`ObjectiveState`](Variable;-ObjectiveState). How this state is stored with its ID internally is unknown; you only get this ID and the associated `Objective_` calls to work with.
 
 When created, objectives are also assigned an [`ObjectiveType`](Variable;-ObjectiveType). This type cannot be changed, although you could just create a new objective with the same fields and a different type while hiding the original.
 
