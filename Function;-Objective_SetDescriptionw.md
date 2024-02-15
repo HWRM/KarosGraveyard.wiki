@@ -10,7 +10,7 @@ Clears and then sets the description of the given [`objective`](Dictionary;-Obje
 #### Example
 
 ```lua
-local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `my_objective` will be an integer (the objective's ID)
+local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
 -- `wstr_description` is some wchar string, presumably from an API call
 Objective_SetDescriptionw(kill_cruiser_objective, wstr_description);
