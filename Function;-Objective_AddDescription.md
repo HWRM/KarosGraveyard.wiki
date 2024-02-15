@@ -4,7 +4,7 @@
 
 Adds a new line followed by the given description text to the current description of the given [`objective`](Dictionary;-Objective).
 
-- To clear the old description and set it fresh, use [`Objective_SetDescription`](Function;-Objective_SetDescription)
+- To clear the old description and set it fresh, use [`Objective_SetDescription`](Function;-Objective_SetDescription) (or [`Objective_SetDescriptionw`](Function;-Objective_SetDescriptionw))
 - There is an associated [`Objective_AddDescriptionw`](Function;-Objective_AddDescriptionw) for adding a description to an objective which is a 'wide string'.
 
 #### Example
