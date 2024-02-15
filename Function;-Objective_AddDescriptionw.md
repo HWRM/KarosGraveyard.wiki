@@ -4,7 +4,7 @@
 
 Adds a new line followed by the given description text to the current description of the given [`objective`](Dictionary;-Objective).
 
-- To clear the old description and set it fresh, use [`Objective_SetDescription`](Function;-Objective_SetDescription)
+- To clear the old description and set it fresh, use [`Objective_SetDescriptionw`](Function;-Objective_SetDescriptionw) (or [`Objective_SetDescription`](Function;-Objective_SetDescription))
 - There is an associated [`Objective_AddDescription`](Function;-Objective_AddDescription) for adding a description to an objective which is normal Lua string.
 
 ⚠️ It is currently untested whether or not you may mix normal and wide char strings in the description text block.
