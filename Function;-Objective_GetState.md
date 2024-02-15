@@ -11,9 +11,9 @@ Update this value with the corresponding [`Objective_SetState`](Function;-Object
 ```lua
 local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
-print(Objective_GetState(kill_cruiser_objective, OS_Complete)); -- prints `1`, which corresponds to the `OS_Incomplete` variable's value
+print(Objective_GetState(kill_cruiser_objective)); -- prints `1`, which corresponds to the `OS_Incomplete` variable's value
 Objective_SetState(kill_cruiser_objective, OS_Complete);
-print(Objective_GetState(kill_cruiser_objective, OS_Complete)); -- prints `2`, which corresponds to the `OS_Complete` variable's value
+print(Objective_GetState(kill_cruiser_objective)); -- prints `2`, which corresponds to the `OS_Complete` variable's value
 ```
 
 #### Arguments
@@ -21,9 +21,10 @@ print(Objective_GetState(kill_cruiser_objective, OS_Complete)); -- prints `2`, w
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
 | `objective_ID`  | `number` | The integer ID of the object to get the state of. |
+| `new_state`     | [`ObjectiveState`](Variable;-Objective)(`number`) | The [state](Variable;-ObjectiveState) of the objective. |
 
 #### Related Pages
 
 - [Dictionary: Objective](Dictionary;-Objective)
 - [`Objective_Add`](Function;-Objective_Add)
-- [`Objective_SetState`](Function;-Objective_SetState)
+- [`Objective_GetState`](Function;-Objective_GetState)
