@@ -10,7 +10,7 @@ Adds a new [objective](Dictionary;-Objective). Returns the ID of the newly creat
 
 #### Example
 
-```
+```lua
 local id = 123; -- must be an int or a string which can be interpolated into one, i.e "123"
 local kill_cruiser_objective = Objective_AddPresetID(id, "kill-battlecruiser", OT_Primary); -- `my_objective` will be the int 123, its ID
 
