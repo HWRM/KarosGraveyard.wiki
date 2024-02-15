@@ -27,4 +27,5 @@ Objective_SetState(kill_cruiser_objective, OS_Complete);
 #### Related Pages
 
 - [Dictionary: Objective](Dictionary;-Objective)
+- [`Objective_Addw`](Function-Objective_Addw)
 - [`Objective_SetState`](Function;-Objective_SetState)
