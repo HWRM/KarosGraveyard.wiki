@@ -14,18 +14,8 @@ Adds a new line followed by the given description text to the current descriptio
 ```lua
 local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
-Objective_SetDescription(kill_cruiser_objective, "Eliminate the enemy Battlecruisers in the area.");
-
--- later or something
-Objective_AddDescription(kill_cruisers_objective, "Additional enemy re-enforcements have arrived; proceed with caution.");
-```
-
-The final description would be
-
-```
-Eliminate the enemy Battlecruisers in the area.
-
-Additional enemy re-enforcements have arrived; proceed with caution.
+-- `wstr_description` is some wide character string, presumably from an API call
+Objective_AddDescriptionw(kill_cruisers_objective, wstr_description);
 ```
   
 #### Arguments
