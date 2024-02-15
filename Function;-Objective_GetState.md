@@ -27,4 +27,4 @@ print(Objective_GetState(kill_cruiser_objective)); -- prints `2`, which correspo
 
 - [Dictionary: Objective](Dictionary;-Objective)
 - [`Objective_Add`](Function;-Objective_Add)
-- [`Objective_GetState`](Function;-Objective_GetState)
+- [`Objective_SetState`](Function;-Objective_SetState)
