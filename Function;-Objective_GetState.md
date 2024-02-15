@@ -4,33 +4,26 @@
 
 Returns the current [`ObjectiveState`](Variable;-ObjectiveState) of the given [objective](Dictionary;-Objective).
 
+Update this value with the corresponding [`Objective_SetState`](Function;-Objective_SetState).
+
 #### Example
 
 ```lua
 local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
--- later, after the player blows up that battlecruiser:
+print(Objective_GetState(kill_cruiser_objective, OS_Complete)); -- prints `1`, which corresponds to the `OS_Incomplete` variable's value
 Objective_SetState(kill_cruiser_objective, OS_Complete);
+print(Objective_GetState(kill_cruiser_objective, OS_Complete)); -- prints `2`, which corresponds to the `OS_Complete` variable's value
 ```
 
 #### Arguments
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](Function;-Objective_Add)).
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `objective_ID`  | `number` | The integer ID of the object to get the state of. |
 
-  
-#### Scope
-
-- [Gamerule](Scope;-GameType)
-
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Dictionary: Objective](Dictionary;-Objective)
+- [`Objective_Add`](Function;-Objective_Add)
+- [`Objective_SetState`](Function;-Objective_SetState)
