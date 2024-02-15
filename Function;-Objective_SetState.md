@@ -1,34 +1,29 @@
-**Objective_SetState(\<iObjectiveIndex\>, \<iState\>)**  
+### **Objective_SetState(\<objective_ID\>, [\<new_state\>](Variable;-ObjectiveState))**
   
 #### Description
 
-Sets the state of an objective.
+Sets the current [`ObjectiveState`](Variable;-ObjectiveState) of the given [objective](Dictionary;-Objective).
 
-  
+Retreive the current state of an objective with the corresponding [`Objective_GetState`](Function;-Objective_GetState).
+
 #### Example
 
-`  `
+```lua
+local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
-  
+print(Objective_GetState(kill_cruiser_objective)); -- prints `1`, which corresponds to the `OS_Incomplete` variable's value
+Objective_SetState(kill_cruiser_objective, OS_Complete);
+print(Objective_GetState(kill_cruiser_objective)); -- prints `2`, which corresponds to the `OS_Complete` variable's value
+```
+
 #### Arguments
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](Function;-Objective_Add)).  
-**\<iState\>**: the index number of the state. The index numbers correspond to the OS_Off, OS_Incomplete, OS_Complete and OS_Failed variables.
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `objective_ID`  | `number` | The integer ID of the object to get the state of. |
 
-  
-#### Scope
-
-- [Gamerule](Scope;-GameType)
-
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Dictionary: Objective](Dictionary;-Objective)
+- [`Objective_Add`](Function;-Objective_Add)
+- [`Objective_GetState`](Function;-Objective_GetState)
