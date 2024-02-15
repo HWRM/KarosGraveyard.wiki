@@ -1,34 +1,30 @@
-**Objective_Add(\<sObjectiveName\>, \<iType\>)**  
+### **Objective_Add(\<objective_name\>, [\<objective_type\>](Variable;-ObjectiveType))**
   
 #### Description
 
-Adds a new objective. Returns the index number of the objective.
+Adds a new [objective](Dictionary;-Objective). Returns the ID of the newly created objective.
 
-  
+There is an associated [`Objective_Addw`](Function;-Objective_Addw) for naming an objective with a 'wide string'.
+
+💡 Objectives begin in the `OS_Incomplete` [`ObjectiveState`](Variable;-ObjectiveState), which displays them immediately in the 'OBJECTIVES' pane. To hide an objective, set its state to `OS_Off` using [`Objective_SetState`](Function;-Objective_SetState).
+
 #### Example
 
-`  `
+```
+local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `my_objective` will be an integer (the objective's ID)
 
+-- later, after the player blows up that battlecruiser:
+Objective_SetState(kill_cruiser_objective, OS_Complete);
+```
   
 #### Arguments
 
-**\<sObjectiveName\>**: the name of the objective. This can be a raw string or localization ID.  
-**\<iType\>**: index number of the type of objective. Can use OT_Primary or OT_Secondary instead.
-
-  
-#### Scope
-
-- [Gamerule](Scope;-GameType)
-
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `objective_name` | `string` | The name of the new objective. |
+| `objective_type` | [`ObjectiveType`](Variable;-Objective)(`number`) | The [type](Variable;-Objective) of the objective. |
   
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Dictionary: Objective](Dictionary;-Objective)
+- [`Objective_SetState`](Function;-Objective_SetState)
