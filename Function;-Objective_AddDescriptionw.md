@@ -39,6 +39,5 @@ Additional enemy re-enforcements have arrived; proceed with caution.
 
 - [Dictionary: Objective](Dictionary;-Objective)
 - [`Objective_AddDescription`](Function;-Objective_AddDescription)
-- [`Objective_AddDescriptionw`](Function;-Objective_AddDescriptionw)
 - [`Objective_SetDescription`](Function;-Objective_SetDescription)
 - [`Objective_SetDescriptionw`](Function;-Objective_SetDescriptionw)
