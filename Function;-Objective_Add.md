@@ -23,7 +23,7 @@ Objective_SetState(kill_cruiser_objective, OS_Complete);
 | **Param**       | **Type** | **Description**                                |
 |-----------------|----------|------------------------------------------------|
 | `objective_name` | `string` | The name of the new objective. |
-| `objective_type` | [`ObjectiveType`](Variable;-Objective)(`number`) | The [type](Variable;-Objective) of the objective. |
+| `objective_type` | [`ObjectiveType`](Variable;-ObjectiveType)(`number`) | The [type](Variable;-ObjectiveType) of the objective. |
   
 #### Related Pages
 
