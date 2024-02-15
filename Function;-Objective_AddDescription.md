@@ -1,34 +1,39 @@
-**Objective_AddDescription(\<iObjectiveIndex\>, \<sDescription\>)**  
+### **Objective_AddDescription(\<objective_ID\>, \<description\>)**
   
 #### Description
 
-Adds a description to an objective.
+Adds a new line followed by the given description text to the current description of the given [`objective`](Dictionary;-Objective).
 
-  
+- To clear the old description and set it fresh, use [`Objective_SetDescription`](Function;-Objective_SetDescription)
+- There is an associated [`Objective_AddDescriptionw`](Function;-Objective_AddDescriptionw) for adding a description to an objective which is a 'wide string'.
+
 #### Example
 
-`  `
+```lua
+local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `my_objective` will be an integer (the objective's ID)
 
+Objective_SetDescription(kill_cruiser_objective, "Eliminate the enemy Battlecruisers in the area.");
+
+-- later or something
+Objective_AddDescription(kill_cruisers_objective, "Additional enemy re-enforcements have arrived; proceed with caution.");
+```
+
+The final description would be
+
+```
+Eliminate the enemy Battlecruisers in the area.
+
+Additional enemy re-enforcements have arrived; proceed with caution.
+```
   
 #### Arguments
 
-**\<iObjectiveIndex\>**: the index number of the objective (returned by [Objective_Add](Function;-Objective_Add)).  
-**\<sDescription\>**: the text description of the objective. Can be a raw string or localization ID.
+| **Param**       | **Type** | **Description**                                |
+|-----------------|----------|------------------------------------------------|
+| `objective_ID` | `number` | The integer ID of the object to add description text to. |
+| `description` | `string` | Text to add to the existing description of the objective. |
 
-  
-#### Scope
-
-- [Gamerule](Scope;-GameType)
-
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
-
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
+- [Dictionary: Objective](Dictionary;-Objective)
+- [`Objective_SetDescription`](Function;-Objective_SetDescription)
