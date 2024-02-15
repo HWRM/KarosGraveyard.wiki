@@ -11,7 +11,7 @@ Adds a new [objective](Dictionary;-Objective). Returns the ID of the newly creat
 
 #### Example
 
-```
+```lua
 local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `my_objective` will be an integer (the objective's ID)
 
 -- later, after the player blows up that battlecruiser:
