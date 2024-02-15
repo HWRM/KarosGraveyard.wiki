@@ -12,7 +12,6 @@ When created, objectives are also assigned an [`ObjectiveType`](Variable;-Object
 
 ### Related Pages
 
-- [Tutorial: Objectives](Tutorial;-Objectives)
 - [`ObjectiveType`](Variable;-ObjectiveType)
 - [`ObjectiveState`](Variable;-ObjectiveState)
 - [`Objective_Add`](Function;-Objective_Add)
