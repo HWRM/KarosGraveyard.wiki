@@ -12,7 +12,7 @@ Adds a new line followed by the given description text to the current descriptio
 #### Example
 
 ```lua
-local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `my_objective` will be an integer (the objective's ID)
+local kill_cruiser_objective = Objective_Add("kill-battlecruiser", OT_Primary); -- `kill_cruiser_objective` will be an integer (the objective's ID)
 
 Objective_SetDescription(kill_cruiser_objective, "Eliminate the enemy Battlecruisers in the area.");
 
