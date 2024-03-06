@@ -1,4 +1,4 @@
-### **Ping_AddSobGroup(\<ping_label\>, \<ping_type\>, \<sobgroup\>)**
+### **Ping_AddSobGroup(\<ping_label\>, [\<ping_type\>](Alias;-PingType), \<sobgroup\>)**
 
 #### Description
 
