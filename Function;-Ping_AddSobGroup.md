@@ -7,6 +7,7 @@ Adds a new 'ping' of the specified `ping_type` to the specified `sobgroup`. The 
 #### Example
 
 ```lua
+-- Creates a new ping at the position of the first ship in the group 'Player_Ships0' with the type 'anomaly':
 Ping_AddSobGroup("Hello World!", "anomaly", "Player_Ships0");
 ```
 
