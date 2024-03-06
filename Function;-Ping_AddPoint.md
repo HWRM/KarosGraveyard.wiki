@@ -1,36 +1,29 @@
-**Ping_AddPoint(\<sPingName\>, \<sTemplateName\>, \<sVolumeName\>)**  
+### **Ping_AddSobGroup(\<ping_label\>, [\<ping_type\>](Alias;-PingType), \<volume\>)**
   
 #### Description
 
-Adds \<sPingName\> to \<sVolumeName\> using \<sTemplateName\>.  
-Returns the index number of the ping for later use.
+Adds a new 'ping' of the specified `ping_type` at the center of the specified `volume`. The first argument, `ping_label`, appears to be unused, as it doesn't display on hover as with [`Ping_AddSobgroup`](Function;-Ping_AddSobgroup) or [`Ping_AddVector`](Function;-Ping_AddVector).
 
-  
 #### Example
 
-`ping_carrierExitPoint_id = Ping_AddPoint( ping_carrierExitPoint, "anomaly", "CarrierFleeSphere" )`
+```lua
+local vol_name = "my-volume";
+Volume_AddSphere(vol_name, { 0, 0, 0 }, 10);
 
-  
+-- Creates a new ping at the center of the volume `vol_name` with the type 'anomaly':
+Ping_AddPoint("Hello World!", "anomaly", vol_name);
+```
+
 #### Arguments
 
-**\<sPingName\>**: can be a raw string or a localization ID.  
-**\<sTemplateName\>**: the name of the ping's luaconfig table in "data/ui/pings/pings.lua". Valid templates are "objective", "anomaly", and "hyperspaceIn".  
-**\<sVolumeName\>:** the name of the volume.
+| **Param**     | **Type** | **Description**                                |
+|---------------|----------|------------------------------------------------|
+| `ping_label`  | `string` | Label text to be shown next to the ping's circle when hovered by the mouse. |
+| `ping_type`   | [`PingType`](Alias;-PingType) (`string`) | The ping type. See [`PingType`](Alias;-PingType). |
+| `volume`      | `string` | The name of a [sobgroup](Dictionary;-SobGroup). If the group is empty, the ping is not displayed. |
 
-  
-#### Scope
-
-- [Gamerule](Scope;-GameType)
-
-  
 #### Related Pages
 
-[Function Reference](Function-Reference)
+- [`Ping_AddSobGroup`](Function;-Ping_AddSobGroup)
+- [`Ping_AddVector`](Function;-Ping_AddVector)
 
-[SCAR (SCripting at Relic) Reference](SCAR)
-
-## Comments
-
-## Page Status
-Updated Formatting? Initial  
-Updated for HWRM? Initial  
