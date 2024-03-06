@@ -12,11 +12,6 @@ Ping_AddSobGroup("Hello World!", "anomaly", "Player_Ships0");
 
 #### Arguments
 
-**\<sPingName\>**: can be a raw string or a localization ID.  
-**\<sTemplateName\>**: the name of the ping's luaconfig table in "data/ui/pings/pings.lua". Valid stock templates are "objective", "anomaly", "battle", "damage", "newShip", "circleandarrows", 'objectiveandarrows', "hyperspaceIn", and "hyperspaceOut".
-**\<sSobGroupName\>:** the name of the sobgroup.
-
-
 | **Param**     | **Type** | **Description**                                |
 |---------------|----------|------------------------------------------------|
 | `ping_label`  | `string` | Label text to be shown next to the ping's circle when hovered by the mouse. |
