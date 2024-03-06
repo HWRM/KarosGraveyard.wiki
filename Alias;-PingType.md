@@ -1,6 +1,6 @@
 Calls to the `Ping_` stock functions all expect the _type_ of ping to display to be supplied. **These types are just the keys of the `templates` table found in `ui/pings.lua`.** You may extend or truncate this table as you like, which will effect what strings are valid ping types.
 
-If `pings.lua` is not modified, the default values are:
+If `pings.lua` is not modified, the stock values are:
 
 - `"anomaly"`
 - `"battle"`
