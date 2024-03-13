@@ -12,6 +12,8 @@ The basic flow is:
 2. A method is associated with this tag and an _event/operation type_, using `settagmethod`
 3. This tag can be applied to one or more tables using `settag`
 
+Each table may have at most one tag, and each tag may have only one method per event, i.e you can't have multiple hooks invoked for a `"gettable"` event on the same table.
+
 An example, where we '_freeze_' an input table, meaning it can no longer be modified:
 
 ```lua
