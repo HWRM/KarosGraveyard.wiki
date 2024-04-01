@@ -21,6 +21,15 @@ A reference for the variables contained in Attack Style scripts.
 | FlyRound             |
 | FaceTarget           |
 
+### Strike group facing types
+
+| strikeGroupFacingPolicy |
+|-------------------------|
+| LeaderFacing            |
+| TargetFacing            |
+| FlightFacing            |
+
+
 #### Example
 ```lua
 Data =
