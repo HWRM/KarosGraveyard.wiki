@@ -1,6 +1,26 @@
 #### Description 
 A reference for the variables contained in Attack Style scripts.
 
+### Attack Actions (pulled from engine)
+
+| Attack Actions       |
+|----------------------|
+| NoAction             |
+| PickNewTarget        |
+| FlightManeuver       |
+| InterpolateTarget    |
+| MoveRoundTarget      |
+| StrafeReRange        |
+| StrafeReHeight       |
+| StrafeReSpin         |
+| JustShoot            |
+| MoveToTargetAndShoot |
+| AttackRun            |
+| DogFight             |
+| CircleStrafe         |
+| FlyRound             |
+| FaceTarget           |
+
 #### Example
 ```lua
 Data =
