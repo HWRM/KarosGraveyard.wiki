@@ -24,7 +24,7 @@ print(my_fresh_group); -- "example-group"
 function SobGroup_Fresh(group_name)
 	SobGroup_CreateIfNotExist(group_name);
 	SobGroup_Clear(group_name);
-	return name;
+	return group_name;
 end
 ```
 
