@@ -22,8 +22,8 @@ print(my_fresh_group); -- "example-group"
 ---@param group_name string
 ---@return string
 function SobGroup_Fresh(group_name)
-	SobGroup_CreateIfNotExist(name);
-	SobGroup_Clear(name);
+	SobGroup_CreateIfNotExist(group_name);
+	SobGroup_Clear(group_name);
 	return name;
 end
 ```
