@@ -27,7 +27,7 @@ SobGroup_Clone("original-group");
 ```lua
 --- Creates a new SobGroup, named with `new_name`, or '<original-name>-clone', if a new name is not provided for the group.
 ---@param original string
----@param new_name string
+---@param new_name? string
 ---@return string
 function SobGroup_Clone(original, new_name)
 	new_name = new_name or (original .. "-clone");
