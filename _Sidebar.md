@@ -19,7 +19,7 @@
 - **[Tools](Tool-Reference)**
 - **[Tutorials](Tutorial-Reference)**
 - **[Links](Links)**
-- **[File Structure](General-file-structure-for-adding-ships-and-its-weapons---subsystems)**
+- **[File Structure](General-file-structure)**
 
 ### Community
 - **[Homeworld Discord](https://discord.gg/homeworld) (see `#hwrm-modding`)**
