@@ -68,7 +68,7 @@ addCustomCode(NewShipType, "data:ship/kus_repaircorvette/kus_repaircorvette.lua"
 | `create_fn`      | `string` | See `load_fn`. Additionally, this function will be passed three parameters: a custom [SobGroup](https://github.com/HWRM/KarosGraveyard/wiki/Dictionary;-SobGroup) containing the newly created squadron of ships, the player index of the player who owns the new group, and the unique ship id used by the squad (squads usually only contain one ship, only HW2 strike break this rule).        |
 | `update_fn`      | `string` | Same as `create_fn`.          |
 | `destroy_fn`      | `string` | Same as `create_fn`.          |
-| `custom_group_name`      | `string` | The string name of the group passed as the first param for the create, update, and destroy functions.          |
+| `custom_group_name`      | `string` | The string name of the group passed as the first param for the create, update, and destroy functions. If left empy, it defaults with the `Player_Ships#` group, which contains all the current player's ships.          |
 | `update_interval`      | `number` | The interval (in seconds) between `update_fn` calls. The lowest value this can be is `0.1`.         |
   
 #### Scope
