@@ -2,7 +2,7 @@
   
 #### Description
 
-Causes `sSobGroup` to become 'stunned' (as if they'd been hit by a sufficiently strong EMP). **Where iDisabled is the amount of seconds a sobgroup should be disabled, to undo the effect earlier call this function again on the same ships and pass `0` for `iDisabled`!**
+Causes `SobGroup` to become 'stunned' (as if they'd been hit by a sufficiently strong EMP). **Where iDisabled is the amount of seconds a sobgroup should be disabled, to undo the effect earlier call this function again on the same ships and pass `0` for `iDisabled`!**
 
 Stunned ships can receive attack, move, dock, and many other orders. However, they are unable to perform most actions while 'stunned', and will instead remain motionless.
 
