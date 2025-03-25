@@ -1,6 +1,6 @@
 # Custom Code
 
-- [Using Customcode](#using-customcode)
+- [Writing Customcode](#using-customcode)
 - [Example](#example-auto-repair-vettes)
 - [SobGroups & Players](#functions-sobgroups-and-players)
 - [Persistent State](#persistent-state)
@@ -13,11 +13,11 @@ To avoid being ambiguous, I'll just call it 'customcode', all one-word.
 
 **💡 If you're doing any scripting for this game, make sure to add the `-luatrace` flag in launch options!** This causes useful output to be generated in `C:\Program Files (x86)\Steam\steamapps\common\Homeworld\HomeworldRM\Bin\Release\HwRM.log`.
 
-## Using customcode
+## Writing customcode
 
 To hook a ship up with its own customcode, we need to tell it where to find some specific functions, which are the four main 'hooks'.
 
-Using the Hiigaran Torpedo Frigate as an example, let's put our customcode right besides the ship definition (this is how the stock files do it, but its not strictly necessary).
+Using the Hiigaran Torpedo Frigate as an example, let's put our own customcode right besides the ship definition (this is how the stock files do it, but its not strictly necessary):
 
 ```
 ship
