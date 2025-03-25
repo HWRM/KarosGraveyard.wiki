@@ -22,13 +22,13 @@ Using the Hiigaran Torpedo Frigate as an example, let's put our customcode right
 ```
 ship
 |- hgn_torpedofrigate
-   |- hgn_torpedofrigate.lua
+   |- hgn_torpedofrigate.lua <-- our new file
    |- hgn_torpedofrigate.ship
 ```
 
-Our new script is the `hgn_torpedofrigate.lua` file. We can call it anything we want, actually, but the stock files do it like this, so let's copy them for now.
+Our new script is the `hgn_torpedofrigate.lua` file. We can call it anything we want, actually, but the stock files do it like this, so let's copy their style for now.
 
-In `hgn_torpedofrigate.lua`:
+In `hgn_torpedofrigate.lua`, we can define functions by these specific names, and they will be invoked by the game for us during a ship's lifecycle:
 
 ```lua
 function load()
@@ -54,21 +54,23 @@ In order:
 The parameters these functions recieve are what allows us to interact with a single ship/squad:
 
 1. `group`: usually called `CustomGroup` in the stock files, this group contains only the callee ship (and its squadron mates)
-2. `player_index`: or `playerIndex` in the stock files, is the player index of the owner of this ship
+2. `player_index`: the player index of the owner of this ship. In the stock files, this is called `playerIndex`.
 3. `ship_id`: this is the internal id of the ship, we can use this to create further unique sobgroups for example
 
-All of this is set up in the `hgn_torpedofrigate.ship` file:
+### Hooking our code up to the ship:
+
+All of this is hooked up in the `hgn_torpedofrigate.ship` file:
 
 ```lua
--- stuff...
+-- ...stuff...
 
 addCustomCode(NewShipType, "data:ship/hgn_torpedofrigate/hgn_torpedofrigate.lua", "load", "create", "update", "destroy", "hgn_torpedofrigate", 1);
 ```
-> See [addCustomCode](Function;-addCustomCode)
+> See [`addCustomCode`](Function;-addCustomCode)
 
 In order, we pass the script location, the four hook functions, the string name of the first param (`group`), and finally we pass the interval at which the `update` hook will be called (in seconds).
 
-**💡 When you hook a ship up with customcode, these functions will be run for _every ship of that type!_ If ten scouts are calling their `update` hook, your code will be executed ten times, once for each.**
+**💡 When you hook a ship up with customcode, these functions will be run for _every ship of that type!_ If ten scouts are calling their `update` hook, your code will be executed ten times, once for each. Take care not to make these calls to expensive.**
 
 ### Example: auto-repair vettes
 
