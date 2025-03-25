@@ -47,6 +47,20 @@ add(add(1, 2), 5); -- 8
 
 The `return` keyword is used to exit a function at a specific point. A function may return nothing (`nil`), or one or more values (like our `add` function returns a number).
 
+Return values can be of any type, and a function can return at any point. Multiple returns can be defined within one function, though only one will execute (as it will exit the function):
+
+```lua
+function doMathsThing(n)
+	if (n < 10) then
+		return "noooooooooooo!";
+	end
+
+	return n * 2;
+end
+```
+
+In the above we can see if `n < 10`, the function returns a `string`, whereas an input of `n > 10` returns a `number`.
+
 ```lua
 function foo()
   local rand = random(); -- random value between 0 and 1
