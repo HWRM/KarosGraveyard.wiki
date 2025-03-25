@@ -88,7 +88,7 @@ end
 
 print("x is " .. x);
 print("x plus 2: " .. xPlus(2));
-print("x plus -4: " .. xPlus(-4);
+print("x plus -4: " .. xPlus(-4));
 ```
 
 Run it (using an alias):
