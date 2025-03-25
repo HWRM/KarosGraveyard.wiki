@@ -72,13 +72,13 @@ In order, we pass the script location, the four hook functions, the string name 
 
 **💡 When you hook a ship up with customcode, these functions will be run for _every ship of that type!_ If ten scouts are calling their `update` hook, your code will be executed ten times, once for each. Take care not to make these calls to expensive.**
 
-### Example: auto-repair vettes
+## Example: 'auto-repair' vettes
 
-If you read the [next section](#unique-advantages), we will try to create a script from a more ambiguous scope, and will be _unable_ to implement the following:
+Custom code is the best way to create unique ship behaviors. We can do anything the modding API allows us. In this example we'll do the following:
 
-- **Repair vettes which automatically repair any nearyby player ships in 2000 units radius**
+- **Repair vettes which automatically repair any nearby player ships within a 2000 units radius**
 
-**With customcode however, we can do this easily:**
+Here's a script which will do exactly that:
 
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.lua
@@ -89,6 +89,9 @@ function update(group, player_index, ship_id)
   SobGroup_RepairSobGroup(group, "closeby_player_ships");
 end
 ```
+
+Don't forget to hook it up to the ship in the `.ship` file:
+
 ```lua
 -- ship/kus_repaircorvette/kus_repaircorvette.ship
 
