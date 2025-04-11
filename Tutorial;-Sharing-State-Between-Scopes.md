@@ -2,7 +2,7 @@
 
 There is no way to share any variables or state with other Lua scopes which may be running alongside the current one (outside sharing single numbers using `UI_SetElementCustomData` / `UI_GetElementCustomData`).
 
-For exmaple, a script running the mission rules will be running during gametime, and so will ship customcode scripts, _but they have no way to communicate with eachother!_.
+For example, a script running the mission rules will be running during gametime, and so will ship customcode scripts, _but they have no way to communicate with eachother!_.
 
 This is because they run in different _'scopes'_, meaning their Lua environments are seperate:
 
