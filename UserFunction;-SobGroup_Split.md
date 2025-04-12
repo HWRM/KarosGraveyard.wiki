@@ -18,7 +18,7 @@ Makes use of [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIn
 ### Definition
 
 ```lua
---- _Splits_ a given `group` into a table of subgroups. The size of the subgroups is given by `granularity`.
+--- _Splits_ a given `group` into a table of subgroups. The size of the subgroups is given by `granularity`, default `1`.
 ---
 ---@param group string
 ---@param granularity? integer
@@ -26,15 +26,16 @@ Makes use of [`SobGroup_FillShipsByIndexRange`](Function;-SobGroup_FillShipsByIn
 function SobGroup_Split(group, granularity)
 	granularity = granularity or 1;
 
-	if (SobGroup_Count(group) <= granularity) then -- fast return
+	if (SobGroup_Count(group) <= granularity) then
 		local subgroup = SobGroup_Clone(group);
 		return { [1] = subgroup };
 	end
 
+	---@type string[]
 	local subgroups = {};
 
-	for i = 0, SobGroup_Count(group), granularity do
-		local subgroup = SobGroup_Fresh(group..  "-subgroup-" .. i);
+	for i = 0, SobGroup_Count(group) - granularity, granularity do
+		local subgroup = SobGroup_Fresh();
 		SobGroup_FillShipsByIndexRange(subgroup, group, i, granularity);
 		subgroups[i + 1] = subgroup;
 	end
