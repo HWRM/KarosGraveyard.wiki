@@ -2,7 +2,7 @@ The Homeworld Remastered Karos Graveyard is the largest modding wiki for Homewor
 
 Make sure to use the Search feature (read [this short guide](Tutorial;-Navigating-Karos-Wiki-(Search))), it is automatically kept up-to-date and comprehensive, whereas the reference pages are not guaranteed to be up-to-date.
 
-**Come visit us on the [Homeworld Discord](https://discord.gg/homeworld) (in the `#hwrm-modding` channel).**
+**Come visit us on the [Homeworld Discord](https://discord.gg/homeworld) (in the `#modding-general` channel).**
 
 ### Reference
 - **[Tools](Tool-Reference)**
