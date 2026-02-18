@@ -22,4 +22,4 @@
 - **[File Structure](General-file-structure)**
 
 ### Community
-- **[Homeworld Discord](https://discord.gg/homeworld) (see `#hwrm-modding`)**
+- **[Homeworld Discord](https://discord.gg/homeworld) (see `#modding-general`)**
