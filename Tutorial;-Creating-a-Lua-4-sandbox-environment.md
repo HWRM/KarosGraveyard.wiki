@@ -1,6 +1,6 @@
 # Lua 4 Sandbox
 
-It is possible to install and compile the Lua 4.0.1 binary on your system.
+It is possible to install and compile the Lua 4.0 binary on your system.
 
 This means we can write Lua 4 scripts and test them using Lua 4 directly, without needing to run them in Homeworld! This can save a LOT of time debugging your scripts!
 
@@ -16,7 +16,7 @@ Compilation natively on other platforms is possible; I just haven't figured it o
 
 ## Downloading Lua 4
 
-### [Lua 4.0.1 Download](https://www.lua.org/ftp/lua-4.0.1.tar.gz)
+### [Lua 4.0 Download](https://www.lua.org/ftp/lua-4.0.tar.gz)
 You can find all versions of Lua **[here.](https://www.lua.org/ftp/)**
 
 ## Extract & Compile
@@ -54,9 +54,9 @@ So `/usr/local/bin` by default.
 
 For example, I have an alias in my `.zshconfig` file (which is syntaxically almost identical to a `.bashrc` file or etc.):
 ```bash
-alias lua4="~/lua-4.0.1/bin/lua"
+alias lua4="~/lua-4.0/bin/lua"
 ```
-My lua is compiled at the location `/lua-4.0.1/bin/lua`, and I just define an alias for this so I can use it easily:
+My lua is compiled at the location `/lua-4.0/bin/lua`, and I just define an alias for this so I can use it easily:
 ```
 lua4 my-script.lua
 ```
