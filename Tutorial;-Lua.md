@@ -16,7 +16,7 @@
 	- [Scripting for HWRM](#scripting-for-hwrm)
 
 
-**Scripts for HWRM are written in Lua 4.1, you can see the official manual [here](https://www.lua.org/manual/4.0/).**
+**Scripts for HWRM are written in Lua 4.0, you can see the official manual [here](https://www.lua.org/manual/4.0/).**
 
 💡 One of the main headaches is that the majority of Lua documentation online today is for Lua 5.x, and even the scant few Lua 4.x resources out there will be slightly inaccurate as HWRM does not allow you to use every part of the Lua language, just a subset.
 
