@@ -7,6 +7,33 @@ setBallistics(<weapon>, <steering>, <lead_min>, <lead_max?>)
 setBallistics(NewWeaponType, 0, 0.9);
 ```
 
+#### Contents
+
+- [Summary](#summary)
+- [Description](#description)
+- [Marked as a 'hit' or a 'miss', and striking](#marked-as-a-hit-or-a-miss-and-striking)
+- [Where a shot is fired](#where-a-shot-is-fired)
+- [Steered shots](#steered-shots)
+- [Ballistic shots](#ballistic-shots)
+- [Ballistic lead](#ballistic-lead)
+  - [Ballistic lead on turrets and gimbles](#ballistic-lead-on-turrets-and-gimbles)
+  - [Ballistic lead's 90° limit](#ballistic-leads-90-limit)
+- [Other fire types](#other-fire-types)
+- [Arguments](#arguments)
+- [Examples](#examples)
+- [Comments](#comments)
+
+#### Summary
+
+- **`steering = 1`** (the default): shots marked as a 'hit' home in on the target; shots marked as a 'miss' pass through most ships, and are only struck by a ship that's nearly still, or whose family is flagged with `damage` in `setAccuracy`. See [Steered shots](#steered-shots).
+- **`steering = 0`** (ballistic): every shot flies straight and strikes whatever it runs into first, whether marked as a 'hit' or a 'miss'. See [Ballistic shots](#ballistic-shots).
+- **Ballistic lead** (`lead_min`, `lead_max`) aims ahead of a moving target, but works out the flight time from the target's distance _now_. It's accurate only while the target keeps its distance: shots pass in front of an approaching target and behind a receding one, and it can't aim more than 90° off the weapon's own aim. Faster shots shrink the error. See [Ballistic lead](#ballistic-lead).
+- **Turrets and gimbles** lead moving targets on their own (native leading), far better than ballistic lead; adding ballistic lead makes them worse. Ballistic lead is only worth it for `Fixed` weapons. See [Ballistic lead on turrets and gimbles](#ballistic-lead-on-turrets-and-gimbles).
+- **Damage:** a shot marked as a 'miss' that strikes deals a fraction of the damage ([setMissProperties](Function;-setMissProperties)), and a friendly ship that's struck takes `WeaponFire.FriendlyFireRatio` (`0.5` in the stock game) of it. See [Ballistic shots](#ballistic-shots).
+- **A `Bullet` weapon with any `"Miss"` result** never strikes: its shots end as they pass their target. See [AddWeaponResult](Function;-AddWeaponResult).
+- **Other fire types:** beams get no ballistic lead or steering, missiles and mines ignore `setBallistics`, and spawned bursts affect everything in range. See [Other fire types](#other-fire-types).
+- **The firing ship's [attack style](Variable;-AttackStyles)** can shift a weapon's aim for a few seconds (the stock `frontal_frigate` does). See [Where a shot is fired](#where-a-shot-is-fired).
+
 #### Description
 
 Sets two independent things on a weapon:
