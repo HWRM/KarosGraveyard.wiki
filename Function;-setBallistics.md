@@ -12,7 +12,7 @@ setBallistics(NewWeaponType, 0, 0.9);
 Sets two independent things on a weapon:
 
 - **How its shots fly** (`steering`): _steered_, the classic Homeworld 2 behaviour where a shot marked as a 'hit' (by its accuracy roll) homes in on the target, or _ballistic_, where shots fly straight and strike whatever they run into.
-- **Ballistic lead** (`lead_min`, `lead_max`): how far ahead of a moving target it aims its shots. This is separate from the _native_ leading turrets and gimbals do on their own (see [Where a shot is fired](#where-a-shot-is-fired)).
+- **Ballistic lead** (`lead_min`, `lead_max`): how far ahead of a moving target it aims its shots. This is separate from the _native_ leading turrets and gimbles do on their own (see [Where a shot is fired](#where-a-shot-is-fired)).
 
 Called in a `.wepn` file. A weapon that never calls it defaults to `setBallistics(NewWeaponType, 1, 0)`: steered, with no ballistic lead.
 
@@ -32,7 +32,7 @@ A weapon with low accuracy against its target therefore regularly sends whole bu
 
 A shot leaves along the weapon's own aim, which depends on how the weapon is mounted (see [StartWeaponConfig](Function;-StartWeaponConfig)):
 
-- **A turret** turns to track its target. **A gimbal** doesn't turn: like a `Fixed` weapon it points along its hardpoint, but it can fire at a target anywhere inside its cone (`setAngles`). Both aim ahead of a moving target by themselves (_native_ leading), with no ballistic lead at all. In tests they did this well, **much better than ballistic lead does** (see [Ballistic lead on turrets and gimbals](#ballistic-lead-on-turrets-and-gimbals)). These weapons may still have ballistic lead added to them regardless, in which case the two types of leading will be blended (which is almost always a reduction in accuracy in this case).
+- **A turret** turns to track its target. **A gimble** doesn't turn: like a `Fixed` weapon it points along its hardpoint, but it can fire at a target anywhere inside its cone (`setAngles`). Both aim ahead of a moving target by themselves (_native_ leading), with no ballistic lead at all. In tests they did this well, **much better than ballistic lead does** (see [Ballistic lead on turrets and gimbles](#ballistic-lead-on-turrets-and-gimbles)). These weapons may still have ballistic lead added to them regardless, in which case the two types of leading will be blended (which is almost always a reduction in accuracy in this case).
 - **A `Fixed` weapon** never aims itself: its aim is its hardpoint's direction, wherever the target is. With no ballistic lead it only strikes a target in its line of fire.
 
 The ship's [attack style](Variable;-AttackStyles#effect-on-weapon-fire) can also shift that aim for a few seconds at a time (the stock `frontal_frigate` does, while firing).
@@ -101,9 +101,9 @@ The error grows quickly with the target's speed, and it shifts during an engagem
 
 A shot struck this frigate when it passed within about 65 units of its centre, so the faster and the more head-on or tail-on the target, the less ballistic lead helps. (Stock weapons only use ballistic lead at `0.9` and `0.96`, on ballistic weapons.)
 
-##### Ballistic lead on turrets and gimbals
+##### Ballistic lead on turrets and gimbles
 
-A turret or gimbal already aims ahead of a moving target on its own (native leading; see [Where a shot is fired](#where-a-shot-is-fired)), and its native aim is far better than ballistic lead's. With full (`1`) ballistic lead, its native aim is replaced by ballistic lead's prediction, so it does no better than a fixed weapon; with `0.9`, a tenth of its native aim is kept. The same tests, with the same 600/s shots (ten runs of about 8 shots each; strikes of about 80; gimbal / turret):
+A turret or gimble already aims ahead of a moving target on its own (native leading; see [Where a shot is fired](#where-a-shot-is-fired)), and its native aim is far better than ballistic lead's. With full (`1`) ballistic lead, its native aim is replaced by ballistic lead's prediction, so it does no better than a fixed weapon; with `0.9`, a tenth of its native aim is kept. The same tests, with the same 600/s shots (ten runs of about 8 shots each; strikes of about 80; gimble / turret):
 
 | Target | Fixed, ballistic lead `1` | Ballistic lead `1` | Ballistic lead `0.9` | **No ballistic lead** (native only) |
 |---|---|---|---|---|
@@ -115,9 +115,9 @@ A turret or gimbal already aims ahead of a moving target on its own (native lead
 | crossing straight in front at 20/s | 78 | 77 / 80 | 80 / 76 | 79 / 78 |
 | flying straight away at 31/s | all | 78 / 79 | 74 / 79 | 77 / 79 |
 
-The firing ships used the `justshoot` attack style. With the stock `frontal_frigate` style, the no-lead gimbal struck noticeably less (55 against the 206/s crossing, 54 against the approaching one): see [Attack styles](Variable;-AttackStyles#effect-on-weapon-fire).
+The firing ships used the `justshoot` attack style. With the stock `frontal_frigate` style, the no-lead gimble struck noticeably less (55 against the 206/s crossing, 54 against the approaching one): see [Attack styles](Variable;-AttackStyles#effect-on-weapon-fire).
 
-So on a turret or gimbal, ballistic lead makes fast targets _harder_ to hit, and the stock `0.9` only partly so. Ballistic lead is therefore only worth considering for `Fixed` weapons, which have no native aim.
+So on a turret or gimble, ballistic lead makes fast targets _harder_ to hit, and the stock `0.9` only partly so. Ballistic lead is therefore only worth considering for `Fixed` weapons, which have no native aim.
 
 ##### Ballistic lead's 90° limit
 
