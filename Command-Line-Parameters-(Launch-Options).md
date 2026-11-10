@@ -240,7 +240,7 @@ Note, demo's do not work. These are legacy parameters:
 - `-gameendexec <str>` - Unknown. Perhaps execute a script at game end.
 
 ### Miscellaneous/Unknown
-- `-Init \<?\>`
+- `-Init <script_path>` Runs a Lua script in place of the front end's menus, to set up and start a game (e.g. to play back a recorded game). See [-Init](Launch-Option;-Init).
 - `-prepath <path>` Sets path to open files, i.e `C:\Test`
 - `-cdpath <drive>` Sets path of CD drive. Likely obsolete in HWR.
 - `-movieRecord <?>`
