@@ -61,7 +61,7 @@ The script must define all four as global functions; a missing one counts as a f
 
 The front end needs a player profile; if `SCRIPT_Before` returns a truthy value without one, the scripted front end ends with an error in the log. Errors are logged as `FE -- (script error) ...`.
 
-What "ends the scripted front end" does (quit the game, or return to the menu) isn't known yet.
+Ending the scripted front end quits the game. A `nil` return from `SCRIPT_After` is logged as a failure (`FE -- (script error) 'SCRIPT_After' failure`) before the game quits, which is harmless.
 
 
 #### Functions and values available to the script
@@ -72,7 +72,7 @@ Besides Lua's basic functions (`print` works; the full list isn't checked yet), 
 | --- | --- |
 | `SetGameType(<rules_name>)` | Sets the game rules, by the rules file's name without `.lua` (`data:Scripts/Rules/<rules_name>.lua`), not case sensitive: e.g. `"SinglePlayer"`, `"Deathmatch"`. **Needed before most other setup** (see [Pitfalls](#pitfalls)). |
 | `SetCampaignLevelIndex(<campaign>, <index>)` | Picks a campaign and the mission to play, as an index into the campaign file's `Mission` table, **starting at 1**. `<campaign>` is the campaign's name (tested with a campaign whose `.campaign` file name and `contentName` are the same, so which one it matches isn't known). |
-| `SetCampaignLevel(<campaign>, <?>)` | Picks a campaign and a mission; the second argument isn't confirmed yet. |
+| `SetCampaignLevel(<campaign>, <level_name>)` | Picks a campaign and the mission whose `level` is `<level_name>.level` (not case sensitive), the same as the `-startinglevel` launch option. An unknown name picks the first mission. |
 | `SetCampaignLoad(<?>)` | Not confirmed yet (loading a campaign save?). |
 | `SetRecordedGame(<file_name>)` | Plays back a recorded game: `<file_name>` in `Bin\Profiles\Profile<n>\playback\`. See [Playing back a recorded game](#playing-back-a-recorded-game). |
 | `SetSkirmishLevel`, `SetSkirmishLoad` | Skirmish map / skirmish save; arguments not confirmed yet. |
@@ -144,5 +144,6 @@ Recordings can contain online account session data: **don't share `.rec` files p
 ## Comments
 
 - Confirmed in game: the script's location, the hook order (`SCRIPT_Before`, `SCRIPT_Connect`, `SCRIPT_GameStart`), `print` with `-luatrace`, the three crashes above, and playing back a campaign recording with the script above (the level loads and runs).
-- Not yet confirmed: what happens when the scripted front end ends, the arguments of the `SetPlayer*`, skirmish and scenario functions, and playback of skirmish and multiplayer recordings.
+- Also confirmed in game: playback reproduces the recorded game (a scripted fight's ship counts, health and positions matched the recording exactly), the game quits at the end of the recording, and ending the scripted front end quits the game.
+- Not yet confirmed: the arguments of the `SetPlayer*`, skirmish and scenario functions, and playback of skirmish and multiplayer recordings.
 - Corrections welcome.
