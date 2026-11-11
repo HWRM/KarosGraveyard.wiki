@@ -15,8 +15,10 @@ HomeworldRM.exe -Init replay_init.lua -luatrace
 - [The hook functions](#the-hook-functions)
 - [Functions and values available to the script](#functions-and-values-available-to-the-script)
 - [Pitfalls](#pitfalls)
+- [No game UI](#no-game-ui)
 - [Examples](#examples)
   - [Playing back a recorded game](#playing-back-a-recorded-game)
+  - [Seeing the whole map during playback](#seeing-the-whole-map-during-playback)
 - [Related Pages](#related-pages)
 - [Comments](#comments)
 
@@ -29,6 +31,7 @@ HomeworldRM.exe -Init replay_init.lua -luatrace
 - **The script has its own small set of functions** for the game setup (`SetGameType`, `SetCampaignLevelIndex`, `SetRecordedGame`, `SetPlayer*`, ...), and not the usual UI or game functions. See [Functions and values available to the script](#functions-and-values-available-to-the-script).
 - **Its main use found so far is playing back recorded games** (from `-enablerecord`), which the stock menus no longer offer. See [Playing back a recorded game](#playing-back-a-recorded-game).
 - **Mistakes in the setup crash the game** instead of showing an error. See [Pitfalls](#pitfalls).
+- **The game runs without its UI:** no menus, no HUD, and no playback controls, and the fog of war stays up. See [No game UI](#no-game-ui).
 
 
 #### Description
@@ -91,8 +94,21 @@ These crash the game (a fatal error or an access violation, not a logged script 
 - **Playing back a campaign recording without picking its campaign and mission** (`SetCampaignLevelIndex`): the level loader can't find the campaign's `Mission` table.
 - **A mission index of `0`**: indexes start at 1, like the `Mission` table. (An index above the number of missions falls back to 1.)
 - **Probably, an unknown rules name in `SetGameType`** (not tested).
+- **Playing back a recording whose game settings include a name 16 or more characters long** (seen with a skirmish recording; the campaign recordings above were fine): it crashes on load in any later session, by any route, because that name isn't stored in the file properly.
+- **Pressing the HUD toggle (Backspace by default) during playback**: see [No game UI](#no-game-ui).
 
 Remove `-Init` from the launch options when done, or every launch runs the script again.
+
+
+#### No game UI
+
+With `-Init`, the game doesn't load its front-end or in-game UI screens at all (it doesn't even warn about missing screens). So during a game started this way:
+- there's no HUD (taskbar, build menu, ...), and no playback controls for a recorded game;
+- **pressing the HUD toggle (Backspace by default) crashes the game**, since there's no HUD to toggle;
+- the fog of war stays up, and you can't select ships; only things drawn without UI screens show (e.g. the tactical overlay icons over ships);
+- mods that rely on UI screens (for example to pass data between scopes) don't work.
+
+To lift the fog, run a script in the UI scope with [`-exec`](Command-Line-Parameters-(Launch-Options)): see [Seeing the whole map during playback](#seeing-the-whole-map-during-playback).
 
 
 #### Examples
@@ -134,6 +150,22 @@ end
 
 Recordings can contain online account session data: **don't share `.rec` files publicly.**
 
+##### Seeing the whole map during playback
+
+The `-Init` script itself can't lift the fog of war (its scope has no such function), but a script run by [`-exec`](Command-Line-Parameters-(Launch-Options)) can. It runs in the UI scope at the start of the game, in place of `autoexec.lua`. `FOWVis(0)` only changes what this client draws:
+
+```lua
+-- Bin\Release\replay_view.lua; launch with: -Init replay_init.lua -exec EXECUTABLE:replay_view.lua
+FOWVis(0);
+
+-- again a few seconds in, in case the game's start-up resets it; then remove the rule
+function replayViewFog()
+	FOWVis(0);
+	Rule_Remove("replayViewFog");
+end
+Rule_AddInterval("replayViewFog", 3);
+```
+
 
 #### Related Pages
 
@@ -145,5 +177,7 @@ Recordings can contain online account session data: **don't share `.rec` files p
 
 - Confirmed in game: the script's location, the hook order (`SCRIPT_Before`, `SCRIPT_Connect`, `SCRIPT_GameStart`), `print` with `-luatrace`, the three crashes above, and playing back a campaign recording with the script above (the level loads and runs).
 - Also confirmed in game: playback reproduces the recorded game (a scripted fight's ship counts, health and positions matched the recording exactly), the game quits at the end of the recording, and ending the scripted front end quits the game.
-- Not yet confirmed: the arguments of the `SetPlayer*`, skirmish and scenario functions, and playback of skirmish and multiplayer recordings.
+- Also confirmed in game: no UI under `-Init` (no HUD or playback controls; the HUD toggle crashes), lifting the fog with the `-exec` script above, and the long-name crash (a skirmish recording loaded fine once that name was shortened in the file).
+- Recorded games can also be played back from the main menu with the game's full UI (HUD and playback controls), which the stock menus no longer offer a way to do; a page on that is to come.
+- Not yet confirmed: the arguments of the `SetPlayer*`, skirmish and scenario functions, and playback of multiplayer recordings.
 - Corrections welcome.

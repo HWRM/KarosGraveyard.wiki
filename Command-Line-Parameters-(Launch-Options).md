@@ -145,7 +145,7 @@ Command line parameters are also known as options/switches/flags. Below is a lon
 
 ### Campaign
 - `-campaign <campaign name>` Select a campaign to be used.
-- `-startinglevel <level name>` Select a level to load at start up like M05_Gehenna
+- `-startinglevel <level name>` Starts straight into a mission of the `-campaign`: the mission whose `level` is `<level name>.level` (not case sensitive), like M05_Gehenna. An unknown name starts the campaign's first mission.
 - `-persist` Persist uses default persist files
 
 ### Multiplayer
@@ -172,6 +172,8 @@ Note, demo's do not work. These are legacy parameters:
 - `-packetrecord` Records packets during multiplayes skirmishes. Possibly use in conjunction with demorecord
 - `-packetplay` Plays packet recordings
 - `-debugsync` Records packets and auto-saves frequently
+
+- `-enablerecord` Records each game to `Bin\Profiles\Profile<n>\playback\temp\recGame-0-temp.rec` (replaced by the next game). This one works: a recording holds the game set-up and the players' commands, and playing it back runs the game again exactly (tested with a scripted fight: every ship's health and position matched). With it, the post-game statistics screen also shows **Replay** and **Save Recorded**; Save Recorded copies the recording to `playback\<name>.rec`. The stock menus have no way to play one back (the in-game menu's button is commented out, and the recorded-game list stays empty); see [-Init](Launch-Option;-Init) for one way. Recordings can contain online account session data: don't share `.rec` files publicly.
 
 ### Game Speed
 - `-superTurbo` Makes the in-game speed go extremely fast
@@ -236,8 +238,8 @@ Note, demo's do not work. These are legacy parameters:
 - `-overridebigfile` - Loads uncompressed files from HomeworldRM\Data\ to override all other .big files and moddatapath.
 - `-datapath <path>` - Sets the data path, where data will be loaded from. By default, it is the HomeworldRM\Data\ folder.
 - `-scriptFile <file?>` - Unknown.
-- `-exec <str>` - Unknown. Probably executes commands through the command shell (e.g. MS-DOS), like the "execute" function. Possible proxy to the Lua `exec` function?
-- `-gameendexec <str>` - Unknown. Perhaps execute a script at game end.
+- `-exec <path>` - Runs this Lua file instead of `autoexec.lua` at the start of each game, in the UI scope (the default is `EXECUTABLE:autoexec.lua`; `EXECUTABLE:` is the exe's folder, `Bin\Release`). For example `-exec EXECUTABLE:replay_view.lua` runs `Bin\Release\replay_view.lua`.
+- `-gameendexec <path>` - Runs this Lua file instead of `autoexec_end.lua` at the end of each game (the default is `EXECUTABLE:autoexec_end.lua`).
 
 ### Miscellaneous/Unknown
 - `-Init <script_path>` Runs a Lua script in place of the front end's menus, to set up and start a game (e.g. to play back a recorded game). See [-Init](Launch-Option;-Init).
